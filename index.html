@@ -18,7 +18,7 @@
 <div class="originRow" id="origins"></div>
 </details>
 <p class="intro">Choose an artist for gigs, festivals and three similar sounds. </p>
-<div class="measure"><label for="measure">Size by followers</label><select id="measure"><option value="songkick">Songkick</option><option value="bandsintown">Bandsintown</option></select></div>
+<div class="measure"><label for="measure">Size by followers</label><select id="measure"><option value="bandsintown">Bandsintown</option><option value="songkick">Songkick</option></select></div>
 <div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Gig count unknown</span><span><i style="background:none;border:2px dashed var(--gray)"></i>Followers unknown</span></div>
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
@@ -49,7 +49,7 @@ byId('count').textContent=bands.length;
 for(const b of [...bands].sort((a,b)=>a.name.localeCompare(b.name,'en'))) menu.add(new Option(b.name,b.id));
 let selected, near;
 const measure=byId('measure');
-if(params.get('size')==='bandsintown')measure.value='bandsintown';
+measure.value=params.get('size')==='songkick'?'songkick':'bandsintown';
 const useBit=()=>measure.value==='bandsintown';
 const fans=b=>useBit()?b.bitCount:b.f;
 for(const option of measure.options){
@@ -71,7 +71,7 @@ function profileCounts(b){
 }
 function audienceChanged(){
   const q=new URLSearchParams();
-  if(useBit())q.set('size',measure.value);
+  if(!useBit())q.set('size',measure.value);
   history.replaceState(null,'',location.pathname+address(q)+location.hash);
   profileCounts(selected);
   draw();
