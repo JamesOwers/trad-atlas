@@ -23,3 +23,7 @@ The refresh workflow runs daily at 06:23 UTC and can also be started manually. I
 Open map.html for the geographic view. Shared filters and calendar exports live in common.js. In origins.js each artist maps to region indices, one or more named towns or coordinate pairs, a label and a source. Add new town centres and venue overrides in places.js (latitude before longitude). Check any new countries and time zones against zoneFor. Map groups are formed by festival name, town and year. map.js handles the viewport, marker clusters and shared query string. Leaflet and map tiles need internet access.
 
 On the map, choosing an event shows lines to its artists. Choosing an artist highlights their mapped gigs and festivals. Show all origins or Show all dates fits the connections. Repeat a selection to clear it. The artist query parameter accepts a stable artist ID. Near me deliberately omits the private centre from copied links. Google Calendar opens a draft in a new tab. Test overnight gigs, multi-day festivals and unknown times when modifying exports.
+
+## Audience snapshots
+
+The sound map and credits load audience.js after artists.js. The original Songkick figures are in artists.js. Additional Songkick [slug, followers] and Bandsintown [slug, display count] pairs are keyed by artist name in audience.js. Preserve stable atlas IDs. Keep K rounding as displayed, use only verified artist profiles and leave missing entries absent. The map uses one source at a time. Update the snapshot dates and coverage tests when refreshing counts.

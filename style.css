@@ -119,3 +119,9 @@ input[type=search],input[type=date],#picker summary{font:inherit;background:var(
 .pinChoices{display:grid;gap:6px}
 .pinChoices button{text-align:left}
 #side h2{overflow-wrap:anywhere}
+.measure{display:flex;flex-wrap:wrap;align-items:center;gap:5px 12px;font-size:14px;margin:12px 0 0}
+.measure select{font-size:14px;width:auto;min-height:44px;flex:0 1 auto;padding:7px}
+.measure+.key{margin-top:9px}
+#counts{font-size:14px;margin-bottom:14px;color:var(--quiet)}
+#counts .measured{font-weight:700;color:var(--band)}
+@media(max-width:370px){.measure{font-size:13px;gap:5px}.measure select{font-size:13px}}

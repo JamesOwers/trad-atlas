@@ -21,7 +21,10 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <p>James wanted to find the sounds between Elephant Sessions, Talisk and Niteworks. He suggested putting similar artists close together, sizing the circles by popularity and using colour to show how often they play live. That brief inspired the design. The site grew out of our original interactive ChatGPT chart. The original sound chart was written for Trad Atlas. The geographic map builds on Leaflet as described below.</p>
 <p>We placed each artist by ear and editorial judgement. Move right for more electronics and down for more singing. The three lines connect the shortest straight-line distances in those coordinates, before the map scales to fit your screen. On small screens the menu includes every artist, even where a label won’t fit.</p>
 <h2>Thanks to the music community</h2>
-<p>Thanks to the artists, fans and editors of <a href="https://www.songkick.com/">Songkick</a> for the follower and gig history snapshot through 19 December 2026. Larger circles mean more followers. Darker teal means more listings since 1 January 2026. Outlined circles lack gig counts. Acts without follower figures use a fixed marker size. Grey marks inactive artists. <a href="https://open.spotify.com/">Spotify</a> powers the listening links.</p>
+<p>Thanks to the artists, fans and editors of <a href="https://www.songkick.com/">Songkick</a> for gig histories through 19 December 2026 and concert alert counts. Thanks to <a href="https://www.bandsintown.com/">Bandsintown</a> for a second measure of audience size. Darker teal means more listings since 1 January 2026. Outlined circles lack gig counts. Dashed circles use a fixed size when a follower count is unavailable. Grey marks inactive artists. <a href="https://open.spotify.com/">Spotify</a> powers the listening links.</p>
+<p>Choose one platform at a time. Each map scales circle area to the largest following on that platform, with a small minimum for visibility. Both measures reflect people who follow an artist on that service. They do not measure streams or ticket sales. The services have different audiences, so we never add their counts together or substitute one for the other.</p>
+<p>We collected these snapshots on 19–20 December 2026. Public profile pages can be cached and may show different totals over time. Bandsintown often rounds to thousands, shown as K. The daily event refresh leaves these counts unchanged. We leave uncertain namesakes blank. The original artist links still work.</p>
+<details><summary>Bandsintown profiles and followers</summary><ul id="bitProfiles"></ul></details>
 <details><summary>Songkick profiles and gig histories</summary><ul id="profiles"></ul></details>
 <p>For musical context and discovery, thanks to <a href="https://www.last.fm/music/Rura/+similar">Last.fm</a>,
 <a href="https://www.elephantsessions.com/about">Elephant Sessions</a>,
@@ -58,6 +61,7 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 </main>
 <script src="origins.js"></script>
 <script src="artists.js"></script>
+<script src="audience.js"></script>
 <script src="listings.js"></script>
 <script>
 function link(url,text){
@@ -68,10 +72,15 @@ for(const [name,[,,place,url]] of Object.entries(roots).sort(([a],[b])=>a.locale
   li.append(link(url,name),' · '+place);document.getElementById('rootSources').append(li);
 }
 for(const b of bands.filter(b=>b.f!==null)){
-  const base='https://www.songkick.com/artists/'+b.id;
+  const base='https://www.songkick.com/artists/'+b.sk;
   const item=document.createElement('li');
-  item.append(link(base,b.name),' · ',link(base+'/gigography','Gig history'));
+  item.append(link(base,b.name),' · '+b.f.toLocaleString('en-GB')+' followers · ',link(base+'/gigography','Gig history'));
   document.getElementById('profiles').append(item);
+}
+for(const b of bands.filter(b=>b.bit)){
+  const item=document.createElement('li');
+  item.append(link(b.bit,b.name),' · '+b.bitLabel+' followers');
+  document.getElementById('bitProfiles').append(item);
 }
 const sources=new Map();
 for(const [date,,artist,city,,,,,url,second] of listings){

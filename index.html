@@ -6,7 +6,7 @@
 <title>From fiddle tunes to the dance floor</title>
 <meta name="description" content="Explore artists across Scottish trad, European folk and electronica by sound, following and live activity.">
 <!-- ATLAS START -->
-<link rel="stylesheet" href="style.css?v=mobile2">
+<link rel="stylesheet" href="style.css?v=audience1">
 </head>
 <body>
 <main>
@@ -17,13 +17,15 @@
 <summary>Artist origin <span id="regionStatus">All regions</span></summary>
 <div class="originRow" id="origins"></div>
 </details>
-<p class="intro">Choose an artist for gigs, festivals and three similar sounds. Circle area shows Songkick followers where known.</p>
-<div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Count unknown</span></div>
+<p class="intro">Choose an artist for gigs, festivals and three similar sounds. </p>
+<div class="measure"><label for="measure">Size by followers</label><select id="measure"><option value="songkick">Songkick</option><option value="bandsintown">Bandsintown</option></select></div>
+<div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Gig count unknown</span><span><i style="background:none;border:2px dashed var(--gray)"></i>Followers unknown</span></div>
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a><a id="permalink">Link to this band</a></div>
 <div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a></div>
 <p id="info" aria-live="polite"></p>
+<div class="row" id="counts"></div>
 <div class="row" id="near"></div>
 </section>
 <section id="shows">
@@ -32,9 +34,10 @@
 <p id="status" role="status"></p>
 <div id="dates"></div><button id="more" hidden>Show all dates</button>
 </section>
-<footer>Map counts through 19 December 2026. Saved listings compiled 20 December 2026 through 20 June 2027. Daily checks of MusicBrainz and the Skipinnish tour diary can add dates. Coverage varies and festival ranges may span several days. Check the organiser before travelling. <a href="about.html">Sources &amp; credits</a></footer>
+<footer>Follower snapshots collected 19–20 December 2026. Gig counts through 19 December 2026. Saved listings compiled 20 December 2026 through 20 June 2027. Daily checks of MusicBrainz and the Skipinnish tour diary can add dates. Coverage varies and festival ranges may span several days. Check the organiser before travelling. <a href="about.html">Sources &amp; credits</a></footer>
 </main>
 <script src="artists.js"></script>
+<script src="audience.js"></script>
 <script src="listings.js"></script>
 <script src="shows.js"></script>
 <script src="places.js"></script><script src="origins.js"></script><script src="common.js?v=mobile2"></script>
@@ -45,9 +48,38 @@ const svg=byId('field'), menu=byId('artist');
 byId('count').textContent=bands.length;
 for(const b of [...bands].sort((a,b)=>a.name.localeCompare(b.name,'en'))) menu.add(new Option(b.name,b.id));
 let selected, near;
+const measure=byId('measure');
+if(params.get('size')==='bandsintown')measure.value='bandsintown';
+const useBit=()=>measure.value==='bandsintown';
+const fans=b=>useBit()?b.bitCount:b.f;
+for(const option of measure.options){
+  const total=bands.filter(b=>b[option.value==='songkick'?'f':'bitCount']!==null).length;
+  option.textContent+=' · '+total+'/'+bands.length;
+}
+function profileCounts(b){
+  const row=byId('counts');
+  row.replaceChildren();
+  for(const [provider,count,href] of [
+    ['Songkick',b.f?.toLocaleString('en-GB'),byId('live').href],
+    ['Bandsintown',b.bitLabel,b.bit]
+  ]){
+    const entry=node(count?'a':'span',provider+' · '+(count?count+' followers ↗':'unavailable'));
+    if(count){entry.href=href;entry.target='_blank';entry.rel='noopener noreferrer';}
+    if(provider.toLowerCase()===measure.value)entry.className='measured';
+    row.append(entry);
+  }
+}
+function audienceChanged(){
+  const q=new URLSearchParams();
+  if(useBit())q.set('size',measure.value);
+  history.replaceState(null,'',location.pathname+address(q)+location.hash);
+  profileCounts(selected);
+  draw();
+}
+measure.onchange=audienceChanged;
 function describe(b){
-  const gigs=inactiveActs.has(b.name)?inactiveActs.get(b.name):b.g===null?'2026 count unavailable':b.g+' listing'+(b.g===1?'':'s')+' in 2026';
-  return b.f===null?(inactiveActs.get(b.name)||'Map counts unavailable'):b.f.toLocaleString('en-GB')+' followers · '+gigs;
+  const gigs=inactiveActs.has(b.name)?inactiveActs.get(b.name):b.g===null?'2026 gig count unavailable':b.g+' listing'+(b.g===1?'':'s')+' in 2026';
+  return gigs;
 }
 function selectBand(b){
   selected=b;
@@ -60,7 +92,8 @@ function selectBand(b){
   near=bands.filter(a=>a!==b).sort((a,c)=>distance(a)-distance(c)).slice(0,3);
   byId('info').textContent=b.s+' · '+describe(b);
   byId('listen').href='https://open.spotify.com/search/'+encodeURIComponent(b.name);
-  byId('live').href=songkick(b);
+  byId('live').href=b.sk?'https://www.songkick.com/artists/'+b.sk:songkick(b);
+  profileCounts(b);
   showArtist(b);
   byId('permalink').href='#'+b.id;
   const row=byId('near');
@@ -112,9 +145,9 @@ function draw(){
     const vs=bands.map(b=>b[key]),min=Math.min(...vs),max=Math.max(...vs);
     return v=>lo+(hi-lo)*(v-min)/(max-min||1);
   }
-  const X=scale('x',left+23,right-23),Y=scale('y',top+30,bot-30),maxFans=Math.max(...bands.map(b=>b.f));
+  const X=scale('x',left+23,right-23),Y=scale('y',top+30,bot-30),maxFans=Math.max(1,...bands.map(fans));
   for(const b of bands){
-    b.cx=X(b.x); b.cy=Y(b.y); b.r=b.f===null?(small?6:9):Math.sqrt(b.f/maxFans)*(small?13:20);
+    b.cx=X(b.x); b.cy=Y(b.y); b.r=fans(b)===null?(small?6:9):Math.max(small?3:4,Math.sqrt(fans(b)/maxFans)*(small?14:21));
   }
   for(const a of near)add('line',{x1:selected.cx,y1:selected.cy,x2:a.cx,y2:a.cy,stroke:ink,opacity:included(a.name)&&included(selected.name)?.35:.05});
   const boxes=bands.map(b=>{
@@ -125,11 +158,12 @@ function draw(){
   for(const b of order){
     const x=b.cx,y=b.cy,r=b.r,g=add('g',{opacity:included(b.name)?1:.1});
     g.onclick=()=>{openBand(b);if(byId('showtitle').getBoundingClientRect().bottom>innerHeight)menu.closest('section').scrollIntoView({block:'start'});};
-    add('title',{},g,b.name+' · '+describe(b));
+    const audience=useBit()?b.bitLabel:b.f?.toLocaleString('en-GB');
+    add('title',{},g,b.name+' · '+(audience?audience+(useBit()?' Bandsintown':' Songkick')+' followers':'Followers unavailable')+' · '+describe(b));
     add('circle',{cx:x,cy:y,r:Math.max(16,r),fill:'transparent'},g);
     if(b===selected)add('circle',{cx:x,cy:y,r:r+4,fill:'none',stroke:ink,'stroke-width':1.6},g);
     const inactive=inactiveActs.has(b.name);
-    add('circle',{cx:x,cy:y,r,fill:inactive?'var(--gray)':b.g===null?'var(--paper)':blue,opacity:inactive||b.g>=20||b.g===null?1:b.g>=10?.65:.35,stroke:b.g===null&&!inactive?blue:'none','stroke-width':2},g);
+    add('circle',{cx:x,cy:y,r,fill:inactive?'var(--gray)':b.g===null?'var(--paper)':blue,opacity:inactive||b.g>=20||b.g===null?1:b.g>=10?.65:.35,stroke:fans(b)===null?ink:b.g===null&&!inactive?blue:'none','stroke-dasharray':fans(b)===null?'3 3':'none','stroke-width':fans(b)===null?1.5:2},g);
     const label=add('text',{'text-anchor':'middle',style:'font-weight:'+(b===selected?700:400)},g,b.name);
     const l=label.getComputedTextLength()/2,d=r+(b===selected?10:6);
     let placed=false;
@@ -145,9 +179,8 @@ function draw(){
 }
 originControls(()=>{
   const q=address(new URLSearchParams());
-  history.replaceState(null,'',location.pathname+q+location.hash);
   byId('toMap').href='map.html'+q;
-  draw();
+  audienceChanged();
 });
 restore();
 window.addEventListener('resize',draw);
