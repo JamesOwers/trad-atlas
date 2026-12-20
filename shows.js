@@ -13,6 +13,8 @@ function fromMusicBrainz(events,b){
     const start=span.begin,end=span.end||start;
     if(!/^\d{4}-\d\d-\d\d$/.test(start)||!/^\d{4}-\d\d-\d\d$/.test(end)||end<today()||event.cancelled||/cancelled|canceled/i.test(event.name))continue;
     if(!rel.some(r=>r.artist&&fold(r.artist.name)===fold(b.name)&&
+      (b.name!=='Sian'||/gaelic|gàidhlig|cormack|ceitlin/i.test(r.artist.disambiguation+' '+event.name))&&
+      (b.name!=='RANT'||/fiddle|scottish folk|chamber.folk/i.test(r.artist.disambiguation+' '+event.name))&&
       (b.name!=='LUSA'||/innes strachan|niteworks|scottish|skye/i.test(r.artist.disambiguation+' '+event.name))&&
       (b.name!=='Shunya'||/alan keary|manchester|irish violin/i.test(r.artist.disambiguation+' '+event.name))&&
       (b.name!=='FARA'||/orkney|orcadian|scottish folk/i.test(r.artist.disambiguation+' '+event.name))&&
@@ -137,6 +139,9 @@ function showArtist(b){
   tour.href=b.bit||'https://www.bandsintown.com/search?searchTerm='+encodeURIComponent(b.name);
   tour.textContent='Bandsintown ↗';
   const official=diaries.get(b.name)||({
+    'Sian':'https://sianmusic.com/tour',
+    'RANT':'https://www.rantfiddles.com/live-dates',
+    'The Poozies':'https://poozies.co.uk/',
     'Shunya':'https://www.shunyamusic.com/live-1',
     'Beth Malcolm':'https://www.bethmalcolm.com/live-dates/',
     'Siobhan Miller':'https://www.siobhanmiller.com/tour-dates',

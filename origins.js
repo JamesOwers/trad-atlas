@@ -46,5 +46,14 @@ const roots={
 "Claire Hastings":[[0], ["Dumfries"], "Dumfries · home town", "https://www.clairehastings.com/bio"],
 "Siobhan Miller":[[0], [[55.831, -3.224]], "Penicuik, Midlothian · home town", "https://ayrshiremagazine.com/siobhan-miller/"],
 "FARA":[[0], ["Orkney"], "Orkney · roots of the fiddle players", "https://faramusic.bandcamp.com/"],
-"Session A9":[[0], [[56.94, -4.24]], "A9 corridor · approximate marker for sessions along the road", "https://fatea-records.co.uk/magazineOld/SessionA9.html"]
+"Session A9":[[0], [[56.94, -4.24]], "A9 corridor · approximate marker for sessions along the road", "https://fatea-records.co.uk/magazineOld/SessionA9.html"],
+"Sian":[[0],["Glasgow"],"Glasgow · project base on Bandcamp","https://sianceol.bandcamp.com/album/araon"],
+"Barrule":[[5],[[54.22,-4.55]],"Isle of Man · Manx repertoire and roots","https://www.manxmusic.com/performers/manx-bands/barrule/"],
+"King Chiaullee":[[5],[[54.15,-4.48]],"Douglas, Isle of Man · formed at St Ninian’s High School","https://livrepository.liverpool.ac.uk/3173900/3/703118.pdf#page=167"],
+"Jamie Smith’s Mabon":[[2],[[52.3,-3.7]],"Wales · approximate country marker","https://klofmag.com/2021/10/mabons-final-tour-dates/"],
+"Treacherous Orchestra":[[0],["Glasgow"],"Glasgow · formed on the session scene","https://treacherousorchestra.co.uk/sunday-herald-reviewcomment-by-rob-adams/"],
+"Croft No. Five":[[0],["Inverness"],"Inverness area · roots of the Somervilles and Barry Reid","https://www.artshub.co.uk/news/features/scottish-fusions-fight-to-be-heard-65835-1213482/"],
+"RANT":[[0],[[56.565,-3.585]],"Dunkeld · early gathering at the Niel Gow Festival","https://www.robadamsjournalist.com/rant"],
+"The Poozies":[[0],[[56.5,-4.2]],"Scotland · approximate country marker","https://thepoozies1.bandcamp.com/music"],
+"Ciarán Ryan Band":[[0],["Edinburgh"],"Edinburgh · band formed after Banjaxed","https://www.offsiteproductions.org/ciaran-ryan-band/"]
 };

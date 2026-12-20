@@ -1,6 +1,8 @@
 // Additional profile snapshots collected 20 December 2026.
 // Keep atlas permalinks independent of provider IDs.
 const songkickProfiles={
+  "Treacherous Orchestra": ["2357832-treacherous-orchestra", 1447],
+  "The Poozies": ["356113-poozies", 951],
   "Session A9": ["331796-session-a9", 689],
   "FARA": ["8532769-fara", 1193],
   "Siobhan Miller": ["8252123-siobhan-miller", 9155],
@@ -19,6 +21,10 @@ const songkickProfiles={
   "Dàimh": ["192917-daimh",1524]
 };
 const bandsintownProfiles={
+  "Sian": ["15500126-sian-gaelic","813"],
+  "Treacherous Orchestra": ["745744-treacherous-orchestra","3.84K"],
+  "The Poozies": ["112552","1.52K"],
+  "RANT": ["15600891-rant","241"],
   "Session A9": ["49693-session-a9", "2.53K"],
   "FARA": ["502436-fara", "3.75K"],
   "Siobhan Miller": ["177467-siobhan-miller", "9.71K"],

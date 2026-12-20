@@ -232,23 +232,14 @@ const musicianArchive = {
     "m-patsy-reid": "Patsy Reid"
   },
   relatedActs: {
-    "related-barrule": "Barrule",
-    "related-treacherous-orchestra": "Treacherous Orchestra",
-    "related-rant": "RANT",
-    "related-the-poozies": "The Poozies",
     "related-vulfpeck": "Vulfpeck",
     "related-de-danann": "De Dannan",
     "related-causeway-trio": "Causeway Trio",
-    "related-ciaran-ryan-band": "Ciarán Ryan Band",
     "related-fearless-flyers": "The Fearless Flyers",
     "related-babelfish": "Babelfish",
-    "related-croft-no-five": "Croft No. Five",
-    "related-mabon": "Mabon",
-    "related-king-chiaullee": "King Chiaullee",
     "related-chronicles": "Chronicles",
     "related-lau": "Lau",
-    "related-admiral-fallow": "Admiral Fallow",
-    "related-sian": "Sian"
+    "related-admiral-fallow": "Admiral Fallow"
   },
   instruments: ["accordion","acoustic-guitar","backing-vocals","bagpipes","balafon","banjo","bansuri","bass","bass-guitar","bodhran","bombarde","bouzouki","cajon","cello","clarinet","clarsach","concertina","dhol","double-bass","drums","electric-baritone-guitar","electric-guitar","electric-piano","electric-tenor-guitar","electronics","fiddle","five-string-fiddle","flute","guitar","harp","highland-pipes","keys","kora","mandola","mandolin","omnichord","percussion","piano","pipes","samples","saxophone","synth","tenor-guitar","uilleann-pipes","ukulele","vibraphone","viola","violin","vocals","whistle"],
   sources: {
@@ -859,7 +850,9 @@ const musicianArchive = {
      "players":[
        {"person":"m-ceitlin-lilidh","instruments":["vocals"],"roles":[]},
        {"person":"m-eilidh-cormack","instruments":["vocals"],"roles":[]},
-       {"person":"m-ellen-macdonald","instruments":["vocals"],"roles":[]},
+       {"person":"m-ellen-macdonald","instruments":["vocals"],"roles":[]}]},
+    {"act":"related-sian","type":"snapshot","scope":"Accompaniment in the band biography","start":null,"end":null,"at":null,"sources":["s102"],
+     "players":[
        {"person":"m-innes-white","instruments":[],"roles":[]}]},
     {"act":"related-sian","type":"recording","scope":"Araon · album credits","start":null,"end":null,"at":"2025-08-01","sources":["s103"],
      "players":[

@@ -63,6 +63,8 @@
   }
   document.getElementById('credit-summary').textContent=
     Object.keys(people).length+' musicians · '+Object.keys(sources).length+' sources';
-  picker.value=bands[0].id;
+  const requested=new URLSearchParams(location.search).get('act');
+  picker.value=acts.has(requested)?requested:bands[0].id;
+  if(acts.has(requested))document.getElementById('credit-index').open=true;
   picker.onchange=show;show();
 })();

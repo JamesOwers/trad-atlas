@@ -1,5 +1,8 @@
 // Approximate settlement centres, [latitude, longitude].
 const towns = {
+ "Petworth": [50.987, -0.61],
+ "Reeth": [54.389, -1.942],
+ "Carsphairn": [55.212, -4.26],
  "Biggleswade": [52.086, -0.264],
  "Chester": [53.191, -2.891],
  "Strathaven": [55.678, -4.066],
@@ -179,6 +182,7 @@ const towns = {
 };
 // Venue vicinity, not entrance or seat coordinates.
 const venues={
+ 'Glasgow|Kelvingrove Art Gallery and Museum':[55.8686,-4.2906],
  'Glasgow|Barrowland Ballroom':[55.85525,-4.2369],
  'Glasgow|SWG3':[55.8657,-4.307],
  'Glasgow|Royal Concert Hall':[55.8645,-4.2529],
