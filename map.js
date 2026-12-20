@@ -105,17 +105,25 @@ function artistCard(name){
   wrap.append(artistLinks([name]),node('p',roots[name][2]),sound);
   return wrap;
 }
+function artistRows(g){
+  return g.rows.filter(r=>allNames(r).includes(artist));
+}
 function card(g){
   const wrap=node('div');wrap.className='card'+(g===chosen?' chosen':'');
   if(g.type==='origin')return artistCard(g.title);
   if(chosen&&g!==chosen||artist&&!g.names.includes(artist))wrap.classList.add('muted');
-  const first=g.rows[0],last=g.rows.map(r=>r[1]||r[0]).sort().pop();
+  const linked=artist&&g.names.includes(artist);
+  const rows=linked?artistRows(g):g.rows;
+  const first=rows[0],last=rows.map(r=>r[1]||r[0]).sort().pop();
   const heading=node('button',g.title);heading.className='title';heading.onclick=()=>selectEvent(g);
   heading.setAttribute('aria-expanded',String(chosen===g));
   const distance=centre&&map?' · '+(map.distance(centre,g.point)/1000).toFixed(1)+' km':'';
   wrap.append(node('small',shortDate(first[0])+(first[0]===last?'':' – '+shortDate(last))+distance),heading);
-  wrap.append(node('p',[g.rows.length===1?first[5]:'',first[3],first[4]].filter(Boolean).join(' · ')));
-  if(first[6]&&chosen!==g)wrap.append(node('small',g.names.join(' · ')));
+  wrap.append(node('p',[rows.length===1?first[5]:'',first[3],first[4]].filter(Boolean).join(' · ')));
+  if(linked){
+    if(first[7])wrap.append(node('small',first[7]));
+    if(rows.length===1)wrap.append(calendars(first));
+  }else if(first[6]&&chosen!==g)wrap.append(node('small',g.names.join(' · ')));
   if(chosen===g){
     wrap.append(node('small',g.precision+' · Choose an artist to see their dates'));
     for(const r of g.rows){
@@ -136,7 +144,8 @@ function card(g){
   return wrap;
 }
 function relatedEvents(){
-  return events.filter(g=>g.names.includes(artist));
+  return events.filter(g=>g.names.includes(artist))
+    .sort((a,b)=>artistRows(a)[0][0].localeCompare(artistRows(b)[0][0]));
 }
 function clearSelection(){
   chosen=null;artist=null;map?.closePopup();
@@ -183,7 +192,7 @@ function chooser(point,items){
     btn.onclick=()=>choosePin(item);
     div.append(btn);
   }
-  L.popup({maxHeight:210,autoPan:false}).setLatLng(point).setContent(div).openOn(map);
+  L.popup({maxHeight:190,autoPanPadding:[14,14]}).setLatLng(point).setContent(div).openOn(map);
 }
 function drawPins(){
   markers.clearLayers();paths.clearLayers();
