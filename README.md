@@ -17,3 +17,9 @@ Test a shared link such as #8564714-talisk, the Scotland and festival filters, a
 ## Automatic listings
 
 The refresh workflow runs daily at 06:23 UTC and can also be started manually. It batches MusicBrainz queries in refresh.cjs, parses the Skipinnish tour diary with tours.py, then writes events.json to the event-data branch. The site fetches the public JSON from raw.githubusercontent.com and falls back to direct MusicBrainz checks and saved listings. Each tour parser depends on the corresponding website markup. Check the Actions log for row counts when a site changes. The workflow avoids replacing the cache when all sources fail.
+
+## Geography and calendars
+
+Open map.html for the geographic view. Shared filters and calendar exports live in common.js. In origins.js each artist maps to region indices, one or more named towns or coordinate pairs, a label and a source. Add new town centres and venue overrides in places.js (latitude before longitude). Check any new countries and time zones against zoneFor. Map groups are formed by festival name, town and year. map.js handles the viewport, marker clusters and shared query string. Leaflet and map tiles need internet access.
+
+On the map, choosing an event shows lines to its artists. Show all origins fits the connections. Near me deliberately omits the private centre from copied links. Google Calendar opens a draft in a new tab. Test overnight gigs, multi-day festivals and unknown times when modifying exports.

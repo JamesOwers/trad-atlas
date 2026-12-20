@@ -1,0 +1,21 @@
+name: Check atlas views
+on:
+  push:
+    branches: [main]
+    paths: ['*.js', '*.html', '*.css', 'tests/**', '.github/workflows/check-map.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test mobile and desktop views in Chrome
+        run: |
+          npm install --ignore-scripts --no-save playwright-core@1.56.1
+          python3 -m http.server 8080 --bind 127.0.0.1 > /dev/null 2>&1 &
+          node tests/atlas.cjs

@@ -47,7 +47,8 @@ function renderDates(){
   if(!rows.length)list.append(node('p',all.length?'No matches. Try clearing a filter.':inactiveActs.has(current.name)?'No upcoming shows.':'No dates listed here yet. Check the tour links above for announcements.'));
   more.hidden=rows.length<=6;
   more.textContent=expanded?'Show fewer dates':'Show all '+rows.length+' dates';
-  for(const [start,end,names,city,country,venue,fest,note,url,second,source] of rows.slice(0,expanded?rows.length:6)){
+  for(const r of rows.slice(0,expanded?rows.length:6)){
+    const [start,end,names,city,country,venue,fest,note,url,second,source]=r;
     const item=node('article'),when=node('div'),where=node('div'),links=node('div');
     when.append(node('strong',shortDate(start)));
     if(end)when.append(node('small','to '+shortDate(end)));
@@ -61,6 +62,12 @@ function renderDates(){
       link.href=href;link.target='_blank';link.rel='noopener noreferrer';
       links.append(link);
     }
+    if(position(r).point){
+      const mapLink=node('a','Map →');
+      mapLink.href='map.html?'+new URLSearchParams({event:r[0]+'|'+r[2]+'|'+r[5]});
+      links.append(mapLink);
+    }
+    links.className='sources';where.append(calendars(r));
     item.append(when,where,links);list.append(item);
   }
 }

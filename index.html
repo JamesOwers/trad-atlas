@@ -12,11 +12,14 @@
 <main>
 <nav class="row" style="justify-content:space-between"><div class="eyebrow">TRAD ATLAS &nbsp; / &nbsp; <span id="count"></span> ARTISTS</div><a href="about.html">About &amp; credits</a></nav>
 <h1>From fiddle tunes to the dance floor</h1>
+<div class="switch"><strong>Sound map</strong><a id="toMap" href="map.html">Geographic map</a></div>
+<div class="originRow" id="origins"><b>Artist origin</b></div>
 <p class="intro">Choose an artist for gigs, festivals and three similar sounds. Circle area shows Songkick followers where known.</p>
 <div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Count unknown</span></div>
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a><a id="permalink">Link to this band</a></div>
+<div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a></div>
 <p id="info" aria-live="polite"></p>
 <div class="row" id="near"></div>
 </section>
@@ -31,6 +34,7 @@
 <script src="artists.js"></script>
 <script src="listings.js"></script>
 <script src="shows.js"></script>
+<script src="places.js"></script><script src="origins.js"></script><script src="common.js"></script>
 <script>
 'use strict';
 const byId = id=>document.getElementById(id);
@@ -45,6 +49,10 @@ function describe(b){
 function selectBand(b){
   selected=b;
   menu.value=b.id;
+  byId('birth').textContent=roots[b.name][2]+' ↗';
+  byId('birth').href=roots[b.name][3];byId('birth').target='_blank';
+  byId('artistMap').href='map.html?acts='+b.id+'&fit=1';
+  byId('toMap').href='map.html'+address(new URLSearchParams());
   const distance=a=>Math.hypot(a.x-b.x,a.y-b.y);
   near=bands.filter(a=>a!==b).sort((a,c)=>distance(a)-distance(c)).slice(0,3);
   byId('info').textContent=b.s+' · '+describe(b);
@@ -105,14 +113,14 @@ function draw(){
   for(const b of bands){
     b.cx=X(b.x); b.cy=Y(b.y); b.r=b.f===null?(small?6:9):Math.sqrt(b.f/maxFans)*(small?13:20);
   }
-  for(const a of near)add('line',{x1:selected.cx,y1:selected.cy,x2:a.cx,y2:a.cy,stroke:ink,opacity:.35});
+  for(const a of near)add('line',{x1:selected.cx,y1:selected.cy,x2:a.cx,y2:a.cy,stroke:ink,opacity:included(a.name)&&included(selected.name)?.35:.05});
   const boxes=bands.map(b=>{
     const r=b.r+(b===selected?5:0);
     return [b.cx-r,b.cy-r,b.cx+r,b.cy+r];
   });
   const order=[selected,...near,...bands.filter(a=>a!==selected&&!near.includes(a))];
   for(const b of order){
-    const x=b.cx,y=b.cy,r=b.r,g=add('g',{});
+    const x=b.cx,y=b.cy,r=b.r,g=add('g',{opacity:included(b.name)?1:.1});
     g.onclick=()=>{openBand(b);if(byId('showtitle').getBoundingClientRect().bottom>innerHeight)menu.closest('section').scrollIntoView({block:'start'});};
     add('title',{},g,b.name+' · '+describe(b));
     add('circle',{cx:x,cy:y,r:Math.max(16,r),fill:'transparent'},g);
@@ -132,6 +140,12 @@ function draw(){
     if(b===selected)svg.append(g);
   }
 }
+originControls(()=>{
+  const q=address(new URLSearchParams());
+  history.replaceState(null,'',location.pathname+q+location.hash);
+  byId('toMap').href='map.html'+q;
+  draw();
+});
 restore();
 window.addEventListener('resize',draw);
 </script>
