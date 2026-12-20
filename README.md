@@ -57,7 +57,7 @@ Compare the same weekdays for weekly trends. Use the aggregate CSV export below.
 | Dashboard entry | Counting rule |
 | --- | --- |
 | /trad-atlas/, map.html, about.html, guide.html, changelog.html | One per document load including a reload. Direct visits to about.html#privacy are excluded. |
-| act/{sound,similar,geo,lineup}/ID | A new act selection from the sound map, a suggestion, the geographic map, or a selected event’s line-up. Excludes initial selections, restores and deselection. |
+| act/{sound,similar,geo,lineup,musician}/ID | A new act selection from the sound map, a suggestion, the geographic map, a selected event’s line-up, or a credited musician’s other act. Excludes initial selections, restores and deselection. |
 | gig/…, festival/… | Opening a map listing. Saved gigs use public date, act, venue and town. A festival groups by year, name and town. Unsaved live results share gig/live-listing. |
 | map/… | Click to change maps, including act and listing shortcuts. |
 | filter/…, near-me | Change a filter, click a reset or request location. No values or search terms. |
@@ -142,3 +142,8 @@ popularity counts. See #9 for the original design, #10–12 for the planned UI.
 Run `node tests/musicians.cjs` for integrity checks. These validate structure
 and evidence references. Human review is still needed for identity, source
 quality and whether each source supports the wording.
+
+The sound profile loads members.js from the shared archive. Credit groups retain
+their source-specific roster or role and dates. A musician may appear in several
+groups, with a unique person count in the fold heading. Linked acts are joined
+by person ID. Returning with browser history restores the originating link.

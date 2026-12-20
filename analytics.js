@@ -62,7 +62,7 @@
     : 'gig/'+slug([r[0],r[2],r[5],r[3]].join('-'))]));
   window.atlasMetrics = {
     act(id,source){
-      if(actIds.has(id) && ['sound','similar','geo','lineup'].includes(source))
+      if(actIds.has(id) && ['sound','similar','geo','lineup','musician'].includes(source))
         count('act/'+source+'/'+id);
     },
     open(rows){
