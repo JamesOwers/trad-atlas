@@ -14,10 +14,10 @@
     const refs=element('div','');
     refs.className='credit-refs';
     for(const key of ids){
-      const {url,checked}=sources[key];
+      const {url,checked,indexed}=sources[key];
       const a=element('a',new URL(url).hostname.replace(/^www\./,'')+' ↗');
       a.href=url;
-      refs.append(a,element('small','Checked '+checked));
+      refs.append(a,element('small',(indexed?'Indexed text · ':'Reviewed · ')+checked));
     }
     parent.append(refs);
   }

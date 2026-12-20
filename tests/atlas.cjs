@@ -134,7 +134,7 @@ const base='http://127.0.0.1:8080/';
    await p.keyboard.press('Enter');
    const choose=p.locator('#credit-picker');
    assert.equal(await choose.locator('optgroup').first().locator('option').count(),47);
-   assert.equal(await choose.locator('optgroup').last().locator('option').count(),16);
+   assert.equal(await choose.locator('optgroup').last().locator('option').count(),17);
    await choose.selectOption('planxty');
    const ledger=p.locator('#credit-evidence');
    assert.equal(await ledger.getByText('Bill Whelan',{exact:true}).count(),2);
