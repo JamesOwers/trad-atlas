@@ -31,9 +31,12 @@ The sound map and credits load audience.js after artists.js. The original Songki
 ## Usage analytics
 
 The owner uses the private GoatCounter dashboard. Select a date range and compare
-it with the preceding equal-length period. Use total page views for traffic,
-visits for an eight-hour estimate, and event totals for deliberate interactions.
-The site sends one count per action. GoatCounter can group repeated actions within a visit.
+it with the preceding equal-length period. The site sends one count per page load or action.
+With [Sessions](https://www.goatcounter.com/help/sessions) enabled the dashboard
+estimates visits. Repeated views of the same path and repeated actions during
+the eight-hour window are grouped. These are not raw page load or click totals.
+For raw counts instead, disable Sessions and update the privacy notice.
+To track both simultaneously, use a separate counter with Sessions off.
 A visit is approximate and totals across different pages need not add up.
 Compare the same weekdays for weekly trends. Use the aggregate CSV export below.
 
