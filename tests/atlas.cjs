@@ -26,7 +26,7 @@ const base='http://127.0.0.1:8080/';
     await fits();
    };
    await checkControls();
-   await p.getByRole('checkbox',{name:/Scotland/}).uncheck();
+   await p.locator('#origins').getByRole('checkbox',{name:/Scotland/}).uncheck();
    assert(await p.locator('#field g[opacity="0.1"]').count()>0);
    await p.locator('#origins').getByText('Select all',{exact:true}).click();
    await p.locator('.originFilter summary').click();
