@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About &amp; credits · Trad Atlas</title>
+<link rel="stylesheet" href="style.css">
+<style>
+main{max-width:800px}h2{margin-top:1.1em}p{margin:12px 0}
+summary{cursor:pointer;font-weight:600;padding:9px 0}
+details{border-top:1px solid var(--grid)}
+li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<nav class="row"><a href="./">← Back to the map</a><span class="eyebrow">TRAD ATLAS</span></nav>
+<h1>About &amp; credits</h1>
+<p class="panel">Written by ChatGPT (6.3 Astra Medium via the ChatGPT iOS app, as credited by James) in collaboration with <strong>James Owers-Bardsley</strong>.</p>
+<h2>From three bands to a map</h2>
+<p>James wanted to find the sounds between Elephant Sessions, Talisk and Niteworks. He suggested putting similar artists close together, sizing the circles by popularity and using colour to show how often they play live. That brief inspired the design. The site grew out of our original interactive ChatGPT chart. We know of no code copied from another website or third-party codebase.</p>
+<p>We placed each artist by ear and editorial judgement. Move right for more electronics and down for more singing. The three lines connect the shortest straight-line distances in those coordinates, before the map scales to fit your screen. On small screens the menu includes every artist, even where a label won’t fit.</p>
+<h2>Thanks to the music community</h2>
+<p>Thanks to the artists, fans and editors of <a href="https://www.songkick.com/">Songkick</a> for the follower and gig history snapshot through 19 December 2026. Larger circles mean more followers. Darker teal means more listings since 1 January 2026. Outlined circles lack gig counts. Acts without follower figures use a fixed marker size. Grey marks inactive artists. <a href="https://open.spotify.com/">Spotify</a> powers the listening links.</p>
+<details><summary>Songkick profiles and gig histories</summary><ul id="profiles"></ul></details>
+<p>For musical context and discovery, thanks to <a href="https://www.last.fm/music/Rura/+similar">Last.fm</a>,
+<a href="https://www.elephantsessions.com/about">Elephant Sessions</a>,
+<a href="https://www.projectsmok.com/about">Project Smok</a>,
+<a href="https://www.valtosband.co.uk/">Valtos</a>,
+<a href="https://www.andannsadub.com/">An Dannsa Dub</a>,
+<a href="https://www.manxmusic.com/performers/manx-bands/mec-lir/">Manx Music</a>,
+<a href="https://niteworksband.bandcamp.com/track/farewell">Niteworks on Bandcamp</a> and
+<a href="https://news.stv.tv/entertainment/gaelic-band-niteworks-announce-final-show-in-glasgow-after-17-years-together">STV News</a>.</p>
+<p>The electronic trail draws on <a href="https://www.celticconnections.com/event/1/mal-special-guests/">Celtic Connections on MAL</a> and <a href="https://www.celticconnections.com/event/1/face-the-west-and-emma-scalpay/">Face the West</a>, <a href="https://ra.co/dj/kintra">Resident Advisor</a> and <a href="https://www.youtube.com/channel/UCfqhzICgZwgy7qJRNV_pm6A">KINTRA</a>,
+<a href="https://www.cirquejulesverne.fr/evenement/fleuves/">Cirque Jules Verne on Fleuves</a>,
+<a href="https://www.plantec.fr/en">Plantec</a>,
+<a href="https://realworldrecords.com/releases/seed/">Real World Records on Afro Celt Sound System</a>,
+<a href="https://www.mmvv.cat/en/artist/baiuca/1522">Mercat de Música Viva de Vic on Baiuca</a> and
+<a href="https://projects.handsupfortrad.scot/hall-of-fame/martyn-bennett/">Hands Up for Trad on Martyn Bennett</a>.</p>
+<h2>Where the dates come from</h2>
+<p>Thanks to every artist, venue, festival, promoter, tourism board, listings editor and ticket office linked below. The saved calendar covers 20 December 2026 to 20 June 2027. It includes shared bills and festival windows. Times are local to the venue. Prices, availability and cancellations can change. Follow the listing before booking.</p>
+<details><summary id="sourceTitle">Saved listing sources</summary><div id="sources"></div></details>
+<p>When you select an active artist your browser sends the artist’s name and date range to the <a href="https://musicbrainz.org/doc/MusicBrainz_API/Search">MusicBrainz public API</a>. Thanks to <a href="https://metabrainz.org/">MetaBrainz</a> and the <a href="https://musicbrainz.org/doc/About/Data_License">MusicBrainz contributors</a> for open event data. We check performer names, hide expired dates and combine matching shows. Results are reused for 15 minutes in this tab. Community listings can be incomplete or mix up namesakes. They supplement the saved calendar and cannot automatically correct it. The Scotland filter can miss live entries without location details.</p>
+<p>Thanks also to <a href="https://www.bandsintown.com/">Bandsintown</a> and Songkick for further tour searches. Their links open external sites. We don’t poll those services.</p>
+<h2>How we built it</h2>
+<p>The map uses native HTML, CSS, JavaScript, SVG and the browser Fetch API. There are no third-party runtime libraries, trackers or bundled fonts. Thanks to the open-source projects behind our development and testing tools, including <a href="https://www.python.org/">Python</a>, <a href="https://nodejs.org/">Node.js</a>, <a href="https://git-scm.com/">Git</a>, <a href="https://www.gnu.org/software/bash/">Bash</a>, <a href="https://www.gnu.org/software/coreutils/">GNU Coreutils</a>, <a href="https://www.gnu.org/software/grep/">GNU grep</a>, <a href="https://playwright.dev/">Playwright</a> and <a href="https://www.chromium.org/">Chromium</a>.</p>
+<p>Thanks to OpenAI for ChatGPT and its original chart preview, Google Sheets for organising the calendar, and GitHub for version control, Actions and Pages hosting.</p>
+<footer class="row"><a href="./">Explore the map</a><a href="https://github.com/JamesOwers/trad-atlas">Source code</a><a href="https://github.com/JamesOwers/trad-atlas/issues">Suggest a correction</a></footer>
+</main>
+<script src="artists.js"></script>
+<script src="listings.js"></script>
+<script>
+function link(url,text){
+  const a=document.createElement('a');a.href=url;a.textContent=text;return a;
+}
+for(const b of bands.filter(b=>b.f!==null)){
+  const base='https://www.songkick.com/artists/'+b.id;
+  const item=document.createElement('li');
+  item.append(link(base,b.name),' · ',link(base+'/gigography','Gig history'));
+  document.getElementById('profiles').append(item);
+}
+const sources=new Map();
+for(const [date,,artist,city,,,,,url,second] of listings){
+  for(const href of [url,second].filter(Boolean)){
+    const site=new URL(href).hostname.replace(/^www\./,'');
+    if(!sources.has(site))sources.set(site,new Map());
+    const entries=sources.get(site);
+    if(!entries.has(href))entries.set(href,[]);
+    entries.get(href).push([artist,city,date].join(' · '));
+  }
+}
+document.getElementById('sourceTitle').textContent=listings.length+' saved listings · '+sources.size+' source sites';
+for(const [site,entries] of [...sources].sort(([a],[b])=>a.localeCompare(b))){
+  const details=document.createElement('details'),summary=document.createElement('summary'),ul=document.createElement('ul');
+  summary.textContent=site+' ('+entries.size+')';
+  for(const [url,labels] of entries){
+    const li=document.createElement('li');
+    li.append(link(url,labels[0]),labels.length>1?' + '+(labels.length-1)+' other listings':'');ul.append(li);
+  }
+  details.append(summary,ul);document.getElementById('sources').append(details);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f3;color:#163936;font:16px/1.5 system-ui,sans-serif;--ink:#163936;--band:#007f79;--grid:#d8e1db;--paper:#faf9f3;--quiet:#516963;--gray:#838889;--wash:#edf1e9}
+main{max-width:1090px;margin:auto;padding:clamp(14px,3vw,36px)}
+h1{font:normal clamp(32px,5vw,52px)/1.1 Georgia,serif;margin:8px 0 12px;letter-spacing:-.035em}
+p{margin:6px 0}.intro,footer{color:var(--quiet)}.eyebrow{font-weight:700;font-size:12px;letter-spacing:.15em}
+.key,.row{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap}
+.key{font-size:14px;margin:18px 0 8px;gap:4px 15px}
+.key span{display:inline-flex;align-items:center;gap:5px}
+.key i{background:var(--band);height:14px;width:14px;border-radius:50%}
+svg{width:100%;display:block;overflow:visible}
+svg text{font:13px system-ui;fill:var(--ink)}svg g{cursor:pointer}svg g:hover text{text-decoration:underline}
+select,button,a{font:inherit;color:inherit}button,select{background:var(--paper);border:1px solid var(--quiet);border-radius:8px;padding:9px 12px;min-height:44px;cursor:pointer;max-width:100%}
+select{font-weight:650}button:hover{background:var(--ink);color:var(--paper)}
+a{color:var(--ink);text-underline-offset:3px}
+.panel{padding:16px;background:var(--wash);border-radius:12px}
+#info{margin:10px 0 14px}.row{gap:8px 14px}footer{margin-top:16px;font-size:14px}
+@media(max-width:600px){svg text{font-size:12px}.key{font-size:13px}.panel{padding:12px}.row{gap:7px 10px}select{width:100%}}
+@media(prefers-color-scheme:dark){body{background:#102523;color:#edf4ed;--ink:#edf4ed;--band:#54d3bd;--grid:#36544f;--paper:#102523;--quiet:#bad0ca;--gray:#93999c;--wash:#203b37}}
+h2{font:normal 28px/1.15 Georgia,serif;margin:12px 0}
+#status,small,.filters{font-size:14px;color:var(--quiet)}
+.filters label{padding:6px 12px 6px 6px;border:1px solid var(--grid);border-radius:25px;cursor:pointer}
+input{accent-color:var(--band)}
+article{border-top:1px solid var(--grid);display:grid;grid-template-columns:155px 1fr auto;gap:6px 14px;padding:14px 0;align-items:baseline}
+article small,article strong{display:block}
+article div:last-child{display:flex;flex-wrap:wrap;gap:12px;font-size:14px}
+#dates{margin:14px 0}#more{width:100%}section{scroll-margin-top:10px}
+@media(max-width:670px){article{grid-template-columns:1fr}article div:last-child{padding:4px 0}h2{margin-bottom:3px}#shows>.row{margin-bottom:10px}}

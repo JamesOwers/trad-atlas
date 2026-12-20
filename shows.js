@@ -1,0 +1,103 @@
+'use strict';
+const showEl=id=>document.getElementById(id);
+const songkick=b=>'https://www.songkick.com/'+(/^\d+-/.test(b.id)?'artists/'+b.id:'search?type=artists&query='+encodeURIComponent(b.name));
+const today=()=>new Intl.DateTimeFormat('sv-SE',{year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const shortDate=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'});
+const fold=s=>(s||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const cache=new Map();
+let current, expanded, timer, nextRequest=0, extra=[], notice='';
+function fromMusicBrainz(events,b){
+  const result=[];
+  for(const event of events){
+    const rel=event.relations||[], span=event['life-span']||{};
+    const start=span.begin,end=span.end||start;
+    if(!/^\d{4}-\d\d-\d\d$/.test(start)||!/^\d{4}-\d\d-\d\d$/.test(end)||end<today()||event.cancelled||/cancelled|canceled/i.test(event.name))continue;
+    if(!rel.some(r=>r.artist&&fold(r.artist.name)===fold(b.name)&&
+      (b.name!=='MAL'||/malachy arnold|scottish harp/i.test(r.artist.disambiguation+' '+event.name))))continue;
+    const place=rel.find(r=>r.place)?.place;
+    const location=place?.area?.name||rel.find(r=>r.area)?.area.name||'';
+    const festival=/festival/i.test(event.type+' '+event.name);
+    result.push([start,end===start?'':end,b.name,location,'',place?.name||event.name,festival?event.name:'',event.time?.slice(0,5)||'','https://musicbrainz.org/event/'+encodeURIComponent(event.id),'']);
+  }
+  return result;
+}
+function merged(b,live){
+  const rows=listings.filter(r=>r[2].split(' + ').includes(b.name)&&(r[1]||r[0])>=today());
+  for(const r of live){
+    if((r[1]||r[0])<today())continue;
+    const match=rows.find(a=>a[0]<=(r[1]||r[0])&&r[0]<=(a[1]||a[0])&&
+      (fold(a[5])===fold(r[5])||(r[6]&&fold(a[6])===fold(r[6]))));
+    if(!match)rows.push(r);
+  }
+  return rows.sort((a,b)=>a[0].localeCompare(b[0]));
+}
+function node(type,value){
+  const el=document.createElement(type);
+  if(value)el.textContent=value;
+  return el;
+}
+function renderDates(){
+  const list=showEl('dates'),more=showEl('more');
+  const all=merged(current,extra);
+  const rows=all.filter(r=>(!showEl('scotland').checked||r[4]==='Scotland'||/\b(scotland|glasgow|edinburgh|inverness|aberdeen|dundee|stirling)\b/i.test(r[3]))&&(!showEl('fest').checked||r[6]));
+  showEl('status').textContent=rows.length+' of '+all.length+' upcoming · '+notice;
+  list.replaceChildren();
+  if(!rows.length)list.append(node('p',all.length?'No matches. Try clearing a filter.':inactiveActs.has(current.name)?'No upcoming shows.':'No dates listed here yet. Check the tour links above for announcements.'));
+  more.hidden=rows.length<=6;
+  more.textContent=expanded?'Show fewer dates':'Show all '+rows.length+' dates';
+  for(const [start,end,names,city,country,venue,fest,note,url,second] of rows.slice(0,expanded?rows.length:6)){
+    const item=node('article'),when=node('div'),where=node('div'),links=node('div');
+    when.append(node('strong',shortDate(start)));
+    if(end)when.append(node('small','to '+shortDate(end)));
+    const live=url.startsWith('https://musicbrainz.org/');
+    when.append(node('small',live?'MusicBrainz':'Saved listing'));
+    where.append(node('strong',[fest||venue,city,country].filter(Boolean).join(' · ')));
+    const details=[fest&&venue!==fest?venue:'',names.includes(' + ')?names:'',note].filter(Boolean).join(' · ');
+    if(details)where.append(node('small',details));
+    for(const href of [url,second].filter(Boolean)){
+      const link=node('a',new URL(href).hostname.replace(/^www\./,'')+' ↗');
+      link.href=href;link.target='_blank';link.rel='noopener noreferrer';
+      links.append(link);
+    }
+    item.append(when,where,links);list.append(item);
+  }
+}
+async function checkLive(b){
+  if(current!==b)return;
+  // Debounce rapid selections and respect the public service's rate limit.
+  if(Date.now()<nextRequest){timer=setTimeout(()=>checkLive(b),nextRequest-Date.now());return;}
+  nextRequest=Date.now()+1200;
+  const ctrl=new AbortController(), timeout=setTimeout(()=>ctrl.abort(),9000);
+  try{
+    const query='artist:"'+b.name+'" AND begin:['+today()+' TO 2999-12-31]';
+    const res=await fetch('https://musicbrainz.org/ws/2/event/?'+new URLSearchParams({query,fmt:'json',limit:'100'}),{signal:ctrl.signal,credentials:'omit'});
+    if(!res.ok)throw Error(res.status);
+    const results=fromMusicBrainz((await res.json()).events,b);
+    cache.set(b,{time:Date.now(),results});
+    if(current!==b)return;
+    extra=results;notice='MusicBrainz checked · Coverage varies';
+  }catch{
+    if(current!==b)return;
+    notice='MusicBrainz unavailable · Showing saved dates';
+  }finally{clearTimeout(timeout);}
+  renderDates();
+}
+function showArtist(b){
+  clearTimeout(timer);
+  current=b; expanded=false;extra=[];
+  showEl('showtitle').textContent=b.name+' · Gigs & festivals';
+  const tour=showEl('tour');
+  tour.href='https://www.bandsintown.com/search?searchTerm='+encodeURIComponent(b.name);
+  tour.textContent='Bandsintown ↗';
+  showEl('more').onclick=()=>{expanded=!expanded;renderDates();if(!expanded)showEl('showtitle').scrollIntoView();};
+  for(const id of ['fest','scotland'])showEl(id).onchange=()=>{expanded=false;renderDates();};
+  const recent=cache.get(b);
+  if(inactiveActs.has(b.name))notice=inactiveActs.get(b.name);
+  else if(recent&&Date.now()-recent.time<900000){extra=recent.results;notice='MusicBrainz checked in the last 15 min';}
+  else{notice='Checking MusicBrainz…';timer=setTimeout(()=>checkLive(b),400);}
+  renderDates();
+}
+let lastDay=today();
+document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden&&current&&lastDay!==today()){lastDay=today();showArtist(current);}
+});

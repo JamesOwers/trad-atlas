@@ -1,13 +1,15 @@
 # Trad Atlas
 
-[Explore the interactive map](https://jamesowers.github.io/trad-atlas/)
+[Explore the artist map](https://jamesowers.github.io/trad-atlas/) · [Credits and sources](https://jamesowers.github.io/trad-atlas/about.html)
 
-Open `index.html` directly in a browser. The data, styles and JavaScript are self-contained. No build step or API key is needed. Select an artist and copy the resulting URL to share that selection.
+Open index.html with its sibling files in the same directory. No build step or API key is needed. GitHub Pages publishes the root of main. Copy the URL after choosing an act to share a selection. Preserve existing IDs.
 
 ## Updating the map
 
-Edit the `artists` array in `index.html`. Each row contains a display name, horizontal position (more electronic to the right), vertical position (more song-led towards the bottom), Songkick followers, gig listings, Songkick ID and slug, and a listening note. Keep the IDs unique so shared links continue to work. Use `null` for missing gig counts and maintain the `disbanded` set separately.
+- artists.js contains [name, electronics, vocal emphasis, followers, listed gigs, ID, listening note]. Use null for unknown counts. Numeric-prefix IDs are Songkick slugs. Update inactiveActs separately.
+- index.html draws the SVG and computes the three closest acts by Euclidean distance in original coordinates. Map counts are a Songkick snapshot through 19 December 2026. Update the year, legend, footer and credits when refreshing counts.
+- listings.js contains [start, end, artists, town, country, venue, festival, notes, URL, second URL]. Use ISO dates, empty strings for optional fields and exact names joined by " + " for shared bills. Use Scotland as the country for Scottish dates. Update the coverage dates in index.html and about.html when extending the snapshot. The source directory is generated automatically.
+- shows.js checks MusicBrainz on selection, with a per-tab cooldown and cache. Only matching artist relationships with complete dates are shown. MAL requires additional disambiguation. The saved rows remain available offline. Review both sources for schedule changes and namesakes.
+- style.css is shared between the map and credits.
 
-Positions are listening judgements. The three nearest neighbours are calculated using Euclidean distance in the original coordinates. Circle area scales with followers. The Songkick figures are a snapshot through 19 December 2026. When refreshing the data, update the date and year labels too.
-
-GitHub Pages serves the root of the default branch.
+Test a shared link such as #8564714-talisk, the Scotland and festival filters, an inactive act, and the source directory on desktop and mobile before publishing.

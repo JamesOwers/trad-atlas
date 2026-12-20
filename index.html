@@ -4,83 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>From fiddle tunes to the dance floor</title>
-<meta name="description" content="Explore 22 bands across Scottish trad, folk and electronica by sound, following and live activity.">
+<meta name="description" content="Explore artists across Scottish trad, European folk and electronica by sound, following and live activity.">
 <!-- ATLAS START -->
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#faf9f3;color:#163936;font:16px/1.5 system-ui,sans-serif;--ink:#163936;--band:#007f79;--grid:#d8e1db;--paper:#faf9f3;--quiet:#516963;--gray:#838889;--wash:#edf1e9}
-main{max-width:1090px;margin:auto;padding:clamp(14px,3vw,36px)}
-h1{font:normal clamp(32px,5vw,52px)/1.1 Georgia,serif;margin:8px 0 12px;letter-spacing:-.035em}
-p{margin:6px 0}.intro,footer{color:var(--quiet)}.eyebrow{font-weight:700;font-size:12px;letter-spacing:.15em}
-.key,.row{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap}
-.key{font-size:14px;margin:18px 0 8px;gap:4px 15px}
-.key span{display:inline-flex;align-items:center;gap:5px}
-.key i{background:var(--band);height:14px;width:14px;border-radius:50%}
-svg{width:100%;display:block;overflow:visible}
-svg text{font:13px system-ui;fill:var(--ink)}svg g{cursor:pointer}svg g:hover text{text-decoration:underline}
-select,button,a{font:inherit;color:inherit}button,select{background:var(--paper);border:1px solid var(--quiet);border-radius:8px;padding:9px 12px;min-height:44px;cursor:pointer;max-width:100%}
-select{font-weight:650}button:hover{background:var(--ink);color:var(--paper)}
-a{color:var(--ink);text-underline-offset:3px}
-.panel{padding:16px;background:var(--wash);border-radius:12px}
-#info{margin:10px 0 14px}.row{gap:8px 14px}footer{margin-top:16px;font-size:14px}
-@media(max-width:600px){svg text{font-size:12px}.key{font-size:13px}.panel{padding:12px}.row{gap:7px 10px}select{width:100%}}
-@media(prefers-color-scheme:dark){body{background:#102523;color:#edf4ed;--ink:#edf4ed;--band:#54d3bd;--grid:#36544f;--paper:#102523;--quiet:#bad0ca;--gray:#93999c;--wash:#203b37}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-<div class="eyebrow">TRAD ATLAS &nbsp; / &nbsp; <span id="count"></span> ARTISTS</div>
+<nav class="row" style="justify-content:space-between"><div class="eyebrow">TRAD ATLAS &nbsp; / &nbsp; <span id="count"></span> ARTISTS</div><a href="about.html">About &amp; credits</a></nav>
 <h1>From fiddle tunes to the dance floor</h1>
-<p class="intro">Choose a band to see its three nearest neighbours. Circle area shows Songkick followers.</p>
-<div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Disbanded</span><span><i style="background:none;border:2px solid var(--band)"></i>Unknown</span></div>
+<p class="intro">Choose an artist for gigs, festivals and three similar sounds. Circle area shows Songkick followers where known.</p>
+<div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Count unknown</span></div>
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a><a id="permalink">Link to this band</a></div>
 <p id="info" aria-live="polite"></p>
 <div class="row" id="near"></div>
 </section>
-<footer>Snapshot through 19 December 2026. Positions are curated listening judgements. Neighbours use distance in the two musical dimensions. Songkick coverage varies by artist and the counts do not update automatically.</footer>
+<section id="shows">
+<div class="row"><h2 id="showtitle"></h2><a id="tour" target="_blank" rel="noopener noreferrer">More dates ↗</a></div>
+<div class="row filters"><label><input type="checkbox" id="scotland"> Scotland only</label><label><input type="checkbox" id="fest"> Festivals only</label></div>
+<p id="status" role="status"></p>
+<div id="dates"></div><button id="more" hidden>Show all dates</button>
+</section>
+<footer>Map counts through 19 December 2026. Saved listings compiled 20 December 2026 through 20 June 2027. MusicBrainz may add dates. Coverage varies and festival ranges may span several days. Check the organiser before travelling. <a href="about.html">Sources &amp; credits</a></footer>
 </main>
+<script src="artists.js"></script>
+<script src="listings.js"></script>
+<script src="shows.js"></script>
 <script>
 'use strict';
-// EDIT ARTISTS HERE. Each row contains:
-// [name, electronics (x), vocal emphasis (y), followers, gig listings, Songkick slug, listening note]
-// Use null for missing listings. The disbanded artists are listed separately below.
-const artists = [
-['Elephant Sessions',57,18,8837,18,'5502348-elephant-sessions','Fiddle and mandolin over funk bass, drums and samples'],
-['Talisk',29,9,9111,14,'8564714-talisk','Concertina, fiddle and guitar building to huge peaks'],
-['Niteworks',94,63,5028,0,'3489411-niteworks','Gaelic vocals, pipes and atmospheric electronica'],
-['Valtos',90,43,6028,20,'10180239-valtos','Skye trad melodies, guest vocals and club beats'],
-['Peatbog Faeries',74,27,6680,10,'42898-peatbog-faeries','Pipes and fiddle over layered dance grooves'],
-['RURA',22,30,5502,1,'3921031-rura','Pipes, flute and fiddle with expansive builds'],
-['Ímar',9,12,3658,8,'9115129-imar','Fast concertina, fiddle and pipes with a crisp rhythmic pulse'],
-['Project Smok',39,26,4308,null,'10199692-project-smok','Whistle-led tunes with guitar, bodhrán and indie-pop phrasing'],
-['Mànran',48,72,7585,7,'3705826-manran','Gaelic songs, two piping traditions and a rock rhythm section'],
-['Shooglenifty',52,39,3676,15,'393213-shooglenifty','Fiddle, banjo and a loose, syncopated groove'],
-['Breabach',9,60,5618,38,'583842-breabach','Twin pipes, fiddle and Gaelic song'],
-['Skerryvore',58,88,8980,46,'2322092-skerryvore','Big rock choruses, pipes and accordion'],
-['The East Pointers',42,54,11969,53,'8373383-east-pointers','Canadian fiddle and banjo with pop hooks'],
-['the olllam',53,3,5860,34,'6919329-olllam','Uilleann pipes and whistles over intricate electric bass lines'],
-['Dallahan',6,42,842,13,'8489988-dallahan','Acoustic strings and accordion with Irish and Balkan rhythms'],
-['Trail West',31,79,3022,3,'8836504-trail-west','West coast ceilidh sets alongside singalong songs'],
-['Tide Lines',72,97,9802,27,'9217859-tide-lines','Highland songs with big indie-rock arrangements'],
-['Gnoss',23,51,9029,40,'8658699-gnoss','Orkney-rooted tunes and songs with interlocking acoustic parts'],
-['Mec Lir',77,7,1006,4,'10174995-mec-lir','Manx fiddle tunes, synth hooks and driving drums'],
-['Flook',5,26,6338,18,'39528-flook','Interwoven flutes and whistles over guitar and bodhrán'],
-['An Dannsa Dub',88,81,955,47,'10207875-an-dannsa-dub','Gaelic song and traditional instruments over deep dub bass'],
-['Kinnaris Q',15,3,964,10,'10377732-kinnaris-q','Three fiddles, mandolin and guitar in tightly woven arrangements']
-];
-const disbanded = new Set(['Niteworks']);
-// END ARTIST DATA
-const bands = artists.map(([name,x,y,f,g,id,s])=>({name,x,y,f,g,id,s}));
 const byId = id=>document.getElementById(id);
 const svg=byId('field'), menu=byId('artist');
 byId('count').textContent=bands.length;
 for(const b of [...bands].sort((a,b)=>a.name.localeCompare(b.name,'en'))) menu.add(new Option(b.name,b.id));
 let selected, near;
 function describe(b){
-  const gigs=disbanded.has(b.name)?'Disbanded · farewell in 2024':b.g===null?'2026 count unavailable':b.g+' listing'+(b.g===1?'':'s')+' in 2026';
-  return b.f.toLocaleString('en-GB')+' followers · '+gigs;
+  const gigs=inactiveActs.has(b.name)?inactiveActs.get(b.name):b.g===null?'2026 count unavailable':b.g+' listing'+(b.g===1?'':'s')+' in 2026';
+  return b.f===null?(inactiveActs.get(b.name)||'Map counts unavailable'):b.f.toLocaleString('en-GB')+' followers · '+gigs;
 }
 function selectBand(b){
   selected=b;
@@ -89,7 +49,8 @@ function selectBand(b){
   near=bands.filter(a=>a!==b).sort((a,c)=>distance(a)-distance(c)).slice(0,3);
   byId('info').textContent=b.s+' · '+describe(b);
   byId('listen').href='https://open.spotify.com/search/'+encodeURIComponent(b.name);
-  byId('live').href='https://www.songkick.com/artists/'+b.id+(b.g===null?'':'/gigography');
+  byId('live').href=songkick(b);
+  showArtist(b);
   byId('permalink').href='#'+b.id;
   const row=byId('near');
   row.textContent='Closest sounds';
@@ -142,7 +103,7 @@ function draw(){
   }
   const X=scale('x',left+23,right-23),Y=scale('y',top+30,bot-30),maxFans=Math.max(...bands.map(b=>b.f));
   for(const b of bands){
-    b.cx=X(b.x); b.cy=Y(b.y); b.r=Math.sqrt(b.f/maxFans)*(small?13:20);
+    b.cx=X(b.x); b.cy=Y(b.y); b.r=b.f===null?(small?6:9):Math.sqrt(b.f/maxFans)*(small?13:20);
   }
   for(const a of near)add('line',{x1:selected.cx,y1:selected.cy,x2:a.cx,y2:a.cy,stroke:ink,opacity:.35});
   const boxes=bands.map(b=>{
@@ -152,12 +113,12 @@ function draw(){
   const order=[selected,...near,...bands.filter(a=>a!==selected&&!near.includes(a))];
   for(const b of order){
     const x=b.cx,y=b.cy,r=b.r,g=add('g',{});
-    g.onclick=()=>openBand(b);
+    g.onclick=()=>{openBand(b);if(byId('showtitle').getBoundingClientRect().bottom>innerHeight)menu.closest('section').scrollIntoView({block:'start'});};
     add('title',{},g,b.name+' · '+describe(b));
     add('circle',{cx:x,cy:y,r:Math.max(16,r),fill:'transparent'},g);
     if(b===selected)add('circle',{cx:x,cy:y,r:r+4,fill:'none',stroke:ink,'stroke-width':1.6},g);
-    const inactive=disbanded.has(b.name);
-    add('circle',{cx:x,cy:y,r,fill:b.g===null?'var(--paper)':inactive?'var(--gray)':blue,opacity:inactive||b.g>=20||b.g===null?1:b.g>=10?.65:.35,stroke:b.g===null?blue:'none','stroke-width':2},g);
+    const inactive=inactiveActs.has(b.name);
+    add('circle',{cx:x,cy:y,r,fill:inactive?'var(--gray)':b.g===null?'var(--paper)':blue,opacity:inactive||b.g>=20||b.g===null?1:b.g>=10?.65:.35,stroke:b.g===null&&!inactive?blue:'none','stroke-width':2},g);
     const label=add('text',{'text-anchor':'middle',style:'font-weight:'+(b===selected?700:400)},g,b.name);
     const l=label.getComputedTextLength()/2,d=r+(b===selected?10:6);
     let placed=false;
@@ -168,6 +129,7 @@ function draw(){
       boxes.push([u-l,v-7,u+l,v+7]);placed=true;break;
     }
     if(!placed)label.remove();
+    if(b===selected)svg.append(g);
   }
 }
 restore();
