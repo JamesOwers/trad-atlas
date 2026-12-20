@@ -114,7 +114,7 @@ async function checkLive(b){
     extra=results;notice='MusicBrainz checked · Coverage varies';
   }catch{
     if(current!==b)return;
-    notice='MusicBrainz unavailable · Showing saved dates';
+    notice='Live lookup unavailable · Saved listings only';
   }finally{clearTimeout(timeout);}
   renderDates();
 }
