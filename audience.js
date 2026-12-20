@@ -1,6 +1,12 @@
 // Additional profile snapshots collected 20 December 2026.
 // Keep atlas permalinks independent of provider IDs.
 const songkickProfiles={
+  "Session A9": ["331796-session-a9", 689],
+  "FARA": ["8532769-fara", 1193],
+  "Siobhan Miller": ["8252123-siobhan-miller", 9155],
+  "Claire Hastings": ["8364218-claire-hastings", 602],
+  "DLÙ": ["9861014-dlu", 540],
+  "Ros T": ["8701508-ros-t", 273],
   "Fleuves": ["10243197-fleuves",2054],
   "Plantec": ["4368-plantec",1908],
   "Afro Celt Sound System": ["521649-afro-celt-sound-system",21787],
@@ -13,6 +19,14 @@ const songkickProfiles={
   "Dàimh": ["192917-daimh",1524]
 };
 const bandsintownProfiles={
+  "Session A9": ["49693-session-a9", "2.53K"],
+  "FARA": ["502436-fara", "3.75K"],
+  "Siobhan Miller": ["177467-siobhan-miller", "9.71K"],
+  "Claire Hastings": ["10370855-claire-hastings", "1.38K"],
+  "DLÙ": ["15537989-dlu", "558"],
+  "Beth Malcolm": ["5666697-beth-malcolm", "535"],
+  "LUSA": ["15596880-lusa", "150"],
+  "Shunya": ["15490000-shunyamusic", "123"],
   "Elephant Sessions": ["2698023-elephant-sessions","27.7K"],
   "Talisk": ["11779222-talisk","35.3K"],
   "Niteworks": ["711492-niteworks","18K"],

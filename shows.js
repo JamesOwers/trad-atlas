@@ -13,6 +13,9 @@ function fromMusicBrainz(events,b){
     const start=span.begin,end=span.end||start;
     if(!/^\d{4}-\d\d-\d\d$/.test(start)||!/^\d{4}-\d\d-\d\d$/.test(end)||end<today()||event.cancelled||/cancelled|canceled/i.test(event.name))continue;
     if(!rel.some(r=>r.artist&&fold(r.artist.name)===fold(b.name)&&
+      (b.name!=='LUSA'||/innes strachan|niteworks|scottish|skye/i.test(r.artist.disambiguation+' '+event.name))&&
+      (b.name!=='Shunya'||/alan keary|manchester|irish violin/i.test(r.artist.disambiguation+' '+event.name))&&
+      (b.name!=='FARA'||/orkney|orcadian|scottish folk/i.test(r.artist.disambiguation+' '+event.name))&&
       (b.name!=='MAL'||/malachy arnold|scottish harp/i.test(r.artist.disambiguation+' '+event.name))))continue;
     const place=rel.find(r=>r.place)?.place;
     const location=place?.area?.name||rel.find(r=>r.area)?.area.name||'';
@@ -130,9 +133,12 @@ function showArtist(b){
   current=b; expanded=false;extra=[];
   showEl('showtitle').textContent=b.name+' · Gigs & festivals';
   const tour=showEl('tour');
-  tour.href='https://www.bandsintown.com/search?searchTerm='+encodeURIComponent(b.name);
+  tour.href=b.bit||'https://www.bandsintown.com/search?searchTerm='+encodeURIComponent(b.name);
   tour.textContent='Bandsintown ↗';
   const official=diaries.get(b.name)||({
+    'Shunya':'https://www.shunyamusic.com/live-1',
+    'Beth Malcolm':'https://www.bethmalcolm.com/live-dates/',
+    'Siobhan Miller':'https://www.siobhanmiller.com/tour-dates',
     'Hò-rò':'https://www.musichoro.com/',
     'Beinn Lee':'https://www.bandsintown.com/a/14767007-beinn-lee',
     'Dàimh':'https://www.daimh.net/',

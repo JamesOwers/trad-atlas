@@ -19,8 +19,10 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <p class="panel">Written by ChatGPT (6.3 Astra Medium via the ChatGPT iOS app, as credited by James) in collaboration with <strong>James Owers-Bardsley</strong>.</p>
 <h2>From three bands to a map</h2>
 <p>James wanted to find the sounds between Elephant Sessions, Talisk and Niteworks. He suggested putting similar artists close together, sizing the circles by popularity and using colour to show how often they play live. That brief inspired the design. The site grew out of our original interactive ChatGPT chart. The original sound chart was written for Trad Atlas. The geographic map builds on Leaflet as described below.</p>
-<p>We placed each artist by ear and editorial judgement. Move right for more electronics and down for more singing. The three lines connect the shortest straight-line distances in those coordinates, before the map scales to fit your screen. On small screens the menu includes every artist, even where a label won’t fit.</p>
+<p>Sound positions are editorial estimates. For the additions in <a href="https://github.com/JamesOwers/trad-atlas/issues/14">#14</a> we used recording credits, act biographies and festival descriptions. Move right for more electronics and down for more singing. The three lines connect the shortest straight-line distances in those coordinates, before the map scales to fit your screen. On small screens the menu includes every artist, even where a label won’t fit.</p>
 <h2>Thanks to the music community</h2>
+<p>Thanks to the acts sharing their recordings on Bandcamp, to <a href="https://www.hebceltfest.com/artist/lusa">HebCelt</a> for the LUSA line-up, and to <a href="https://www.shunyamusic.com/">Shunya</a>, <a href="https://www.bethmalcolm.com/about/">Beth Malcolm</a>, <a href="https://www.siobhanmiller.com/shop/p/strata-cd">Siobhan Miller</a> and <a href="https://blazinfiddles.com/product/xxv/">Blazin’ Fiddles</a> for their stories and recording notes. Solo projects have their own act profiles. A performer appearing on a record doesn’t automatically get a separate point.</p>
+<details><summary>Recordings used for listening suggestions</summary><ul id="recordings"></ul></details>
 <p>Thanks to the artists, fans and editors of <a href="https://www.songkick.com/">Songkick</a> for gig histories through 19 December 2026 and concert alert counts. Thanks to <a href="https://www.bandsintown.com/">Bandsintown</a> for a second measure of audience size. Darker teal means more listings since 1 January 2026. Outlined circles lack gig counts. Dashed circles use a fixed size when a follower count is unavailable. Grey marks inactive artists. <a href="https://open.spotify.com/">Spotify</a> powers the listening links.</p>
 <p>Choose one platform at a time. Each map scales circle area to the largest following on that platform, with a small minimum for visibility. Both measures reflect people who follow an artist on that service. They do not measure streams or ticket sales. The services have different audiences, so we never add their counts together or substitute one for the other.</p>
 <p>We collected these snapshots on 19–20 December 2026. Public profile pages can be cached and may show different totals over time. Bandsintown often rounds to thousands, shown as K. The daily event refresh leaves these counts unchanged. We leave uncertain namesakes blank. The original artist links still work.</p>
@@ -59,10 +61,10 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <p>Thanks to OpenAI for ChatGPT and its original chart preview, Google Sheets for organising the calendar, and GitHub for version control, Actions and Pages hosting.</p>
 <footer class="row"><a href="./">Explore the map</a><a href="https://github.com/JamesOwers/trad-atlas">Source code</a><a href="https://github.com/JamesOwers/trad-atlas/issues">Suggest a correction</a></footer>
 </main>
-<script src="origins.js"></script>
-<script src="artists.js"></script>
-<script src="audience.js"></script>
-<script src="listings.js"></script>
+<script src="origins.js?v=acts14"></script>
+<script src="artists.js?v=acts14"></script>
+<script src="audience.js?v=acts14"></script>
+<script src="listings.js?v=acts14"></script>
 <script>
 function link(url,text){
   const a=document.createElement('a');a.href=url;a.textContent=text;return a;
@@ -70,6 +72,11 @@ function link(url,text){
 for(const [name,[,,place,url]] of Object.entries(roots).sort(([a],[b])=>a.localeCompare(b))){
   const li=document.createElement('li');
   li.append(link(url,name),' · '+place);document.getElementById('rootSources').append(li);
+}
+for(const b of bands.filter(b=>b.music)){
+  const item=document.createElement('li');
+  item.append(link(b.music,b.name));
+  document.getElementById('recordings').append(item);
 }
 for(const b of bands.filter(b=>b.f!==null)){
   const base='https://www.songkick.com/artists/'+b.sk;

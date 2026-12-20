@@ -37,5 +37,14 @@ const roots={
 "Hò-rò":[[0], ["Inverness"], "Inverness · early base", "https://news.cision.com/hebridean-celtic-festival/r/hurrah-for-ho-ro-as-young-group-wins-hebcelt-talent-contest%2Cc9580764"],
 "Beinn Lee":[[0], [[57.4, -7.3]], "Uist, Outer Hebrides", "https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-2026-beinn-lee/"],
 "Blazin’ Fiddles":[[0], [[57.39, -4.48]], "Scottish Highlands · formed for the Highland Festival", "https://kristanharvey.com/project/blazin-fiddles/"],
-"Dàimh":[[0], [[56.93, -5.8]], "West Lochaber and Skye · regional base", "https://www.daimh.net/"]
+"Dàimh":[[0], [[56.93, -5.8]], "West Lochaber and Skye · regional base", "https://www.daimh.net/"],
+"Shunya":[[2], ["Manchester"], "Manchester · project base, Alan Keary is from Limerick", "https://www.bandsintown.com/a/15490000-shunyamusic"],
+"LUSA":[[0], ["Glasgow"], "Glasgow · project base on Bandcamp", "https://lusa.bandcamp.com/"],
+"Beth Malcolm":[[0], ["Perth"], "Perth · home town", "https://scotlandonline.org/musicians-abc/"],
+"Ros T":[[0], [[57.35, -6.29]], "Isle of Skye · home island", "https://www.djrost.com/bio"],
+"DLÙ":[[0], ["Glasgow"], "Glasgow · founders met at Glasgow Gaelic School", "https://projects.handsupfortrad.scot/handsupfortrad/battle-of-the-folk-bands-2018-dlu/"],
+"Claire Hastings":[[0], ["Dumfries"], "Dumfries · home town", "https://www.clairehastings.com/bio"],
+"Siobhan Miller":[[0], [[55.831, -3.224]], "Penicuik, Midlothian · home town", "https://ayrshiremagazine.com/siobhan-miller/"],
+"FARA":[[0], ["Orkney"], "Orkney · roots of the fiddle players", "https://faramusic.bandcamp.com/"],
+"Session A9":[[0], [[56.94, -4.24]], "A9 corridor · approximate marker for sessions along the road", "https://fatea-records.co.uk/magazineOld/SessionA9.html"]
 };

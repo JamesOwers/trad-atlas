@@ -1,5 +1,5 @@
 // EDIT ARTISTS HERE. Each row contains:
-// [name, electronics (x), vocal emphasis (y), followers, gig listings, stable ID, listening note]
+// [name, electronics (x), vocal emphasis (y), followers, gig listings, stable ID, listening note, optional recording URL]
 // Use null for missing listings. The disbanded artists are listed separately below.
 const artists = [
 ['Elephant Sessions',57,18,8837,18,'5502348-elephant-sessions','Fiddle and mandolin over funk bass, drums and samples'],
@@ -39,9 +39,18 @@ const artists = [
 ['Hò-rò',33,39,null,null,'ho-ro','Highland tunes and Gaelic song driven by fiddle, accordion and pipes'],
 ['Beinn Lee',47,62,null,null,'beinn-lee','Uist dance sets and Gaelic vocals with a contemporary rhythm section'],
 ['Blazin’ Fiddles',13,19,null,null,'blazin-fiddles','Regional Scottish fiddle styles in harmony over guitar and piano'],
-['Dàimh',17,68,null,null,'daimh','West Highland piping, fiddle and Gaelic song']
+['Dàimh',17,68,null,null,'daimh','West Highland piping, fiddle and Gaelic song'],
+["Shunya", 79, 36, null, null, "shunya", "On Alva Dances, follow the link between fiddle and electronics. Like LUSA, Alan Keary builds around synth textures, adding Irish violin, jazz bass and drum machines.", "https://shunyasound.bandcamp.com/album/abha-smiles-alva-dances"],
+["LUSA", 97, 53, null, null, "lusa", "On Play Hats, Beth Malcolm’s voice meets the synths of Innes Strachan from Niteworks. The Colour of Space moves between electronic pop and instrumentals.", "https://lusa.bandcamp.com/"],
+["Beth Malcolm", 21, 97, null, null, "beth-malcolm", "Piano, Scots song and spoken stories trace a musical upbringing on FOLKMOSIS. Hear the same voice over LUSA’s synths on Play Hats.", "https://bethmalcolm.bandcamp.com/album/folkmosis-2"],
+["Ros T", 99, 40, null, null, "ros-t", "Try the Lucia // Probably remix for a house take on LUSA’s synth pop with Beth Malcolm on vocals.", "https://lusa.bandcamp.com/album/lucia-probably-ros-t-remix"],
+["DLÙ", 63, 49, null, null, "dlu", "For the dance pulse of LUSA with a live band, try DLÙ’s mix of disco, funk, Gaelic song and fiddle tunes. Start with Lumina.", "https://dluband.bandcamp.com/track/lumina"],
+["Claire Hastings", 6, 84, null, null, "claire-hastings", "Like Beth Malcolm, Hastings tells stories through traditional Scots song and her own writing. Listen for the lighter sound of ukulele alongside her voice.", "https://clairehastings.bandcamp.com/"],
+["Siobhan Miller", 18, 87, null, null, "siobhan-miller", "If you like Beth Malcolm’s way with old songs, try Strata for fresh arrangements of ballads Miller grew up singing.", "https://siobhanmiller.bandcamp.com/"],
+["FARA", 12, 28, null, null, "fara", "Three Orkney fiddles and piano echo the layered playing of Blazin’ Fiddles. FARA carry that harmony over into their singing.", "https://faramusic.bandcamp.com/"],
+["Session A9", 21, 14, null, null, "session-a9", "Like Blazin’ Fiddles, four fiddles lead the tunes over guitar and piano. Percussion adds a firm beat underneath.", "https://sessiona9.bandcamp.com/album/session-a9"]
 ];
 const inactiveActs = new Map([['Planxty','Last reunion shows in 2005'],['Niteworks','Farewell in 2024'],['Martyn Bennett','Died in 2005']]);
 // END ARTIST DATA
-const bands = artists.map(([name,x,y,f,g,id,s])=>({name,x,y,f,g,id,s}));
+const bands = artists.map(([name,x,y,f,g,id,s,music])=>({name,x,y,f,g,id,s,music}));
 if(typeof module!=='undefined')module.exports={bands,inactiveActs};
