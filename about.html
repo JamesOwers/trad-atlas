@@ -10,6 +10,12 @@ main{max-width:800px}h2{margin-top:1.1em}p{margin:12px 0}
 summary{cursor:pointer;font-weight:600;padding:9px 0}
 details{border-top:1px solid var(--grid)}
 li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
+#musicians{overflow-wrap:anywhere}
+#credit-picker{display:block;width:100%;max-width:30rem;margin:8px 0}
+#credit-evidence section{border-left:3px solid var(--band);padding-left:14px;margin:18px 0}
+#credit-evidence h4,#credit-evidence p{margin:5px 0}
+.credit-refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:4px 12px;align-items:center}
+.credit-refs small,#credit-coverage{color:var(--quiet)}
 </style>
 </head>
 <body>
@@ -53,6 +59,18 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <a href="https://www.mmvv.cat/en/artist/baiuca/1522">Mercat de Música Viva de Vic on Baiuca</a> and
 <a href="https://projects.handsupfortrad.scot/hall-of-fame/martyn-bennett/">Hands Up for Trad on Martyn Bennett</a>.</p>
 <p>For the folk and ceilidh side, thanks to <a href="https://www.christymoore.com/planxty-live-dvd/">Christy Moore on Planxty</a>, <a href="https://andyirvinenews.wordpress.com/2017/08/20/archive-2005-planxty-live-at-the-barbican-london/">Andy Irvine’s archive</a>, <a href="https://www.ticketmaster.co.uk/peat-and-diesel-tickets/artist/5278161">Ticketmaster on Peat and Diesel</a>, <a href="https://skipinnish.com/">Skipinnish</a>, <a href="https://www.northseagas.co.uk/">North Sea Gas</a>, <a href="https://www.musichoro.com/">Hò-rò</a>, <a href="https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-2026-beinn-lee/">Hands Up for Trad on Beinn Lee</a>, <a href="https://stirlingevents.org/event/blazin-fiddles-with-natalie-macmaster-and-donnell-leahy-574410/">Stirling Events on Blazin’ Fiddles</a> and <a href="https://www.daimh.net/">Dàimh</a>.</p>
+<section id="musicians">
+<h2>Musicians &amp; sources</h2>
+<p>Thanks to the musicians, bands, labels, archives and festival teams who documented these line-ups. Each group of names below shares the evidence linked directly beneath it.</p>
+<p>All histories are partial. A roster reflects what a band published when we checked it. A recording, guest spot or tour only establishes that particular connection. Dates beside credits refer to the source, release or performance. Unless given explicitly, joining and leaving dates are unknown.</p>
+<details id="credit-index">
+<summary id="credit-summary">Browse the evidence by act</summary>
+<label for="credit-picker">Choose an act</label>
+<select id="credit-picker"></select>
+<p id="credit-coverage" role="status"></p>
+<div id="credit-evidence"></div>
+</details>
+</section>
 <h2>Where the dates come from</h2>
 <p>Thanks to every artist, venue, festival, promoter, tourism board, listings editor and ticket office linked below. The saved calendar covers 20 December 2026 to 20 June 2027. It includes shared bills and festival windows. Times are local to the venue. Prices, availability and cancellations can change. Follow the listing before booking.</p>
 <details><summary id="sourceTitle">Saved listing sources</summary><div id="sources"></div></details>
@@ -120,6 +138,9 @@ for(const [site,entries] of [...sources].sort(([a],[b])=>a.localeCompare(b))){
   details.append(summary,ul);document.getElementById('sources').append(details);
 }
 </script>
+<script src="musicians.js"></script>
+<script src="archive.js"></script>
+<script src="evidence.js"></script>
 <script src="analytics.js?v=13" data-page="about"></script>
 </body>
 </html>
