@@ -108,3 +108,14 @@ input[type=search],input[type=date],#picker summary{font:inherit;background:var(
 #places button{margin:3px}
 #map .leaflet-marker-icon.pin{display:grid}
 #map .leaflet-interactive:focus-visible{outline:3px solid #102523}
+#map.highlighting .leaflet-tile-pane{opacity:.68;filter:saturate(.32)}
+#map .pin.muted:hover,#map .pin.muted:focus-visible{opacity:.8!important}
+.pin.linked{box-shadow:0 0 0 2px #006d6155,0 2px 5px #10252366}
+.card.muted{opacity:.35}
+.card.muted:hover,.card.muted:focus-within{opacity:1}
+.artistChoice,.pinChoices button{font-size:14px;min-height:38px;padding:6px 10px;font-weight:650}
+.artistChoice{border-color:var(--band);color:var(--band)}
+.artistChoice[aria-pressed=true],.artistChoice:hover{background:var(--band);color:var(--paper)}
+.pinChoices{display:grid;gap:6px}
+.pinChoices button{text-align:left}
+#side h2{overflow-wrap:anywhere}

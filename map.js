@@ -9,7 +9,7 @@ const cleanPoint=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)&&Ma
 const readPoint=s=>s&&s.split(',').map(Number);
 const coord=p=>p.map(v=>v.toFixed(5)).join(',');
 const allNames=r=>r[2].split(' + ');
-let data=null,chosen=null,centre=null,privateLocation=false,events=[],pins=[],unmapped=[],focusGroup=null;
+let data=null,chosen=null,artist=null,centre=null,privateLocation=false,events=[],pins=[],unmapped=[];
 const map=window.L?L.map('map',{zoomSnap:.25,zoomControl:true,minZoom:0,maxZoom:18,worldCopyJump:true,zoomAnimation:false,markerZoomAnimation:false}):null;
 const markers=map&&L.layerGroup().addTo(map);
 const paths=map&&L.layerGroup().addTo(map);
@@ -78,6 +78,7 @@ function sync(){
   if(el('period').value==='custom')for(const id of ['first','last'])if(el(id).value)q.set(id,el(id).value);
   if(centre&&!privateLocation&&el('radius').value){q.set('centre',coord(centre));q.set('radius',el('radius').value);}
   if(map&&!privateLocation){const c=map.getCenter();q.set('view',coord([c.lat,c.lng])+','+map.getZoom());}
+  if(artist)q.set('artist',bandByName.get(artist).id);
   if(chosen)q.set('event',keyFor(chosen.rows[0]));
   history.replaceState(null,'',location.pathname+address(q));
 }
@@ -87,25 +88,36 @@ function external(label,href){
 function artistLinks(names){
   const wrap=node('div');wrap.className='row';
   for(const name of names){
-    const a=node('a',name+' →');a.href=soundLink(name);a.title='Open '+name+' on the sound map';wrap.append(a);
+    const button=node('button',name);
+    button.className='artistChoice';
+    button.setAttribute('aria-pressed',String(artist===name));
+    button.title=artist===name?'Clear selection':'Show gigs and festivals for '+name;
+    button.onclick=()=>selectArtist(name);
+    wrap.append(button);
   }
+  return wrap;
+}
+function artistCard(name){
+  const wrap=node('div'),sound=node('a','Sound map →');
+  sound.href=soundLink(name);
+  wrap.className='card'+(artist===name?' chosen':'');
+  if(chosen&&!chosen.names.includes(name)||artist&&artist!==name)wrap.classList.add('muted');
+  wrap.append(artistLinks([name]),node('p',roots[name][2]),sound);
   return wrap;
 }
 function card(g){
   const wrap=node('div');wrap.className='card'+(g===chosen?' chosen':'');
-  if(g.type==='origin'){
-    wrap.append(node('small','Artist origin'),artistLinks(g.names),node('p',roots[g.title][2]));
-    return wrap;
-  }
+  if(g.type==='origin')return artistCard(g.title);
+  if(chosen&&g!==chosen||artist&&!g.names.includes(artist))wrap.classList.add('muted');
   const first=g.rows[0],last=g.rows.map(r=>r[1]||r[0]).sort().pop();
   const heading=node('button',g.title);heading.className='title';heading.onclick=()=>selectEvent(g);
   heading.setAttribute('aria-expanded',String(chosen===g));
   const distance=centre&&map?' · '+(map.distance(centre,g.point)/1000).toFixed(1)+' km':'';
   wrap.append(node('small',shortDate(first[0])+(first[0]===last?'':' – '+shortDate(last))+distance),heading);
   wrap.append(node('p',[g.rows.length===1?first[5]:'',first[3],first[4]].filter(Boolean).join(' · ')));
-  if(first[6])wrap.append(node('small',g.names.join(' · ')));
+  if(first[6]&&chosen!==g)wrap.append(node('small',g.names.join(' · ')));
   if(chosen===g){
-    wrap.append(node('small',g.precision+' · Artist links open the sound map'));
+    wrap.append(node('small',g.precision+' · Choose an artist to see their dates'));
     for(const r of g.rows){
       const perf=node('div');perf.className='performance';
       perf.append(artistLinks(allNames(r)));
@@ -123,87 +135,139 @@ function card(g){
   }
   return wrap;
 }
-function selectEvent(g){
-  chosen=g;focusGroup=null;
-  if(map&&!map.getBounds().contains(g.point))map.panTo(g.point,{animate:false});
+function relatedEvents(){
+  return events.filter(g=>g.names.includes(artist));
+}
+function clearSelection(){
+  chosen=null;artist=null;map?.closePopup();
+}
+function showSelection(){
   render();list.scrollTop=0;
   if(innerWidth<841)el('map').scrollIntoView({block:'start'});
 }
-function dot(p,type,title,count=1,active=false){
-  const size=count>1?36:active?27:20;
-  const icon=L.divIcon({className:'pin '+type+(active?' active':''),html:count>1?String(count):'',iconSize:[size,size]});
-  return L.marker(p,{title,alt:title,icon,keyboard:true,zIndexOffset:active?900:0}).addTo(markers);
+function selectArtist(name){
+  const toggle=artist===name;
+  clearSelection();
+  if(!toggle)artist=name;
+  showSelection();
+}
+function selectEvent(g){
+  const toggle=chosen===g;
+  clearSelection();
+  if(!toggle){
+    chosen=g;
+    if(map&&!map.getBounds().contains(g.point))map.panTo(g.point,{animate:false});
+  }
+  showSelection();
+}
+function dot(p,type,title,count=1,state=''){
+  const active=state==='active',size=count>1?36:active?28:state==='linked'?23:20;
+  const icon=L.divIcon({className:'pin '+type+' '+state,html:count>1?String(count):'',iconSize:[size,size]});
+  const marker=L.marker(p,{title,alt:title,icon,keyboard:true,opacity:state==='muted'?.16:1,
+    zIndexOffset:active?3000:state==='linked'?1500:0}).addTo(markers);
+  marker.getElement().setAttribute('aria-label',title);
+  marker.getElement().setAttribute('aria-pressed',String(active));
+  return marker;
+}
+function line(a,b){
+  L.polyline([a,b],{color:'#006d61',opacity:.55,weight:3,interactive:false}).addTo(paths);
+}
+function choosePin(p){
+  if(p.type==='origin')selectArtist(p.title);
+  else selectEvent(p);
+}
+function chooser(point,items){
+  const div=node('div');div.className='pinChoices';
+  for(const item of items){
+    const btn=node('button',item.type==='origin'?item.title:shortDate(item.rows[0][0])+' · '+item.title);
+    btn.onclick=()=>choosePin(item);
+    div.append(btn);
+  }
+  L.popup({maxHeight:210,autoPan:false}).setLatLng(point).setContent(div).openOn(map);
 }
 function drawPins(){
   markers.clearLayers();paths.clearLayers();
+  const active=!!(chosen||artist);
+  el('map').classList.toggle('highlighting',active);
   if(centre&&el('radius').value){
     L.circle(centre,{radius:Number(el('radius').value)*1000,weight:1,color:'#007870',fillOpacity:.04,interactive:false}).addTo(paths);
     L.circleMarker(centre,{radius:4,color:'#223f40',fillOpacity:1}).addTo(paths);
   }
-  const clusters=[];
-  for(const p of pins){
-    if(p===chosen)continue;
-    const xy=map.latLngToLayerPoint(p.point);
-    const found=clusters.find(c=>c.xy.distanceTo(xy)<36);
-    if(found)found.items.push(p);else clusters.push({xy,items:[p]});
+  // Keep connected markers separate from faded clusters, even if they share a town.
+  const selected=artist?originPoints(artist).map(point=>({point,title:artist,type:'origin'})):chosen?[chosen]:[];
+  const links=artist?relatedEvents():[];
+  if(chosen)for(const name of chosen.names)for(const point of originPoints(name)){
+    links.push({point,type:'origin',title:name});
   }
-  for(const {items} of clusters){
+  const clusters=[];
+  function cluster(p,state){
+    const xy=map.latLngToLayerPoint(p.point);
+    const found=clusters.find(c=>c.state===state&&c.xy.distanceTo(xy)<36);
+    if(found)found.items.push(p);else clusters.push({xy,items:[p],state});
+  }
+  for(const p of pins){
+    if(p===chosen||artist&&p.names.includes(artist)||chosen&&p.type==='origin'&&chosen.names.includes(p.title))continue;
+    cluster(p,active?'muted':'');
+  }
+  for(const item of links){
+    for(const pin of selected)line(pin.point,item.point);
+    cluster(item,'linked');
+  }
+  for(const {items,state,xy} of clusters){
     const first=items[0],many=items.length>1;
     const type=items.every(i=>i.type===first.type)?first.type:'mixed';
-    const marker=dot(first.point,type,many?items.length+' nearby markers':first.title,items.length);
+    // Offset the linked pin when a band is playing its home town.
+    let point=first.point;
+    if(state==='linked'&&selected.some(p=>map.latLngToLayerPoint(p.point).distanceTo(xy)<35)){
+      const offset=map.latLngToContainerPoint(first.point).x>map.getSize().x/2?-40:40;
+      point=map.layerPointToLatLng(xy.add([offset,0]));
+      line(first.point,point);
+    }
+    const marker=dot(point,type,many?items.length+' nearby markers':first.title,items.length,state);
     marker.on('click',()=>{
-      if(many){
-        const distinct=new Set(items.map(i=>coord(i.point)));
-        if(distinct.size>1&&map.getZoom()<17){fitPoints(items.map(i=>i.point),18);return;}
-        chosen=null;focusGroup=items;render();list.scrollTop=0;
-      }else if(first.type==='origin')originPopup(first.point,first.names);
-      else selectEvent(first);
+      if(!many){choosePin(first);return;}
+      const distinct=new Set(items.map(i=>coord(i.point)));
+      if(state==='linked'||distinct.size===1||map.getZoom()>=17){
+        chooser(point,items);return;
+      }
+      fitPoints(items.map(i=>i.point),18);
     });
   }
-  if(chosen){
-    const grouped=new Map();
-    for(const name of chosen.names)for(const p of originPoints(name)){
-      const k=coord(p);
-      if(!grouped.has(k))grouped.set(k,{p,names:[]});
-      grouped.get(k).names.push(name);
-    }
-    for(const {p,names} of grouped.values()){
-      L.polyline([chosen.point,p],{color:'#006d61',opacity:.48,weight:3,interactive:false}).addTo(paths);
-      dot(p,'origin',names.join(', ')).on('click',()=>originPopup(p,names));
-    }
-    dot(chosen.point,chosen.type,chosen.title,1,true).on('click',()=>selectEvent(chosen));
-  }
-}
-function originPopup(point,names){
-  const div=node('div');
-  for(const name of names)div.append(artistLinks([name]),node('p',roots[name][2]));
-  L.popup({maxHeight:235}).setLatLng(point).setContent(div).openOn(map);
+  for(const p of selected)dot(p.point,p.type,p.title,1,'active').on('click',()=>choosePin(p));
 }
 function render(){
-  const visible=focusGroup||pins.filter(p=>!map||map.getBounds().contains(p.point));
-  if(chosen&&!visible.includes(chosen))chosen=null;
+  const visible=pins.filter(p=>!map||map.getBounds().contains(p.point));
   if(map)drawPins();
   const shown=visible.filter(p=>p.type!=='origin');
-  const origins=visible.filter(p=>p.type==='origin');
-  const count=shown.length;
-  el('total').textContent=count+' event'+(count===1?'':'s')+(focusGroup?' here':map?' in view':'');
+  const origins=[...new Set(visible.filter(p=>p.type==='origin').map(p=>p.title))];
+  const dates=artist?relatedEvents():[];
+  const count=artist?dates.length:shown.length;
+  el('total').textContent=count+' event'+(count===1?'':'s')+(artist?' for '+artist:map?' in view':'');
   list.replaceChildren();
+  if(artist){
+    list.append(artistCard(artist));
+    if(!dates.length)list.append(node('p','No mapped dates for this artist with the current filters.'));
+    for(const g of dates)list.append(card(g));
+  }
   if(chosen)list.append(card(chosen));
-  for(const g of shown)if(g!==chosen)list.append(card(g));
-  if(!visible.length&&!chosen)list.append(node('p',pins.length?'Nothing in this area. Try Fit results.':'No matches. Try wider dates or clear the filters.'));
-  if(origins.length){
-    list.append(node('h3','Artist origins'));for(const g of origins)list.append(card(g));
+  for(const g of shown)if(g!==chosen&&!dates.includes(g))list.append(card(g));
+  if(!visible.length&&!chosen&&!artist)list.append(node('p',pins.length?'Nothing in this area. Try Fit results.':'No matches. Try wider dates or clear the filters.'));
+  const others=origins.filter(name=>name!==artist);
+  if(others.length){
+    list.append(node('h3','Artist origins'));for(const name of others)list.append(artistCard(name));
   }
   if(unmapped.length){
     const d=node('details');d.append(node('summary',unmapped.length+' without coordinates · worldwide'));
     for(const r of unmapped)d.append(node('p',shortDate(r[0])+' · '+r[2]+' '),external(r[5],r[8]));
     list.append(d);
   }
-  el('summary').textContent=chosen?chosen.title+' · '+chosen.names.length+' artist'+(chosen.names.length>1?'s':''):focusGroup?'Selected cluster':pins.length+' markers match your filters';
-  el('lines').hidden=!chosen;el('close').hidden=!(chosen||focusGroup);
+  el('summary').textContent=artist?artist+' · '+count+' matching '+(count===1?'event':'events'):chosen?chosen.title+' · '+chosen.names.length+' artist'+(chosen.names.length>1?'s':''):pins.length+' markers match your filters';
+  el('lines').textContent=artist?'Show all dates':'Show all origins';
+  el('lines').hidden=el('close').hidden=!(chosen||artist);
+  el('sound').href=artist?soundLink(artist):'./'+address(new URLSearchParams())+(acts.size===1?'#'+[...acts][0]:'');
   sync();
 }
-function reset(){chosen=null;focusGroup=null;map?.closePopup();build();render();list.scrollTop=0;}
+function reset(){clearSelection();build();render();list.scrollTop=0;}
 function fit(){fitPoints(pins.map(p=>p.point));}
 function setCentre(p,local=false){
   centre=p;privateLocation=local;
@@ -244,7 +308,7 @@ function setup(){
     L.control.scale({imperial:false}).addTo(map);
     const v=readPoint(params.get('view'));
     if(v?.length===3&&cleanPoint(v.slice(0,2))&&Number.isFinite(v[2]))map.setView(v.slice(0,2),v[2]);else regional();
-    map.on('moveend',()=>{focusGroup=null;render();});
+    map.on('moveend',()=>{render();});
   }else el('map').textContent='Map library unavailable. Showing all matching events below. Reload to try again.';
   for(const id of layerIds){
     if(params.has(id))el(id).checked=params.get(id)==='1';
@@ -285,16 +349,21 @@ function setup(){
   };
   el('local').onclick=()=>{clearArea();regional();};
   el('world').onclick=()=>{clearArea();map?.fitWorld({animate:false});};
-  el('fit').onclick=()=>{focusGroup=null;fit();render();};
+  el('fit').onclick=()=>{fit();render();};
   el('close').onclick=reset;
-  el('lines').onclick=()=>fitPoints([chosen.point,...chosen.names.flatMap(originPoints)],11);
+  el('lines').onclick=()=>fitPoints(artist?[...originPoints(artist),...relatedEvents().map(g=>g.point)]:[chosen.point,...chosen.names.flatMap(originPoints)],11);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&(artist||chosen))reset();});
   originControls(reset);
   el('fresh').textContent='Checking daily feeds…';
   build();
   const wanted=params.get('event');
+  const wantedArtist=bands.find(b=>b.id===params.get('artist'))?.name;
   function reveal(){
     const target=wanted&&events.find(g=>g.rows.some(r=>keyFor(r)===wanted));
-    if(target){
+    if(wantedArtist){
+      artist=wantedArtist;
+      if(!params.has('view'))el('lines').onclick();
+    }else if(target){
       chosen=target;
       if(!params.has('view'))fitPoints([target.point,...target.names.flatMap(originPoints)],11);
       else if(map&&!map.getBounds().contains(target.point))map.panTo(target.point,{animate:false});
