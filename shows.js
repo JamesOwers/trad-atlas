@@ -25,6 +25,8 @@ function merged(b,live){
   const rows=listings.filter(r=>r[2].split(' + ').includes(b.name)&&(r[1]||r[0])>=today());
   for(const r of live){
     if((r[1]||r[0])<today())continue;
+    if(r[10]==='diary'&&rows.some(a=>a[0]<=r[0]&&r[0]<=(a[1]||a[0])&&
+      (a[1]||fold(r[5]).includes(fold(a[5]))||fold(r[5]).includes(fold(a[3].split(',')[0])))))continue;
     const match=rows.find(a=>a[0]<=(r[1]||r[0])&&r[0]<=(a[1]||a[0])&&
       (fold(a[5])===fold(r[5])||(r[6]&&fold(a[6])===fold(r[6]))));
     if(!match)rows.push(r);
@@ -45,12 +47,12 @@ function renderDates(){
   if(!rows.length)list.append(node('p',all.length?'No matches. Try clearing a filter.':inactiveActs.has(current.name)?'No upcoming shows.':'No dates listed here yet. Check the tour links above for announcements.'));
   more.hidden=rows.length<=6;
   more.textContent=expanded?'Show fewer dates':'Show all '+rows.length+' dates';
-  for(const [start,end,names,city,country,venue,fest,note,url,second] of rows.slice(0,expanded?rows.length:6)){
+  for(const [start,end,names,city,country,venue,fest,note,url,second,source] of rows.slice(0,expanded?rows.length:6)){
     const item=node('article'),when=node('div'),where=node('div'),links=node('div');
     when.append(node('strong',shortDate(start)));
     if(end)when.append(node('small','to '+shortDate(end)));
     const live=url.startsWith('https://musicbrainz.org/');
-    when.append(node('small',live?'MusicBrainz':'Saved listing'));
+    when.append(node('small',live?'MusicBrainz':source==='diary'?'Tour diary':'Saved listing'));
     where.append(node('strong',[fest||venue,city,country].filter(Boolean).join(' · ')));
     const details=[fest&&venue!==fest?venue:'',names.includes(' + ')?names:'',note].filter(Boolean).join(' · ');
     if(details)where.append(node('small',details));
@@ -62,7 +64,41 @@ function renderDates(){
     item.append(when,where,links);list.append(item);
   }
 }
+const diaries=new Map([['Skipinnish','https://skipinnish.com/live'],['Flook','https://flook.co.uk/tour/']]);
+let daily,loadedAt=0;
+function latestData(){
+  if(!daily||Date.now()-loadedAt>900000){
+    loadedAt=Date.now();
+    daily=fetch('https://raw.githubusercontent.com/JamesOwers/trad-atlas/event-data/events.json',
+      {credentials:'omit',signal:AbortSignal.timeout(5500)})
+      .then(r=>r.ok?r.json():null).catch(()=>null);
+  }
+  return daily;
+}
+function diaryRows(data,b){
+  const url=diaries.get(b.name);
+  if(!url)return [];
+  return (data?.tours?.[b.name]||[]).map(([date,title,country])=>
+    [date,'',b.name,'',country,title,/festival|fest\b/i.test(title)?title:'','',url,'','diary']);
+}
 async function checkLive(b){
+  let data;
+  try{data=await latestData();}catch{}
+  if(current!==b)return;
+  if(data&&Math.abs(Date.now()-Date.parse(data.date))<4*86400000){
+    extra=diaryRows(data,b);
+    const sources=extra.length?['Tour diary']:[];
+    if(Array.isArray(data.events)){
+      extra.push(...fromMusicBrainz(data.events,b));
+      sources.push('MusicBrainz');
+    }
+    if(sources.length){
+      notice=sources.join(' + ')+' checked '+shortDate(data.date);
+      cache.set(b,{time:Date.now(),results:extra,notice});
+      renderDates();
+      return;
+    }
+  }
   if(current!==b)return;
   // Debounce rapid selections and respect the public service's rate limit.
   if(Date.now()<nextRequest){timer=setTimeout(()=>checkLive(b),nextRequest-Date.now());return;}
@@ -73,7 +109,7 @@ async function checkLive(b){
     const res=await fetch('https://musicbrainz.org/ws/2/event/?'+new URLSearchParams({query,fmt:'json',limit:'100'}),{signal:ctrl.signal,credentials:'omit'});
     if(!res.ok)throw Error(res.status);
     const results=fromMusicBrainz((await res.json()).events,b);
-    cache.set(b,{time:Date.now(),results});
+    cache.set(b,{time:Date.now(),results,notice:'MusicBrainz checked in the last 15 min'});
     if(current!==b)return;
     extra=results;notice='MusicBrainz checked · Coverage varies';
   }catch{
@@ -89,12 +125,30 @@ function showArtist(b){
   const tour=showEl('tour');
   tour.href='https://www.bandsintown.com/search?searchTerm='+encodeURIComponent(b.name);
   tour.textContent='Bandsintown ↗';
+  const official=diaries.get(b.name)||({
+    'Hò-rò':'https://www.musichoro.com/',
+    'Beinn Lee':'https://www.bandsintown.com/a/14767007-beinn-lee',
+    'Dàimh':'https://www.daimh.net/',
+    'North Sea Gas':'https://www.northseagas.co.uk/',
+    'Peat and Diesel':'https://www.ticketmaster.co.uk/peat-and-diesel-tickets/artist/5278161',
+    'KINTRA':'https://ra.co/dj/kintra',
+    'Plantec':'https://www.plantec.fr/en',
+    'Afro Celt Sound System':'https://www.bandsintown.com/a/13226',
+    'Shooglenifty':'https://www.shooglenifty.com/',
+    'An Dannsa Dub':'https://www.andannsadub.com/',
+    'Kinnaris Q':'https://www.kinnarisq.com/'
+  })[b.name];
+  if(official){
+    tour.href=official;
+    tour.textContent=new URL(official).hostname.replace(/^www\./,'')+' ↗';
+  }
+  tour.hidden=inactiveActs.has(b.name);
   showEl('more').onclick=()=>{expanded=!expanded;renderDates();if(!expanded)showEl('showtitle').scrollIntoView();};
   for(const id of ['fest','scotland'])showEl(id).onchange=()=>{expanded=false;renderDates();};
   const recent=cache.get(b);
   if(inactiveActs.has(b.name))notice=inactiveActs.get(b.name);
-  else if(recent&&Date.now()-recent.time<900000){extra=recent.results;notice='MusicBrainz checked in the last 15 min';}
-  else{notice='Checking MusicBrainz…';timer=setTimeout(()=>checkLive(b),400);}
+  else if(recent&&Date.now()-recent.time<900000){extra=recent.results;notice=recent.notice;}
+  else{notice='Checking for more dates…';timer=setTimeout(()=>checkLive(b),400);}
   renderDates();
 }
 let lastDay=today();

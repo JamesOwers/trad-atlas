@@ -13,3 +13,7 @@ Open index.html with its sibling files in the same directory. No build step or A
 - style.css is shared between the map and credits.
 
 Test a shared link such as #8564714-talisk, the Scotland and festival filters, an inactive act, and the source directory on desktop and mobile before publishing.
+
+## Automatic listings
+
+The refresh workflow runs daily at 06:23 UTC and can also be started manually. It batches MusicBrainz queries in refresh.cjs, parses the Skipinnish and Flook tour diaries with tours.py, then writes events.json to the event-data branch. The site fetches the public JSON from raw.githubusercontent.com and falls back to direct MusicBrainz checks and saved listings. Each tour parser depends on the corresponding website markup. Check the Actions log for row counts when a site changes. The workflow avoids replacing the cache when all sources fail.
