@@ -2,7 +2,7 @@
 // contribute to event names. Never derive them from the URL or DOM text.
 (() => {
   'use strict';
-  const account = '';
+  const account = 'jamesowers';
   const page = document.currentScript.dataset.page;
   const paths = {sound:'/trad-atlas/',geo:'/trad-atlas/map.html',about:'/trad-atlas/about.html'};
   const production = location.origin === 'https://jamesowers.github.io' &&

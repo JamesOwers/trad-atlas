@@ -33,8 +33,9 @@ The sound map and credits load audience.js after artists.js. The original Songki
 The owner uses the private GoatCounter dashboard. Select a date range and compare
 it with the preceding equal-length period. Use total page views for traffic,
 visits for an eight-hour estimate, and event totals for deliberate interactions.
+The site sends one count per action. GoatCounter can group repeated actions within a visit.
 A visit is approximate and totals across different pages need not add up.
-Compare the same weekdays for weekly trends. Export CSV from Settings → Export.
+Compare the same weekdays for weekly trends. Use the aggregate CSV export below.
 
 | Dashboard entry | Counting rule |
 | --- | --- |
@@ -65,3 +66,18 @@ are sent. Referrers are limited to the domains listed in analytics.js.
 - After deployment verify one page load and one deliberate selection in the dashboard.
   Check date comparisons and export. Run both browser suites in the check-map workflow
   when adding an action, including any future Spotify authorisation or playlist flow.
+
+### Export daily statistics
+
+Keep **Individual pageviews** off. GoatCounter's built-in CSV needs individual
+records. Instead run the following locally with Python 3.10+ and a statistics-only
+token created under your GoatCounter user menu → API. The prompt hides your
+token. Keep it out of this repository and the browser client.
+
+```sh
+python3 export_stats.py 2027-01-01 2027-01-31 > january.csv
+```
+
+Dates are inclusive in UTC. Rows use the [aggregate statistics API](https://www.goatcounter.com/help/api)
+daily counts for each path or action, which may group repeat visits. Compare
+like-for-like periods and avoid summing across paths to estimate unique people.

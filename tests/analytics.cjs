@@ -15,7 +15,9 @@ async function journey(browser,width){
   await p.route(site+'**',async route=>{
     const path=new URL(route.request().url()).pathname.slice('/trad-atlas/'.length)||'index.html';
     if(path==='analytics.js'){
-      const body=fs.readFileSync(path,'utf8').replace(/const account = '[^']*'/,"const account = 'atlas-test'")
+      const client=fs.readFileSync(path,'utf8');
+      assert(client.includes("const account = 'jamesowers'"));
+      const body=client.replace("const account = 'jamesowers'","const account = 'atlas-test'")
         .replace('navigator.webdriver || ','');
       return route.fulfill({contentType:'application/javascript',body});
     }
