@@ -1,5 +1,8 @@
 // Approximate settlement centres, [latitude, longitude].
 const towns = {
+ "Biggleswade": [52.086, -0.264],
+ "Chester": [53.191, -2.891],
+ "Strathaven": [55.678, -4.066],
  "Adelaide, SA": [-34.93, 138.6],
  "Archies Creek, VIC": [-38.55, 145.56],
  "Avoca Beach, NSW": [-33.47, 151.43],

@@ -22,7 +22,7 @@
 <div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Gig count unknown</span><span><i style="background:none;border:2px dashed var(--gray)"></i>Followers unknown</span></div>
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
-<div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a><a id="permalink">Link to this band</a></div>
+<div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a><a id="permalink">Link to this band</a></div>
 <div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a></div>
 <p id="info" aria-live="polite"></p>
 <div class="row" id="counts"></div>
@@ -36,11 +36,11 @@
 </section>
 <footer>Follower snapshots collected 19–20 December 2026. Gig counts through 19 December 2026. Saved listings compiled 20 December 2026 through 20 June 2027. Daily checks of MusicBrainz and the Skipinnish tour diary can add dates. Coverage varies and festival ranges may span several days. Check the organiser before travelling. <a href="about.html">Sources &amp; credits</a></footer>
 </main>
-<script src="artists.js"></script>
-<script src="audience.js"></script>
-<script src="listings.js"></script>
-<script src="shows.js"></script>
-<script src="places.js"></script><script src="origins.js"></script><script src="common.js?v=mobile2"></script>
+<script src="artists.js?v=acts14"></script>
+<script src="audience.js?v=acts14"></script>
+<script src="listings.js?v=acts14"></script>
+<script src="shows.js?v=acts14"></script>
+<script src="places.js?v=acts14"></script><script src="origins.js?v=acts14"></script><script src="common.js?v=mobile2"></script>
 <script>
 'use strict';
 const byId = id=>document.getElementById(id);
@@ -91,7 +91,9 @@ function selectBand(b){
   const distance=a=>Math.hypot(a.x-b.x,a.y-b.y);
   near=bands.filter(a=>a!==b).sort((a,c)=>distance(a)-distance(c)).slice(0,3);
   byId('info').textContent=b.s+' · '+describe(b);
-  byId('listen').href='https://open.spotify.com/search/'+encodeURIComponent(b.name);
+  byId('recording').hidden=!b.music;
+  byId('recording').href=b.music||'';
+  byId('listen').href=b.id==='shunya'?'https://open.spotify.com/artist/5MZshcD6Lsw7qjVsDyi0c5':'https://open.spotify.com/search/'+encodeURIComponent(b.name);
   byId('live').href=b.sk?'https://www.songkick.com/artists/'+b.sk:songkick(b);
   profileCounts(b);
   showArtist(b);

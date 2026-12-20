@@ -1,5 +1,7 @@
 name: Check atlas views
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
     paths: ['*.js', '*.html', '*.css', 'tests/**', '.github/workflows/check-map.yml']
