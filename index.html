@@ -23,7 +23,7 @@
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a><a id="permalink">Link to this band</a></div>
-<div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a></div>
+<div class="row home"><a id="birth"></a><a id="context" target="_blank" rel="noopener noreferrer" hidden></a><a id="credits">Musicians &amp; sources</a><a id="artistMap">View on geographic map →</a></div>
 <p id="info" aria-live="polite"></p>
 <div class="row" id="counts"></div>
 <div class="row" id="near"></div>
@@ -37,11 +37,11 @@
 <footer>Follower snapshots collected 19–20 December 2026. Gig counts through 19 December 2026. Saved listings compiled 20 December 2026 through 20 June 2027. Daily checks of MusicBrainz and the Skipinnish tour diary can add dates. Coverage varies and festival ranges may span several days. Check the organiser before travelling. <a href="about.html">Sources &amp; credits</a></footer>
 <footer class="row"><a href="about.html#privacy">Usage analytics &amp; privacy</a> <button id="analytics-toggle" type="button">Turn off analytics</button> <span role="status" id="analytics-status"></span></footer>
 </main>
-<script src="artists.js?v=acts14"></script>
-<script src="audience.js?v=acts14"></script>
-<script src="listings.js?v=acts14"></script>
-<script src="shows.js?v=analytics13"></script>
-<script src="places.js?v=acts14"></script><script src="origins.js?v=acts14"></script><script src="common.js?v=mobile2"></script>
+<script src="artists.js?v=acts22"></script>
+<script src="audience.js?v=acts22"></script>
+<script src="listings.js?v=acts22"></script>
+<script src="shows.js?v=acts22"></script>
+<script src="places.js?v=acts22"></script><script src="origins.js?v=acts22"></script><script src="common.js?v=mobile2"></script>
 <script>
 'use strict';
 const byId = id=>document.getElementById(id);
@@ -92,9 +92,17 @@ function selectBand(b){
   const distance=a=>Math.hypot(a.x-b.x,a.y-b.y);
   near=bands.filter(a=>a!==b).sort((a,c)=>distance(a)-distance(c)).slice(0,3);
   byId('info').textContent=b.s+' · '+describe(b);
+  const note=listeningNotes[b.name];
+  byId('credits').href='about.html?act='+b.id+'#musicians';
+  byId('context').hidden=!note;
+  byId('context').textContent=note?note[1]+' ↗':'';
+  byId('context').href=note?.[2]||'';
+  byId('recording').textContent=b.music?.startsWith('https://music.apple.com/')?'Apple Music ↗':'Bandcamp ↗';
   byId('recording').hidden=!b.music;
+  const searchName=b.name==='Ciarán Ryan Band'?'Ciarán Ryan':b.name;
+  const query=note&&note[0]!==searchName?searchName+' '+note[0]:searchName;
   byId('recording').href=b.music||'';
-  byId('listen').href=b.id==='shunya'?'https://open.spotify.com/artist/5MZshcD6Lsw7qjVsDyi0c5':'https://open.spotify.com/search/'+encodeURIComponent(b.name);
+  byId('listen').href=b.id==='shunya'?'https://open.spotify.com/artist/5MZshcD6Lsw7qjVsDyi0c5':'https://open.spotify.com/search/'+encodeURIComponent(query);
   byId('live').href=b.sk?'https://www.songkick.com/artists/'+b.sk:songkick(b);
   profileCounts(b);
   showArtist(b);

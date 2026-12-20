@@ -48,9 +48,34 @@ const artists = [
 ["Claire Hastings", 6, 84, null, null, "claire-hastings", "Like Beth Malcolm, Hastings tells stories through traditional Scots song and her own writing. Listen for the lighter sound of ukulele alongside her voice.", "https://clairehastings.bandcamp.com/"],
 ["Siobhan Miller", 18, 87, null, null, "siobhan-miller", "If you like Beth Malcolm’s way with old songs, try Strata for fresh arrangements of ballads Miller grew up singing.", "https://siobhanmiller.bandcamp.com/"],
 ["FARA", 12, 28, null, null, "fara", "Three Orkney fiddles and piano echo the layered playing of Blazin’ Fiddles. FARA carry that harmony over into their singing.", "https://faramusic.bandcamp.com/"],
-["Session A9", 21, 14, null, null, "session-a9", "Like Blazin’ Fiddles, four fiddles lead the tunes over guitar and piano. Percussion adds a firm beat underneath.", "https://sessiona9.bandcamp.com/album/session-a9"]
+["Session A9", 21, 14, null, null, "session-a9", "Like Blazin’ Fiddles, four fiddles lead the tunes over guitar and piano. Percussion adds a firm beat underneath.", "https://sessiona9.bandcamp.com/album/session-a9"],
+["Sian",35,96,null,null,"related-sian","For a Gaelic vocal counterpart to Beth Malcolm, try araon. Three voices lead, with synths from Innes Strachan. Accompanist Innes White plays guitars and piano and co-produced this album.","https://sianceol.bandcamp.com/album/araon"],
+["Barrule",6,20,null,null,"related-barrule","Hear two of Ímar’s players in a Manx trio. Tomás Callister’s fiddle and Jamie Smith’s accordion carry the tunes over Adam Rhodes’s bouzouki.","https://music.apple.com/us/album/barrule/1617230670"],
+["King Chiaullee",16,12,null,null,"related-king-chiaullee","Try Nish! alongside Ímar. Fiddles and whistles lead the Manx sets, with bouzouki, bodhrán and double bass underneath.","https://music.apple.com/us/album/nish/258829333"],
+["Jamie Smith’s Mabon",26,41,null,null,"related-mabon","Follow Barrule’s accordion into Windblown. Jamie Smith’s band mixes dance tunes with songs, close to the balance in Gnoss.","https://music.apple.com/us/album/windblown/1617350977"],
+["Treacherous Orchestra",43,12,null,null,"related-treacherous-orchestra","Try March of the Troutsmen on Origins. A rock riff gives way to pipes and fiddle, with the drive of Elephant Sessions on a much larger scale.","https://music.apple.com/us/artist/treacherous-orchestra/419730794"],
+["Croft No. Five",62,16,null,null,"related-croft-no-five","Try Legless next to Elephant Sessions. Croft No. Five paired accordion and whistles with synths, drums and programming.","https://footstompinrecords.bandcamp.com/track/legless"],
+["RANT",4,4,null,null,"related-rant","Try Live in Glasgow if you like Blazin’ Fiddles. Four fiddles share the work of carrying the tune, harmonising and marking time.","https://rantfiddles.bandcamp.com/album/live-in-glasgow"],
+["The Poozies",21,76,null,null,"related-the-poozies","For a route from Dàimh into harmony singing, try Into the Well. Listen for Eilidh Shaw’s fiddle and voice in the 2015 line-up.","https://thepoozies1.bandcamp.com/album/into-the-well-2"],
+["Ciarán Ryan Band",35,19,null,null,"related-ciaran-ryan-band","Follow Dallahan’s Ciarán Ryan into banjo-led sets near Project Smok. Banjaxed is Ryan’s solo record. The live band came together after its release.","https://ciaranryan.bandcamp.com/album/banjaxed"]
 ];
-const inactiveActs = new Map([['Planxty','Last reunion shows in 2005'],['Niteworks','Farewell in 2024'],['Martyn Bennett','Died in 2005']]);
+const inactiveActs = new Map([
+  ['Barrule','Listed as inactive by Manx Music'],
+  ['King Chiaullee','Listed as inactive by Manx Music'],
+  ['Jamie Smith’s Mabon','Farewell tour in 2021'],
+  ['Planxty','Last reunion shows in 2005'],['Niteworks','Farewell in 2024'],['Martyn Bennett','Died in 2005']]);
+// Recording search terms and context for the listening notes.
+const listeningNotes={
+  "Sian": ["araon","Band biography","https://sianmusic.com/about"],
+  "Barrule": ["Barrule","Trio biography","https://barruletrio.com/about/"],
+  "King Chiaullee": ["Nish","Line-up and status","https://www.manxmusic.com/performers/manx-bands/king-chiaullee/"],
+  "Jamie Smith’s Mabon": ["Windblown","Band biography","https://www.folkandhoney.co.uk/artists/jamie-smiths-mabon-a134/"],
+  "Treacherous Orchestra": ["Origins","Origins review","https://www.theguardian.com/music/2012/feb/16/treacherous-orchestra-origins-review"],
+  "Croft No. Five": ["Legless","Line-up and instruments","https://www.artshub.co.uk/news/features/scottish-fusions-fight-to-be-heard-65835-1213482/"],
+  "RANT": ["Live in Glasgow","Quartet biography","https://www.rantfiddles.com/about"],
+  "The Poozies": ["Into the Well","Festival biography","https://www.knockengorroch.org.uk/artist/the-poozies/"],
+  "Ciarán Ryan Band": ["Banjaxed","Band biography","https://www.offsiteproductions.org/ciaran-ryan-band/"]
+};
 // END ARTIST DATA
 const bands = artists.map(([name,x,y,f,g,id,s,music])=>({name,x,y,f,g,id,s,music}));
 if(typeof module!=='undefined')module.exports={bands,inactiveActs};
