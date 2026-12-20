@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/refresh.yml', 'refresh.cjs', 'artists.js']
+    paths: ['.github/workflows/refresh.yml', 'refresh.cjs', 'artists.js', 'tours.py']
 permissions:
   contents: write
 concurrency: trad-atlas-events
@@ -17,6 +17,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Query the MusicBrainz event index
         run: node refresh.cjs
+      - name: Read official tour diaries
+        run: python3 tours.py
       - name: Publish JSON to a separate data branch
         run: |
           git config user.name "github-actions[bot]"
@@ -29,5 +31,6 @@ jobs:
           fi
           cp "$RUNNER_TEMP/events.json" events.json
           git add events.json
+          if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update public event cache"
           git push origin HEAD:refs/heads/event-data

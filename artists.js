@@ -31,9 +31,17 @@ const artists = [
 ['Plantec',81,19,null,null,'4368-plantec','Breton fest-noz rhythms with acoustic attack and electronic layers'],
 ['Afro Celt Sound System',73,58,null,null,'521649-afro-celt-sound-system','Irish melodies and West African rhythms over dance grooves'],
 ['Baiuca',95,88,null,null,'baiuca','Galician voices and traditional percussion inside electronic arrangements'],
-['Martyn Bennett',81,47,null,null,'martyn-bennett','Pipes, archive voices and breakbeats from a pioneer of Scottish fusion']
+['Martyn Bennett',81,47,null,null,'martyn-bennett','Pipes, archive voices and breakbeats from a pioneer of Scottish fusion'], 
+['Planxty',4,73,null,null,'planxty','Irish ballads and dance tunes with bouzouki and uilleann pipes'],
+['Peat and Diesel',50,98,null,null,'9687144-peat-and-diesel','Stornoway stories shouted over accordion, guitar and drums'],
+['Skipinnish',40,88,null,null,'skipinnish','West coast anthems with accordion, pipes and a rock backbeat'],
+['North Sea Gas',7,94,null,null,'north-sea-gas','Scottish folk songs carried by three-part harmonies and acoustic strings'],
+['Hò-rò',33,39,null,null,'ho-ro','Highland tunes and Gaelic song driven by fiddle, accordion and pipes'],
+['Beinn Lee',47,62,null,null,'beinn-lee','Uist dance sets and Gaelic vocals with a contemporary rhythm section'],
+['Blazin’ Fiddles',13,19,null,null,'blazin-fiddles','Regional Scottish fiddle styles in harmony over guitar and piano'],
+['Dàimh',17,68,null,null,'daimh','West Highland piping, fiddle and Gaelic song']
 ];
-const inactiveActs = new Map([['Niteworks','Farewell in 2024'],['Martyn Bennett','Died in 2005']]);
+const inactiveActs = new Map([['Planxty','Last reunion shows in 2005'],['Niteworks','Farewell in 2024'],['Martyn Bennett','Died in 2005']]);
 // END ARTIST DATA
 const bands = artists.map(([name,x,y,f,g,id,s])=>({name,x,y,f,g,id,s}));
 if(typeof module!=='undefined')module.exports={bands,inactiveActs};
