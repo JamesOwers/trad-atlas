@@ -1,0 +1,91 @@
+const {chromium}=require('playwright-core');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const site='https://jamesowers.github.io/trad-atlas/';
+const collector='https://atlas-test.goatcounter.com/count';
+async function journey(browser,width){
+  const p=await browser.newPage({viewport:{width,height:850},permissions:['geolocation'],
+    geolocation:{latitude:55.95678,longitude:-3.23456}});
+  p.setDefaultTimeout(7000);
+  const errors=[],requests=[];
+  p.on('pageerror',err=>errors.push(err.message));
+  await p.clock.setFixedTime(new Date('2026-12-20T12:00:00Z'));
+  // Serve the local build at its deployment URL. Only this intercepted copy
+  // can count automated visits, and the mock collector never sees the network.
+  await p.route(site+'**',async route=>{
+    const path=new URL(route.request().url()).pathname.slice('/trad-atlas/'.length)||'index.html';
+    if(path==='analytics.js'){
+      const body=fs.readFileSync(path,'utf8').replace(/const account = '[^']*'/,"const account = 'atlas-test'")
+        .replace('navigator.webdriver || ','');
+      return route.fulfill({contentType:'application/javascript',body});
+    }
+    const response=await route.fetch({url:'http://127.0.0.1:8080/'+path});
+    return route.fulfill({response});
+  });
+  await p.route('https://*.goatcounter.com/**',route=>{
+    const r=route.request();
+    requests.push({url:r.url(),headers:r.headers(),method:r.method()});
+    return route.abort();
+  });
+  await p.route('https://raw.githubusercontent.com/**',route=>route.fulfill({json:{date:'2026-12-20',events:[],tours:{}}}));
+  await p.route('https://tile.openstreetmap.org/**',route=>route.abort());
+  await p.addInitScript(()=>document.addEventListener('click',e=>{
+    if(e.target.closest('a[target="_blank"],a[download]'))e.preventDefault();
+  }));
+  const expected=[];
+  async function check(...names){
+    expected.push(...names);
+    for(let n=0;requests.length<expected.length&&n<50;n++)await new Promise(r=>setTimeout(r,40));
+    assert.deepEqual(requests.map(r=>new URL(r.url).searchParams.get('p')),expected);
+  }
+  await p.goto(site+'?private=SECRET#lusa',{referer:'https://www.google.co.uk/find?search=SECRET'});
+  await p.setViewportSize({width:width+1,height:850});
+  await p.locator('#artist').selectOption('shunya');
+  await p.locator('#listen').click();
+  await p.locator('#near button').first().click();
+  const similar=await p.locator('#artist').inputValue();
+  await p.locator('#artist').selectOption('beth-malcolm');
+  await p.locator('#dates .cal a').first().click();
+  await p.locator('#dates a[download]').first().click();
+  await p.locator('#dates .sources a').first().click();
+  await check('/trad-atlas/','act/sound/shunya','listen/spotify','act/similar/'+similar,
+    'act/sound/beth-malcolm','calendar/google','calendar/ics','listing/outbound');
+  await p.locator('#toMap').click();
+  const festival=p.getByRole('button',{name:'Celtic Connections',exact:true});
+  await festival.click();
+  await p.locator('.chosen .artistChoice').filter({hasText:'Talisk'}).first().click();
+  await p.locator('#close').click();
+  await p.evaluate(()=>{map.zoomIn();map.panBy([15,12]);});
+  await p.locator('#town').fill('SECRET');
+  await p.locator('#locate').click();
+  await p.getByText(/Your location is excluded/).waitFor();
+  await check('map/geographic','/trad-atlas/map.html','festival/2027-celtic-connections-glasgow',
+    'act/lineup/8564714-talisk','near-me');
+  await p.goto(site+'about.html');
+  await check('/trad-atlas/about.html');
+  await p.locator('#analytics-toggle').click();
+  await p.goto(site+'?lat=55.95678#shunya');
+  await p.locator('#artist').selectOption('lusa');
+  await p.locator('#recording').click();
+  await p.goto(site+'about.html#privacy');
+  await check();
+  assert.equal(await p.locator('#analytics-toggle').innerText(),'Allow analytics');
+  for(const [i,r] of requests.entries()){
+    const url=new URL(r.url),q=url.searchParams;
+    assert.equal(url.origin+url.pathname,collector);
+    assert.equal(r.method,'GET');
+    assert(!r.headers.referer && !r.headers.cookie);
+    assert.deepEqual([...q.keys()],i===0?['p','e','r']:['p','e']);
+    if(!i)assert.equal(q.get('r'),'google.co.uk');
+    assert.equal(q.get('e'),expected[i].startsWith('/')?'0':'1');
+    assert(!/SECRET|55\.95678|3\.23456|5MZshcD6|spotify\.com/.test(r.url));
+  }
+  assert.deepEqual(errors,[]);
+  await p.close();
+  console.log('Analytics journey passed',width);
+}
+(async()=>{
+ const browser=await chromium.launch({channel:'chrome'});
+ try{for(const w of [355,1280])await journey(browser,w);}
+ finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

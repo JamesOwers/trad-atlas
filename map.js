@@ -99,7 +99,7 @@ function artistLinks(names){
 }
 function artistCard(name){
   const wrap=node('div'),sound=node('a','Sound map →');
-  sound.href=soundLink(name);
+  sound.className='sound-link';sound.href=soundLink(name);
   wrap.className='card'+(artist===name?' chosen':'');
   if(chosen&&!chosen.names.includes(name)||artist&&artist!==name)wrap.classList.add('muted');
   wrap.append(artistLinks([name]),node('p',roots[name][2]),sound);
@@ -156,6 +156,7 @@ function showSelection(){
 }
 function selectArtist(name){
   const toggle=artist===name;
+  if(!toggle)window.atlasMetrics?.act(bandByName.get(name).id,chosen?.names.includes(name)?'lineup':'geo');
   clearSelection();
   if(!toggle)artist=name;
   showSelection();
@@ -164,6 +165,7 @@ function selectEvent(g){
   const toggle=chosen===g;
   clearSelection();
   if(!toggle){
+    window.atlasMetrics?.open(g.rows);
     chosen=g;
     if(map&&!map.getBounds().contains(g.point))map.panTo(g.point,{animate:false});
   }

@@ -27,3 +27,41 @@ On the map, choosing an event shows lines to its artists. Choosing an artist hig
 ## Audience snapshots
 
 The sound map and credits load audience.js after artists.js. The original Songkick figures are in artists.js. Additional Songkick [slug, followers] and Bandsintown [slug, display count] pairs are keyed by artist name in audience.js. Preserve stable atlas IDs. Keep K rounding as displayed, use only verified artist profiles and leave missing entries absent. The map uses one source at a time. Update the snapshot dates and coverage tests when refreshing counts.
+
+## Usage analytics
+
+The owner uses the private GoatCounter dashboard. Select a date range and compare
+it with the preceding equal-length period. Use total page views for traffic,
+visits for an eight-hour estimate, and event totals for deliberate interactions.
+A visit is approximate and totals across different pages need not add up.
+Compare the same weekdays for weekly trends. Export CSV from Settings → Export.
+
+| Dashboard entry | Counting rule |
+| --- | --- |
+| /trad-atlas/, map.html, about.html | One per document load including a reload. Direct visits to about.html#privacy are excluded. |
+| act/{sound,similar,geo,lineup}/ID | A new act selection from the sound map, a suggestion, the geographic map, or a selected event’s line-up. Excludes initial selections, restores and deselection. |
+| gig/…, festival/… | Opening a map listing. Saved gigs use public date, act, venue and town. A festival groups by year, name and town. Unsaved live results share gig/live-listing. |
+| map/… | Click to change maps, including act and listing shortcuts. |
+| filter/…, near-me | Change a filter, click a reset or request location. No values or search terms. |
+| listen/…, tour/outbound, listing/outbound | Click a listening, tour or listing link. Listings include ticket links and information pages. |
+| calendar/google, calendar/ics, share/map | Click the corresponding control. No confirmation of purchase, save or share. |
+
+Counts describe overall activity. No visitor histories or cross-page funnels.
+Blocked requests, browsers declining analytics and bots affect totals.
+Country and browser/OS breakdowns come from GoatCounter. No exact screen dimensions
+are sent. Referrers are limited to the domains listed in analytics.js.
+
+### Operating the counter
+
+- Use the owner's verified GoatCounter site code in analytics.js. An empty code
+  disables collection. This public code is the only configuration in the client.
+- Keep dashboard access private, sessions enabled, country enabled, regions off,
+  and retention at 24 months (730 days if configured in days). Disable campaign
+  tracking. Confirm the settings in the dashboard before deployment.
+- To exclude your visits, open [privacy](https://jamesowers.github.io/trad-atlas/about.html#privacy)
+  directly and turn off analytics in each browser. Clearing site storage resets this.
+- Use the production hostname only. Automated browser tests use local files with an
+  intercepted test collector. No API credentials or remote analytics scripts are needed.
+- After deployment verify one page load and one deliberate selection in the dashboard.
+  Check date comparisons and export. Run both browser suites in the check-map workflow
+  when adding an action, including any future Spotify authorisation or playlist flow.
