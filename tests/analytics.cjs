@@ -4,7 +4,7 @@ const fs=require('node:fs');
 const site='https://jamesowers.github.io/trad-atlas/';
 const collector='https://atlas-test.goatcounter.com/count';
 async function journey(browser,width){
-  const p=await browser.newPage({viewport:{width,height:850},permissions:['geolocation'],
+  const p=await browser.newPage({viewport:{width,height:850},userAgent:'Atlas test browser',permissions:['geolocation'],
     geolocation:{latitude:55.95678,longitude:-3.23456}});
   p.setDefaultTimeout(7000);
   const errors=[],requests=[];
@@ -39,6 +39,7 @@ async function journey(browser,width){
     assert.deepEqual(requests.map(r=>new URL(r.url).searchParams.get('p')),expected);
   }
   await p.goto(site+'?private=SECRET#lusa',{referer:'https://www.google.co.uk/find?search=SECRET'});
+  assert(await p.evaluate(()=>Boolean(window.atlasMetrics)), 'Mock analytics client failed to initialise');
   await p.setViewportSize({width:width+1,height:850});
   await p.locator('#artist').selectOption('shunya');
   await p.locator('#listen').click();

@@ -56,8 +56,8 @@ are sent. Referrers are limited to the domains listed in analytics.js.
 - Use the owner's verified GoatCounter site code in analytics.js. An empty code
   disables collection. This public code is the only configuration in the client.
 - Keep dashboard access private, sessions enabled, country enabled, regions off,
-  and retention at 24 months (730 days if configured in days). Disable campaign
-  tracking. Confirm the settings in the dashboard before deployment.
+  and retention at 730 days (approximately 24 months). Leave campaign
+  query fields out of the client. Confirm the settings in the dashboard before deployment.
 - To exclude your visits, open [privacy](https://jamesowers.github.io/trad-atlas/about.html#privacy)
   directly and turn off analytics in each browser. Clearing site storage resets this.
 - Use the production hostname only. Automated browser tests use local files with an
