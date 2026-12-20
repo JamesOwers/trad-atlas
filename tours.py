@@ -33,7 +33,11 @@ def parse(name,html):
         for date,venue,town,country in re.findall(r'(\d{1,2} [A-Za-z]{3} 20\d\d) (.{1,100}?) ([^·]{1,55}?) · ([A-Za-z ]+?)(?= Buy| Sold| Tickets| More| Book| [A-Z][a-z]{2} \d|$)',text):
             yield [datetime.strptime(date,'%d %b %Y').date().isoformat(),venue+' '+town,country.strip()]
     else:
-        for date,description in re.findall(r'(\d{1,2}(?:st|nd|rd|th) [A-Za-z]+ 20\d\d) (.{2,140}?)(?= \d{1,2}(?:st|nd|rd|th) | ©| Copyright|$)',text):
+        text=re.sub(r'(\d)\s+(st|nd|rd|th)\b',r'\1\2',text)
+        text=text.split(' Follow ')[0].strip()
+        if not re.search(r'\d(?:st|nd|rd|th) [A-Za-z]+ 20\d\d',text):
+            print('Diary format',text[:180])
+        for date,description in re.findall(r'(\d{1,2}(?:st|nd|rd|th) [A-Za-z]+ 20\d\d) (.{2,140}?)(?= \d{1,2}(?:st|nd|rd|th) [A-Za-z]+ 20| ©| Copyright|$)',text):
             date=re.sub(r'(?<=\d)(st|nd|rd|th) ',' ',date)
             yield [datetime.strptime(date,'%d %B %Y').date().isoformat(),description,'']
 
