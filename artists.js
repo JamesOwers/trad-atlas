@@ -36,3 +36,4 @@ const artists = [
 const inactiveActs = new Map([['Niteworks','Farewell in 2024'],['Martyn Bennett','Died in 2005']]);
 // END ARTIST DATA
 const bands = artists.map(([name,x,y,f,g,id,s])=>({name,x,y,f,g,id,s}));
+if(typeof module!=='undefined')module.exports={bands,inactiveActs};
