@@ -12,20 +12,24 @@ function address(q){
 }
 function originControls(changed){
   const box=el('origins');
-  const all=node('button','All');
+  const all=node('button','Select all');
   all.onclick=()=>{regions.forEach((_,i)=>allowed.add(i));refresh();};
   const checks=regions.map((region,i)=>{
-    const wrap=node('span'),label=node('label'),input=node('input'),only=node('button','Only');
-    input.type='checkbox';input.checked=allowed.has(i);
+    const label=node('label'),input=node('input');
+    input.type='checkbox';
     input.onchange=()=>{input.checked?allowed.add(i):allowed.delete(i);refresh();};
-    label.append(input,' '+region+' '+bands.filter(b=>roots[b.name][0].includes(i)).length);
-    only.setAttribute('aria-label','Only '+region);
-    only.onclick=()=>{allowed.clear();allowed.add(i);refresh();};
-    wrap.append(label,only);box.append(wrap);
+    label.append(input,region,node('span',String(bands.filter(b=>roots[b.name][0].includes(i)).length)));
+    box.append(label);
     return input;
   });
   box.append(all);
-  function refresh(){checks.forEach((c,i)=>c.checked=allowed.has(i));changed();}
+  function reflect(){
+    checks.forEach((c,i)=>c.checked=allowed.has(i));
+    all.disabled=allowed.size===regions.length;
+    el('regionStatus').textContent=all.disabled?'All regions':allowed.size===1?regions[[...allowed][0]]:allowed.size+' of '+regions.length+' regions';
+  }
+  function refresh(){reflect();changed();}
+  reflect();
 }
 function addDays(day,n){
   const d=new Date(day+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);

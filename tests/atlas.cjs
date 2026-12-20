@@ -4,7 +4,7 @@ const base='http://127.0.0.1:8080/';
 (async()=>{
  const browser=await chromium.launch({channel:'chrome'});
  try{
-  for(const width of [390,1280]){
+  for(const width of [355,390,1280]){
    const p=await browser.newPage({viewport:{width,height:850}});
    p.setDefaultTimeout(7000);
    const errors=[];
@@ -17,14 +17,26 @@ const base='http://127.0.0.1:8080/';
    await p.goto(base);
    await fits();
    assert.equal(await p.locator('#artist option').count(),38);
-   await p.getByRole('button',{name:'Only Scotland',exact:true}).click();
+   const checkControls=async()=>{
+    assert.equal(await p.locator('#origins button').count(),1);
+    assert.equal(await p.locator('.originFilter[open]').count(),0);
+    assert(await p.evaluate(()=>[...document.querySelectorAll('.switch>*')].every(el=>el.offsetHeight>=44)));
+    await p.locator('.originFilter summary').click();
+    assert.equal(await p.locator('#origins input').count(),6);
+    await fits();
+   };
+   await checkControls();
+   await p.getByRole('checkbox',{name:/Scotland/}).uncheck();
    assert(await p.locator('#field g[opacity="0.1"]').count()>0);
-   await p.locator('#origins').getByText('All',{exact:true}).click();
+   await p.locator('#origins').getByText('Select all',{exact:true}).click();
+   await p.locator('.originFilter summary').click();
    await p.locator('#artist').selectOption({label:'Talisk'});
    assert.match(await p.locator('#birth').innerText(),/Glasgow/);
    assert.match(await p.locator('.cal a').first().getAttribute('href'),/calendar.google.com/);
    await p.locator('#toMap').click();
    await p.waitForSelector('.pin');
+   await checkControls();
+   await p.locator('.originFilter summary').click();
    await fits();
    assert(await p.evaluate(()=>['Glasgow','Edinburgh'].every(t=>map.getBounds().contains(towns[t]))));
    assert(await p.evaluate(()=>!map.getBounds().contains(towns.Inverness)));
