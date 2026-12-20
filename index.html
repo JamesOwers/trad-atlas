@@ -35,11 +35,12 @@
 <div id="dates"></div><button id="more" hidden>Show all dates</button>
 </section>
 <footer>Follower snapshots collected 19–20 December 2026. Gig counts through 19 December 2026. Saved listings compiled 20 December 2026 through 20 June 2027. Daily checks of MusicBrainz and the Skipinnish tour diary can add dates. Coverage varies and festival ranges may span several days. Check the organiser before travelling. <a href="about.html">Sources &amp; credits</a></footer>
+<footer class="row"><a href="about.html#privacy">Usage analytics &amp; privacy</a> <button id="analytics-toggle" type="button">Turn off analytics</button> <span role="status" id="analytics-status"></span></footer>
 </main>
 <script src="artists.js?v=acts14"></script>
 <script src="audience.js?v=acts14"></script>
 <script src="listings.js?v=acts14"></script>
-<script src="shows.js?v=acts14"></script>
+<script src="shows.js?v=analytics13"></script>
 <script src="places.js?v=acts14"></script><script src="origins.js?v=acts14"></script><script src="common.js?v=mobile2"></script>
 <script>
 'use strict';
@@ -103,12 +104,13 @@ function selectBand(b){
   for(const a of near){
     const button=document.createElement('button');
     button.textContent=a.name;
-    button.onclick=()=>openBand(a);
+    button.onclick=()=>openBand(a,'similar');
     row.append(button);
   }
   draw();
 }
-function openBand(b){
+function openBand(b,source='sound'){
+  if(b!==selected)window.atlasMetrics?.act(b.id,source);
   selectBand(b);
   if(location.hash!=='#'+b.id) location.hash=b.id;
 }
@@ -187,5 +189,6 @@ originControls(()=>{
 restore();
 window.addEventListener('resize',draw);
 </script>
+<script src="analytics.js?v=13" data-page="sound"></script>
 </body>
 </html>

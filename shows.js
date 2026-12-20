@@ -67,6 +67,7 @@ function renderDates(){
     }
     if(position(r).point){
       const mapLink=node('a','Map →');
+      mapLink.className='sources-map';
       mapLink.href='map.html?'+new URLSearchParams({event:r[0]+'|'+r[2]+'|'+r[5]});
       links.append(mapLink);
     }
