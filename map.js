@@ -2,7 +2,7 @@
 const bandByName=new Map(bands.map(b=>[b.name,b]));
 const acts=new Set((params.get('acts')||'').split(',').filter(id=>bands.some(b=>b.id===id)));
 const layerIds=['gigs','festivals','homes'];
-const soundLink=name=>'./#'+bandByName.get(name).id;
+const soundLink=name=>'./'+address(new URLSearchParams())+'#'+bandByName.get(name).id;
 const keyFor=r=>[r[0],r[2],r[5]].join('|');
 const list=el('results');
 const cleanPoint=p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)&&Math.abs(p[0])<=90&&Math.abs(p[1])<=180;
@@ -10,7 +10,7 @@ const readPoint=s=>s&&s.split(',').map(Number);
 const coord=p=>p.map(v=>v.toFixed(5)).join(',');
 const allNames=r=>r[2].split(' + ');
 let data=null,chosen=null,centre=null,privateLocation=false,events=[],pins=[],unmapped=[],focusGroup=null;
-const map=window.L?L.map('map',{zoomSnap:.25,zoomControl:true,minZoom:1,maxZoom:18,worldCopyJump:true,zoomAnimation:false,markerZoomAnimation:false}):null;
+const map=window.L?L.map('map',{zoomSnap:.25,zoomControl:true,minZoom:0,maxZoom:18,worldCopyJump:true,zoomAnimation:false,markerZoomAnimation:false}):null;
 const markers=map&&L.layerGroup().addTo(map);
 const paths=map&&L.layerGroup().addTo(map);
 const regional=()=>map?.fitBounds([[55.7,-4.55],[56.15,-2.92]],{padding:[12,12],animate:false});
@@ -180,8 +180,9 @@ function originPopup(point,names){
   L.popup({maxHeight:235}).setLatLng(point).setContent(div).openOn(map);
 }
 function render(){
-  if(map)drawPins();
   const visible=focusGroup||pins.filter(p=>!map||map.getBounds().contains(p.point));
+  if(chosen&&!visible.includes(chosen))chosen=null;
+  if(map)drawPins();
   const shown=visible.filter(p=>p.type!=='origin');
   const origins=visible.filter(p=>p.type==='origin');
   const count=shown.length;
@@ -296,6 +297,7 @@ function setup(){
     if(target){
       chosen=target;
       if(!params.has('view'))fitPoints([target.point,...target.names.flatMap(originPoints)],11);
+      else if(map&&!map.getBounds().contains(target.point))map.panTo(target.point,{animate:false});
     }else if(params.has('fit')){
       el('homes').checked=true;build();fit();
     }
