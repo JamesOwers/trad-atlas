@@ -1,0 +1,90 @@
+const assert=require('node:assert/strict');
+const {bands,inactiveActs}=require('../artists.js');
+const data=require('../musicians.js');
+const {buildArchive,creditTypes}=require('../archive.js');
+const roles=['production','remix','composition','songwriting','step-dance','mixing','arrangement','sound-design','mastering','dj'];
+const fields=['origin','education','tradition','birthplace','alias','musicbrainz','wikidata','spotify'];
+function validDate(value){
+  if(value===null)return;
+  assert.match(value,/^\d{4}(-\d{2}(-\d{2})?)?$/);
+  const full=value+'2000-01-01'.slice(value.length);
+  assert.equal(new Date(full+'T00:00:00Z').toISOString().slice(0,10),full);
+}
+function validate(d){
+  const ids=[...bands.map(b=>b.id),...Object.keys(d.relatedActs),...Object.keys(d.people)];
+  assert.equal(new Set(ids).size,ids.length,'Conflicting IDs');
+  for(const id of ids)assert.match(id,/^[a-z0-9]+(-[a-z0-9]+)*$/);
+  for(const [id,name] of Object.entries(d.people)){
+    assert(id.startsWith('m-')&&name.trim());
+  }
+  const acts=new Set([...bands.map(b=>b.id),...Object.keys(d.relatedActs)]);
+  const cited=new Set();
+  function evidence(keys){
+    assert(keys?.length,'Evidence required');
+    for(const key of keys){
+      const source=d.sources[key];
+      assert(source?.checked,'Unknown or undated source '+key);
+      validDate(source.checked);
+      assert.equal(new URL(source.url).protocol,'https:');
+      cited.add(key);
+    }
+  }
+  const unique=new Set();
+  for(const g of d.credits){
+    assert(acts.has(g.act),g.act);
+    assert(Object.hasOwn(creditTypes,g.type));
+    assert(g.scope.trim()&&g.players.length);
+    evidence(g.sources);
+    for(const v of [g.start,g.end,g.at])validDate(v);
+    if(g.start&&g.end){
+      const n=Math.min(g.start.length,g.end.length);
+      assert(g.start.slice(0,n)<=g.end.slice(0,n));
+    }
+    if(['member','solo'].includes(g.type)){
+      assert(!g.end&&!inactiveActs.has(bands.find(b=>b.id===g.act)?.name));
+    }
+    for(const p of g.players){
+      assert(Object.hasOwn(d.people,p.person),p.person);
+      const key=[g.act,p.person,g.type,g.start,g.end,g.at,g.scope].join('|');
+      assert(!unique.has(key),key);unique.add(key);
+      for(const i of p.instruments)assert(d.instruments.includes(i),i);
+      for(const role of p.roles)assert(roles.includes(role),role);
+    }
+  }
+  const external=new Set();
+  for(const f of d.facts){
+    assert(Object.hasOwn(d.people,f.person)&&fields.includes(f.field)&&f.value.trim());
+    evidence(f.sources);
+    if(['musicbrainz','spotify','wikidata'].includes(f.field)){
+      assert(!external.has(f.field+f.value));external.add(f.field+f.value);
+    }
+  }
+  assert.equal(cited.size,Object.keys(d.sources).length);
+}
+validate(data);
+const a=buildArchive(data,bands);
+for(const id of a.acts.keys())assert(a.byAct.get(id).length,id);
+for(const [id,rows] of a.byPerson)assert(rows.length,id);
+const rows=id=>a.byPerson.get('m-'+id);
+const brown=rows('adam-brown');
+assert.deepEqual(brown.map(r=>[a.acts.get(r.act),r.instruments]),[['RURA',['guitar']],['Ímar',['bodhran']]]);
+assert.deepEqual(rows('bill-whelan').map(r=>[r.start,r.end,r.at]),[['1980','1981',null],[null,null,'1983-04-16']]);
+assert.equal(rows('bill-whelan')[1].type,'historical');
+assert.equal(rows('joseph-mccluskey')[0].type,'guest');
+assert.equal(rows('joseph-mccluskey')[0].scope,'Mogaisean · lead vocal');
+assert(rows('beth-malcolm').some(r=>r.type==='solo'&&r.act!==r.person));
+assert(rows('beth-malcolm').some(r=>r.roles.includes('arrangement')));
+assert(rows('theo-katzman').some(r=>r.type==='touring'));
+const fixture=structuredClone(data);
+fixture.people['m-adam-brown-2']='Adam Brown';
+fixture.credits[0].players.push({person:'m-adam-brown-2',instruments:[],roles:[]});
+validate(fixture);
+const b=buildArchive(fixture,[...bands,{id:'pending',name:'Test'}]);
+assert.equal(b.byPerson.get('m-adam-brown-2').length,1);
+assert.equal(b.byPerson.get('m-adam-brown').length,2);
+assert.equal(b.coverage('pending'),'Awaiting research');
+for(const patch of [{sources:[]},{sources:['missing']},{act:'unknown'},{start:'2024-02-31'},{end:'2001',start:'2002'}]){
+  const copy=structuredClone(data);Object.assign(copy.credits[0],patch);
+  assert.throws(()=>validate(copy));
+}
+console.log(a.byPerson.size,'people,',a.acts.size,'acts,',Object.keys(data.sources).length,'sources');

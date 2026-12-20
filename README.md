@@ -84,3 +84,47 @@ python3 export_stats.py 2027-01-01 2027-01-31 > january.csv
 Dates are inclusive in UTC. Rows use the [aggregate statistics API](https://www.goatcounter.com/help/api)
 daily counts for each path or action, which may group repeat visits. Compare
 like-for-like periods and avoid summing across paths to estimate unique people.
+
+## Musicians and evidence
+
+[Browse the evidence](https://jamesowers.github.io/trad-atlas/about.html#musicians)
+by act. The first pass covers every mapped act. All histories are partial. The
+extra acts in the selector are research leads, excluded from both maps and
+popularity counts. See #9 for the original design, #10–12 for the planned UI.
+
+- Edit `musicians.js`. Person keys are permanent, even if a display name changes.
+  A solo act and its performer always have distinct keys. Do not merge namesakes
+  by normalising names. Verify aliases through the person's own biography, band
+  credits or corroborating sources. Keep unresolved links unpublished.
+- `archive.js` indexes observations by person and act. A group shares sources,
+  type, scope and dates. Split a group if the evidence or dates differ.
+  Each player links one person to that act with the instruments and roles in
+  that context. Empty instrument lists mean unspecified. Keep fiddle and violin
+  as credited. Unknown pipes need not be assumed to be Highland pipes.
+- Use member for a band’s own published roster and solo for a named project.
+  Former requires evidence of departure. Historical, snapshot, touring, live,
+  guest and recording credits do not assert present membership. Never infer a
+  departure solely from omission. Never infer continuity from missing dates.
+  A recording date or release is not the start of a membership. Distinct
+  stints, for example Bill Whelan with Planxty, stay separate. Multiple
+  observations are not necessarily separate stints or proof of overlap.
+- Dates use YYYY, YYYY-MM or YYYY-MM-DD at the precision supported. Null means
+  unknown. Use start/end for membership bounds and at for a dated observation.
+  Document conflicts in scope and leave disputed dates null. The Skerryvore
+  founding year is an example. For inactive acts keep historical wording.
+- Facts (origin, birthplace, education, tradition, alias or external identifier)
+  have their own sources. Store only public musical biography. Use performing
+  names where appropriate. A Spotify act link does not identify a person.
+- Each reference pairs a URL with its last review date. Recheck the evidence
+  before changing the date. If just one observation is refreshed, create a
+  separate reference so other claims do not inherit the new date. Prefer first
+  party biographies, programme notes, interviews and recording credits.
+- When a source establishes an outside connection, add a related act with a
+  permanent ID. Pitch candidates in a feature issue labelled acts with links
+  to both sides of the connection. If promoted, reuse the ID in artists.js,
+  remove it from relatedActs, and verify the map and origin data separately.
+  Review the related-act count test on promotion.
+
+Run `node tests/musicians.cjs` for integrity checks. These validate structure
+and evidence references. Human review is still needed for identity, source
+quality and whether each source supports the wording.
