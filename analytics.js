@@ -4,7 +4,7 @@
   'use strict';
   const account = 'jamesowers';
   const page = document.currentScript.dataset.page;
-  const paths = {sound:'/trad-atlas/',geo:'/trad-atlas/map.html',about:'/trad-atlas/about.html'};
+  const paths = {sound:'/trad-atlas/',geo:'/trad-atlas/map.html',about:'/trad-atlas/about.html',guide:'/trad-atlas/guide.html',changelog:'/trad-atlas/changelog.html'};
   const production = location.origin === 'https://jamesowers.github.io' &&
     (location.pathname === paths[page] || page==='sound' && location.pathname==='/trad-atlas/index.html');
   const key = 'trad-atlas:analytics-off';
@@ -52,7 +52,7 @@
   }
   // Allow owners to open the opt-out directly without recording a visit.
   if(page!=='about' || location.hash!=='#privacy') count(paths[page],false);
-  if(page==='about')return;
+  if(page!=='sound' && page!=='geo')return;
 
   const slug = s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
     .replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');

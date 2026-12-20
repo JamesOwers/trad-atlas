@@ -64,12 +64,17 @@ async function journey(browser,width){
   await p.getByText(/Your location is excluded/).waitFor();
   await check('map/geographic','/trad-atlas/map.html','festival/2027-celtic-connections-glasgow',
     'act/lineup/8564714-talisk','near-me');
+  await p.goto(site+'guide.html?example=SECRET#gigs');
+  await p.goto(site+'changelog.html#SECRET');
+  await check('/trad-atlas/guide.html','/trad-atlas/changelog.html');
   await p.goto(site+'about.html');
   await check('/trad-atlas/about.html');
   await p.locator('#analytics-toggle').click();
   await p.goto(site+'?lat=55.95678#shunya');
   await p.locator('#artist').selectOption('lusa');
   await p.locator('#recording').click();
+  await p.goto(site+'guide.html');
+  await p.goto(site+'changelog.html');
   await p.goto(site+'about.html#privacy');
   await check();
   assert.equal(await p.locator('#analytics-toggle').innerText(),'Allow analytics');

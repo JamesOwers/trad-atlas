@@ -4,13 +4,27 @@
 
 Open index.html with its sibling files in the same directory. No build step or API key is needed. GitHub Pages publishes the root of main. Copy the URL after choosing an act to share a selection. Preserve existing IDs.
 
+## Publishing visitor updates
+
+Keep [Quick start](guide.html) in sync with control names and example URLs.
+For visitor-facing changes, edit [What’s new](changelog.html) in the same PR.
+Prepend a section with an ISO date as its ID and time datetime attribute,
+or update the existing day. Use UK dates and describe what listeners can try.
+Check historical changes against the merged PR and link it for context.
+
+For new bands, copy a new-acts list and use the exact name and stable
+`./#id` from artists.js for each profile. Omit the list for other updates.
+Skip automatic listing refreshes. Both pages work without a build step.
+The browser checks in tests/atlas.cjs validate dates, link names and IDs,
+and run all three guide journeys with keyboard controls.
+
 ## Updating the map
 
 - artists.js contains [name, electronics, vocal emphasis, followers, listed gigs, ID, listening note]. Use null for unknown counts. Numeric-prefix IDs are Songkick slugs. Update inactiveActs separately.
 - index.html draws the SVG and computes the three closest acts by Euclidean distance in original coordinates. Map counts are a Songkick snapshot through 19 December 2026. Update the year, legend, footer and credits when refreshing counts.
 - listings.js contains [start, end, artists, town, country, venue, festival, notes, URL, second URL]. Use ISO dates, empty strings for optional fields and exact names joined by " + " for shared bills. Use Scotland as the country for Scottish dates. Update the coverage dates in index.html and about.html when extending the snapshot. The source directory is generated automatically.
 - shows.js checks MusicBrainz on selection, with a per-tab cooldown and cache. Only matching artist relationships with complete dates are shown. MAL requires additional disambiguation. The saved rows remain available offline. Review both sources for schedule changes and namesakes.
-- style.css is shared between the map and credits.
+- style.css is shared across all pages.
 
 Test a shared link such as #8564714-talisk, the Scotland and festival filters, an inactive act, and the source directory on desktop and mobile before publishing.
 
@@ -42,7 +56,7 @@ Compare the same weekdays for weekly trends. Use the aggregate CSV export below.
 
 | Dashboard entry | Counting rule |
 | --- | --- |
-| /trad-atlas/, map.html, about.html | One per document load including a reload. Direct visits to about.html#privacy are excluded. |
+| /trad-atlas/, map.html, about.html, guide.html, changelog.html | One per document load including a reload. Direct visits to about.html#privacy are excluded. |
 | act/{sound,similar,geo,lineup}/ID | A new act selection from the sound map, a suggestion, the geographic map, or a selected event’s line-up. Excludes initial selections, restores and deselection. |
 | gig/…, festival/… | Opening a map listing. Saved gigs use public date, act, venue and town. A festival groups by year, name and town. Unsaved live results share gig/live-listing. |
 | map/… | Click to change maps, including act and listing shortcuts. |
