@@ -147,3 +147,33 @@ input[type=search],input[type=date],#picker summary{font:inherit;background:var(
 .guide a:focus-visible,.site-links a:focus-visible{outline:3px solid var(--band);outline-offset:2px}
 .guide footer{padding-bottom:16px}
 @media(max-width:600px){.site-links{gap:0 13px}nav.row:has(.site-links){row-gap:0}}
+
+/* Act profiles */
+#artist{scroll-margin-top:18px}
+.profile-fold{border-top:1px solid var(--grid);margin-top:12px;overflow-wrap:anywhere}
+.profile-fold+.profile-fold{margin-top:0}
+.profile-fold summary{padding:12px 0;min-height:46px;cursor:pointer;font-weight:650}
+.profile-fold summary small{font-weight:400;margin-left:6px}
+.profile-fold :focus-visible{outline:3px solid var(--band);outline-offset:2px}
+#member-list{padding-bottom:12px}
+#members-title{font:normal 26px/1.2 Georgia,serif;margin:4px 0}
+#member-list h4{margin:0}
+#member-list section{padding:14px;margin:12px 0;border-radius:9px;background:var(--paper)}
+#member-list section p{font-size:14px;color:var(--quiet)}
+#member-list ul{list-style:none;margin:10px 0 0;padding:0}
+#member-list li{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:14px;align-items:baseline;border-top:1px solid var(--grid);padding:9px 0}
+#member-list details,.credit-links{border-top:1px solid var(--grid)}
+.connections a,.credit-links a,#profile-sources a{display:inline-block;padding:7px 0;font-weight:600}
+.connections small{margin-left:8px}
+.credit-links small{display:block}
+#member-list>button{margin-top:10px}
+#member-list .full-evidence{display:block;padding:10px 0}
+#jump-gigs{padding:5px 10px}
+#members{scroll-margin-top:12px}
+@media(max-width:600px){
+ #member-list li{grid-template-columns:1fr;gap:2px}
+ .connections>div{display:flex;align-items:center;gap:10px}
+ .connections a{padding:10px 0}
+ .connections small{margin:0;flex:1}
+ #member-list section{padding:12px}
+}

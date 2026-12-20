@@ -6,7 +6,7 @@
 <title>From fiddle tunes to the dance floor</title>
 <meta name="description" content="Explore artists across Scottish trad, European folk and electronica by sound, following and live activity.">
 <!-- ATLAS START -->
-<link rel="stylesheet" href="style.css?v=guide26">
+<link rel="stylesheet" href="style.css?v=members10">
 </head>
 <body>
 <main>
@@ -22,14 +22,23 @@
 <div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Gig count unknown</span><span><i style="background:none;border:2px dashed var(--gray)"></i>Followers unknown</span></div>
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
-<div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a><a id="permalink">Link to this band</a></div>
-<div class="row home"><a id="birth"></a><a id="context" target="_blank" rel="noopener noreferrer" hidden></a><a id="credits">Musicians &amp; sources</a><a id="artistMap">View on geographic map →</a></div>
+<div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="permalink">Link to this band</a></div>
+<div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
 <p id="info" aria-live="polite"></p>
-<div class="row" id="counts"></div>
 <div class="row" id="near"></div>
+<details class="profile-fold" id="members">
+<summary>Band members <small id="member-count"></small></summary>
+<h3 id="members-title"></h3>
+<div id="member-list"></div>
+</details>
+<details class="profile-fold" id="profile-sources">
+<summary>Sources &amp; credits</summary>
+<div class="row"><a id="credits">Musicians &amp; sources</a><a id="context" target="_blank" rel="noopener noreferrer" hidden></a><a id="live" target="_blank" rel="noopener noreferrer">Songkick ↗</a></div>
+<div class="row" id="counts"></div>
+</details>
 </section>
 <section id="shows">
-<div class="row"><h2 id="showtitle"></h2><a id="tour" target="_blank" rel="noopener noreferrer">More dates ↗</a></div>
+<div class="row"><h2 id="showtitle" tabindex="-1"></h2><a id="tour" target="_blank" rel="noopener noreferrer">More dates ↗</a></div>
 <div class="row filters"><label><input type="checkbox" id="scotland"> Scotland only</label><label><input type="checkbox" id="fest"> Festivals only</label></div>
 <p id="status" role="status"></p>
 <div id="dates"></div><button id="more" hidden>Show all dates</button>
@@ -42,9 +51,13 @@
 <script src="listings.js?v=acts22"></script>
 <script src="shows.js?v=acts22"></script>
 <script src="places.js?v=acts22"></script><script src="origins.js?v=acts22"></script><script src="common.js?v=mobile2"></script>
+<script src="musicians.js?v=acts22"></script>
+<script src="archive.js"></script>
+<script src="members.js?v=10"></script>
 <script>
 'use strict';
 const byId = id=>document.getElementById(id);
+byId('jump-gigs').onclick=()=>{byId('showtitle').scrollIntoView({block:'start'});byId('showtitle').focus({preventScroll:true});};
 const svg=byId('field'), menu=byId('artist');
 byId('count').textContent=bands.length;
 for(const b of [...bands].sort((a,b)=>a.name.localeCompare(b.name,'en'))) menu.add(new Option(b.name,b.id));
@@ -73,7 +86,7 @@ function profileCounts(b){
 function audienceChanged(){
   const q=new URLSearchParams();
   if(!useBit())q.set('size',measure.value);
-  history.replaceState(null,'',location.pathname+address(q)+location.hash);
+  history.replaceState(history.state,'',location.pathname+address(q)+location.hash);
   profileCounts(selected);
   draw();
 }
@@ -85,6 +98,8 @@ function describe(b){
 function selectBand(b){
   selected=b;
   menu.value=b.id;
+  byId('profile-sources').open=false;
+  memberPanel.show(b);
   byId('birth').textContent=roots[b.name][2]+' ↗';
   byId('birth').href=roots[b.name][3];byId('birth').target='_blank';
   byId('artistMap').href='map.html?acts='+b.id+'&fit=1';
@@ -124,7 +139,7 @@ function openBand(b,source='sound'){
 }
 function restore(){
   const b=bands.find(a=>a.id===location.hash.slice(1))||bands[0];
-  if(b!==selected)selectBand(b);
+  if(b!==selected){selectBand(b);memberPanel.resume();}
 }
 menu.onchange=()=>openBand(bands.find(a=>a.id===menu.value));
 window.addEventListener('hashchange',restore);
@@ -197,6 +212,6 @@ originControls(()=>{
 restore();
 window.addEventListener('resize',draw);
 </script>
-<script src="analytics.js?v=13" data-page="sound"></script>
+<script src="analytics.js?v=members10" data-page="sound"></script>
 </body>
 </html>

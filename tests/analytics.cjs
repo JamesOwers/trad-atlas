@@ -53,6 +53,12 @@ async function journey(browser,width){
   await p.locator('#dates .sources a').first().click();
   await check('/trad-atlas/','act/sound/shunya','listen/spotify','act/similar/'+similar,
     'act/sound/beth-malcolm','calendar/google','calendar/ics','listing/outbound');
+  await p.locator('#artist').selectOption('8564714-talisk');
+  await p.locator('#members summary').first().click();
+  await p.locator('#member-list a[data-act="9115129-imar"]').first().click();
+  await p.goBack();
+  await p.waitForFunction(()=>document.getElementById('artist').value==='8564714-talisk');
+  await check('act/sound/8564714-talisk','act/musician/9115129-imar');
   await p.locator('#toMap').click();
   const festival=p.getByRole('button',{name:'Celtic Connections',exact:true});
   await festival.click();
