@@ -160,6 +160,8 @@ const base='http://127.0.0.1:8080/';
    await fits();
    await p.goto(base+'#related-sian');
    await p.locator('#credits').click();
+   await p.waitForURL(base+'about.html?act=related-sian#musicians');
+   await choose.waitFor({state:'visible'});
    assert.equal(await choose.inputValue(),'related-sian');
    assert(await ledger.isVisible());
    assert.match(await ledger.innerText(),/Innes White/);
