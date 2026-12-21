@@ -229,10 +229,19 @@ function draw(){
   for(const e of edges){
     const a=points.get(e.a),b=points.get(e.b),g=svg('g',root,{});
     const coords={x1:a.x,y1:a.y,x2:b.x,y2:b.y};
-    const types=[...e.people.values()].flat().map(r=>r.type);
-    const dash=types.some(t=>['member','solo'].includes(t))?'none':types.some(t=>roster.includes(t))?'9 6':'2 6';
+    // A studio-only credit at either end cannot establish shared membership.
+    const strength=Math.max(...[...e.people.values()].map(rows=>{
+      const sides=new Map();
+      for(const r of rows){
+        const rank=['member','solo'].includes(r.type)?3:roster.includes(r.type)?2:1;
+        sides.set(r.act,Math.max(rank,sides.get(r.act)||0));
+      }
+      return Math.min(...sides.values());
+    }));
+    const dash=strength===3?'none':strength===2?'9 6':'2 6';
     svg('line',g,{...coords,stroke:'var(--quiet)','stroke-width':Math.min(10,1+e.people.size),'stroke-dasharray':dash,'stroke-linecap':'round'});
     svg('line',g,{...coords,stroke:'transparent','stroke-width':22});
+    svg('title',g,{}).textContent=names.get(e.a)+' ↔ '+names.get(e.b)+' · '+[...e.people.keys()].map(id=>people[id]).join(', ');
     g.onclick=()=>inspect(e);
   }
   const visible=new Set();

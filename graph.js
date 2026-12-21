@@ -4,7 +4,7 @@ const families=[
  ['Plucked strings','#227bce','guitar acoustic-guitar electric-guitar tenor-guitar electric-tenor-guitar electric-baritone-guitar mandolin mandola bouzouki banjo ukulele kora harp clarsach'],
  ['Bass','#7757ba','bass bass-guitar double-bass'],
  ['Winds & brass','#008771','flute whistle pipes highland-pipes uilleann-pipes bagpipes clarinet saxophone bombarde bansuri trumpet'],
- ['Free reeds','#bf8421','accordion concertina'],
+ ['Free reeds','#bf8421','accordion concertina melodeon'],
  ['Keys & electronics','#bc4889','keys organ piano electric-piano synth samples electronics omnichord'],
  ['Percussion','#687b21','bodhran drums percussion dhol cajon balafon vibraphone'],
  ['Voice','#d03e50','vocals backing-vocals'],
