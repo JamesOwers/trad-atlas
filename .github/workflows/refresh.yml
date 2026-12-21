@@ -25,12 +25,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Keep the local setup action available during post-job cleanup.
+          publish="$RUNNER_TEMP/event-data"
           if git ls-remote --exit-code origin refs/heads/event-data; then
             git fetch --depth=1 origin refs/heads/event-data
-            git switch --detach FETCH_HEAD
+            git worktree add --detach "$publish" FETCH_HEAD
           else
-            git switch --orphan event-data
+            git worktree add --detach "$publish" HEAD
+            git -C "$publish" switch --orphan event-data
           fi
+          cd "$publish"
           cp "$RUNNER_TEMP/events.json" events.json
           git add events.json
           if git diff --cached --quiet; then exit 0; fi
