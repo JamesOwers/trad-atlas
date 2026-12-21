@@ -10,6 +10,7 @@ const allowed = new Set(
 export const included = (name: string) => roots[name]?.[0].some((n) => allowed.has(n));
 export const originPoints = (name: string) =>
   (roots[name]?.[1] || []).map((p) => (typeof p === 'string' ? towns[p] : p));
+export const allRegions = () => allowed.size === regions.length;
 const regionParam = () => (allowed.size === regions.length ? null : [...allowed].sort().join(''));
 export function address(q: URLSearchParams) {
   const r = regionParam();
@@ -96,7 +97,7 @@ function zoneFor(city: string, country: string) {
 }
 function calendarData(r: Row) {
   const [day, end, names, city, country, venue, fest, note, url, second] = r;
-  const title = fest ? fest + ' · ' + names : names;
+  const title = [fest, names].filter(Boolean).join(' · ');
   const place = [venue, city, country].filter(Boolean).join(', ');
   const compact = (s: string) => s.replaceAll('-', '');
   const match = note.match(/^(\d{1,2}):(\d\d)(?:\s*[-–]\s*(\d{1,2}):(\d\d))?/);

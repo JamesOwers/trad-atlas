@@ -477,5 +477,25 @@
   "s106": {
     "url": "https://www.wikidata.org/wiki/Q3997302",
     "checked": "2026-12-20"
+  },
+  "s129": {
+    "url": "https://capercaillie.co.uk/the-band/",
+    "checked": "2026-12-21",
+    "indexed": true
+  },
+  "s130": {
+    "url": "https://en.wikipedia.org/wiki/Runrig",
+    "checked": "2026-12-21",
+    "indexed": true
+  },
+  "s131": {
+    "url": "https://en.wikipedia.org/wiki/Dougie_MacLean",
+    "checked": "2026-12-21",
+    "indexed": true
+  },
+  "s132": {
+    "url": "https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-duncan-chisholm/",
+    "checked": "2026-12-21",
+    "indexed": true
   }
 }

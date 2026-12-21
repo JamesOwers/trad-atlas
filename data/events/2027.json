@@ -701,6 +701,20 @@
     "secondary": null
   },
   {
+    "start": "2027-01-27",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "Tramway",
+    "festival": "Celtic Connections",
+    "notes": "19:30 · A Man in Assynt with Hamish Napier and Jim Mackintosh",
+    "source": "https://www.celticconnections.com/event/4/a-man-in-assynt-duncan-chisholm-hamish-napier-jim-mackintosh/",
+    "secondary": null
+  },
+  {
     "start": "2027-01-28",
     "end": null,
     "acts": [
@@ -2993,6 +3007,18 @@
     "secondary": null
   },
   {
+    "start": "2027-06-04",
+    "end": "2027-06-06",
+    "acts": [],
+    "town": "Cairndow",
+    "country": "Scotland",
+    "venue": "Fyne Ales, Achadunan",
+    "festival": "FyneFest",
+    "notes": "Festival weekend · programme to follow",
+    "source": "https://fynefest.com/tickets/",
+    "secondary": "https://sltn.co.uk/2026/10/17/fyne-ales-beer-and-music-festival-fynefest-returns-for-15th-year/"
+  },
+  {
     "start": "2027-06-05",
     "end": null,
     "acts": [
@@ -3061,5 +3087,19 @@
     "notes": "",
     "source": "https://skipinnish.com/live",
     "secondary": null
+  },
+  {
+    "start": "2027-06-25",
+    "end": null,
+    "acts": [
+      "copper-dogs"
+    ],
+    "town": "Ballinluig",
+    "country": "Scotland",
+    "venue": "Discovery Stage",
+    "festival": "Heartland Festival",
+    "notes": "Friday set",
+    "source": "https://heartlandfestival.co.uk/lineup/copper-dogs-2/",
+    "secondary": "https://heartlandfestival.co.uk/festival-info/"
   }
 ]

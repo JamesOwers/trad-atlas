@@ -1,0 +1,39 @@
+{
+  "id": "capercaillie",
+  "name": "Capercaillie",
+  "order": 62,
+  "editorial": {
+    "electronics": 46,
+    "vocals": 72,
+    "note": "Try Delirium for Karen Matheson’s Gaelic singing alongside fiddle and accordion. Keyboards and bass give the tunes a full band pulse."
+  },
+  "recording": "https://music.apple.com/us/album/delirium/1115294204",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Oban"
+    ],
+    "label": "Oban High School · founding members",
+    "source": "https://projects.handsupfortrad.scot/hall-of-fame/capercaillie/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Delirium",
+    "label": "Background",
+    "source": "https://capercaillie.co.uk/the-band/"
+  },
+  "songkick": {
+    "slug": "473555-capercaillie",
+    "followers": 12777,
+    "checked": "2026-12-21"
+  },
+  "bandsintown": {
+    "slug": "49770-capercaillie",
+    "followers": "14.7K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

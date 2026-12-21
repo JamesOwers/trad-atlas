@@ -1,0 +1,42 @@
+{
+  "id": "runrig",
+  "name": "Runrig",
+  "order": 63,
+  "editorial": {
+    "electronics": 56,
+    "vocals": 93,
+    "note": "Try The Cutter and the Clan for Gaelic and English songs with electric guitar and keyboards. Compare the choruses with Peat and Diesel."
+  },
+  "recording": "https://music.apple.com/us/album/the-cutter-and-the-clan/1629178730",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.32,
+        -6.25
+      ]
+    ],
+    "label": "Isle of Skye · island centre",
+    "source": "https://en.wikipedia.org/wiki/Runrig",
+    "conflict": null
+  },
+  "context": {
+    "search": "The Cutter and the Clan",
+    "label": "Background",
+    "source": "https://www.whfp.com/2018/08/17/highland-exodus-to-stirling-as-runrig-get-set-for-final-fling/"
+  },
+  "songkick": {
+    "slug": "463683-runrig",
+    "followers": 23070,
+    "checked": "2026-12-21"
+  },
+  "bandsintown": {
+    "slug": "31335-runrig",
+    "followers": "29.6K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": "Final concerts in Stirling in August 2018"
+}

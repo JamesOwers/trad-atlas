@@ -7,7 +7,7 @@
     "vocals": 98,
     "note": "Stornoway stories shouted over accordion, guitar and drums"
   },
-  "recording": null,
+  "recording": "https://music.apple.com/us/song/1464801726",
   "origin": {
     "regions": [
       0
@@ -22,7 +22,11 @@
     "source": "https://en.wikipedia.org/wiki/Peat_and_Diesel",
     "conflict": null
   },
-  "context": null,
+  "context": {
+    "search": "Country Boy",
+    "label": "Trio biography",
+    "source": "https://www.bodeganottingham.com/gigs/peat-and-diesel/"
+  },
   "songkick": {
     "slug": "9687144-peat-and-diesel",
     "followers": 7921,

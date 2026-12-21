@@ -88,7 +88,11 @@ test('archive evidence, graph projections, branch visibility and crossing reduct
   }
   validate(data);
   const a = buildArchive(data, bands);
-  for (const id of a.acts.keys()) assert(a.byAct.get(id).length, id);
+  // The Oban band shares a name with a whisky industry group. Keep their credits separate.
+  assert.deepEqual(
+    [...a.acts.keys()].filter((id) => !a.byAct.get(id).length),
+    ['copper-dogs'],
+  );
   for (const [id, rows] of a.byPerson) assert(rows.length, id);
   const rows = (id) => a.byPerson.get('m-' + id);
   const brown = rows('adam-brown');
