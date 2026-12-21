@@ -4,7 +4,6 @@
 .selectors input,.selectors select{display:block;width:100%;font:500 16px system-ui;color:var(--ink);background:var(--paper);border:1px solid var(--quiet);border-radius:8px;padding:9px;min-height:44px}
 .tools{margin:8px 0;font-size:14px}
 .tools button,.tools select{padding:6px 10px;width:auto}
-#whole[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 #filters{font-size:14px;margin:4px 0}
 #filters summary{cursor:pointer;padding:8px 0;font-weight:bold}
 #families{display:flex;flex-wrap:wrap;font-size:12px;gap:5px 12px}
@@ -37,4 +36,30 @@ body.expanded{overflow:hidden}
  .tools button,.tools select{padding:6px 5px}
  .selectors input{padding:6px}
  #mode{flex:1;min-width:0}
+}
+.views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--wash);padding:4px;border-radius:12px;margin-bottom:10px}
+.views button{font-size:14px;font-weight:650;border:0;padding:6px;background:transparent;color:var(--ink)}
+.views [aria-pressed=true],#browse[aria-expanded=true]{background:var(--ink);color:var(--paper)}
+#hint{font-size:13px;color:var(--quiet);margin:0 0 6px}
+#directory{padding:10px;background:var(--wash);border-radius:12px;font-size:14px}
+#directory label{margin:0}
+#people{max-height:28dvh;overflow:auto;overscroll-behavior:contain}
+#find{font:16px system-ui;border:1px solid var(--quiet);border-radius:8px;padding:6px;background:var(--paper);color:var(--ink)}
+#cards details{border-bottom:1px solid var(--grid);padding:0 8px}
+#cards details[open]{background:var(--wash);border-radius:10px;padding-bottom:12px}
+#cards summary{padding:14px 0;font-weight:650;cursor:pointer}
+#cards summary small{font-weight:400;color:var(--quiet)}
+#cards h4{margin:8px 0}
+#cards button{font-size:14px;margin:4px}
+#cards .timeline{font-size:14px;margin-top:10px}
+#drawing .badge{fill:var(--paper);stroke:none;font-size:12px}
+#drawing [data-id]:active{cursor:grabbing}
+#undo:disabled{opacity:.45}
+.expanded #explorer{grid-template-rows:auto auto minmax(0,1fr) 30%}
+.expanded #sheet{overscroll-behavior:contain}
+@media(max-width:500px){
+ .views button{font-size:13px;padding:3px}
+ #sheet .tools{font-size:12px}
+ #skip{font-size:12px}
+ .controls .tools{margin-bottom:0}
 }

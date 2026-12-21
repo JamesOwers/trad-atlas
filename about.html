@@ -20,7 +20,7 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 </head>
 <body>
 <main>
-<nav class="row"><a href="./">← Back to the map</a><span class="site-links"><a href="musicians.html">Musicians</a><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><span aria-current="page">About &amp; credits</span></span></nav>
+<nav class="row"><a href="./">← Back to the map</a><span class="site-links"><a href="network.html">Musician network</a><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><span aria-current="page">About &amp; credits</span></span></nav>
 <h1>About &amp; credits</h1>
 <p class="panel">Written by ChatGPT (6.3 Astra Medium via the ChatGPT iOS app, as credited by James) in collaboration with <strong>James Owers-Bardsley</strong>.</p>
 <section id="privacy">
@@ -63,7 +63,7 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <h2>Reading the musician network</h2>
 <p>The <a href="network.html">network</a> uses the sourced credits below. Circles represent acts and rings represent musicians. Each colour on a ring represents one instrument family across the matching credits. Choose a connection to see which instruments were documented for that act. Unspecified instruments stay unknown.</p>
 <p>Shared musicians counts each person once per pair of acts. A path is the fewest links through the selected credits. Membership only includes historical and published line-ups, including solo projects. All credits also includes guests, writing, production, live and recording work. A shared festival alone creates no link. Dates can be incomplete and two people may have played in different decades.</p>
-<p>Better documented acts can appear more connected. The graph includes mapped acts, so missing links can reflect gaps in research. Positions help separate labels and carry no musical meaning. The network uses browser SVG and a custom layout in JavaScript.</p>
+<p>Better documented acts can appear more connected. Explore adds direct neighbours of open nodes. Closing a branch removes nodes that lose their route back to the start. Profiles show full credits even when the graph is filtered. The graph includes mapped acts, so missing links can reflect gaps in research. Positions help separate labels and carry no musical meaning. The network uses browser SVG and a custom layout in JavaScript.</p>
 <p>For the new listening notes we used release credits and descriptions linked from each profile. Chronicles is located at island level from Manx Music. For The Fearless Flyers we use <a href="https://www.allmusic.com/artist/the-fearless-flyers-mn0003782849">AllMusic’s Ann Arbor attribution</a>. <a href="https://en.wikipedia.org/wiki/The_Fearless_Flyers">Wikipedia lists Los Angeles</a>, so the exact origin remains uncertain. De Dannan includes historical credits under both spellings. <a href="https://www.ceolas.org/artists/De_Dannan.html">Ceolas</a> dates the group to 1974, while <a href="https://en.wikipedia.org/wiki/De_Dannan">Wikipedia</a> gives 1975. No continuity of membership is assumed.</p>
 </section>
 <section id="musicians">
@@ -147,7 +147,7 @@ for(const [site,entries] of [...sources].sort(([a],[b])=>a.localeCompare(b))){
 </script>
 <script src="musicians.js?v=network12"></script>
 <script src="archive.js?v=people11"></script>
-<script src="evidence.js?v=people11"></script>
+<script src="evidence.js?v=grow1"></script>
 <script src="analytics.js?v=network12" data-page="about"></script>
 </body>
 </html>

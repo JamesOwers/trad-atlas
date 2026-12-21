@@ -56,7 +56,7 @@ Compare the same weekdays for weekly trends. Use the aggregate CSV export below.
 
 | Dashboard entry | Counting rule |
 | --- | --- |
-| /trad-atlas/, map.html, about.html, guide.html, changelog.html, musicians.html | One per document load including a reload. Direct visits to about.html#privacy are excluded. |
+| /trad-atlas/, map.html, about.html, guide.html, changelog.html, network.html | One per document load including a reload. Direct visits to about.html#privacy are excluded. |
 | act/{sound,similar,geo,lineup,musician}/ID | A new act selection from the sound map, a suggestion, the geographic map, a selected event’s line-up, or a credited musician’s other act. Excludes initial selections, restores and deselection. |
 | gig/…, festival/… | Opening a map listing. Saved gigs use public date, act, venue and town. A festival groups by year, name and town. Unsaved live results share gig/live-listing. |
 | map/… | Click to change maps, including act and listing shortcuts. |
@@ -150,7 +150,7 @@ by person ID. Returning with browser history restores the originating link.
 
 ## Musician directory
 
-Use musicians.html#m-adam-rhodes as the URL pattern. Preserve the person ID
+Use network.html#m-adam-rhodes as the URL pattern. Preserve the person ID
 when editing a name. Only join credits and facts by person ID, even when
 display names match. The directory indexes names, aliases, acts, instruments
 and roles locally. The fixed page counter excludes the fragment and searches.

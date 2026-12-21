@@ -1,9 +1,9 @@
 'use strict';
-(()=>{
-  const {people,acts,byPerson,sources,facts}=buildArchive(musicianArchive,bands);
+function networkProfiles(select){
+  const {people,acts,byPerson,byAct,sources,facts}=buildArchive(musicianArchive,bands);
   const mapped=new Set(bands.map(b=>b.id));
   const get=id=>document.getElementById(id);
-  const find=get('find'),list=get('people'),directory=get('directory'),profile=get('profile');
+  const find=get('find'),list=get('people');
   const node=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e;};
   const link=(text,url)=>{const a=node('a',text);a.href=url;return a;};
   const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’']/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -25,7 +25,8 @@
     get('total').textContent=matches.length?matches.length+' of '+index.length+' musicians':'No matches. Try a shorter name or clear the search.';
     list.replaceChildren();
     for(const {id,name,aliases,groups,skills,roles} of matches){
-      const li=document.createElement('li'),a=link('','#'+id);
+      const li=document.createElement('li'),a=link('','network.html#'+id);
+      a.onclick=e=>{if(!e.metaKey&&!e.ctrlKey){e.preventDefault();select(id);}};
       a.append(node('strong',name));
       if(aliases.length)a.append(' · '+aliases.join(', '));
       if(skills.length||roles.length)a.append(node('small',[...skills,...roles].join(', ')));
@@ -45,9 +46,11 @@
     }
     parent.append(refs);
   }
+  function fill(parent,id){
+  const person=byPerson.has(id);
   function group(title){
     const section=document.createElement('section');
-    section.append(node('h2',title));get('history').append(section);return section;
+    section.append(node('h4',title));parent.append(section);return section;
   }
   function timeline(title,rows){
     if(!rows.length)return;
@@ -58,20 +61,22 @@
       when.className='when';
       if(date(r))li.append(when);
       const h=node('h3',''),onMap=mapped.has(r.act);
-      h.append(link(acts.get(r.act),onMap?'./#'+r.act:'about.html?act='+r.act+'#musicians'));
+      if(!person)h.append(link(people[r.person],'network.html#'+r.person));
+      else h.append(link(acts.get(r.act),onMap?'./#'+r.act:'about.html?act='+r.act+'#musicians'));
       if(!onMap)h.append(node('small',' · Archive only'));
       const parts=[...r.instruments,...r.roles].map(creditLabel);
       li.append(h,node('p',creditTypes[r.type]+' · '+(parts.join(', ')||'Role not specified')),node('small',r.scope));
       cite(li,r.sources);ol.append(li);
     }
   }
-  function show(id){
-    get('networkPerson').href='network.html#'+id;
-    get('name').textContent=people[id];
-    const rows=byPerson.get(id);
-    const groups=unique(rows.map(r=>r.act)).length;
-    get('summary-line').textContent=[groups+(groups===1?' act':' acts'),...instruments(rows)].join(' · ');
-    get('message').replaceChildren();get('history').replaceChildren();
+  const rows=(person?byPerson:byAct).get(id);
+  if(!person){
+    const b=bands.find(b=>b.id===id);
+    const home=roots[b.name];
+    parent.append(node('p',b.s),link(home[2]+' ↗',home[3]),' · ',
+      link('Sound map & gigs','./#'+id),' · ',link('Geographic map','map.html?acts='+id+'&fit=1'));
+    if(b.music)parent.append(' · ',link('Recording & notes ↗',b.music));
+  }
     const dated=rows.filter(date).sort((a,b)=>date(a).localeCompare(date(b)));
     timeline('Dated credits',dated);
     timeline('Undated credits',rows.filter(r=>!date(r)));
@@ -85,41 +90,7 @@
       }
     }
   }
-  function route(initial=false){
-    const id=location.hash.slice(1),valid=byPerson.has(id);
-    directory.hidden=valid;profile.hidden=!valid;
-    document.title=(valid?people[id]:'Musicians')+' · Trad Atlas';
-    if(valid){
-      show(id);
-      if(!initial)get('name').focus({preventScroll:true});
-      window.scrollTo(0,0);
-    }else{
-      get('missing').hidden=!id;
-      search();
-      if(!initial){
-        const previous=list.querySelector('a[href="#'+last+'"]')||find;
-        previous.focus();previous.scrollIntoView({block:'center'});
-      }
-    }
-    last=valid?id:'';
-  }
-  let last='';
   find.oninput=search;
-  get('reset').onclick=()=>{find.value='';search();find.focus();};
-  get('return').onclick=e=>{
-    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
-    e.preventDefault();history.pushState(null,'',location.pathname);route();
-  };
-  get('copy').onclick=async()=>{
-    const url=new URL('musicians.html',location.href);url.hash=location.hash;
-    const message=get('message');
-    try{await navigator.clipboard.writeText(url.href);message.textContent='Profile link copied.';}
-    catch{
-      const field=document.createElement('input');
-      field.readOnly=true;field.value=url.href;field.setAttribute('aria-label','Profile link');
-      message.replaceChildren('Copy this link',field);field.select();
-    }
-  };
-  window.addEventListener('hashchange',()=>route());
-  route(true);
-})();
+  get('clear').onclick=()=>{find.value='';search();find.focus();};
+  return {fill,search};
+}
