@@ -85,8 +85,24 @@ const base='http://127.0.0.1:8080/';
    const unknown=p.locator('#field circle[stroke-dasharray="3 3"]');
    assert.equal(await p.locator('#measure').inputValue(),'bandsintown');
    assert.equal(await unknown.count(),10);
+   const checkSizes=async()=>{
+    const sizes=await p.evaluate(()=>bands.filter(b=>fans(b)!==null)
+      .map(b=>({name:b.name,n:fans(b),r:Number(document.querySelector('#field [data-act="'+b.id+'"] circle:last-of-type').getAttribute('r'))}))
+      .sort((a,b)=>a.n-b.n));
+    const largest=sizes.at(-1).r;
+    assert(Math.abs(largest-(width<530?14:21))<0.01);
+    for(let i=1;i<sizes.length;i++){
+     if(sizes[i].n>sizes[i-1].n)assert(sizes[i].r>sizes[i-1].r);
+    }
+    return sizes;
+   };
+   const bitSizes=await checkSizes();
+   const radius=name=>bitSizes.find(b=>b.name===name).r;
+   assert(radius('Elephant Sessions')>0.6*radius('Vulfpeck'));
+   assert(radius('Project Smok')>0.4*radius('Vulfpeck'));
    await p.locator('#measure').selectOption('songkick');
    assert.equal(await unknown.count(),22);
+   await checkSizes();
    await p.locator('#artist').selectOption({label:'Skipinnish'});
    await p.locator('#profile-sources summary').click();
    assert.match(await p.locator('#counts').innerText(),/9,218/);

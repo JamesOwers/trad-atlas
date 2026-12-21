@@ -18,7 +18,7 @@
 <div class="originRow" id="origins"></div>
 </details>
 <p class="intro">Choose an artist for gigs, festivals and three similar sounds. </p>
-<div class="measure"><label for="measure">Size by followers</label><select id="measure"><option value="bandsintown">Bandsintown</option><option value="songkick">Songkick</option></select></div>
+<div class="measure"><label for="measure">Size by followers</label><select id="measure"><option value="bandsintown">Bandsintown</option><option value="songkick">Songkick</option></select><span>Logarithmic scale</span></div>
 <div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Gig count unknown</span><span><i style="background:none;border:2px dashed var(--gray)"></i>Followers unknown</span></div>
 <div class="soundTools" role="group" aria-label="Sound map zoom">
 <button id="zoomOut" aria-label="Zoom out">−</button><output id="soundScale">100%</output>
@@ -191,8 +191,12 @@ function draw(){
     return v=>lo+(hi-lo)*(v-min)/(max-min||1);
   }
   const X=scale('x',left+23,right-23),Y=scale('y',top+30,bot-30),maxFans=Math.max(1,...bands.map(fans));
+  // Work in thousands so differences among smaller audiences remain visible.
+  const low=small?3:4,high=small?14:21,logMax=Math.log1p(maxFans/1000);
   for(const b of bands){
-    b.cx=view.x(X(b.x)); b.cy=view.y(Y(b.y)); b.r=fans(b)===null?(small?6:9):Math.max(small?3:4,Math.sqrt(fans(b)/maxFans)*(small?14:21));
+    b.cx=view.x(X(b.x)); b.cy=view.y(Y(b.y));
+    const count=fans(b);
+    b.r=count===null?(small?6:9):low+(high-low)*Math.log1p(count/1000)/logMax;
   }
   for(const a of near)add('line',{x1:selected.cx,y1:selected.cy,x2:a.cx,y2:a.cy,stroke:ink,opacity:included(a.name)&&included(selected.name)?.35:.05},plot);
   const boxes=bands.map(b=>{
