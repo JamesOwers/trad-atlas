@@ -6,7 +6,7 @@
 <title>From fiddle tunes to the dance floor</title>
 <meta name="description" content="Explore artists across Scottish trad, European folk and electronica by sound, following and live activity.">
 <!-- ATLAS START -->
-<link rel="stylesheet" href="style.css?v=acticons">
+<link rel="stylesheet" href="style.css?v=soundzoom">
 </head>
 <body>
 <main>
@@ -20,7 +20,12 @@
 <p class="intro">Choose an artist for gigs, festivals and three similar sounds. </p>
 <div class="measure"><label for="measure">Size by followers</label><select id="measure"><option value="bandsintown">Bandsintown</option><option value="songkick">Songkick</option></select></div>
 <div class="key"><b>2026 gig listings</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–19</span><span><i></i>20+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>Gig count unknown</span><span><i style="background:none;border:2px dashed var(--gray)"></i>Followers unknown</span></div>
-<svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
+<div class="soundTools" role="group" aria-label="Sound map zoom">
+<button id="zoomOut" aria-label="Zoom out">−</button><output id="soundScale">100%</output>
+<button id="zoomIn" aria-label="Zoom in">+</button><button id="fitSound">Fit</button>
+<small id="soundHelp">Pinch or use + and − to zoom. Drag to pan. Fit resets the view.</small>
+</div>
+<svg id="field" tabindex="0" aria-describedby="soundHelp" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="permalink">Link to this band</a></div>
 <div class="row home"><a id="birth"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span id="birthLabel"></span></a><a id="artistMap">View on geographic map →</a><a id="networkAct">Musician network →</a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
@@ -53,6 +58,7 @@
 <script src="places.js?v=network12"></script><script src="origins.js?v=network12"></script><script src="common.js?v=mobile2"></script>
 <script src="musicians.js?v=network12"></script>
 <script src="archive.js?v=people11"></script>
+<script src="sound-view.js"></script>
 <script src="members.js?v=grow1"></script>
 <script>
 'use strict';
@@ -147,6 +153,8 @@ function restore(){
 }
 menu.onchange=()=>openBand(bands.find(a=>a.id===menu.value));
 window.addEventListener('hashchange',restore);
+const camera=soundView(svg,draw);
+const labelWidths=new Map();
 function draw(){
   const w=Math.floor(svg.getBoundingClientRect().width);
   if(!w)return;
@@ -161,15 +169,21 @@ function draw(){
     parent.append(el);
     return el;
   }
+  const view=camera(left,top,right,bot);
+  const clip=add('clipPath',{id:'soundBounds'});
+  add('rect',{x:left,y:top,width:right-left,height:bot-top},clip);
+  const plot=add('g',{'clip-path':'url(#soundBounds)'});
   const line='var(--grid)',ink='var(--ink)',blue='var(--band)';
   add('rect',{x:left,y:top,width:right-left,height:bot-top,fill:'none',stroke:line});
   for(const k of [1,2,3]){
-    const x=left+(right-left)*k/4,y=top+(bot-top)*k/4;
-    add('line',{x1:left,x2:right,y1:y,y2:y,stroke:line,opacity:.6});
-    add('line',{x1:x,x2:x,y1:top,y2:bot,stroke:line,opacity:.6});
+    const x=view.x(left+(right-left)*k/4),y=view.y(top+(bot-top)*k/4);
+    add('line',{x1:left,x2:right,y1:y,y2:y,stroke:line,opacity:.6},plot);
+    add('line',{x1:x,x2:x,y1:top,y2:bot,stroke:line,opacity:.6},plot);
   }
-  for(const [x,t,a] of [[left,'Acoustic','start'],[(left+right)/2,'Electric','middle'],[right,'Electronic','end']])
-    add('text',{x,y:h-10,'text-anchor':a},svg,t);
+  for(const [x,t,a] of [[left,'Acoustic','start'],[(left+right)/2,'Electric','middle'],[right,'Electronic','end']]){
+    if(t==='Electric'&&(view.x(x)<left+95||view.x(x)>right-105))continue;
+    add('text',{x:t==='Electric'?view.x(x):x,y:h-10,'text-anchor':a},svg,t);
+  }
   for(const [y,t,a] of [[top,'Tune-led','end'],[bot,'Song-led','start']])
     add('text',{transform:'translate('+(left-10)+' '+y+') rotate(-90)','text-anchor':a},svg,t);
   function scale(key,lo,hi){
@@ -178,16 +192,18 @@ function draw(){
   }
   const X=scale('x',left+23,right-23),Y=scale('y',top+30,bot-30),maxFans=Math.max(1,...bands.map(fans));
   for(const b of bands){
-    b.cx=X(b.x); b.cy=Y(b.y); b.r=fans(b)===null?(small?6:9):Math.max(small?3:4,Math.sqrt(fans(b)/maxFans)*(small?14:21));
+    b.cx=view.x(X(b.x)); b.cy=view.y(Y(b.y)); b.r=fans(b)===null?(small?6:9):Math.max(small?3:4,Math.sqrt(fans(b)/maxFans)*(small?14:21));
   }
-  for(const a of near)add('line',{x1:selected.cx,y1:selected.cy,x2:a.cx,y2:a.cy,stroke:ink,opacity:included(a.name)&&included(selected.name)?.35:.05});
+  for(const a of near)add('line',{x1:selected.cx,y1:selected.cy,x2:a.cx,y2:a.cy,stroke:ink,opacity:included(a.name)&&included(selected.name)?.35:.05},plot);
   const boxes=bands.map(b=>{
     const r=b.r+(b===selected?5:0);
     return [b.cx-r,b.cy-r,b.cx+r,b.cy+r];
   });
   const order=[selected,...near,...bands.filter(a=>a!==selected&&!near.includes(a))];
   for(const b of order){
-    const x=b.cx,y=b.cy,r=b.r,g=add('g',{opacity:included(b.name)?1:.1});
+    const x=b.cx,y=b.cy,r=b.r;
+    if(x<left-r||x>right+r||y<top-r||y>bot+r)continue;
+    const g=add('g',{'data-act':b.id,opacity:included(b.name)?1:.1},plot);
     g.onclick=()=>{openBand(b);if(byId('showtitle').getBoundingClientRect().bottom>innerHeight)menu.closest('section').scrollIntoView({block:'start'});};
     const audience=useBit()?b.bitLabel:b.f?.toLocaleString('en-GB');
     add('title',{},g,b.name+' · '+(audience?audience+(useBit()?' Bandsintown':' Songkick')+' followers':'Followers unavailable')+' · '+describe(b));
@@ -196,7 +212,9 @@ function draw(){
     const inactive=inactiveActs.has(b.name);
     add('circle',{cx:x,cy:y,r,fill:inactive?'var(--gray)':b.g===null?'var(--paper)':blue,opacity:inactive||b.g>=20||b.g===null?1:b.g>=10?.65:.35,stroke:fans(b)===null?ink:b.g===null&&!inactive?blue:'none','stroke-dasharray':fans(b)===null?'3 3':'none','stroke-width':fans(b)===null?1.5:2},g);
     const label=add('text',{'text-anchor':'middle',style:'font-weight:'+(b===selected?700:400)},g,b.name);
-    const l=label.getComputedTextLength()/2,d=r+(b===selected?10:6);
+    const cacheKey=[b.id,b===selected,small].join(':');
+    if(!labelWidths.has(cacheKey))labelWidths.set(cacheKey,label.getComputedTextLength()/2);
+    const l=labelWidths.get(cacheKey),d=r+(b===selected?10:6);
     let placed=false;
     for(let [u,v] of [[x,y+d+8],[x,y-d-8],[x+d+l,y],[x-d-l,y],[x+l*.7,y+d+8],[x-l*.7,y-d-8],[x-l*.7,y+d+8],[x+l*.7,y-d-8]]){
       u=Math.max(left+l+4,Math.min(right-l-4,u));
@@ -205,7 +223,7 @@ function draw(){
       boxes.push([u-l,v-7,u+l,v+7]);placed=true;break;
     }
     if(!placed)label.remove();
-    if(b===selected)svg.append(g);
+    if(b===selected)plot.append(g);
   }
 }
 originControls(()=>{
@@ -214,7 +232,7 @@ originControls(()=>{
   audienceChanged();
 });
 restore();
-window.addEventListener('resize',draw);
+window.addEventListener('resize',()=>{labelWidths.clear();draw();});
 </script>
 <script src="analytics.js?v=network12" data-page="sound"></script>
 </body>
