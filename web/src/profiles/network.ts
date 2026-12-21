@@ -1,3 +1,4 @@
+import { excluded, profileUrl } from '../stages';
 import { bands, roots, musicianArchive, Entry } from '../data';
 import { node, get, element } from '../dom';
 import { buildArchive, creditTypes, creditLabel } from './archive';
@@ -120,7 +121,9 @@ export function networkProfiles(select: (id: string) => void) {
         node('p', b.s),
         link(home[2] + ' ↗', home[3]),
         ' · ',
-        link('Sound map & gigs', './#' + id),
+        excluded.includes(id)
+          ? link('Related act profile', profileUrl(id))
+          : link('Sound map & gigs', './#' + id),
         ' · ',
         link('Geographic map', 'map.html?acts=' + id + '&fit=1'),
       );

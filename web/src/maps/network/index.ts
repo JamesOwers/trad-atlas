@@ -5,20 +5,31 @@ import { families, familyOf, networkGraph, neighbourhood, Edge } from './graph';
 import { improveLayout, crossingPairs, XY } from './crossing';
 import { networkProfiles } from '../../profiles/network';
 import { analytics } from '../../analytics';
+import {
+  stageGraph,
+  stageNames,
+  festivals,
+  liveProfile,
+  showEvidence,
+  excluded,
+  profileUrl,
+} from '../../stages';
+import { onDayChange } from '../../dates';
 type Positions = Map<string, XY>;
 type Undo = { positions: Positions } & (
   | { arrangement: true; camera: { x: number; y: number; scale: number } }
   | { arrangement?: false; opened: Set<string>; selected: string }
 );
+const live = document.body.hasAttribute('data-stages');
 (() => {
   const { acts, people, byAct, sources } = buildArchive(musicianArchive, bands);
   const mapped = new Map(bands.map((b) => [b.id, b]));
-  const names = new Map([...mapped.keys()].map((id) => [id, acts.get(id)!]));
+  const names = live ? new Map(stageNames) : new Map([...mapped.keys()].map((id) => [id, acts.get(id)!]));
   const credits = [...byAct.values()].flat().filter((r) => mapped.has(r.act));
-  for (const r of credits) names.set(r.person, people[r.person]);
+  if (!live) for (const r of credits) names.set(r.person, people[r.person]);
   const filters = ['mode', 'family', 'origin', 'role', 'status'];
-  const start = 'related-barrule';
-  const isPerson = (id: string) => Object.hasOwn(people, id);
+  const start = live ? 'session-a9' : 'related-barrule';
+  const isSecondary = (id: string) => (live ? Object.hasOwn(festivals, id) : Object.hasOwn(people, id));
   function tag<K extends keyof HTMLElementTagNameMap>(type: K, label?: string) {
     const n = document.createElement(type);
     n.textContent = label || '';
@@ -48,18 +59,20 @@ type Undo = { positions: Positions } & (
   function display(id: string) {
     const name = names.get(id)!;
     return sorted.some(([k, n]) => n === name && k !== id)
-      ? name + (isPerson(id) ? ' (musician)' : ' (act)')
+      ? name + (isSecondary(id) ? (live ? ' (festival)' : ' (musician)') : ' (act)')
       : name;
   }
   const labels = new Map(sorted.map(([id]) => [id, display(id)]));
-  for (const [key, name] of Object.entries(creditTypes)) get('role', 'select').add(new Option(name, key));
+  if (!live)
+    for (const [key, name] of Object.entries(creditTypes)) get('role', 'select').add(new Option(name, key));
   for (const region of regions) get('origin', 'select').add(new Option(region, region));
-  for (const [name, color] of families) {
-    get('family', 'select').add(new Option(name, name));
-    const item = tag('span', name);
-    item.style.borderColor = color;
-    element('legend').append(item);
-  }
+  if (!live)
+    for (const [name, color] of families) {
+      get('family', 'select').add(new Option(name, name));
+      const item = tag('span', name);
+      item.style.borderColor = color;
+      element('legend').append(item);
+    }
   const roster = ['member', 'solo', 'former', 'historical', 'snapshot'];
   function matches(r: Entry) {
     const role = get('role', 'select').value,
@@ -86,13 +99,16 @@ type Undo = { positions: Positions } & (
     selected = start,
     undo: Undo[] = [],
     animate = false;
-  const profiles = networkProfiles((id) => {
-    get('mode', 'select').value = 'both';
-    browse(false);
-    explore(id);
-    get('grow', 'button').focus();
-  });
+  const profiles = live
+    ? null
+    : networkProfiles((id) => {
+        get('mode', 'select').value = 'both';
+        browse(false);
+        explore(id);
+        get('grow', 'button').focus();
+      });
   function browse(on: boolean) {
+    if (!profiles) return;
     element('directory').hidden = !on;
     get('browse', 'button').setAttribute('aria-expanded', String(on));
     if (on) {
@@ -100,7 +116,7 @@ type Undo = { positions: Positions } & (
       get('find', 'input').focus();
     }
   }
-  get('browse', 'button').onclick = () => browse(element('directory').hidden);
+  if (!live) get('browse', 'button').onclick = () => browse(element('directory').hidden);
   function save(keepLayout = false) {
     const q = new URLSearchParams();
     for (const k of filters) if (get(k, 'select').selectedIndex > 0) q.set(k, get(k, 'select').value);
@@ -145,7 +161,7 @@ type Undo = { positions: Positions } & (
         : [focus],
     );
     undo = [];
-    if (isPerson(focus) || isPerson(to)) get('mode', 'select').value = 'both';
+    if (isSecondary(focus) || isSecondary(to)) get('mode', 'select').value = 'both';
     render();
     browse(q.has('browse'));
   }
@@ -243,8 +259,11 @@ type Undo = { positions: Positions } & (
     element(k).onchange = () => {
       undo = [];
       if (k === 'mode') {
-        if (isPerson(focus)) focus = credits.find((r) => r.person === focus)!.act;
-        if (isPerson(to)) to = '';
+        if (isSecondary(focus))
+          focus = live
+            ? (graph.adj.get(focus)?.keys().next().value ?? start)
+            : credits.find((r) => r.person === focus)!.act;
+        if (isSecondary(to)) to = '';
         opened = new Set([focus]);
         undo = [];
         selected = focus;
@@ -254,7 +273,7 @@ type Undo = { positions: Positions } & (
   get('reset', 'button').onclick = () => {
     for (const k of filters) get(k, 'select').selectedIndex = 0;
     view = 'grow';
-    explore(focus);
+    explore(live && isSecondary(focus) ? start : focus);
   };
   function expand() {
     const full = document.body.classList.toggle('expanded');
@@ -301,6 +320,7 @@ type Undo = { positions: Positions } & (
       }),
       tag('h3', names.get(e.a)! + ' ↔ ' + names.get(e.b)!),
     );
+    if (e.history) showEvidence(panel, e);
     for (const [person, rows] of e.people) {
       panel.append(link(people[person], 'network.html#' + person));
       for (const r of rows) {
@@ -348,7 +368,7 @@ type Undo = { positions: Positions } & (
       const card = tag('details'),
         summary = tag('summary', labels.get(id)!);
       card.dataset.id = id;
-      summary.append(tag('small', isPerson(id) ? ' · Musician' : ' · Act'));
+      summary.append(tag('small', isSecondary(id) ? (live ? ' · Festival' : ' · Musician') : ' · Act'));
       card.append(summary);
       function show() {
         if (!card.open || card.childElementCount > 1) return;
@@ -369,7 +389,8 @@ type Undo = { positions: Positions } & (
         if (view === 'grow' && id !== focus) card.append(button('Start here', () => explore(id)));
         const content = tag('div');
         content.className = 'timeline';
-        profiles.fill(content, id);
+        if (profiles) profiles.fill(content, id);
+        else liveProfile(content, id, graph);
         card.append(content);
       }
       card.ontoggle = show;
@@ -383,7 +404,16 @@ type Undo = { positions: Positions } & (
   function render() {
     const shared = get('mode', 'select').value === 'shared';
     whole = view === 'whole';
-    graph = networkGraph(credits.filter(matches), shared);
+    get('role', 'select').disabled = live && !shared;
+    graph = live
+      ? stageGraph({
+          festivals: !shared,
+          origin: get('origin', 'select').value,
+          kind: shared ? get('role', 'select').value : '',
+          min: Number(get('family', 'select').value),
+          from: get('status', 'select').value,
+        })
+      : networkGraph(credits.filter(matches), shared);
     path = to ? graph.path(focus, to) : [];
     if (whole) {
       edges = graph.edges;
@@ -406,14 +436,16 @@ type Undo = { positions: Positions } & (
         : 'Tap + to grow a branch, tap an open ring to fold it. Drag names to move them.';
     get('names', 'datalist').replaceChildren();
     for (const [id, name] of labels) {
-      if (shared && isPerson(id)) continue;
+      if (shared && isSecondary(id)) continue;
       const opt = new Option(name, name);
       opt.dataset.id = id;
       get('names', 'datalist').append(opt);
     }
     get('from', 'input').value = labels.get(focus)!;
     get('to', 'input').value = labels.get(to)! || '';
-    get('sound', 'a').href = mapped.has(focus) ? './#' + focus : './';
+    if (live) get('networkLink', 'a').href = mapped.has(focus) ? 'network.html#' + focus : 'network.html';
+    else get('stagesLink', 'a').href = stageNames.has(focus) ? profileUrl(focus) : 'stages.html';
+    get('sound', 'a').href = mapped.has(focus) && !excluded.includes(focus) ? './#' + focus : './';
     get('geo', 'a').href = mapped.has(focus) ? 'map.html?acts=' + focus + '&fit=1' : 'map.html';
     element('heading').textContent = whole
       ? 'Whole network'
@@ -448,7 +480,10 @@ type Undo = { positions: Positions } & (
             if (!document.body.classList.contains('expanded')) element('explorer').scrollIntoView();
           }),
         );
-      const details = button(shared ? e.people.size + ' shared' : 'Evidence', () => inspect(e));
+      const details = button(
+        e.history ? e.history.total.toFixed(2) + ' pts' : shared ? e.people.size + ' shared' : 'Evidence',
+        () => inspect(e),
+      );
       details.setAttribute(
         'aria-label',
         details.textContent + ' · ' + names.get(e.a)! + ' and ' + names.get(e.b)!,
@@ -495,7 +530,13 @@ type Undo = { positions: Positions } & (
       }
     }
     for (let step = 0; step < 70; step++) {
-      for (const e of edges) force(result.get(e.a)!, result.get(e.b)!, 155, 0.055);
+      for (const e of edges)
+        force(
+          result.get(e.a)!,
+          result.get(e.b)!,
+          e.history ? 195 / (1 + 0.4 * Math.sqrt(e.history.total)) : 155,
+          e.history ? 0.035 + 0.035 * Math.min(2, e.history.total) : 0.055,
+        );
       for (let i = 0; i < n; i++)
         for (let j = 0; j < i; j++) {
           const a = ps[i],
@@ -589,12 +630,13 @@ type Undo = { positions: Positions } & (
           return Math.min(...sides.values());
         }),
       );
-      const dash = strength === 3 ? 'none' : strength === 2 ? '9 6' : '2 6';
+      const dash = e.history || strength === 3 ? 'none' : strength === 2 ? '9 6' : '2 6';
       svg('line', g, {
         ...coords,
         stroke: 'var(--quiet)',
-        'stroke-width': Math.min(10, 1 + e.people.size),
+        'stroke-width': Math.min(10, 1 + (e.history ? 3 * Math.sqrt(e.history.total) : e.people.size)),
         'stroke-dasharray': dash,
+        'stroke-opacity': live && view === 'grow' && !opened.has(e.a) && !opened.has(e.b) ? 0.23 : 1,
         'stroke-linecap': 'round',
       });
       svg('line', g, { ...coords, stroke: 'transparent', 'stroke-width': 22 });
@@ -603,7 +645,9 @@ type Undo = { positions: Positions } & (
         ' ↔ ' +
         names.get(e.b)! +
         ' · ' +
-        [...e.people.keys()].map((id) => people[id]).join(', ');
+        (e.history
+          ? e.history.total.toFixed(2) + ' points'
+          : [...e.people.keys()].map((id) => people[id]).join(', '));
       g.onclick = () => inspect(e);
     }
     const visible = new Set<string>();
@@ -625,6 +669,21 @@ type Undo = { positions: Positions } & (
           stroke: inactive ? 'var(--gray)' : 'var(--band)',
           'stroke-width': 2,
         });
+      } else if (live) {
+        if (isSecondary(id))
+          svg('path', g, {
+            d: 'M0 ' + -r + ' L' + r + ' 0 0 ' + r + ' ' + -r + ' 0Z',
+            fill: '#dea639',
+            stroke: 'var(--ink)',
+          });
+        else
+          svg('circle', g, {
+            r,
+            fill: 'var(--paper)',
+            stroke: 'var(--band)',
+            'stroke-width': 2,
+            'stroke-dasharray': '4 3',
+          });
       } else {
         const roles = [...(graph.grouped.get(id)?.values() || [])].flat();
         const instruments = [...new Set(roles.flatMap((row) => row.instruments))];
@@ -793,8 +852,9 @@ type Undo = { positions: Positions } & (
   }).observe(plot);
   window.addEventListener('popstate', load);
   load();
+  if (live) onDayChange(render);
 })();
 
-analytics('network');
+analytics(live ? 'stages' : 'network');
 if (import.meta.env.MODE === 'test')
   Object.assign(window, { creditTypes, creditLabel, crossingPairs, bands, musicianArchive, buildArchive });

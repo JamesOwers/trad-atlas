@@ -9,10 +9,11 @@ declare global {
 }
 // GoatCounter's /count protocol. Only reviewed, public catalogue data can
 // contribute to event names. Never derive them from the URL or DOM text.
-export function analytics(page: 'sound' | 'geo' | 'network' | 'guide' | 'changelog' | 'about') {
+export function analytics(page: 'sound' | 'geo' | 'stages' | 'network' | 'guide' | 'changelog' | 'about') {
   const account = 'jamesowers';
 
   const paths = {
+    stages: '/trad-atlas/stages.html',
     network: '/trad-atlas/network.html',
     sound: '/trad-atlas/',
     geo: '/trad-atlas/map.html',

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shared stages · Trad Atlas</title>
+<link rel="stylesheet" href="/src/styles/style.css">
+<link rel="stylesheet" href="/src/styles/profiles.css"><link rel="stylesheet" href="/src/styles/network.css">
+</head>
+<body data-stages>
+<main>
+<nav class="row"><a class="eyebrow" href="./">TRAD ATLAS</a><span class="site-links"><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><a href="about.html">About &amp; credits</a></span></nav>
+<h1>Shared stages</h1>
+<nav class="switch" aria-label="Map views"><a id="sound" href="./"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>Sound map</a><a id="geo" href="map.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Geographic map</a><a id="networkLink" href="network.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7l6 11 6-11"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="12" cy="19" r="3"/></svg>Musician network</a><span aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 21h20M4 19V7l8-4 8 4v12M4 9h16M9 18v-4m6 4v-4"/></svg>Shared stages</span></nav>
+<noscript>Enable JavaScript to explore connections.</noscript>
+<section id="explorer">
+<div class="controls">
+<div class="views" role="group" aria-label="Explore the network">
+<button id="grow">Explore</button><button id="route">Shortest path</button><button id="whole">Whole network</button>
+</div>
+<div class="selectors">
+<label>Explore from<input type="search" id="from" list="names" autocomplete="off"></label>
+<label id="target">Destination<input type="search" id="to" list="names" placeholder="Choose a name" autocomplete="off"></label>
+<datalist id="names"></datalist>
+</div>
+<div class="tools">
+<select id="mode" aria-label="Network view"><option value="shared">Act to act</option><option value="both">Acts &amp; festivals</option></select>
+<button id="expand">Full screen</button>
+</div>
+<details id="filters"><summary>Filters &amp; key</summary>
+<div class="selectors">
+<label>Bill type<select id="role"><option value="">All bills</option><option value="festivals">Festivals</option><option value="gigs">Gigs</option></select></label>
+<label>Minimum points<select id="family"><option value="">Any score</option><option>0.5</option><option>1</option><option>2</option></select></label>
+<label>Act origin<select id="origin"><option value="">All origins</option></select></label>
+<label>Bill ended since<select id="status"><option value="">All history</option><option value="2025-01-01">2025</option><option value="2026-01-01">2026</option></select></label>
+</div>
+<p>Thicker lines mean stronger connections. Larger circles have more neighbours. Dashed circles are related acts and gold diamonds are festivals. Festival mode links each act to the festivals it played.</p>
+</details>
+</div>
+<p id="hint"></p>
+<div id="canvas">
+<svg id="plot" role="img" aria-label="Connections between acts and festivals. The same links are listed below."><g id="drawing"></g></svg>
+<div id="zoom"><button id="improve">Improve layout</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button></div>
+</div>
+<div id="sheet">
+<div class="tools"><button id="undo">Undo</button><button id="reset">Reset</button><button id="copy">Copy link</button><a href="#connections" id="skip">Connections list ↓</a></div>
+<a id="selected" href="#cards"></a>
+<div id="families"></div>
+<p role="status" id="message"></p>
+<h2 id="heading" tabindex="-1"></h2>
+<p id="missing" hidden>Unknown profile. Try another name.</p>
+<p id="result"></p>
+<div id="evidence" tabindex="-1"></div>
+<div id="cards"></div>
+<p class="intro">Select a line for dates, scores and sources. Only finished bills count. Coverage is partial. <a href="about.html#shared-stages">How scores work</a></p>
+<h3 id="connections" tabindex="-1">Connections</h3>
+<ul id="rows"></ul>
+</div>
+</section>
+<footer><a href="about.html#privacy">Privacy &amp; analytics</a></footer>
+</main>
+<script type="module" src="/src/maps/network/index.ts"></script>
+</body></html>

@@ -12,7 +12,7 @@
 <main>
 <nav class="row" style="justify-content:space-between"><div class="eyebrow">TRAD ATLAS &nbsp; / &nbsp; <span id="count"></span> ARTISTS</div><span class="site-links"><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><a href="about.html">About &amp; credits</a></span></nav>
 <h1>From fiddle tunes to the dance floor</h1>
-<nav class="switch" aria-label="Map views"><span aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>Sound map</span><a id="toMap" href="map.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Geographic map</a><a id="networkLink" href="network.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7l6 11 6-11"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="12" cy="19" r="3"/></svg>Musician network</a></nav>
+<nav class="switch" aria-label="Map views"><span aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>Sound map</span><a id="toMap" href="map.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Geographic map</a><a id="networkLink" href="network.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7l6 11 6-11"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="12" cy="19" r="3"/></svg>Musician network</a><a id="stagesLink" href="stages.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 21h20M4 19V7l8-4 8 4v12M4 9h16M9 18v-4m6 4v-4"/></svg>Shared stages</a></nav>
 <details class="originFilter">
 <summary>Artist origin <span id="regionStatus">All regions</span></summary>
 <div class="originRow" id="origins"></div>
@@ -30,7 +30,7 @@
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="permalink">Link to this band</a></div>
 <div class="row home"><a id="birth"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span id="birthLabel"></span></a><a id="artistMap">View on geographic map →</a><a id="networkAct">Musician network →</a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
 <p id="info" aria-live="polite"></p>
-<div class="row" id="near"></div>
+<div class="row" id="near"></div><div id="stageSummary"></div>
 <details class="profile-fold" id="members">
 <summary>Band members <small id="member-count"></small></summary>
 <h3 id="members-title"></h3>

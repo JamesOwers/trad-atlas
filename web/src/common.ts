@@ -18,7 +18,7 @@ export function address(q: URLSearchParams) {
   else q.set('regions', r);
   return q.size ? '?' + q : '';
 }
-export function originControls(changed: () => void) {
+export function originControls(changed: () => void, catalogue = bands) {
   const box = element('origins');
   const all = node('button', 'Select all');
   all.onclick = () => {
@@ -36,7 +36,7 @@ export function originControls(changed: () => void) {
     label.append(
       input,
       region,
-      node('span', String(bands.filter((b) => roots[b.name][0].includes(i)).length)),
+      node('span', String(catalogue.filter((b) => roots[b.name][0].includes(i)).length)),
     );
     box.append(label);
     return input;

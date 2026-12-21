@@ -6,7 +6,7 @@ Python owns validation, offline ingestion, reporting and export. Run from the re
 
 The generation command reads canonical JSON and writes the committed schema plus ignored web/src/generated/data.ts. The npm generator translates tuple syntax and key patterns for TypeScript and writes committed catalogue.ts. Regex validation stays in Python. On intentional contract changes run `uv run --locked just generate`, inspect both generated changes and stage them before validation. Hooks compare regenerated files against the index.
 
-Vite serves seven HTML entries. web/src/data.ts adapts records for the browser. Maps own view state, camera and graph routines. Profiles consume the shared credit index. common.ts owns filters and calendars, shows.ts owns live lookups and fallback, analytics.ts owns opt-out and the event allowlist. Test-only window access is removed from production. Leaflet 1.9.4 is installed via npm and bundled with its CSS.
+Vite serves eight HTML entries. The musician and shared-stage views share a network controller. stages.ts builds historical edges from exported bill contributions and applies decay in the browser. web/src/data.ts adapts records for the browser. Maps own view state, camera and graph routines. Profiles consume the shared credit index. common.ts owns filters and calendars, shows.ts owns live lookups and fallback, analytics.ts owns opt-out and the event allowlist. Test-only window access is removed from production. Leaflet 1.9.4 is installed via npm and bundled with its CSS.
 
 ## Direct commands
 

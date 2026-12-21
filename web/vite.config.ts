@@ -5,7 +5,7 @@ export default defineConfig(({ mode }) => ({
   build: {
     minify: mode !== 'test',
     rollupOptions: {
-      input: ['index', 'network', 'guide', 'about', 'map', 'musicians', 'changelog'].map(
+      input: ['index', 'stages', 'network', 'guide', 'about', 'map', 'musicians', 'changelog'].map(
         (name) => name + '.html',
       ),
     },
