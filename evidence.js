@@ -4,9 +4,7 @@
   const picker=document.getElementById('credit-picker');
   const output=document.getElementById('credit-evidence');
   const note=document.getElementById('credit-coverage');
-  const labels={bodhran:'bodhrán',cajon:'cajón',dj:'DJ',keys:'keyboards',
-    musicbrainz:'MusicBrainz',wikidata:'Wikidata',origin:'home area'};
-  const display=s=>labels[s]||s.replaceAll('-',' ');
+  const display=creditLabel;
   function element(tag,text){
     const e=document.createElement(tag);e.textContent=text;return e;
   }
@@ -43,7 +41,9 @@
       for(const p of group.players){
         seen.add(p.person);
         const row=element('li','');
-        row.append(element('strong',people[p.person]));
+        const person=element('a',people[p.person]);
+        person.href='musicians.html#'+p.person;
+        row.append(person);
         const parts=[...p.instruments,...p.roles].map(display);
         if(parts.length)row.append(' · '+parts.join(', '));
         list.append(row);
