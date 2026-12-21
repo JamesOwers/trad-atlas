@@ -302,6 +302,15 @@ const assert = require('node:assert/strict');
         /dates=20270603%2F20270604/,
       );
       await p.goto(base + 'about.html');
+      const terms = p.locator('#licensing a[href$=".txt"]');
+      assert.equal(await terms.count(), 4);
+      for (const link of await terms.all()) {
+        const file = await link.getAttribute('href');
+        const response = await p.request.get(new URL(file, p.url()).href);
+        assert.equal(response.status(), 200);
+        assert.equal(await response.text(), require('node:fs').readFileSync('../LICENSES/' + file, 'utf8'));
+      }
+      await fits();
       assert.equal(await p.locator('#rootSources li').count(), 62);
       assert.equal(await p.locator('#profiles li').count(), 40);
       assert.equal(await p.locator('#bitProfiles li').count(), 52);

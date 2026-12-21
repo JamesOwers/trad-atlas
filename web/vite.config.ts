@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 export default defineConfig(({ mode }) => ({
   base: '/trad-atlas/',
+  publicDir: '../LICENSES',
   build: {
     minify: mode !== 'test',
     rollupOptions: {

@@ -33,3 +33,9 @@ Keep Python tools in the locked development group. Run the local system hooks an
 Pin external actions to a reviewed commit with the release tag alongside. Share repeated setup in a local composite action, use explicit Bash, restrict permissions and bound network retries. Cancel superseded PR checks without cancelling independent releases. Exercise changed workflows on the branch and check the actual job results. Keep production publishing out of PR runs.
 
 Include the reason for the change, checks performed, limitations and issue link in the PR. Update this guide when conventions change. Keep the [deployment procedure](operations.md#pages-cutover-and-rollback) separate from routine review.
+
+## Contributing material
+
+By submitting a contribution you agree to make your original work available under the [applicable project terms](../LICENSE), including the [community promotion permission](../LICENSES/Trad-Atlas.txt) for covered content. You retain your rights. Only contribute material you have authority to share. Identify any third-party material and its terms in the PR. Link to supporting sources and write original summaries.
+
+Keep external licence texts separate from project permissions. When changing bundled dependencies, check the upstream notices against [Third-party.txt](../LICENSES/Third-party.txt). Vite publishes the contents of LICENSES at the site root. Keep that directory limited to public licence files. A separate commercial agreement may need consent from other rights holders.

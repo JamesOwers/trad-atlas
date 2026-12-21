@@ -1,5 +1,6 @@
 {
   "name": "trad-atlas",
+  "license": "SEE LICENSE IN ../LICENSE",
   "private": true,
   "type": "module",
   "engines": {
