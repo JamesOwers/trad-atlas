@@ -677,6 +677,22 @@ const assert = require('node:assert/strict');
       await p.locator('#improve').click();
       assert(await p.locator('#message').innerText());
       await fits();
+      // Simulate leaving a tab open overnight and returning after a date expires.
+      const nextDay = async () => {
+        await p.clock.setFixedTime(new Date('2026-12-21T12:00:00Z'));
+        await p.evaluate(() => window.dispatchEvent(new Event('pageshow')));
+      };
+      await p.goto(base + 'map.html?period=12m');
+      await p.waitForSelector('.pin');
+      assert.equal(await p.locator('#period').inputValue(), '12m');
+      const hasToday = () =>
+        p.evaluate(() => window.events.some((g) => g.rows.some((r) => r[0] === '2026-12-20')));
+      assert(await hasToday());
+      await nextDay();
+      assert(!(await hasToday()));
+      await p.goto(base + 'about.html');
+      assert.doesNotMatch(await p.locator('#sources').textContent(), /2026-12-20|2026-05-28/);
+      assert.match(await p.locator('#sources').textContent(), /2026-12-28/);
       assert.equal(errors.length, 0);
       console.log('Passed at width', width);
       await p.close();

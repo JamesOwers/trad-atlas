@@ -10,7 +10,8 @@ import {
   addDays,
   calendars,
 } from '../../common';
-import { diaryRows, fromMusicBrainz, today, shortDate, fold, merged, latestData, Feed } from '../../shows';
+import { addMonths, onDayChange, today, upcoming } from '../../dates';
+import { diaryRows, fromMusicBrainz, shortDate, fold, merged, latestData, Feed } from '../../shows';
 import { analytics } from '../../analytics';
 import * as L from 'leaflet';
 type Show = {
@@ -70,7 +71,8 @@ const fitPoints = (points: Point[], maxZoom = 12) => {
   if (map && points.length) map.fitBounds(points, { padding: [32, 32], maxZoom, animate: false });
 };
 function makeRows() {
-  const unique = new Set(listings.filter((r) => (r[1] || r[0]) >= today()));
+  const first = today();
+  const unique = new Set(listings.filter((r) => upcoming(r, first)));
   if (data)
     for (const b of bands) {
       if (inactiveActs.has(b.name)) continue;
@@ -85,16 +87,7 @@ function dates() {
   if (value === 'custom')
     return [get('first', 'input').value || start, get('last', 'input').value || '9999-12-31'];
   if (value === '7') return [start, addDays(start, 6)];
-  if (value.endsWith('m')) {
-    const d = new Date(start + 'T12:00Z'),
-      day = d.getUTCDate();
-    d.setUTCDate(1);
-    d.setUTCMonth(d.getUTCMonth() + Number(value[0]));
-    const month = d.getUTCMonth();
-    d.setUTCDate(day);
-    if (d.getUTCMonth() !== month) d.setUTCDate(0);
-    return [start, d.toISOString().slice(0, 10)];
-  }
+  if (value.endsWith('m')) return [start, addMonths(start, Number(value.slice(0, -1)))];
   return [start, '9999-12-31'];
 }
 function matches(name: string) {
@@ -682,6 +675,12 @@ function setup() {
     render();
   }
   reveal();
+  onDayChange(() => {
+    const previous = chosen?.id;
+    build();
+    chosen = events.find((g) => g.id === previous) || null;
+    render();
+  });
   const initial = location.href;
   latestData()
     .catch(() => null)
