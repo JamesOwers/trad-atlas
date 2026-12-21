@@ -4,22 +4,57 @@ on:
     branches: [main]
   push:
     branches: [main]
-    paths: ['*.js', '*.html', '*.css', 'tests/**', '.github/workflows/check-map.yml']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   browser:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Test mobile and desktop views in Chrome
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: python -m pip install uv==0.13.15
+      - run: uv run --locked just setup
+      - run: uv run --locked pre-commit run --all-files
+      - name: Compare the migration with the last unbundled atlas
+        if: github.event_name == 'pull_request' && github.head_ref == 'refactor/typed-atlas'
+        uses: actions/checkout@v4
+        with:
+          ref: 4e4c8a032ae68409243f417055907ab1d59809be
+          path: .baseline
+          persist-credentials: false
+      - name: Check published values and rendered pages on phone and desktop
+        if: github.event_name == 'pull_request' && github.head_ref == 'refactor/typed-atlas'
+        env:
+          ATLAS_BASELINE: ${{ github.workspace }}/.baseline
         run: |
-          npm install --ignore-scripts --no-save playwright-core@1.56.1
-          python3 -m http.server 8080 --bind 127.0.0.1 > /dev/null 2>&1 &
-          node tests/musicians.cjs
-          node tests/atlas.cjs
-          node tests/analytics.cjs
+          npm --prefix web test
+          npm --prefix web run visual
+      - run: uv run --locked just test
+      - run: uv run --locked just build
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: web/dist
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: browser
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency: pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

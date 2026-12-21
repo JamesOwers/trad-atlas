@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: atlas-checks
+        name: Validate catalogue, generated contracts, types, lint and formatting
+        language: system
+        entry: uv run --locked just check
+        pass_filenames: false
+        always_run: true
