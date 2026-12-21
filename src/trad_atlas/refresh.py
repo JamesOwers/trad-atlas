@@ -4,7 +4,9 @@ import json
 import sys
 import time
 from datetime import UTC, datetime
+from http.client import HTTPException
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -83,15 +85,28 @@ def musicbrainz(today: str, names: list[str]) -> list[dict] | None:
     url = "https://musicbrainz.org/ws/2/event/?" + urlencode(
         dict(query=query, fmt="json", limit=100)
     )
-    for delay in (0, 6, 18, 35):
-        time.sleep(delay)
+    # Allow one more attempt after the observed four consecutive 503s.
+    retry_after = 0
+    for attempt, delay in enumerate((0, 6, 18, 35, 60), start=1):
+        if delay:
+            time.sleep(max(delay, retry_after))
+        retry_after = 0
         try:
             events = json.loads(download(url, 18))["events"]
             if not isinstance(events, list):
                 raise ValueError("Unexpected data")
             return [public_event(e) for e in events]
-        except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
-            print("MusicBrainz", type(exc).__name__, file=sys.stderr)
+        except HTTPError as exc:
+            print(f"MusicBrainz attempt {attempt}: HTTP {exc.code}", file=sys.stderr)
+            if exc.code < 500 and exc.code not in (408, 429):
+                break
+            header = exc.headers.get("Retry-After", "")
+            if header.isdecimal():
+                retry_after = int(header)
+                if retry_after > 60:
+                    break  # Defer to the next refresh instead of retrying too soon.
+        except (OSError, HTTPException, ValueError, TypeError, KeyError, AttributeError) as exc:
+            print(f"MusicBrainz attempt {attempt}: {type(exc).__name__}", file=sys.stderr)
     return None
 
 
@@ -119,7 +134,7 @@ def gigs(*, output: Path | None = None, dry_run: bool = False) -> None:
         print("Skipinnish", len(rows), file=sys.stderr)
         if rows:
             tours["Skipinnish"] = rows
-    except (OSError, ValueError) as exc:
+    except (OSError, HTTPException, ValueError) as exc:
         print("Skipinnish", type(exc).__name__, file=sys.stderr)
     if events is None and not tours:
         raise RuntimeError("All feeds unavailable")

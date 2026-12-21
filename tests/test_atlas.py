@@ -4,7 +4,9 @@ import io
 import json
 import shutil
 from datetime import date
+from email.message import Message
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.request import Request
 
 import pytest
@@ -69,6 +71,28 @@ def test_bad_data(section: str, key: str, value: object) -> None:
         Catalogue.model_validate_json(json.dumps(d))
 
 
+def test_musicbrainz_busy(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Recover from four 503s and distinguish an empty response from an outage."""
+    delays = []
+    monkeypatch.setattr(refresh.time, "sleep", delays.append)
+    headers = Message()
+    headers["Retry-After"] = "12"
+
+    def busy(url: str, timeout: int) -> bytes:
+        if len(delays) < 4:
+            raise HTTPError(url, 503, "Busy", headers, None)
+        return b'{"events":[]}'
+
+    monkeypatch.setattr(refresh, "download", busy)
+    assert refresh.musicbrainz("2026-12-21", ["Talisk"]) == []
+    assert delays == [12, 18, 35, 60]
+
+    delays.clear()
+    headers.replace_header("Retry-After", "300")
+    assert refresh.musicbrainz("2026-12-21", ["Talisk"]) is None
+    assert delays == []
+
+
 def test_cache(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
@@ -84,7 +108,7 @@ def test_cache(
     monkeypatch.setattr(refresh, "download", unavailable)
     with pytest.raises(RuntimeError, match="All feeds"):
         refresh.gigs(output=output)
-    assert delays == [0, 6, 18, 35] and output.read_text() == "previous"
+    assert delays == [6, 18, 35, 60] and output.read_text() == "previous"
 
     def mock(url: str, timeout: int) -> bytes:
         if "skipinnish" in url:

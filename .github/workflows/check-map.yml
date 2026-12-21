@@ -1,7 +1,6 @@
 name: Check atlas views
 on:
   pull_request:
-    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -14,6 +13,15 @@ concurrency:
   group: check-atlas-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
+  pytest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup-python
+      - run: uv run --locked pytest
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -27,6 +35,7 @@ jobs:
           node-version: 24
       - run: uv run --locked just setup
       - run: uv run --locked pre-commit run --all-files
+      - run: npm --prefix web test
       - name: Compare the migration with the last unbundled atlas
         if: github.event_name == 'pull_request' && github.head_ref == 'refactor/typed-atlas'
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
@@ -38,10 +47,8 @@ jobs:
         if: github.event_name == 'pull_request' && github.head_ref == 'refactor/typed-atlas'
         env:
           ATLAS_BASELINE: ${{ github.workspace }}/.baseline
-        run: |
-          npm --prefix web test
-          npm --prefix web run visual
-      - run: uv run --locked just test
+        run: npm --prefix web run visual
+      - run: npm --prefix web run browser
       - run: uv run --locked just build
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -49,7 +56,7 @@ jobs:
           path: web/dist
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: browser
+    needs: [pytest, browser]
     runs-on: ubuntu-24.04
     permissions:
       pages: write
