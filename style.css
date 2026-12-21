@@ -8,8 +8,14 @@ p{margin:6px 0}.intro,footer{color:var(--quiet)}.eyebrow{font-weight:700;font-si
 .key{font-size:14px;margin:18px 0 8px;gap:4px 15px}
 .key span{display:inline-flex;align-items:center;gap:5px}
 .key i{background:var(--band);height:14px;width:14px;border-radius:50%}
-#field{width:100%;display:block;overflow:visible}
-#field text{font:13px system-ui;fill:var(--ink)}#field g{cursor:pointer}#field g:hover text{text-decoration:underline}
+.soundTools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0}
+.soundTools button{min-width:44px}
+.soundTools output{min-width:5ch;text-align:center;font-variant-numeric:tabular-nums}
+.soundTools small{color:var(--quiet)}
+#field{width:100%;display:block;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#field.zoomed{touch-action:none;cursor:grab}
+#field.zoomed:active{cursor:grabbing}
+#field text{font:13px system-ui;fill:var(--ink)}#field [data-act]{cursor:pointer}#field [data-act]:hover text{text-decoration:underline}
 select,button,a{font:inherit;color:inherit}button,select{background:var(--paper);border:1px solid var(--quiet);border-radius:8px;padding:9px 12px;min-height:44px;cursor:pointer;max-width:100%}
 select{font-weight:650}button:hover{background:var(--ink);color:var(--paper)}
 a{color:var(--ink);text-underline-offset:3px}
