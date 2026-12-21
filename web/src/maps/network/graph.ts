@@ -1,5 +1,6 @@
 import { Entry } from '../../data';
 export interface Edge {
+  history?: import('../../stages').History;
   a: string;
   b: string;
   people: Map<string, Entry[]>;

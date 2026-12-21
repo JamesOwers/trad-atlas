@@ -1,4 +1,6 @@
-import { bands, roots, listeningNotes, musicianArchive, inactiveActs, Band } from '../../data';
+import { excluded, soundStages, profileUrl } from '../../stages';
+import { onDayChange } from '../../dates';
+import { bands as catalogue, roots, listeningNotes, musicianArchive, inactiveActs, Band } from '../../data';
 import { node, get, element, vector } from '../../dom';
 import { params, included, address, originControls } from '../../common';
 import { songkick, showArtist } from '../../shows';
@@ -7,6 +9,7 @@ import { soundView } from './camera';
 import { createMemberPanel } from '../../profiles/members';
 import { analytics } from '../../analytics';
 
+const bands = catalogue.filter((b) => !excluded.includes(b.id));
 get('jump-gigs', 'button').onclick = () => {
   element('showtitle').scrollIntoView({ block: 'start' });
   element('showtitle').focus({ preventScroll: true });
@@ -108,6 +111,8 @@ function selectBand(b: Band) {
   get('live', 'a').href = b.sk ? 'https://www.songkick.com/artists/' + b.sk : songkick(b);
   profileCounts(b);
   showArtist(b);
+  element('stageSummary').replaceChildren(soundStages(b.id));
+  get('stagesLink', 'a').href = profileUrl(b.id);
   get('permalink', 'a').href = '#' + b.id;
   const row = element('near');
   row.textContent = 'Closest sounds';
@@ -125,6 +130,11 @@ function openBand(b: Band, source = 'sound') {
   if (location.hash !== '#' + b.id) location.hash = b.id;
 }
 function restore() {
+  const id = location.hash.slice(1);
+  if (excluded.includes(id)) {
+    location.replace(profileUrl(id));
+    return;
+  }
   const b = bands.find((a) => a.id === location.hash.slice(1)) || bands[0];
   if (b !== selected) {
     selectBand(b);
@@ -137,7 +147,7 @@ const camera = soundView(svg, draw);
 const labelWidths = new Map<string, number>();
 function draw() {
   const w = Math.floor(svg.getBoundingClientRect().width);
-  if (!w) return;
+  if (!w || !selected) return;
   const small = w < 530,
     h = small ? 488 : Math.round(Math.min(575, w * 0.6 + 60));
   const left = small ? 24 : 40,
@@ -311,8 +321,11 @@ originControls(() => {
   const q = address(new URLSearchParams());
   get('toMap', 'a').href = 'map.html' + q;
   audienceChanged();
-});
+}, bands);
 restore();
+onDayChange(() => {
+  if (selected) element('stageSummary').replaceChildren(soundStages(selected.id));
+});
 window.addEventListener('resize', () => {
   labelWidths.clear();
   draw();

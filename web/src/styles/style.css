@@ -257,9 +257,9 @@ nav.row,
 }
 .switch {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 8px;
-  max-width: 640px;
+  max-width: 870px;
   margin: 18px 0 10px;
 }
 .switch > * {
@@ -1028,4 +1028,29 @@ input[type='date'],
     font-size: 13px;
     text-wrap: balance;
   }
+}
+
+@media (max-width: 760px) {
+  .switch {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .switch > * {
+    flex-direction: row;
+    min-height: 44px;
+  }
+}
+.stage-rank,
+.bill {
+  padding: 0.7rem 0;
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  overflow-wrap: anywhere;
+}
+.bill small {
+  display: block;
+  margin: 0.35rem 0;
+}
+.stage-rank summary,
+.bill summary {
+  cursor: pointer;
+  padding: 0.45rem 0;
 }

@@ -1,3 +1,4 @@
+import { festivalId, profileUrl } from '../../stages';
 import { bands, roots, listings, inactiveActs, towns, position, Row, Point } from '../../data';
 import { node, get, element } from '../../dom';
 import {
@@ -231,6 +232,12 @@ function card(g: Pin) {
   } else if (first[6] && chosen !== g)
     wrap.append(node('small', g.names.join(' · ') || 'Programme to follow'));
   if (chosen === g) {
+    const id = g.type === 'festival' && festivalId(g.title);
+    if (id) {
+      const a = node('a', 'Festival history and previous performers →');
+      a.href = profileUrl(id);
+      wrap.append(a);
+    }
     wrap.append(
       node('small', g.names.length ? g.precision + ' · Choose an artist to see their dates' : g.precision),
     );

@@ -35,7 +35,7 @@ const assert = require('node:assert/strict');
         );
       await p.goto(base);
       await fits();
-      assert.equal(await p.locator('#artist option').count(), 67);
+      assert.equal(await p.locator('#artist option').count(), 65);
       assert.equal(await p.locator('.home a svg[aria-hidden=true]').count(), 3);
       assert.match(await p.locator('#birth').innerText(), /Newcastle upon Tyne/);
       await fits();
@@ -105,8 +105,6 @@ const assert = require('node:assert/strict');
         'related-chronicles',
         'related-de-danann',
         'related-admiral-fallow',
-        'related-vulfpeck',
-        'related-fearless-flyers',
         'lusa',
         'beth-malcolm',
         'ros-t',
@@ -179,10 +177,10 @@ const assert = require('node:assert/strict');
       };
       const bitSizes = await checkSizes();
       const radius = (name) => bitSizes.find((b) => b.name === name).r;
-      assert(radius('Elephant Sessions') > 0.6 * radius('Vulfpeck'));
-      assert(radius('Project Smok') > 0.4 * radius('Vulfpeck'));
+      assert(radius('Elephant Sessions') > 0.6 * bitSizes.at(-1).r);
+      assert(radius('Project Smok') > 0.4 * bitSizes.at(-1).r);
       await p.locator('#measure').selectOption('songkick');
-      assert.equal(await unknown.count(), 23);
+      assert.equal(await unknown.count(), 21);
       await checkSizes();
       await p.locator('#artist').selectOption({ label: 'Skipinnish' });
       await p.locator('#profile-sources summary').click();
@@ -240,6 +238,7 @@ const assert = require('node:assert/strict');
       await p.goto(base + 'map.html?gigs=0&event=2027-06-04%7C%7CFyne+Ales%2C+Achadunan');
       await p.waitForSelector('.chosen');
       assert.match(await p.locator('.chosen .title').innerText(), /FyneFest/);
+      assert.equal(await p.locator('.chosen [href="stages.html?mode=both#fynefest"]').count(), 1);
       assert.equal(await p.locator('.chosen .artistChoice').count(), 0);
       assert.match(await p.locator('.chosen .cal a').first().getAttribute('href'), /20270604%2F20270607/);
       await p.goto(initialMap);
@@ -423,7 +422,7 @@ const assert = require('node:assert/strict');
         await p.goto(base + '?size=songkick&regions=05#related-barrule');
         const examples =
           width === 355 && colorScheme === 'light'
-            ? bands
+            ? bands.filter((b) => !require('../../data/live.json').off_map.includes(b.id))
             : bands.filter((b) =>
                 [
                   'planxty',
@@ -693,6 +692,34 @@ const assert = require('node:assert/strict');
       await p.goto(base + 'about.html');
       assert.doesNotMatch(await p.locator('#sources').textContent(), /2026-12-20|2026-05-28/);
       assert.match(await p.locator('#sources').textContent(), /2026-12-28/);
+      await p.goto(base + '#8564714-talisk');
+      await p.locator('#stageSummary>details>summary').click();
+      await p.locator('#stageSummary .stage-rank summary').first().click();
+      await p.waitForSelector('#stageSummary .bill');
+      await fits();
+      await p.locator('#stagesLink').click();
+      await p.waitForURL('**/stages.html#8564714-talisk');
+      await p.locator('#rows button[aria-label]').first().click();
+      assert.match(await p.locator('#evidence').textContent(), /after decay/);
+      await fits();
+      const dots = p.locator('#drawing [data-id]');
+      const size = await dots.count();
+      assert(size > 1);
+      await p.locator('#cards>details').first().getByRole('button', { name: 'Collapse' }).click();
+      assert.equal(await dots.count(), 1);
+      await p.locator('#undo').click();
+      assert.equal(await dots.count(), size);
+      await p.locator('#mode').selectOption('both');
+      await p.waitForSelector('#drawing [data-id="skye-live"]');
+      await p.goto(base + 'stages.html?mode=both#fynefest');
+      assert.match(
+        await p.locator('#cards>details').first().textContent(),
+        /Previous performers.*Copper Dogs/s,
+      );
+      await fits();
+      await p.goto(base + '#related-vulfpeck');
+      await p.waitForURL('**/stages.html#related-vulfpeck');
+      await p.waitForSelector('#cards [href="network.html#related-vulfpeck"]');
       assert.equal(errors.length, 0);
       console.log('Passed at width', width);
       await p.close();
