@@ -63,3 +63,6 @@ body.expanded{overflow:hidden}
  #skip{font-size:12px}
  .controls .tools{margin-bottom:0}
 }
+#selected{font-weight:650;display:inline-block;margin:0 0 6px}
+#selected:not(:empty)::after{content:" · Profile ↓";font-weight:400;font-size:14px}
+#drawing .picked text:not(.badge){text-decoration:underline;text-underline-offset:3px}

@@ -56,7 +56,7 @@ function browse(on){
   if(on){profiles.search();$('find').focus();}
 }
 $('browse').onclick=()=>browse($('directory').hidden);
-function save(){
+function save(keepLayout=false){
   const q=new URLSearchParams();
   for(const k of filters)if($(k).selectedIndex>0)q.set(k,$(k).value);
   if(view==='route'){
@@ -65,10 +65,17 @@ function save(){
   if(view==='whole')q.set('all','1');
   if(opened.size!==1||!opened.has(focus))q.set('open',[...opened].join(','));
   if(selected!==focus)q.set('pick',selected);
-  const url=location.pathname+'?'+q+'#'+focus;
-  const clean=url.replace('?#','#');
+  const clean=location.pathname+(q.size?'?'+q:'')+'#'+focus;
   if(clean!==location.pathname+location.search+location.hash)history.pushState(null,'',clean);
   $('missing').hidden=true;
+  if(keepLayout){
+    // Inspecting a leaf or a whole-network node keeps the zoom and dragged positions.
+    $('evidence').replaceChildren();
+    $('message').textContent='';
+    $('sheet').scrollTop=0;
+    cards();
+    return;
+  }
   render();
 }
 function load(){
@@ -107,7 +114,7 @@ function toggle(id){
       animate=true;
     }
   }
-  selected=id;save();
+  selected=id;save(!animate);
 }
 $('undo').onclick=()=>{
   if(!undo.length)return;
@@ -161,6 +168,11 @@ document.addEventListener('keydown',e=>{
 });
 // The fragment stores the selected act or person. Move keyboard focus
 // without letting the in-page shortcut overwrite that shareable selection.
+$('selected').onclick=event=>{
+  event.preventDefault();
+  const summary=$('cards').querySelector('summary');
+  if(summary){summary.parentElement.open=true;summary.focus();summary.scrollIntoView({block:'start'});}
+};
 $('skip').onclick=event=>{
   event.preventDefault();
   $('connections').focus({preventScroll:true});
@@ -201,6 +213,8 @@ function action(id){
 }
 function cards(){
   const list=$('cards');list.replaceChildren();
+  $('selected').textContent=ids.includes(selected)?labels.get(selected):'';
+  for(const dot of $('drawing').querySelectorAll('[data-id]'))dot.classList.toggle('picked',dot.dataset.id===selected);
   const order=[...ids].sort((a,b)=>labels.get(a).localeCompare(labels.get(b),'en'));
   if(order.includes(selected))order.unshift(...order.splice(order.indexOf(selected),1));
   for(const id of order){
@@ -353,6 +367,7 @@ function draw(){
   for(const [id,p] of points){
     const g=svg('g',root,{transform:'translate('+p.x+' '+p.y+')'});
     nodes.set(id,g);g.dataset.id=id;
+    g.classList.toggle('picked',selected===id);
     const r=11+Math.min(16,Math.sqrt(graph.adj.get(id)?.size||0)*4);
     if(view==='grow'?opened.has(id):id===selected||id===to)svg('circle',g,{r:r+6,fill:'none',stroke:'var(--ink)','stroke-width':1.5});
     const b=mapped.get(id);
@@ -370,6 +385,7 @@ function draw(){
         pathLength:colors.length,'stroke-dasharray':'1 '+(colors.length-1),'stroke-dashoffset':-i,transform:'rotate(-90)'}));
       svg('title',g,{}).textContent=instruments.map(creditLabel).join(', ')||'Instrument unspecified';
     }
+    svg('circle',g,{class:'hit',r:Math.max(26,r+6),fill:'transparent'});
     const lines=[''];
     for(const word of names.get(id).split(' ')){
       if(lines.at(-1)&&lines.at(-1).length+word.length>16)lines.push('');
@@ -443,14 +459,13 @@ plot.onpointermove=e=>{
   const prev=touches.get(e.pointerId);if(!prev)return;
   const dx=e.clientX-prev.clientX,dy=e.clientY-prev.clientY;
   if(!moved&&Math.hypot(dx,dy)<5)return;
-  moved=true;plot.setPointerCapture(e.pointerId);
+  moved=true;cancelAnimationFrame(frame);plot.setPointerCapture(e.pointerId);
   if(touches.size===2){
     const other=[...touches.values()].find(t=>t.pointerId!==e.pointerId);
     const distance=t=>Math.hypot(t.clientX-other.clientX,t.clientY-other.clientY);
     const rect=plot.getBoundingClientRect();
     zoom(distance(e)/(distance(prev)||1),other.clientX-rect.left,other.clientY-rect.top);
   }else if(drag){
-    cancelAnimationFrame(frame);
     const p=points.get(drag);p.x+=dx/scale;p.y+=dy/scale;repaint();
   }else{x+=dx;y+=dy;project();}
   touches.set(e.pointerId,e);

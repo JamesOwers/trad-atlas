@@ -353,7 +353,7 @@ const base='http://127.0.0.1:8080/';
    await p.goto(base+'network.html#related-barrule');
    await p.locator('#drawing circle').first().waitFor();
    await fits();
-   const dot=id=>p.locator('#drawing [data-id="'+id+'"] circle').first();
+   const dot=id=>p.locator('#drawing [data-id="'+id+'"] circle.hit').first();
    await p.emulateMedia({reducedMotion:'reduce'});
    await dot('m-adam-rhodes').click();
    assert(await dot('9115129-imar').count());

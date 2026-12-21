@@ -148,7 +148,14 @@ their source-specific roster or role and dates. A musician may appear in several
 groups, with a unique person count in the fold heading. Linked acts are joined
 by person ID. Returning with browser history restores the originating link.
 
-## Musician directory
+## Musician network and profiles
+
+The fragment identifies the starting point. The open query parameter contains
+expanded IDs and pick identifies the selected card. Explore follows expanded
+nodes from the root, then draws all edges among the resulting visible IDs.
+Shortest path uses to or path=1, and all=1 opens the whole filtered network.
+Keep musicians.html as a redirect for links shared before the move.
+
 
 Use network.html#m-adam-rhodes as the URL pattern. Preserve the person ID
 when editing a name. Only join credits and facts by person ID, even when
