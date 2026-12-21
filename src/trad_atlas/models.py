@@ -158,7 +158,7 @@ class Reference(Record):
     regions: list[Text]
     towns: dict[str, Point]
     venues: dict[str, Point]
-    relatedActs: dict[str, Text]
+    relatedActs: dict[ID, Text]
     instruments: list[ID]
 
 
@@ -172,7 +172,7 @@ class Catalogue(Record):
     musicians: list[Musician]
     events: list[Event]
     credits: list[Credit]
-    sources: dict[str, Source]
+    sources: dict[ID, Source]
     reference: Reference
 
     @model_validator(mode="after")

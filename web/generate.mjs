@@ -4,6 +4,11 @@ const schema = JSON.parse(await readFile('../data/schemas/catalogue.json', 'utf8
 // Translate JSON Schema 2020 tuple syntax for the Draft 7 compiler.
 function adapt(node) {
   if (!node || typeof node !== 'object') return;
+  // TypeScript index signatures cannot express a key regex. Validation runs in Python.
+  if (node.patternProperties && Object.keys(node.patternProperties).length === 1) {
+    node.additionalProperties = Object.values(node.patternProperties)[0];
+    delete node.patternProperties;
+  }
   if (node.prefixItems) {
     node.items = node.prefixItems;
     delete node.prefixItems;

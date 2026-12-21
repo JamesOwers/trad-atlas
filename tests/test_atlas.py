@@ -1,0 +1,129 @@
+import io
+import json
+import shutil
+from datetime import date
+
+import pytest
+
+from trad_atlas import analytics, refresh
+from trad_atlas.catalogue import DATA, ROOT, load
+from trad_atlas.cli import app
+from trad_atlas.models import Catalogue
+
+
+def test_add_act_dry_run(tmp_path):
+    """Promote a real research ID in a throwaway fixture using synthetic values."""
+    shutil.copytree(DATA, tmp_path / "data")
+    root = tmp_path / "data"
+    baseline = load(root)
+    reference = baseline.reference
+    key, name = next(iter(reference.relatedActs.items()))
+    before = [c for c in baseline.credits if c.act == key]
+    assert before
+    act = baseline.acts[0].model_dump(mode="json")
+    act.update(
+        id=key,
+        name=name,
+        order=max(a.order for a in baseline.acts) + 1,
+        context=None,
+        recording=None,
+        inactive=None,
+        bandsintown=None,
+        songkick=None,
+        gigs2026=None,
+    )
+    act["origin"].update(
+        source="https://example.org/fixture", label="Synthetic test", conflict=None
+    )
+    act["editorial"]["note"] = "Fixture"
+    file = root / "acts" / f"{key}.json"
+    file.write_text(json.dumps(act))
+    with pytest.raises(ValueError, match="duplicate ID"):
+        load(root)
+    del reference.relatedActs[key]
+    (root / "reference.json").write_text(reference.model_dump_json())
+    assert [c for c in load(root).credits if c.act == key] == before
+
+
+@pytest.mark.parametrize(
+    "section,key,value",
+    [
+        ("credits", "sources", []),
+        ("credits", "sources", ["unknown"]),
+        ("credits", "at", "2026-02-29"),
+        ("events", "acts", ["unknown"]),
+        ("events", "source", ""),
+        ("acts", "id", "bad id"),
+    ],
+)
+def test_bad_data(section, key, value):
+    d = load().model_dump(mode="json")
+    d[section][0][key] = value
+    with pytest.raises(ValueError):
+        Catalogue.model_validate_json(json.dumps(d))
+
+
+def test_cache(tmp_path, monkeypatch):
+    output = tmp_path / "events.json"
+    output.write_text("previous")
+
+    def unavailable(*args):
+        raise OSError()
+
+    delays = []
+    monkeypatch.setattr(refresh.time, "sleep", delays.append)
+    monkeypatch.setattr(refresh, "download", unavailable)
+    with pytest.raises(RuntimeError, match="All feeds"):
+        refresh.gigs(output=output)
+    assert delays == [0, 6, 18, 35] and output.read_text() == "previous"
+
+    def mock(url, timeout):
+        if "skipinnish" in url:
+            return "<p>11 Mar 2099 Hall · Scotland Buy</p>".encode()
+        return b'{"events":[{"name":"Test","id":"test","private":1,"relations":[{"artist":{"name":"Talisk","junk":1}}]}]}'
+
+    monkeypatch.setattr(refresh, "download", mock)
+    app(["refresh", "gigs", "--dry-run", "--output", str(output)], result_action="return_value")
+    assert output.read_text() == "previous"
+    app(["refresh", "gigs", "--output", str(output)], result_action="return_value")
+    cache = json.loads(output.read_text())
+    assert cache["events"] == [
+        dict(name="Test", id="test", relations=[dict(artist=dict(name="Talisk"))])
+    ]
+    assert cache["tours"] == {"Skipinnish": [["2099-03-11", "Hall", "Scotland"]]}
+    monkeypatch.setattr(refresh, "musicbrainz", lambda *_: None)
+    refresh.gigs(output=output)
+    assert json.loads(output.read_text())["events"] is None
+
+
+def test_private_export(monkeypatch):
+    def fake(request, timeout):
+        assert "Authorization" not in request.headers
+        assert request.unredirected_hdrs["Authorization"] == "Bearer test-token"
+        return io.BytesIO(
+            b'{"hits":[{"path_id":3,"event":true,"path":"=bad","stats":[{"day":"2026-12-20","daily":3}]}],"more":false}'
+        )
+
+    monkeypatch.setattr(analytics, "urlopen", fake)
+    day = date(2026, 12, 20)
+    assert list(analytics.daily_counts(day, day, "test-token")) == [
+        ("2026-12-20", "event", "'=bad", 3)
+    ]
+
+
+def test_skills():
+    expected: set[str] = set(
+        "add-act discover-related-acts research-musicians refresh-gigs update-audience publish-changelog validate-changes create-feature-issue review-sound-placement audit-data-quality review-pr".split()
+    )
+    for path in (ROOT / ".agents/skills").glob("*/SKILL.md"):
+        name = path.parent.name
+        if name not in expected:
+            continue
+        expected.remove(name)
+        text = path.read_text()
+        assert text.startswith(f"---\nname: {name}\ndescription: ")
+        assert all(
+            "## " + section in text
+            for section in ("Inputs", "Steps", "Output", "Validation", "Human review")
+        )
+    assert not expected

@@ -623,9 +623,11 @@
           "type": "object"
         },
         "relatedActs": {
-          "additionalProperties": {
-            "pattern": "\\S",
-            "type": "string"
+          "patternProperties": {
+            "^[a-z0-9]+(-[a-z0-9]+)*$": {
+              "pattern": "\\S",
+              "type": "string"
+            }
           },
           "title": "Relatedacts",
           "type": "object"
@@ -734,8 +736,10 @@
       "type": "array"
     },
     "sources": {
-      "additionalProperties": {
-        "$ref": "#/$defs/Source"
+      "patternProperties": {
+        "^[a-z0-9]+(-[a-z0-9]+)*$": {
+          "$ref": "#/$defs/Source"
+        }
       },
       "title": "Sources",
       "type": "object"
