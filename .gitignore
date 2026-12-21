@@ -9,3 +9,4 @@ web/src/generated/data.ts
 *.csv
 .env*
 test-results/
+web/test-dist/

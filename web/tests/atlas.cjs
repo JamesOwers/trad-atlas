@@ -1,0 +1,666 @@
+const { launch, base } = require('./browser.cjs');
+const assert = require('node:assert/strict');
+(async () => {
+  const browser = await launch();
+  try {
+    for (const width of [355, 390, 1280]) {
+      const p = await browser.newPage({ viewport: { width, height: 850 } });
+      p.setDefaultTimeout(7000);
+      const errors = [];
+      p.on('pageerror', (err) => {
+        console.log(err.message);
+        errors.push(err.message);
+      });
+      p.on('console', (msg) => {
+        if (msg.type() === 'error') console.log(msg.text().slice(0, 200));
+      });
+      await p.clock.setFixedTime(new Date('2026-12-20T12:00:00Z'));
+      await p.route('https://tile.openstreetmap.org/**', (route) =>
+        route.fulfill({
+          status: 200,
+          contentType: 'image/png',
+          body: Buffer.from(
+            'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=',
+            'base64',
+          ),
+        }),
+      );
+      await p.route('https://raw.githubusercontent.com/**', (route) =>
+        route.fulfill({ json: { date: '2026-12-20', events: [], tours: {} } }),
+      );
+      const fits = async () =>
+        assert(
+          await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
+          'Unexpected horizontal scroll at ' + width + ' on ' + p.url(),
+        );
+      await p.goto(base);
+      await fits();
+      assert.equal(await p.locator('#artist option').count(), 62);
+      assert.equal(await p.locator('.home a svg[aria-hidden=true]').count(), 3);
+      assert.match(await p.locator('#birth').innerText(), /Newcastle upon Tyne/);
+      await fits();
+      const field = p.locator('#field'),
+        scale = p.locator('#soundScale');
+      await field.evaluate((el) => el.scrollIntoView({ block: 'center' }));
+      const bounds = await field.boundingBox(),
+        cx = bounds.x + bounds.width / 2,
+        cy = bounds.y + bounds.height / 2;
+      const position = () => p.evaluate(() => bands[0].cx);
+      const before = await position();
+      await field.press('+');
+      assert.equal(await scale.innerText(), '150%');
+      await field.press('ArrowRight');
+      await p.waitForFunction((x) => bands[0].cx < x, before);
+      const shifted = await position();
+      await p.mouse.move(cx, cy);
+      await p.mouse.down();
+      await p.mouse.move(cx + 35, cy + 10, { steps: 4 });
+      await p.mouse.up();
+      await p.waitForFunction((x) => bands[0].cx > x + 10, shifted);
+      assert.equal(await p.locator('#artist').inputValue(), '5502348-elephant-sessions');
+      await field.focus();
+      await p.mouse.wheel(0, -100);
+      await p.waitForFunction(() => parseInt(document.getElementById('soundScale').textContent) > 150);
+      await field.press('0');
+      await p.waitForFunction((x) => Math.abs(bands[0].cx - x) < 0.01, before);
+      if (width === 355) {
+        const session = await p.context().newCDPSession(p);
+        const touch = (type, r) =>
+          session.send('Input.dispatchTouchEvent', {
+            type,
+            touchPoints: r
+              ? [
+                  { x: cx - r, y: cy, id: 1 },
+                  { x: cx + r, y: cy, id: 2 },
+                ]
+              : [],
+          });
+        await touch('touchStart', 35);
+        for (const r of [45, 60, 80]) await touch('touchMove', r);
+        await touch('touchEnd', 0);
+        assert(parseInt(await scale.innerText()) > 150);
+        assert.equal(await p.locator('#artist').inputValue(), '5502348-elephant-sessions');
+        await session.detach();
+      }
+      await p.locator('#zoomIn').click();
+      await p.locator('#fitSound').click();
+      await p.waitForFunction(() => document.querySelectorAll('#field [data-act]').length === bands.length);
+      assert.equal(await scale.innerText(), '100%');
+      assert.equal(await field.evaluate((el) => getComputedStyle(el).touchAction), 'pan-y');
+      await fits();
+      const promoted = [
+        'related-sian',
+        'related-barrule',
+        'related-king-chiaullee',
+        'related-mabon',
+        'related-treacherous-orchestra',
+        'related-croft-no-five',
+        'related-rant',
+        'related-the-poozies',
+        'related-ciaran-ryan-band',
+      ];
+      const additions = [
+        ...promoted,
+        'related-lau',
+        'related-chronicles',
+        'related-de-danann',
+        'related-admiral-fallow',
+        'related-vulfpeck',
+        'related-fearless-flyers',
+        'lusa',
+        'beth-malcolm',
+        'ros-t',
+        'dlu',
+        'claire-hastings',
+        'siobhan-miller',
+        'fara',
+        'session-a9',
+        'shunya',
+      ];
+      assert.equal(await p.locator('#artist option[value="blazin-fiddles"]').count(), 1);
+      for (const id of [...additions, 'blazin-fiddles']) {
+        await p.locator('#artist').selectOption(id);
+        assert.equal(new URL(p.url()).hash, '#' + id);
+        assert.equal(await p.locator('#near button').count(), 3);
+        assert.match(await p.locator('#birth').innerText(), /↗/);
+        assert.equal(await p.locator('#birth svg').count(), 1);
+        assert.equal(await p.locator('#artistMap').getAttribute('href'), 'map.html?acts=' + id + '&fit=1');
+        assert.equal(await p.locator('#networkAct').getAttribute('href'), 'network.html#' + id);
+        if (promoted.includes(id)) {
+          assert.match(await p.locator('#context').getAttribute('href'), /^https:\/\//);
+          assert.equal(
+            await p.locator('#credits').getAttribute('href'),
+            'about.html?act=' + id + '#musicians',
+          );
+          assert.match(
+            await p.locator('#recording').getAttribute('href'),
+            /^https:\/\/(music\.apple\.com|[\w-]+\.bandcamp\.com)\//,
+          );
+        } else if (id.startsWith('related-')) {
+          assert.match(await p.locator('#recording').getAttribute('href'), /^https:\/\//);
+          if (id === 'related-admiral-fallow')
+            assert.match(await p.locator('#dates').innerText(), /Celtic Connections/);
+        } else if (id !== 'blazin-fiddles')
+          assert.match(await p.locator('#recording').getAttribute('href'), /\.bandcamp\.com\//);
+        if (id === 'shunya')
+          assert.match(await p.locator('#listen').getAttribute('href'), /5MZshcD6Lsw7qjVsDyi0c5/);
+        if (id === 'related-sian') {
+          assert.match(await p.locator('#dates').innerText(), /Celtic Connections/);
+          assert.match(await p.locator('#dates').innerText(), /Skye Live/);
+        }
+        if (id === 'lusa') assert.match(await p.locator('#dates').innerText(), /Skye Live/);
+        if (id === 'beth-malcolm') assert.match(await p.locator('#dates').innerText(), /Paisley/);
+        await fits();
+      }
+      const unknown = p.locator('#field circle[stroke-dasharray="3 3"]');
+      assert.equal(await p.locator('#measure').inputValue(), 'bandsintown');
+      assert.equal(await unknown.count(), 10);
+      const checkSizes = async () => {
+        const sizes = await p.evaluate(() =>
+          bands
+            .filter((b) => fans(b) !== null)
+            .map((b) => ({
+              name: b.name,
+              n: fans(b),
+              r: Number(
+                document
+                  .querySelector('#field [data-act="' + b.id + '"] circle:last-of-type')
+                  .getAttribute('r'),
+              ),
+            }))
+            .sort((a, b) => a.n - b.n),
+        );
+        const largest = sizes.at(-1).r;
+        assert(Math.abs(largest - (width < 530 ? 14 : 21)) < 0.01);
+        for (let i = 1; i < sizes.length; i++) {
+          if (sizes[i].n > sizes[i - 1].n) assert(sizes[i].r > sizes[i - 1].r);
+        }
+        return sizes;
+      };
+      const bitSizes = await checkSizes();
+      const radius = (name) => bitSizes.find((b) => b.name === name).r;
+      assert(radius('Elephant Sessions') > 0.6 * radius('Vulfpeck'));
+      assert(radius('Project Smok') > 0.4 * radius('Vulfpeck'));
+      await p.locator('#measure').selectOption('songkick');
+      assert.equal(await unknown.count(), 22);
+      await checkSizes();
+      await p.locator('#artist').selectOption({ label: 'Skipinnish' });
+      await p.locator('#profile-sources summary').click();
+      assert.match(await p.locator('#counts').innerText(), /9,218/);
+      assert.match(await p.locator('#live').getAttribute('href'), /51402-skipinnish/);
+      assert.match(p.url(), /size=songkick#skipinnish$/);
+      await p.reload();
+      assert.equal(await p.locator('#measure').inputValue(), 'songkick');
+      assert.equal(await p.locator('#artist').inputValue(), 'skipinnish');
+      await p.locator('#measure').selectOption('bandsintown');
+      assert.equal(await unknown.count(), 10);
+      await p.reload();
+      assert.equal(await p.locator('#measure').inputValue(), 'bandsintown');
+      await p.locator('#artist').selectOption({ label: 'MAL' });
+      await p.locator('#profile-sources summary').click();
+      assert.match(await p.locator('#counts .measured').innerText(), /12 followers/);
+      await p.locator('#artist').selectOption({ label: 'KINTRA' });
+      await p.locator('#profile-sources summary').click();
+      assert.match(await p.locator('#counts .measured').innerText(), /unavailable/);
+      await fits();
+      await p.locator('#measure').selectOption('songkick');
+      const checkControls = async () => {
+        assert.equal(await p.locator('#origins button').count(), 1);
+        assert.equal(await p.locator('.originFilter[open]').count(), 0);
+        assert(
+          await p.evaluate(() =>
+            [...document.querySelectorAll('.switch>*')].every((el) => el.offsetHeight >= 44),
+          ),
+        );
+        await p.locator('.originFilter summary').click();
+        assert.equal(await p.locator('#origins input').count(), 6);
+        await fits();
+      };
+      await checkControls();
+      await p
+        .locator('#origins')
+        .getByRole('checkbox', { name: /Scotland/ })
+        .uncheck();
+      assert((await p.locator('#field g[opacity="0.1"]').count()) > 0);
+      await p.locator('#origins').getByText('Select all', { exact: true }).click();
+      await p.locator('.originFilter summary').click();
+      await p.locator('#artist').selectOption({ label: 'Talisk' });
+      assert.match(await p.locator('#birth').innerText(), /Glasgow/);
+      assert.match(await p.locator('.cal a').first().getAttribute('href'), /calendar.google.com/);
+      await p.locator('#toMap').click();
+      await p.waitForSelector('.pin');
+      await checkControls();
+      await p.locator('.originFilter summary').click();
+      await fits();
+      assert(
+        await p.evaluate(() => ['Glasgow', 'Edinburgh'].every((t) => map.getBounds().contains(towns[t]))),
+      );
+      assert(await p.evaluate(() => !map.getBounds().contains(towns.Inverness)));
+      await p.getByRole('button', { name: 'Celtic Connections', exact: true }).click();
+      assert.equal(await p.locator('.chosen .performance').count(), 16);
+      assert((await p.locator('#map .leaflet-overlay-pane path').count()) > 1);
+      await p.locator('#lines').click();
+      await p.reload();
+      await p.waitForSelector('.chosen');
+      assert((await p.locator('.pin.muted').count()) > 0);
+      await p.locator('.pin.active').click();
+      assert.equal(await p.locator('.pin.muted,.card.muted,.pin.active').count(), 0);
+      await p.getByRole('button', { name: 'Celtic Connections', exact: true }).click();
+      await p.locator('.chosen .artistChoice').filter({ hasText: 'Talisk' }).click();
+      assert.match(await p.locator('#total').innerText(), /4 events for Talisk/);
+      assert((await p.locator('.pin.linked').count()) > 0);
+      assert((await p.locator('.pin.muted').count()) > 0);
+      assert((await p.locator('.card.muted').count()) > 0);
+      assert.equal(await p.locator('.card:not(.muted) .title').count(), 4);
+      const festival = p.locator('.card').filter({ hasText: 'Celtic Connections' }).first();
+      assert.match(await festival.innerText(), /30 Jan 2027/);
+      assert.match(await festival.locator('.cal a').first().getAttribute('href'), /20270130T193000/);
+      await p.locator('#lines').click();
+      await p.reload();
+      await p.locator('.pin.active.origin').click();
+      assert.equal(await p.locator('.pin.muted,.pin.active,.card.chosen').count(), 0);
+      await p.locator('#homes').check();
+      await p.locator('#results .artistChoice').filter({ hasText: 'Talisk' }).click();
+      await p.locator('.chosen .artistChoice').click();
+      assert.equal(await p.locator('.pin.active').count(), 0);
+      await p.locator('#homes').uncheck();
+      await p.locator('#town').fill('Edinburgh');
+      await p.locator('#search button').click();
+      assert.equal(await p.locator('#radius').inputValue(), '25');
+      assert(await p.locator('#results').getByText('Usher Hall', { exact: false }).count());
+      await p.locator('#world').click();
+      assert(
+        await p.evaluate(() => events.every((g) => map.getBounds().contains(g.point))),
+        'Worldwide must include Australia and Alaska',
+      );
+      await p.locator('#homes').check();
+      await fits();
+      assert(
+        await p.evaluate(
+          (ids) =>
+            ids.every((id) =>
+              pins.some((pin) => pin.type === 'origin' && pin.title === bands.find((b) => b.id === id).name),
+            ),
+          additions,
+        ),
+      );
+      await p.goto(base + 'map.html?acts=skipinnish&fit=1');
+      await p.waitForSelector('.pin');
+      assert.equal(await p.locator('.card .title').count(), 7);
+      await p.evaluate(() => map.setView(towns.Glasgow, 16, { animate: false }));
+      await p.locator('#map .pin.origin').first().click();
+      assert.equal(await p.locator('.pin.active.origin').count(), 1);
+      await p.locator('.pin.active.origin').click();
+      await p.locator('#fit').click();
+      await p.locator('#period').selectOption('custom');
+      await p.locator('#first').fill('2027-06-01');
+      await p.locator('#last').fill('2027-06-06');
+      assert.equal(await p.locator('.card .title').count(), 3);
+      await p.locator('.card .title').first().click();
+      assert.match(
+        await p.locator('.chosen .cal a').first().getAttribute('href'),
+        /dates=20270603%2F20270604/,
+      );
+      await p.goto(base + 'about.html');
+      assert.equal(await p.locator('#rootSources li').count(), 62);
+      assert.equal(await p.locator('#profiles li').count(), 40);
+      assert.equal(await p.locator('#bitProfiles li').count(), 52);
+      await p.locator('#credit-summary').focus();
+      await p.keyboard.press('Enter');
+      const choose = p.locator('#credit-picker');
+      assert.equal(await choose.locator('optgroup').first().locator('option').count(), 62);
+      assert.equal(await choose.locator('optgroup').last().locator('option').count(), 2);
+      await choose.selectOption('planxty');
+      const ledger = p.locator('#credit-evidence');
+      assert.equal(await ledger.getByText('Bill Whelan', { exact: true }).count(), 2);
+      assert.match(await ledger.innerText(), /1983-04-16/);
+      await choose.selectOption('beth-malcolm');
+      assert.match(await ledger.innerText(), /Dorian Cloudsley/);
+      assert(await ledger.locator('a[href*="bandcamp.com/album/folkmosis"]').count());
+      await choose.selectOption('blazin-fiddles');
+      await ledger.locator('summary').click();
+      assert.match(await ledger.innerText(), /Birsay/);
+      await fits();
+      await choose.selectOption('related-barrule');
+      assert.match(await ledger.innerText(), /Adam Rhodes/);
+      await fits();
+      await p.goto(base + '#related-sian');
+      await p.locator('#profile-sources summary').click();
+      await p.locator('#credits').click();
+      await p.waitForURL(base + 'about.html?act=related-sian#musicians');
+      await choose.waitFor({ state: 'visible' });
+      assert.equal(await choose.inputValue(), 'related-sian');
+      assert(await ledger.isVisible());
+      assert.match(await ledger.innerText(), /Innes White/);
+      await fits();
+      // Exercise the guide with keyboard controls and the same fixed catalogue as the maps.
+      const enter = async (locator) => {
+        await locator.focus();
+        await p.keyboard.press('Enter');
+      };
+      const openExample = async (id) => {
+        await p.goto(base + 'guide.html#' + id);
+        await fits();
+        await enter(p.locator('#' + id + ' .try'));
+        await p.waitForURL((url) => !url.pathname.endsWith('guide.html'));
+      };
+      await enter(p.getByRole('link', { name: 'Quick start', exact: true }));
+      await p.waitForURL(base + 'guide.html');
+      await enter(p.getByRole('link', { name: 'What’s new', exact: true }));
+      await p.waitForURL(base + 'changelog.html');
+      await fits();
+      const catalogue = new Map(require('../src/data.ts').bands.map((b) => [b.id, b.name]));
+      const dates = await p.locator('section time').evaluateAll((nodes) => nodes.map((t) => t.dateTime));
+      assert(dates.length);
+      assert.deepEqual(dates, [...dates].sort().reverse());
+      for (const date of dates) assert.equal(new Date(date).toISOString().slice(0, 10), date);
+      const additionsLinks = await p
+        .locator('.new-acts a')
+        .evaluateAll((nodes) => nodes.map((a) => [a.getAttribute('href'), a.textContent]));
+      assert(additionsLinks.length >= 18);
+      for (const [href, name] of additionsLinks) {
+        assert.match(href, /^\.\/#[-a-z0-9]+$/);
+        assert.equal(catalogue.get(href.slice(3)), name);
+      }
+      await enter(p.locator('.new-acts a[href="./#related-rant"]'));
+      await p.waitForSelector('#near button');
+      assert.equal(await p.locator('#artist').inputValue(), 'related-rant');
+      await openExample('sounds');
+      assert.equal(await p.locator('#artist').inputValue(), '8564714-talisk');
+      await enter(p.locator('#near button').first());
+      assert.notEqual(await p.locator('#artist').inputValue(), '8564714-talisk');
+      await openExample('gigs');
+      await p.waitForSelector('.pin');
+      assert.equal(await p.locator('#radius').inputValue(), '25');
+      assert(await p.evaluate(() => map.distance(centre, towns.Edinburgh) < 100));
+      await p.locator('#period').selectOption('1m');
+      await p.locator('#period').selectOption('');
+      await enter(p.locator('.card .expand').first());
+      await p.locator('.chosen .cal a[href*="calendar.google.com"]').first().waitFor();
+      await openExample('connections');
+      await p.waitForSelector('.pin');
+      assert(await p.locator('#homes').isChecked());
+      assert(!(await p.locator('#gigs').isChecked()));
+      await enter(p.locator('.card .title').first());
+      await enter(p.locator('#lines'));
+      await enter(p.locator('.chosen .artistChoice').first());
+      assert.equal(await p.locator('#lines').innerText(), 'Show all dates');
+      await p.keyboard.press('Escape');
+      assert(await p.locator('#close').isHidden());
+      // Profile folds and sourced musician links, including browser history.
+      for (const colorScheme of ['light', 'dark']) {
+        await p.emulateMedia({ colorScheme });
+        // All acts have a status and the unique credited-person count.
+        const { bands } = require('../src/data.ts');
+        const archive = require('../src/profiles/archive.ts').buildArchive(
+          require('../src/data.ts').musicianArchive,
+          bands,
+        );
+        await p.goto(base + '?size=songkick&regions=05#related-barrule');
+        const examples =
+          width === 355 && colorScheme === 'light'
+            ? bands
+            : bands.filter((b) =>
+                [
+                  'planxty',
+                  'related-sian',
+                  'related-mabon',
+                  'related-king-chiaullee',
+                  '8564714-talisk',
+                  'lusa',
+                ].includes(b.id),
+              );
+        for (const b of examples) {
+          if ((await p.locator('#artist').inputValue()) !== b.id)
+            await p.locator('#artist').selectOption(b.id);
+          assert(!(await p.locator('#members').evaluate((e) => e.open)));
+          await enter(p.locator('#members>summary'));
+          const count = new Set(archive.byAct.get(b.id).map((r) => r.person)).size;
+          assert.equal(
+            await p.locator('#member-count').innerText(),
+            count ? count + ' credited' : 'Awaiting research',
+          );
+          assert.equal(await p.locator('#members-title').innerText(), b.name);
+          if (count) assert(await p.locator('#member-list .credit-links a').count());
+          await fits();
+          // Close before selecting the next act (also covers same selection).
+          await enter(p.locator('#members>summary'));
+        }
+        await p.goto(base + '?size=songkick&regions=05#related-barrule');
+        await enter(p.locator('#members>summary'));
+        assert.match(await p.locator('#member-list').innerText(), /Inactive · partial historical credits/);
+        assert.match(await p.locator('#member-list').innerText(), /Adam Rhodes/);
+        const imar = p.locator('#member-list a[data-act="9115129-imar"]').first();
+        assert.match(await imar.innerText(), /Ímar/);
+        await fits();
+        await enter(imar);
+        await p.waitForFunction(() => document.getElementById('artist').value === '9115129-imar');
+        assert.equal(new URL(p.url()).search, '?size=songkick&regions=05');
+        assert(await p.locator('#members').evaluate((e) => e.open));
+        await fits();
+        await p.goBack();
+        await p.waitForFunction(() => document.getElementById('artist').value === 'related-barrule');
+        assert(await p.locator('#members').evaluate((e) => e.open));
+        assert(await imar.evaluate((e) => e === document.activeElement));
+        assert.equal(await p.locator('#measure').inputValue(), 'songkick');
+        await p.goForward();
+        await p.waitForFunction(() => document.getElementById('artist').value === '9115129-imar');
+        await p.locator('#artist').selectOption('8564714-talisk');
+        await enter(p.locator('#members>summary'));
+        await enter(p.locator('#member-list summary').filter({ hasText: 'Former members & history' }));
+        assert.match(await p.locator('#member-list').innerText(), /Left 2021-09/);
+        assert.match(await p.locator('#member-list').innerText(), /Hayley Keenan/);
+        await fits();
+        await p.locator('#artist').selectOption('related-sian');
+        await enter(p.locator('#members>summary'));
+        const guest = p.locator('#member-list summary').filter({ hasText: 'Guests & recordings' });
+        assert(await guest.isVisible());
+        await enter(guest);
+        const recording = p
+          .locator('#member-list section')
+          .filter({ hasText: 'Araon · album credits' })
+          .first();
+        assert.match(await recording.innerText(), /Recording credit/);
+        assert.match(await recording.innerText(), /Innes Strachan/);
+        assert(await recording.locator('a[data-act="lusa"]').count());
+        await fits();
+        await p.locator('#artist').selectOption('related-treacherous-orchestra');
+        await enter(p.locator('#members>summary'));
+        assert.match(await p.locator('#member-list').innerText(), /Archive only/);
+        assert.match(
+          await p.locator('#member-list a').filter({ hasText: 'Babelfish' }).getAttribute('href'),
+          /about.html\?act=related-babelfish/,
+        );
+        await fits();
+      }
+      await p.goto(base + '?size=songkick&regions=05#related-barrule');
+      await enter(p.locator('#members>summary'));
+      const adam = p.locator('.person-link').filter({ hasText: 'Adam Rhodes' });
+      await enter(adam);
+      await p.waitForURL(base + 'network.html#m-adam-rhodes');
+      await p.locator('#cards details[open]').waitFor();
+      assert.match(await p.locator('#cards summary').first().innerText(), /Adam Rhodes/);
+      assert.equal(await p.locator('.timeline li').count(), 5);
+      assert.match(await p.locator('.timeline').innerText(), /Undated credits/);
+      await fits();
+      await p.goBack();
+      await adam.waitFor();
+      assert.equal(await p.locator('#measure').inputValue(), 'songkick');
+      await p.goto(base + 'musicians.html');
+      await p.waitForURL(base + 'network.html?browse=1');
+      await p.locator('#find').waitFor();
+      await fits();
+      const directory = p.locator('#people li');
+      const all = require('../src/data.ts').musicianArchive;
+      assert.equal(await directory.count(), Object.keys(all.people).length);
+      for (const [query, id] of [
+        ['imar bouzouki', 'm-adam-rhodes'],
+        ['Shunya', 'm-alan-keary'],
+        ['production LUSA', 'm-innes-strachan'],
+      ]) {
+        await p.locator('#find').fill(query);
+        assert(await p.locator('#people a[href="network.html#' + id + '"]').count());
+      }
+      await p.locator('#find').fill('Bill Whelan');
+      await enter(directory.locator('a').first());
+      await p.locator('#cards details[open]').waitFor();
+      assert.deepEqual(await p.locator('.when').allTextContents(), ['Joined 1980 · Left 1981', '1983-04-16']);
+      await enter(p.locator('#browse'));
+      assert.equal(await p.locator('#find').inputValue(), 'Bill Whelan');
+      await p.locator('#clear').click();
+      await p.goto(base + 'musicians.html#m-innes-strachan');
+      await p.waitForURL(base + 'network.html#m-innes-strachan');
+      await p.reload();
+      await p.locator('#cards details[open]').waitFor();
+      assert.match(await p.locator('.timeline').innerText(), /Live line-up/);
+      assert.match(await p.locator('.timeline').innerText(), /Recording credit/);
+      await p.evaluate(() =>
+        Object.defineProperty(navigator, 'clipboard', { value: undefined, configurable: true }),
+      );
+      await enter(p.locator('#copy'));
+      assert.equal(await p.locator('#message input').inputValue(), base + 'network.html#m-innes-strachan');
+      await fits();
+      await p.goto(base + 'musicians.html#missing');
+      await p.locator('#missing').waitFor();
+      await p.emulateMedia({ colorScheme: 'light' });
+      if (width === 355) {
+        // Compare every rendered credit and its evidence with the archive, without network requests.
+        const failures = await p.evaluate(() => {
+          const a = buildArchive(musicianArchive, bands),
+            errors = [];
+          const date = (r) => r.at || r.start || r.end || 'z';
+          for (const [id, records] of a.byPerson) {
+            history.replaceState(null, '', '#' + id);
+            window.dispatchEvent(new PopStateEvent('popstate'));
+            const entries = [...document.querySelectorAll('.timeline li')];
+            const expected = [...records].sort((x, y) => date(x).localeCompare(date(y)));
+            if (
+              document.querySelector('#cards details[open]').dataset.id !== id ||
+              entries.length !== records.length ||
+              document.documentElement.scrollWidth > innerWidth + 1
+            )
+              errors.push(id);
+            expected.forEach((r, i) => {
+              const li = entries[i];
+              const values = [
+                a.acts.get(r.act),
+                creditTypes[r.type],
+                r.scope,
+                r.at,
+                r.start,
+                r.end,
+                ...[...r.roles, ...r.instruments].map(creditLabel),
+              ].filter(Boolean);
+              if (
+                !li ||
+                values.some((v) => !li.textContent.includes(v)) ||
+                r.sources.some(
+                  (k) =>
+                    ![...li.querySelectorAll('.refs a')].some(
+                      (l) => l.getAttribute('href') === a.sources[k].url,
+                    ),
+                )
+              )
+                errors.push(id);
+            });
+          }
+          return errors;
+        });
+        assert.deepEqual(failures, []);
+      }
+      await p.goto(base + 'network.html#related-barrule');
+      await p.locator('#drawing circle').first().waitFor();
+      await fits();
+      const dot = (id) => p.locator('#drawing [data-id="' + id + '"] circle.hit').first();
+      await p.emulateMedia({ reducedMotion: 'reduce' });
+      await dot('m-adam-rhodes').click();
+      assert(await dot('9115129-imar').count());
+      assert(await dot('related-barrule').count());
+      const expandedUrl = p.url();
+      await p.reload();
+      await dot('9115129-imar').click();
+      assert(await p.locator('#cards details[open][data-id="9115129-imar"]').count());
+      await dot('m-adam-rhodes').click();
+      assert.equal(await dot('9115129-imar').count(), 0);
+      await enter(p.locator('#undo'));
+      assert(await dot('9115129-imar').count());
+      await enter(p.locator('#undo'));
+      assert.equal(p.url(), expandedUrl);
+      // Grow several branches, untangle the resulting view and undo exactly.
+      await p.goto(base + 'network.html?open=related-barrule,m-adam-rhodes,10174995-mec-lir#related-barrule');
+      const positions = () =>
+        p
+          .locator('#drawing [data-id]')
+          .evaluateAll((nodes) => nodes.map((n) => [n.dataset.id, n.getAttribute('transform')]));
+      const original = await positions(),
+        url = p.url();
+      const measureCrossings = () =>
+        p.evaluate(() => {
+          const pairs = [...document.querySelectorAll('#drawing line[stroke="transparent"]')];
+          const pts = new Map(),
+            edges = [];
+          for (const l of pairs) {
+            for (const i of [1, 2])
+              pts.set(l.id + i + '-' + edges.length, {
+                x: l['x' + i].baseVal.value,
+                y: l['y' + i].baseVal.value,
+              });
+            edges.push({ a: '1-' + edges.length, b: '2-' + edges.length });
+          }
+          return crossingPairs(pts, edges).length;
+        });
+      const initialCrossings = await measureCrossings();
+      await p.locator('#expand').click();
+      await p.locator('#improve').click();
+      assert((await measureCrossings()) < initialCrossings);
+      assert.equal(p.url(), url);
+      assert.equal(await p.locator('#cards details').count(), original.length);
+      await p.locator('#undo').click();
+      assert.deepEqual(await positions(), original);
+      await fits();
+      await p.keyboard.press('Escape');
+      await p.goto(expandedUrl);
+      await p.locator('#route').click();
+      assert(await p.locator('#improve').isHidden());
+      await p.locator('#to').fill('Ímar');
+      assert.match(await p.locator('#result').innerText(), /^2 links/);
+      await p.locator('#mode').selectOption('shared');
+      assert.equal(await p.locator('#rows li').count(), 1);
+      const sharedUrl = p.url();
+      await enter(p.locator('#skip'));
+      assert.equal(p.url(), sharedUrl);
+      assert(await p.locator('#connections').evaluate((n) => n === document.activeElement));
+      await enter(p.locator('#rows button').last());
+      assert.match(await p.locator('#evidence').innerText(), /Adam Rhodes/);
+      assert((await p.locator('#evidence a[href^="https:"]').count()) >= 2);
+      await p.reload();
+      assert.equal(await p.locator('#mode').inputValue(), 'shared');
+      await p.locator('#expand').click();
+      await p.locator('#filters summary').click();
+      await p.locator('#role').selectOption('recording');
+      assert.match(await p.locator('#result').innerText(), /No documented path/);
+      await fits();
+      await p.keyboard.press('Escape');
+      await p.locator('#reset').click();
+      await p.locator('#whole').click();
+      assert((await p.locator('#rows li').count()) > 240);
+      await fits();
+      assert.equal(await p.locator('#cards details').count(), 305);
+      await p.locator('#grow').click();
+      await p.locator('#mode').selectOption('shared');
+      await dot('9115129-imar').click();
+      assert((await p.locator('#cards details').count()) > 5);
+      await p.locator('#improve').click();
+      assert(await p.locator('#message').innerText());
+      await fits();
+      assert.equal(errors.length, 0);
+      console.log('Passed at width', width);
+      await p.close();
+    }
+  } finally {
+    await browser.close();
+  }
+})().catch((e) => {
+  console.error(e);
+  process.exitCode = 1;
+});

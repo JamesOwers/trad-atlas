@@ -1,0 +1,322 @@
+import { bands, roots, listeningNotes, musicianArchive, inactiveActs, Band } from '../../data';
+import { node, get, element, vector } from '../../dom';
+import { params, included, address, originControls } from '../../common';
+import { songkick, showArtist } from '../../shows';
+import { buildArchive } from '../../profiles/archive';
+import { soundView } from './camera';
+import { createMemberPanel } from '../../profiles/members';
+import { analytics } from '../../analytics';
+
+get('jump-gigs', 'button').onclick = () => {
+  element('showtitle').scrollIntoView({ block: 'start' });
+  element('showtitle').focus({ preventScroll: true });
+};
+const memberPanel = createMemberPanel(restore);
+const svg = vector('field'),
+  menu = get('artist', 'select');
+element('count').textContent = String(bands.length);
+for (const b of [...bands].sort((a, b) => a.name.localeCompare(b.name, 'en')))
+  menu.add(new Option(b.name, b.id));
+let selected: Band, near: Band[];
+const measure = get('measure', 'select');
+measure.value = params.get('size') === 'songkick' ? 'songkick' : 'bandsintown';
+const useBit = () => measure.value === 'bandsintown';
+const fans = (b: Band) => (useBit() ? b.bitCount : b.f);
+for (const option of measure.options) {
+  const total = bands.filter((b) => b[option.value === 'songkick' ? 'f' : 'bitCount'] !== null).length;
+  option.textContent += ' · ' + total + '/' + bands.length;
+}
+function profileCounts(b: Band) {
+  const row = element('counts');
+  row.replaceChildren();
+  for (const [provider, count, href] of [
+    ['Songkick', b.f?.toLocaleString('en-GB'), get('live', 'a').href],
+    ['Bandsintown', b.bitLabel, b.bit],
+  ] as const) {
+    const entry = node(
+      count ? 'a' : 'span',
+      provider + ' · ' + (count ? count + ' followers ↗' : 'unavailable'),
+    );
+    if (entry instanceof HTMLAnchorElement && href) {
+      entry.href = href;
+      entry.target = '_blank';
+      entry.rel = 'noopener noreferrer';
+    }
+    if (provider.toLowerCase() === measure.value) entry.className = 'measured';
+    row.append(entry);
+  }
+}
+function audienceChanged() {
+  const q = new URLSearchParams();
+  if (!useBit()) q.set('size', measure.value);
+  history.replaceState(history.state, '', location.pathname + address(q) + location.hash);
+  profileCounts(selected);
+  draw();
+}
+measure.onchange = audienceChanged;
+function describe(b: Band) {
+  const gigs = inactiveActs.has(b.name)
+    ? inactiveActs.get(b.name)
+    : b.g === null
+      ? '2026 gig count unavailable'
+      : b.g + ' listing' + (b.g === 1 ? '' : 's') + ' in 2026';
+  return gigs;
+}
+for (const [target, source] of [
+  ['artistMap', 'toMap'],
+  ['networkAct', 'networkLink'],
+]) {
+  element(target).prepend(element(source).querySelector('svg')!.cloneNode(true));
+}
+function selectBand(b: Band) {
+  selected = b;
+  menu.value = b.id;
+  get('profile-sources', 'details').open = false;
+  get('networkLink', 'a').href = get('networkAct', 'a').href = 'network.html#' + b.id;
+  memberPanel.show(b);
+  element('birthLabel').textContent = roots[b.name][2] + ' ↗';
+  get('birth', 'a').href = roots[b.name][3];
+  get('birth', 'a').target = '_blank';
+  get('artistMap', 'a').href = 'map.html?acts=' + b.id + '&fit=1';
+  get('toMap', 'a').href = 'map.html' + address(new URLSearchParams());
+  const distance = (a: Band) => Math.hypot(a.x - b.x, a.y - b.y);
+  near = bands
+    .filter((a) => a !== b)
+    .sort((a, c) => distance(a) - distance(c))
+    .slice(0, 3);
+  element('info').textContent = b.s + ' · ' + describe(b);
+  const note = listeningNotes[b.name];
+  get('credits', 'a').href = 'about.html?act=' + b.id + '#musicians';
+  get('context', 'a').hidden = !note;
+  get('context', 'a').textContent = note ? note[1] + ' ↗' : '';
+  get('context', 'a').href = note?.[2] || '';
+  get('recording', 'a').textContent = b.music?.startsWith('https://music.apple.com/')
+    ? 'Apple Music ↗'
+    : b.name === 'Chronicles'
+      ? 'EP notes ↗'
+      : b.name === 'Admiral Fallow'
+        ? 'YouTube ↗'
+        : 'Bandcamp ↗';
+  get('recording', 'a').hidden = !b.music;
+  const searchName = b.name === 'Ciarán Ryan Band' ? 'Ciarán Ryan' : b.name;
+  const query = note && note[0] !== searchName ? searchName + ' ' + note[0] : searchName;
+  get('recording', 'a').href = b.music || '';
+  get('listen', 'a').href =
+    b.id === 'shunya'
+      ? 'https://open.spotify.com/artist/5MZshcD6Lsw7qjVsDyi0c5'
+      : 'https://open.spotify.com/search/' + encodeURIComponent(query);
+  get('live', 'a').href = b.sk ? 'https://www.songkick.com/artists/' + b.sk : songkick(b);
+  profileCounts(b);
+  showArtist(b);
+  get('permalink', 'a').href = '#' + b.id;
+  const row = element('near');
+  row.textContent = 'Closest sounds';
+  for (const a of near) {
+    const button = document.createElement('button');
+    button.textContent = a.name;
+    button.onclick = () => openBand(a, 'similar');
+    row.append(button);
+  }
+  draw();
+}
+function openBand(b: Band, source = 'sound') {
+  if (b !== selected) window.atlasMetrics?.act(b.id, source);
+  selectBand(b);
+  if (location.hash !== '#' + b.id) location.hash = b.id;
+}
+function restore() {
+  const b = bands.find((a) => a.id === location.hash.slice(1)) || bands[0];
+  if (b !== selected) {
+    selectBand(b);
+    memberPanel.resume();
+  }
+}
+menu.onchange = () => openBand(bands.find((a) => a.id === menu.value)!);
+window.addEventListener('hashchange', restore);
+const camera = soundView(svg, draw);
+const labelWidths = new Map<string, number>();
+function draw() {
+  const w = Math.floor(svg.getBoundingClientRect().width);
+  if (!w) return;
+  const small = w < 530,
+    h = small ? 488 : Math.round(Math.min(575, w * 0.6 + 60));
+  const left = small ? 24 : 40,
+    top = 6,
+    right = w - 3,
+    bot = h - 34;
+  svg.replaceChildren();
+  svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+  function add<K extends keyof SVGElementTagNameMap>(
+    type: K,
+    attrs: Record<string, string | number>,
+    parent: SVGElement = svg,
+    str = '',
+  ) {
+    const el = document.createElementNS('http://www.w3.org/2000/svg', type);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+    el.textContent = str;
+    parent.append(el);
+    return el;
+  }
+  const view = camera(left, top, right, bot);
+  const clip = add('clipPath', { id: 'soundBounds' });
+  add('rect', { x: left, y: top, width: right - left, height: bot - top }, clip);
+  const plot = add('g', { 'clip-path': 'url(#soundBounds)' });
+  const line = 'var(--grid)',
+    ink = 'var(--ink)',
+    blue = 'var(--band)';
+  add('rect', { x: left, y: top, width: right - left, height: bot - top, fill: 'none', stroke: line });
+  for (const k of [1, 2, 3]) {
+    const x = view.x(left + ((right - left) * k) / 4),
+      y = view.y(top + ((bot - top) * k) / 4);
+    add('line', { x1: left, x2: right, y1: y, y2: y, stroke: line, opacity: 0.6 }, plot);
+    add('line', { x1: x, x2: x, y1: top, y2: bot, stroke: line, opacity: 0.6 }, plot);
+  }
+  for (const [x, t, a] of [
+    [left, 'Acoustic', 'start'],
+    [(left + right) / 2, 'Electric', 'middle'],
+    [right, 'Electronic', 'end'],
+  ] as const) {
+    if (t === 'Electric' && (view.x(x) < left + 95 || view.x(x) > right - 105)) continue;
+    add('text', { x: t === 'Electric' ? view.x(x) : x, y: h - 10, 'text-anchor': a }, svg, t);
+  }
+  for (const [y, t, a] of [
+    [top, 'Tune-led', 'end'],
+    [bot, 'Song-led', 'start'],
+  ] as const)
+    add(
+      'text',
+      { transform: 'translate(' + (left - 10) + ' ' + y + ') rotate(-90)', 'text-anchor': a },
+      svg,
+      t,
+    );
+  function scale(key: 'x' | 'y', lo: number, hi: number) {
+    const vs = bands.map((b) => b[key]),
+      min = Math.min(...vs),
+      max = Math.max(...vs);
+    return (v: number) => lo + ((hi - lo) * (v - min)) / (max - min || 1);
+  }
+  const X = scale('x', left + 23, right - 23),
+    Y = scale('y', top + 30, bot - 30),
+    maxFans = Math.max(1, ...bands.map((b) => fans(b) ?? 0));
+  // Work in thousands so differences among smaller audiences remain visible.
+  const low = small ? 3 : 4,
+    high = small ? 14 : 21,
+    logMax = Math.log1p(maxFans / 1000);
+  for (const b of bands) {
+    b.cx = view.x(X(b.x));
+    b.cy = view.y(Y(b.y));
+    const count = fans(b);
+    b.r = count === null ? (small ? 6 : 9) : low + ((high - low) * Math.log1p(count / 1000)) / logMax;
+  }
+  for (const a of near)
+    add(
+      'line',
+      {
+        x1: selected.cx,
+        y1: selected.cy,
+        x2: a.cx,
+        y2: a.cy,
+        stroke: ink,
+        opacity: included(a.name) && included(selected.name) ? 0.35 : 0.05,
+      },
+      plot,
+    );
+  const boxes = bands.map((b) => {
+    const r = b.r + (b === selected ? 5 : 0);
+    return [b.cx - r, b.cy - r, b.cx + r, b.cy + r];
+  });
+  const order = [selected, ...near, ...bands.filter((a) => a !== selected && !near.includes(a))];
+  for (const b of order) {
+    const x = b.cx,
+      y = b.cy,
+      r = b.r;
+    if (x < left - r || x > right + r || y < top - r || y > bot + r) continue;
+    const g = add('g', { 'data-act': b.id, opacity: included(b.name) ? 1 : 0.1 }, plot);
+    g.onclick = () => {
+      openBand(b);
+      if (element('showtitle').getBoundingClientRect().bottom > innerHeight)
+        menu.closest('section')?.scrollIntoView({ block: 'start' });
+    };
+    const audience = useBit() ? b.bitLabel : b.f?.toLocaleString('en-GB');
+    add(
+      'title',
+      {},
+      g,
+      b.name +
+        ' · ' +
+        (audience
+          ? audience + (useBit() ? ' Bandsintown' : ' Songkick') + ' followers'
+          : 'Followers unavailable') +
+        ' · ' +
+        describe(b),
+    );
+    add('circle', { cx: x, cy: y, r: Math.max(16, r), fill: 'transparent' }, g);
+    if (b === selected)
+      add('circle', { cx: x, cy: y, r: r + 4, fill: 'none', stroke: ink, 'stroke-width': 1.6 }, g);
+    const inactive = inactiveActs.has(b.name);
+    add(
+      'circle',
+      {
+        cx: x,
+        cy: y,
+        r,
+        fill: inactive ? 'var(--gray)' : b.g === null ? 'var(--paper)' : blue,
+        opacity: inactive || b.g === null || b.g >= 20 ? 1 : b.g >= 10 ? 0.65 : 0.35,
+        stroke: fans(b) === null ? ink : b.g === null && !inactive ? blue : 'none',
+        'stroke-dasharray': fans(b) === null ? '3 3' : 'none',
+        'stroke-width': fans(b) === null ? 1.5 : 2,
+      },
+      g,
+    );
+    const label = add(
+      'text',
+      { 'text-anchor': 'middle', style: 'font-weight:' + (b === selected ? 700 : 400) },
+      g,
+      b.name,
+    );
+    const cacheKey = [b.id, b === selected, small].join(':');
+    if (!labelWidths.has(cacheKey)) labelWidths.set(cacheKey, label.getComputedTextLength() / 2);
+    const l = labelWidths.get(cacheKey)!,
+      d = r + (b === selected ? 10 : 6);
+    let placed = false;
+    for (const [candidate, v] of [
+      [x, y + d + 8],
+      [x, y - d - 8],
+      [x + d + l, y],
+      [x - d - l, y],
+      [x + l * 0.7, y + d + 8],
+      [x - l * 0.7, y - d - 8],
+      [x - l * 0.7, y + d + 8],
+      [x + l * 0.7, y - d - 8],
+    ]) {
+      const u = Math.max(left + l + 4, Math.min(right - l - 4, candidate));
+      if (
+        v < top + 10 ||
+        v > bot - 10 ||
+        boxes.some(([a, c, e, f]) => u + l + 4 > a && u - l - 4 < e && v + 11 > c && v - 11 < f)
+      )
+        continue;
+      label.setAttribute('x', String(u));
+      label.setAttribute('y', String(v + 4));
+      boxes.push([u - l, v - 7, u + l, v + 7]);
+      placed = true;
+      break;
+    }
+    if (!placed) label.remove();
+    if (b === selected) plot.append(g);
+  }
+}
+originControls(() => {
+  const q = address(new URLSearchParams());
+  get('toMap', 'a').href = 'map.html' + q;
+  audienceChanged();
+});
+restore();
+window.addEventListener('resize', () => {
+  labelWidths.clear();
+  draw();
+});
+
+analytics('sound');
+if (import.meta.env.MODE === 'test') Object.assign(window, { bands, fans, buildArchive, musicianArchive });

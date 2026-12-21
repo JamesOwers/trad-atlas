@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gigs &amp; origins · Trad Atlas</title>
+<link rel="stylesheet" href="/node_modules/leaflet/dist/leaflet.css">
+<link rel="stylesheet" href="/src/styles/style.css">
+</head>
+<body>
+<main class="wide">
+<nav class="row"><a class="eyebrow" href="./">TRAD ATLAS</a><span class="site-links"><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><a href="about.html">About &amp; credits</a></span></nav>
+<h1>Gigs, festivals &amp; roots</h1>
+<nav class="switch" aria-label="Map views"><a id="sound" href="./"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>Sound map</a><span aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Geographic map</span><a id="networkLink" href="network.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7l6 11 6-11"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="12" cy="19" r="3"/></svg>Musician network</a></nav>
+<details class="originFilter">
+<summary>Artist origin <span id="regionStatus">All regions</span></summary>
+<div class="originRow" id="origins"></div>
+</details>
+<div id="tools">
+<form id="search"><input id="town" list="towns" type="search" aria-label="Town or city" placeholder="Town or city" required><datalist id="towns"></datalist><button>Find</button></form>
+<button id="locate">Near me</button>
+<select id="radius" aria-label="Distance"><option value="">Map area</option><option value="10">10 km</option><option value="25">25 km</option><option value="50">50 km</option><option value="100">100 km</option><option value="200">200 km</option></select>
+<select id="period" aria-label="Dates"><option value="">All upcoming</option><option value="7">Next 7 days</option><option value="1m">Next month</option><option value="3m">Next 3 months</option><option value="6m">Next 6 months</option><option value="custom">Custom dates</option></select>
+<details id="picker"><summary>All artists</summary><div><button id="clearActs">All artists</button><div id="choices"></div></div></details>
+</div>
+<div id="range" hidden><label>From <input type="date" id="first"></label> <label>To <input type="date" id="last"></label></div>
+<div id="places" role="status"></div>
+<div class="row layers">
+<label><input type="checkbox" id="gigs" checked> Gigs</label>
+<label><input type="checkbox" id="festivals" checked> Festivals</label>
+<label><input type="checkbox" id="homes"> Artist origins</label>
+<button id="local">Edinburgh &amp; Glasgow</button><button id="world">Worldwide</button><button id="share">Copy link</button>
+</div>
+<div id="layout">
+<div>
+<div id="map" aria-label="Geographic map of gigs, festivals and artist origins"></div>
+<div class="row" id="caption"><span id="summary"></span><button id="lines" hidden>Show all origins</button><button id="close" hidden>Clear selection</button></div>
+<small>Choose an artist or event to see connections. Tap again to clear. Distances are straight-line estimates.</small>
+</div>
+<section id="side"><div class="row"><h2 id="total">Upcoming</h2><button id="fit">Fit results</button></div><div id="results"></div></section>
+</div>
+<p id="fresh"></p>
+<footer>Saved on 20–21 December 2026 · Check each listing before travelling. Approximate pins are for discovery. Town search by <a href="https://open-meteo.com/">Open-Meteo</a> and <a href="https://www.geonames.org/">GeoNames</a>. <a href="about.html">Sources &amp; credits</a></footer>
+<footer class="row"><a href="about.html#privacy">Usage analytics &amp; privacy</a> <button id="analytics-toggle" type="button">Turn off analytics</button> <span role="status" id="analytics-status"></span></footer>
+</main>
+<script type="module" src="/src/maps/geographic/index.ts"></script>
+</body></html>
