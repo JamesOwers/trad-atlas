@@ -1,0 +1,118 @@
+"""Maintain the public catalogue and its derived files."""
+
+import csv
+import sys
+
+from cyclopts import App
+
+from . import analytics, refresh
+from .catalogue import load, publish, schemas
+
+app = App(name="trad-atlas", help=__doc__, result_action="print_non_none_return_zero")
+app.command(refresh.app)
+app.command(analytics.app)
+report = App(name="report", help="Inspect catalogue coverage and research gaps.")
+app.command(report)
+
+
+@app.command
+def validate(*, act: str | None = None) -> str:
+    """Check the public catalogue and summarise its contents.
+
+    Args:
+        act: Stable ID to look up after validating the entire catalogue.
+
+    Returns:
+        Counts of acts, people, credit rows, musician sources and listings.
+
+    Raises:
+        ValueError: The data is invalid or the requested ID is absent.
+    """
+    catalogue = load()
+    if act is not None and not any(a.id == act for a in catalogue.acts):
+        raise ValueError(f"Unknown mapped act {act}")
+    credits = sum(len(group.players) for group in catalogue.credits)
+    return (
+        f"{len(catalogue.acts)} acts, {len(catalogue.musicians)} people, "
+        f"{credits} credit rows, {len(catalogue.sources)} musician sources, "
+        f"{len(catalogue.events)} listings"
+    )
+
+
+@app.command
+def generate() -> None:
+    """Build the schema and local web dataset from validated records."""
+    publish()
+    schemas()
+
+
+type CoverageRow = tuple[str, int, int, int | None, str | None]
+
+
+def _write_coverage(rows: list[CoverageRow] | None) -> None:
+    if rows is None:
+        return
+    writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    writer.writerow(("id", "people", "listings", "songkick", "bandsintown"))
+    for row in rows:
+        writer.writerow("?" if value is None else value for value in row)
+
+
+@report.command(result_action=_write_coverage)
+def coverage() -> list[CoverageRow]:
+    """List coverage per act as TSV with a question mark for unknown counts.
+
+    Returns:
+        Act IDs, unique people, saved listings and both audience measurements.
+    """
+    catalogue = load()
+    rows = []
+    for act in catalogue.acts:
+        people = {
+            p.person for group in catalogue.credits if group.act == act.id for p in group.players
+        }
+        rows.append(
+            (
+                act.id,
+                len(people),
+                sum(act.id in event.acts for event in catalogue.events),
+                act.songkick.followers if act.songkick else None,
+                act.bandsintown.followers if act.bandsintown else None,
+            )
+        )
+    return rows
+
+
+def _write_gaps(gaps: dict[str, list[str]] | None) -> None:
+    if gaps is None:
+        return
+    for key, reasons in gaps.items():
+        print(key, ", ".join(reasons))
+
+
+@report.command(result_action=_write_gaps)
+def missing_sources() -> dict[str, list[str]]:
+    """List research gaps after checking required evidence.
+
+    Returns:
+        Missing measurements, conflicts and indexed sources by ID.
+    """
+    catalogue = load()
+    results = {}
+    credited = {group.act for group in catalogue.credits}
+    for act in catalogue.acts:
+        gaps = [
+            key
+            for key in ("recording", "context", "songkick", "bandsintown", "gigs2026")
+            if getattr(act, key) is None
+        ]
+        if act.origin.conflict:
+            gaps.append("conflicting origin")
+        if act.id not in credited:
+            gaps.append("credits")
+        if gaps:
+            results[act.id] = gaps
+    for key, source in catalogue.sources.items():
+        if source.indexed:
+            results.setdefault(key, []).append("indexed text only")
+    return results

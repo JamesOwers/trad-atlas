@@ -1,0 +1,67 @@
+Trad Atlas | Reuse and permissions
+https://jamesowers.github.io/trad-atlas/
+
+Required Notice: Trad Atlas by James Owers-Bardsley (https://jamesowers.github.io/trad-atlas/)
+
+Original software
+
+The original Python, TypeScript, scripts, styles, HTML templates, tests and
+build tooling are available under the PolyForm Noncommercial License 1.0.0.
+When distributing any part of the software, pass on the Required Notice
+above and the licence text or its URL.
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Original content and catalogue
+
+The original writing, documentation, editorial judgements, visual artwork
+and the protected selection and arrangement of the catalogue are licensed
+under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0). This includes applicable database rights held by the
+licensors. The same terms follow this material into generated files.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+When sharing, credit Trad Atlas and James Owers-Bardsley, link to the site
+and licence, retain supplied attribution and notices, and indicate changes.
+Share adaptations under CC BY-NC-SA 4.0 or a compatible licence as permitted
+by its terms. For example, an adapted catalogue can carry this credit:
+
+Adapted from Trad Atlas by James Owers-Bardsley
+https://jamesowers.github.io/trad-atlas/
+CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+Changes made: selected acts and translated the descriptions.
+
+Additional permission for community promotion
+
+Bands, independent musicians and folk festival organisers may reproduce,
+adapt and share short excerpts of the original content and static images
+of the project's own visualisations to promote their own music, performances
+or festival, including paid releases and ticket sales. For example, a band
+may include a cropped picture of its musician network on a gig poster.
+This permission applies even when that promotion is commercial. It is
+royalty-free and requires no prior request.
+
+For that use alone the licensors waive the NonCommercial restriction.
+All other CC BY-NC-SA 4.0 conditions still apply to the covered material,
+including attribution and ShareAlike for shared adaptations. Do not imply
+endorsement. This separate permission does not cover software, redistribution
+of the catalogue in bulk, resale of the material, commercial atlas services
+or advertising unrelated products. It does not narrow the standard licences.
+
+Scope and third parties
+
+These grants cover only rights the licensors hold. They do not restrict
+public-domain material, unprotected facts or uses permitted by law.
+Third-party contributions under separate terms, libraries, map tiles,
+external data, linked articles, recordings, images and marks retain their
+own terms. A citation identifies evidence and does not grant reuse rights.
+Check the relevant terms and obtain any other permissions you need. Keep
+third-party attribution visible in screenshots where required. See the
+About page and Third-party.txt for sources and notices.
+
+Other commercial uses
+
+For uses outside these grants, request permission from James Owers-Bardsley
+before using protected material. Open a public GitHub issue describing
+the material, intended use and how it is funded. Omit confidential details.
+A request alone does not grant permission.
+https://github.com/JamesOwers/trad-atlas/issues/new?title=Commercial%20use%20request

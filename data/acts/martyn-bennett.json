@@ -1,0 +1,27 @@
+{
+  "id": "martyn-bennett",
+  "name": "Martyn Bennett",
+  "order": 35,
+  "editorial": {
+    "electronics": 81,
+    "vocals": 47,
+    "note": "Pipes, archive voices and breakbeats from a pioneer of Scottish fusion"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Edinburgh"
+    ],
+    "label": "Edinburgh · musical base, born in Newfoundland",
+    "source": "https://projects.handsupfortrad.scot/hall-of-fame/martyn-bennett/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": "Died in 2005"
+}

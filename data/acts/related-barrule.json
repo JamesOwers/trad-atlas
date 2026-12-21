@@ -1,0 +1,34 @@
+{
+  "id": "related-barrule",
+  "name": "Barrule",
+  "order": 54,
+  "editorial": {
+    "electronics": 6,
+    "vocals": 20,
+    "note": "Hear two of Ímar’s players in a Manx trio. Tomás Callister’s fiddle and Jamie Smith’s accordion carry the tunes over Adam Rhodes’s bouzouki."
+  },
+  "recording": "https://music.apple.com/us/album/barrule/1617230670",
+  "origin": {
+    "regions": [
+      5
+    ],
+    "points": [
+      [
+        54.22,
+        -4.55
+      ]
+    ],
+    "label": "Isle of Man · Manx repertoire and roots",
+    "source": "https://www.manxmusic.com/performers/manx-bands/barrule/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Barrule",
+    "label": "Trio biography",
+    "source": "https://barruletrio.com/about/"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": "Listed as inactive by Manx Music"
+}

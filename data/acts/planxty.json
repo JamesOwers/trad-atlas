@@ -1,0 +1,38 @@
+{
+  "id": "planxty",
+  "name": "Planxty",
+  "order": 36,
+  "editorial": {
+    "electronics": 4,
+    "vocals": 73,
+    "note": "Irish ballads and dance tunes with bouzouki and uilleann pipes"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      1
+    ],
+    "points": [
+      [
+        53.29,
+        -6.75
+      ]
+    ],
+    "label": "Prosperous, County Kildare · early recording sessions",
+    "source": "https://www.christymoore.com/1970s/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "334875-planxty",
+    "followers": 13899,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "92978-planxty",
+    "followers": "12.4K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": "Last reunion shows in 2005"
+}

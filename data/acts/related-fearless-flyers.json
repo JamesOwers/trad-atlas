@@ -1,0 +1,38 @@
+{
+  "id": "related-fearless-flyers",
+  "name": "The Fearless Flyers",
+  "order": 1,
+  "editorial": {
+    "electronics": 51,
+    "vocals": 6,
+    "note": "For the instrumental side of Vulfpeck’s groove, try the self-titled EP. Two guitars interlock over Joe Dart’s bass and Nate Smith’s drums."
+  },
+  "recording": "https://vulf.bandcamp.com/album/the-fearless-flyers",
+  "origin": {
+    "regions": [
+      4
+    ],
+    "points": [
+      [
+        42.281,
+        -83.743
+      ]
+    ],
+    "label": "Ann Arbor, Michigan · AllMusic attribution, disputed",
+    "source": "https://www.allmusic.com/artist/the-fearless-flyers-mn0003782849",
+    "conflict": "https://en.wikipedia.org/wiki/The_Fearless_Flyers"
+  },
+  "context": {
+    "search": "The Fearless Flyers",
+    "label": "Background",
+    "source": "https://www.allmusic.com/artist/the-fearless-flyers-mn0003782849"
+  },
+  "songkick": null,
+  "bandsintown": {
+    "slug": "15353060-the-fearless-flyers",
+    "followers": "47.3K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ros-t",
+  "name": "Ros T",
+  "order": 47,
+  "editorial": {
+    "electronics": 99,
+    "vocals": 40,
+    "note": "Try the Lucia // Probably remix for a house take on LUSA’s synth pop with Beth Malcolm on vocals."
+  },
+  "recording": "https://lusa.bandcamp.com/album/lucia-probably-ros-t-remix",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.35,
+        -6.29
+      ]
+    ],
+    "label": "Isle of Skye · home island",
+    "source": "https://www.djrost.com/bio",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8701508-ros-t",
+    "followers": 273,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": null
+}

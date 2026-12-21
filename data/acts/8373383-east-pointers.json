@@ -1,0 +1,38 @@
+{
+  "id": "8373383-east-pointers",
+  "name": "The East Pointers",
+  "order": 18,
+  "editorial": {
+    "electronics": 42,
+    "vocals": 54,
+    "note": "Canadian fiddle and banjo with pop hooks"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      4
+    ],
+    "points": [
+      [
+        46.3,
+        -63.1
+      ]
+    ],
+    "label": "Prince Edward Island, Canada · home region",
+    "source": "https://spillmagazine.com/spill-feature-feeling-some-joy-a-conversation-with-tim-chaisson-and-jake-charron-the-east-pointers/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8373383-east-pointers",
+    "followers": 11969,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "10809844-the-east-pointers",
+    "followers": "24.3K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 53,
+  "inactive": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "lusa",
+  "name": "LUSA",
+  "order": 45,
+  "editorial": {
+    "electronics": 97,
+    "vocals": 53,
+    "note": "On Play Hats, Beth Malcolm’s voice meets the synths of Innes Strachan from Niteworks. The Colour of Space moves between electronic pop and instrumentals."
+  },
+  "recording": "https://lusa.bandcamp.com/",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · project base on Bandcamp",
+    "source": "https://lusa.bandcamp.com/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": {
+    "slug": "15596880-lusa",
+    "followers": "150",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

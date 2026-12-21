@@ -1,0 +1,38 @@
+{
+  "id": "fleuves",
+  "name": "Fleuves",
+  "order": 31,
+  "editorial": {
+    "electronics": 62,
+    "vocals": 7,
+    "note": "Breton dance tunes for clarinet, keys and bass with a jazz pulse"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      3
+    ],
+    "points": [
+      [
+        48.15,
+        -2.95
+      ]
+    ],
+    "label": "Brittany, France · regional pin",
+    "source": "https://arfolk.bzh/artistes/fleuves/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "10243197-fleuves",
+    "followers": 2054,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "6842949-fleuves",
+    "followers": "2.04K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

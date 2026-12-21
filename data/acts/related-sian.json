@@ -1,0 +1,35 @@
+{
+  "id": "related-sian",
+  "name": "Sian",
+  "order": 53,
+  "editorial": {
+    "electronics": 35,
+    "vocals": 96,
+    "note": "For a Gaelic vocal counterpart to Beth Malcolm, try araon. Three voices lead, with synths from Innes Strachan. Accompanist Innes White plays guitars and piano and co-produced this album."
+  },
+  "recording": "https://sianceol.bandcamp.com/album/araon",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · project base on Bandcamp",
+    "source": "https://sianceol.bandcamp.com/album/araon",
+    "conflict": null
+  },
+  "context": {
+    "search": "araon",
+    "label": "Band biography",
+    "source": "https://sianmusic.com/about"
+  },
+  "songkick": null,
+  "bandsintown": {
+    "slug": "15500126-sian-gaelic",
+    "followers": "813",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

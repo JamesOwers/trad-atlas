@@ -1,0 +1,35 @@
+{
+  "id": "3705826-manran",
+  "name": "Mànran",
+  "order": 14,
+  "editorial": {
+    "electronics": 48,
+    "vocals": 72,
+    "note": "Gaelic songs, two piping traditions and a rock rhythm section"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Inverness"
+    ],
+    "label": "Inverness",
+    "source": "https://en.wikipedia.org/wiki/M%C3%A0nran",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "3705826-manran",
+    "followers": 7585,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "1065445-m-nran",
+    "followers": "37.9K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 7,
+  "inactive": null
+}

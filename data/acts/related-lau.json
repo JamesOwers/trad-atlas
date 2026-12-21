@@ -1,0 +1,38 @@
+{
+  "id": "related-lau",
+  "name": "Lau",
+  "order": 6,
+  "editorial": {
+    "electronics": 48,
+    "vocals": 45,
+    "note": "Hear fiddle, guitar and accordion meet electronics on Midnight and Closedown. Try Lau between the acoustic sets of Ímar and the loops of Talisk."
+  },
+  "recording": "https://lau-music.bandcamp.com/",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        55.953,
+        -3.189
+      ]
+    ],
+    "label": "Edinburgh · kitchen sessions in 2004",
+    "source": "https://www.lau-music.co.uk/about/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Midnight and Closedown",
+    "label": "Background",
+    "source": "https://www.lau-music.co.uk/about/"
+  },
+  "songkick": null,
+  "bandsintown": {
+    "slug": "176585-lau",
+    "followers": "34.7K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

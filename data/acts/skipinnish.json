@@ -1,0 +1,35 @@
+{
+  "id": "skipinnish",
+  "name": "Skipinnish",
+  "order": 38,
+  "editorial": {
+    "electronics": 40,
+    "vocals": 88,
+    "note": "West coast anthems with accordion, pipes and a rock backbeat"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · founders met as students, with Tiree and Lochaber roots",
+    "source": "https://www.youtube.com/channel/UCxgkIsMERpxsfGuCYaBfczA",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "51402-skipinnish",
+    "followers": 9218,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "2082350-skipinnish",
+    "followers": "37.7K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

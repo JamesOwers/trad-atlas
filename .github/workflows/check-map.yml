@@ -1,25 +1,70 @@
 name: Check atlas views
 on:
   pull_request:
-    branches: [main]
   push:
     branches: [main]
-    paths: ['*.js', '*.html', '*.css', 'tests/**', '.github/workflows/check-map.yml']
   workflow_dispatch:
+defaults:
+  run:
+    shell: bash
 permissions:
   contents: read
+concurrency:
+  group: check-atlas-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
-  browser:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
+  pytest:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           persist-credentials: false
-      - name: Test mobile and desktop views in Chrome
-        run: |
-          npm install --ignore-scripts --no-save playwright-core@1.56.1
-          python3 -m http.server 8080 --bind 127.0.0.1 > /dev/null 2>&1 &
-          node tests/musicians.cjs
-          node tests/atlas.cjs
-          node tests/analytics.cjs
+      - uses: ./.github/actions/setup-python
+      - run: uv run --locked pytest
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup-python
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+      - run: uv run --locked just setup
+      - run: uv run --locked pre-commit run --all-files
+      - run: npm --prefix web test
+      - name: Compare the migration with the last unbundled atlas
+        if: github.event_name == 'pull_request' && github.head_ref == 'refactor/typed-atlas'
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: 4e4c8a032ae68409243f417055907ab1d59809be
+          path: .baseline
+          persist-credentials: false
+      - name: Check published values and rendered pages on phone and desktop
+        if: github.event_name == 'pull_request' && github.head_ref == 'refactor/typed-atlas'
+        env:
+          ATLAS_BASELINE: ${{ github.workspace }}/.baseline
+        run: npm --prefix web run visual
+      - run: npm --prefix web run browser
+      - run: uv run --locked just build
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: web/dist
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [pytest, browser]
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    concurrency: pages
+    environment:
+      name: github-pages
+      url: ${{ steps['deployment'].outputs['page_url'] }}
+    steps:
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
+        id: deployment

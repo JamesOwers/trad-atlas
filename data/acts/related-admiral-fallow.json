@@ -1,0 +1,38 @@
+{
+  "id": "related-admiral-fallow",
+  "name": "Admiral Fallow",
+  "order": 5,
+  "editorial": {
+    "electronics": 53,
+    "vocals": 91,
+    "note": "For another side of Siobhan Miller’s co-writer Louis Abbott, try The Paper Trench. Clarinet and flute colour guitar-led indie songs."
+  },
+  "recording": "https://www.youtube.com/watch?v=v9Hj8bVqcig",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        55.864,
+        -4.252
+      ]
+    ],
+    "label": "Glasgow",
+    "source": "https://www.allmusic.com/artist/admiral-fallow-mn0002483942",
+    "conflict": null
+  },
+  "context": {
+    "search": "The Paper Trench",
+    "label": "Background",
+    "source": "https://www.allmusic.com/artist/admiral-fallow-mn0002483942"
+  },
+  "songkick": null,
+  "bandsintown": {
+    "slug": "954174-admiral-fallow",
+    "followers": "25.9K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "39528-flook",
+  "name": "Flook",
+  "order": 25,
+  "editorial": {
+    "electronics": 5,
+    "vocals": 26,
+    "note": "Interwoven flutes and whistles over guitar and bodhrán"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      1,
+      2
+    ],
+    "points": [
+      "London",
+      [
+        54.35,
+        -6.65
+      ]
+    ],
+    "label": "England and Ireland · London and Armagh links",
+    "source": "https://worldmusiccentral.org/an-interview-with-celtic-flute-wizards-flook/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "39528-flook",
+    "followers": 6338,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "21491-flook",
+    "followers": "23.4K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 18,
+  "inactive": null
+}

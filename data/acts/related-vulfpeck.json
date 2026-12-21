@@ -1,0 +1,38 @@
+{
+  "id": "related-vulfpeck",
+  "name": "Vulfpeck",
+  "order": 2,
+  "editorial": {
+    "electronics": 55,
+    "vocals": 48,
+    "note": "Follow Joe Dart from the olllam into funk. Thrill of the Arts puts electric bass and keys behind both grooves and guest singers."
+  },
+  "recording": "https://vulfpeck.bandcamp.com/album/thrill-of-the-arts",
+  "origin": {
+    "regions": [
+      4
+    ],
+    "points": [
+      [
+        42.281,
+        -83.743
+      ]
+    ],
+    "label": "Ann Arbor, Michigan",
+    "source": "https://en.wikipedia.org/wiki/Vulfpeck",
+    "conflict": null
+  },
+  "context": {
+    "search": "Thrill of the Arts",
+    "label": "Background",
+    "source": "https://en.wikipedia.org/wiki/Vulfpeck"
+  },
+  "songkick": null,
+  "bandsintown": {
+    "slug": "2957241-vulfpeck",
+    "followers": "432K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

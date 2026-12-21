@@ -1,0 +1,16 @@
+{
+  "id": "m-ciaran-ryan",
+  "name": "Ciarán Ryan",
+  "order": 66,
+  "facts": [
+    {
+      "order": 28,
+      "field": "alias",
+      "value": "Ciaran Ryan",
+      "sources": [
+        "s029",
+        "s021"
+      ]
+    }
+  ]
+}

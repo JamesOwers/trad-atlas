@@ -1,0 +1,38 @@
+{
+  "id": "baiuca",
+  "name": "Baiuca",
+  "order": 34,
+  "editorial": {
+    "electronics": 95,
+    "vocals": 88,
+    "note": "Galician voices and traditional percussion inside electronic arrangements"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      3
+    ],
+    "points": [
+      [
+        42.67,
+        -8.72
+      ]
+    ],
+    "label": "Catoira, Galicia, Spain · artist’s roots",
+    "source": "https://portaldaspalabras.gal/lexico/mira-que-din/baiuca/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "9375069-baiuca",
+    "followers": 19159,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "15318101-baiuca",
+    "followers": "12.8K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

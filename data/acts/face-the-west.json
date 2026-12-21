@@ -1,0 +1,34 @@
+{
+  "id": "face-the-west",
+  "name": "Face the West",
+  "order": 29,
+  "editorial": {
+    "electronics": 68,
+    "vocals": 37,
+    "note": "Hebridean accordion and fiddle with guitar and synths"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        58.2,
+        -6.38
+      ]
+    ],
+    "label": "Outer Hebrides · formed in a Harris Tweed mill",
+    "source": "https://www.facethewest.co.uk/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": {
+    "slug": "295834-face-the-west",
+    "followers": "10K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

@@ -1,0 +1,34 @@
+{
+  "id": "related-de-danann",
+  "name": "De Dannan",
+  "order": 4,
+  "editorial": {
+    "electronics": 10,
+    "vocals": 41,
+    "note": "From Planxty follow Dolores Keane into the debut line-up. Fiddle-led sets alternate with songs. Look for the spelling De Danann too. Later line-ups differ."
+  },
+  "recording": "https://music.apple.com/us/artist/dedanann/564801752",
+  "origin": {
+    "regions": [
+      1
+    ],
+    "points": [
+      [
+        53.245,
+        -9.306
+      ]
+    ],
+    "label": "Spiddal, Co. Galway",
+    "source": "https://www.ceolas.org/artists/De_Dannan.html",
+    "conflict": null
+  },
+  "context": {
+    "search": "De Danann",
+    "label": "Background",
+    "source": "https://www.ceolas.org/artists/De_Dannan.html"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": null
+}

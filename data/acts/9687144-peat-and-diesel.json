@@ -1,0 +1,38 @@
+{
+  "id": "9687144-peat-and-diesel",
+  "name": "Peat and Diesel",
+  "order": 37,
+  "editorial": {
+    "electronics": 50,
+    "vocals": 98,
+    "note": "Stornoway stories shouted over accordion, guitar and drums"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        58.21,
+        -6.39
+      ]
+    ],
+    "label": "Stornoway, Isle of Lewis",
+    "source": "https://en.wikipedia.org/wiki/Peat_and_Diesel",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "9687144-peat-and-diesel",
+    "followers": 7921,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "15523444-peat-and-diesel",
+    "followers": "8.87K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

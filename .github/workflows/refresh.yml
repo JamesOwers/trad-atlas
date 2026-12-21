@@ -5,20 +5,22 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/refresh.yml', 'refresh.cjs', 'artists.js', 'tours.py']
+    paths: ['.github/workflows/refresh.yml', '.github/actions/setup-python/**', 'src/**', 'data/**', 'uv.lock', 'pyproject.toml', '.python-version']
+defaults:
+  run:
+    shell: bash
 permissions:
   contents: write
 concurrency: trad-atlas-events
 jobs:
   refresh:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
-      - name: Query the MusicBrainz event index
-        run: node refresh.cjs
-      - name: Read official tour diaries
-        run: python3 tours.py
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: ./.github/actions/setup-python
+      - name: Refresh MusicBrainz and official tour diaries
+        run: uv run --locked --no-dev trad-atlas refresh gigs --output "$RUNNER_TEMP/events.json"
       - name: Publish JSON to a separate data branch
         run: |
           git config user.name "github-actions[bot]"

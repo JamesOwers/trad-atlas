@@ -1,0 +1,35 @@
+{
+  "id": "10207875-an-dannsa-dub",
+  "name": "An Dannsa Dub",
+  "order": 26,
+  "editorial": {
+    "electronics": 88,
+    "vocals": 81,
+    "note": "Gaelic song and traditional instruments over deep dub bass"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · home base",
+    "source": "https://www.tickettailor.com/events/andannsamusicltd/2215366",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "10207875-an-dannsa-dub",
+    "followers": 955,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "15497339-an-dannsa-dub",
+    "followers": "888",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 47,
+  "inactive": null
+}

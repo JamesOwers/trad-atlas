@@ -1,0 +1,34 @@
+{
+  "id": "related-chronicles",
+  "name": "Chronicles",
+  "order": 3,
+  "editorial": {
+    "electronics": 7,
+    "vocals": 10,
+    "note": "Like Barrule, this Manx duo draws on island tunes. On Prologue the pairing is trumpet and organ. The link describes the EP."
+  },
+  "recording": "https://www.russellgilmour.co.uk/projects/chronicles/",
+  "origin": {
+    "regions": [
+      5
+    ],
+    "points": [
+      [
+        54.23,
+        -4.55
+      ]
+    ],
+    "label": "Isle of Man · Manx Music listing, formation town unknown",
+    "source": "https://manxmusic.com/performers/manx-bands/chronicles-trumpet-and-organ-duo/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Prologue trumpet organ",
+    "label": "Background",
+    "source": "https://manxmusic.com/performers/manx-bands/chronicles-trumpet-and-organ-duo/"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": "Listed as inactive by Manx Music"
+}

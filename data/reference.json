@@ -1,0 +1,881 @@
+{
+  "regions": [
+    "Scotland",
+    "Ireland",
+    "Rest of UK",
+    "Rest of Europe",
+    "North America",
+    "Other"
+  ],
+  "towns": {
+    "Los Angeles, CA": [
+      34.05,
+      -118.24
+    ],
+    "Petworth": [
+      50.987,
+      -0.61
+    ],
+    "Reeth": [
+      54.389,
+      -1.942
+    ],
+    "Carsphairn": [
+      55.212,
+      -4.26
+    ],
+    "Biggleswade": [
+      52.086,
+      -0.264
+    ],
+    "Chester": [
+      53.191,
+      -2.891
+    ],
+    "Strathaven": [
+      55.678,
+      -4.066
+    ],
+    "Adelaide, SA": [
+      -34.93,
+      138.6
+    ],
+    "Archies Creek, VIC": [
+      -38.55,
+      145.56
+    ],
+    "Avoca Beach, NSW": [
+      -33.47,
+      151.43
+    ],
+    "Bellarine, VIC": [
+      -38.13,
+      144.62
+    ],
+    "Brisbane, QLD": [
+      -27.47,
+      153.03
+    ],
+    "Bunbury, WA": [
+      -33.33,
+      115.64
+    ],
+    "Byron Bay, NSW": [
+      -28.65,
+      153.61
+    ],
+    "Cairns, QLD": [
+      -16.92,
+      145.77
+    ],
+    "Canberra, ACT": [
+      -35.28,
+      149.13
+    ],
+    "Eumundi, QLD": [
+      -26.48,
+      152.95
+    ],
+    "Fremantle, WA": [
+      -32.06,
+      115.75
+    ],
+    "Geelong, VIC": [
+      -38.15,
+      144.36
+    ],
+    "Gold Coast, QLD": [
+      -28.02,
+      153.4
+    ],
+    "Kalamunda, WA": [
+      -31.97,
+      116.06
+    ],
+    "Katoomba, NSW": [
+      -33.71,
+      150.31
+    ],
+    "Melbourne, VIC": [
+      -37.81,
+      144.96
+    ],
+    "Newtown, NSW": [
+      -33.898,
+      151.18
+    ],
+    "Port Fairy, VIC": [
+      -38.38,
+      142.24
+    ],
+    "Richmond, VIC": [
+      -37.82,
+      145
+    ],
+    "St Kilda, VIC": [
+      -37.87,
+      144.98
+    ],
+    "Sunshine Coast, QLD": [
+      -26.65,
+      153.09
+    ],
+    "Sydney, NSW": [
+      -33.87,
+      151.21
+    ],
+    "Thebarton, SA": [
+      -34.91,
+      138.57
+    ],
+    "Upwey, VIC": [
+      -37.9,
+      145.33
+    ],
+    "Woodford, QLD": [
+      -26.95,
+      152.78
+    ],
+    "St. Vith": [
+      50.28,
+      6.13
+    ],
+    "Beeston, Nottingham": [
+      52.925,
+      -1.215
+    ],
+    "Blackpool": [
+      53.815,
+      -3.05
+    ],
+    "Bretforton": [
+      52.09,
+      -1.865
+    ],
+    "Cambridge": [
+      52.205,
+      0.12
+    ],
+    "Colwall": [
+      52.08,
+      -2.36
+    ],
+    "Hopton Wafers": [
+      52.38,
+      -2.54
+    ],
+    "Kendal": [
+      54.33,
+      -2.75
+    ],
+    "Leamington Spa": [
+      52.29,
+      -1.535
+    ],
+    "Leicester": [
+      52.636,
+      -1.14
+    ],
+    "Lincoln": [
+      53.23,
+      -0.54
+    ],
+    "London": [
+      51.507,
+      -0.128
+    ],
+    "Manchester": [
+      53.48,
+      -2.24
+    ],
+    "Masham": [
+      54.22,
+      -1.655
+    ],
+    "Milverton": [
+      51.025,
+      -3.25
+    ],
+    "Norwich": [
+      52.63,
+      1.3
+    ],
+    "Nottingham": [
+      52.954,
+      -1.16
+    ],
+    "Selby": [
+      53.78,
+      -1.07
+    ],
+    "Sheffield": [
+      53.38,
+      -1.47
+    ],
+    "Shrewsbury": [
+      52.71,
+      -2.75
+    ],
+    "Stithians": [
+      50.187,
+      -5.18
+    ],
+    "Totnes": [
+      50.43,
+      -3.69
+    ],
+    "Westbourne": [
+      50.86,
+      -0.93
+    ],
+    "Amiens": [
+      49.894,
+      2.295
+    ],
+    "Pont-Péan": [
+      48.014,
+      -1.705
+    ],
+    "Aschaffenburg": [
+      49.975,
+      9.15
+    ],
+    "Augsburg": [
+      48.37,
+      10.9
+    ],
+    "Bad Homburg vor der Höhe": [
+      50.227,
+      8.62
+    ],
+    "Bensheim": [
+      49.68,
+      8.62
+    ],
+    "Bremerhaven": [
+      53.54,
+      8.58
+    ],
+    "Buchholz in der Nordheide": [
+      53.33,
+      9.87
+    ],
+    "Darmstadt": [
+      49.87,
+      8.65
+    ],
+    "Ehingen (Donau)": [
+      48.28,
+      9.73
+    ],
+    "Geislingen an der Steige": [
+      48.62,
+      9.83
+    ],
+    "Giengen an der Brenz": [
+      48.62,
+      10.24
+    ],
+    "Greven": [
+      52.09,
+      7.61
+    ],
+    "Hamburg": [
+      53.55,
+      9.99
+    ],
+    "Hayingen": [
+      48.275,
+      9.48
+    ],
+    "Heiligenhaus": [
+      51.326,
+      6.97
+    ],
+    "Helmbrechts": [
+      50.235,
+      11.716
+    ],
+    "Herborn": [
+      50.68,
+      8.3
+    ],
+    "Hohenlockstedt": [
+      53.965,
+      9.62
+    ],
+    "Kaiserslautern": [
+      49.44,
+      7.77
+    ],
+    "Karlsruhe": [
+      49.01,
+      8.4
+    ],
+    "Kreuztal": [
+      50.96,
+      7.99
+    ],
+    "Langenfeld (Rheinland)": [
+      51.108,
+      6.95
+    ],
+    "Lingen (Ems)": [
+      52.52,
+      7.32
+    ],
+    "Maulbronn": [
+      49,
+      8.81
+    ],
+    "Meschede": [
+      51.35,
+      8.28
+    ],
+    "Nürnberg": [
+      49.45,
+      11.08
+    ],
+    "Oldenburg": [
+      53.14,
+      8.21
+    ],
+    "Puchheim": [
+      48.17,
+      11.35
+    ],
+    "Reutlingen": [
+      48.49,
+      9.21
+    ],
+    "Trier": [
+      49.75,
+      6.64
+    ],
+    "Unna": [
+      51.535,
+      7.69
+    ],
+    "Wilhelmshaven": [
+      53.53,
+      8.11
+    ],
+    "Clonakilty": [
+      51.62,
+      -8.89
+    ],
+    "Dublin": [
+      53.35,
+      -6.26
+    ],
+    "Dungarvan": [
+      52.09,
+      -7.62
+    ],
+    "Galway": [
+      53.27,
+      -9.05
+    ],
+    "Westport": [
+      53.8,
+      -9.52
+    ],
+    "Tokyo": [
+      35.68,
+      139.69
+    ],
+    "Belfast": [
+      54.597,
+      -5.93
+    ],
+    "Derry": [
+      54.996,
+      -7.32
+    ],
+    "Aberdeen": [
+      57.149,
+      -2.095
+    ],
+    "Banchory": [
+      57.052,
+      -2.49
+    ],
+    "Benderloch, near Oban": [
+      56.49,
+      -5.406
+    ],
+    "Crieff": [
+      56.375,
+      -3.84
+    ],
+    "Edinburgh": [
+      55.953,
+      -3.19
+    ],
+    "Elgin": [
+      57.65,
+      -3.315
+    ],
+    "Findhorn": [
+      57.66,
+      -3.61
+    ],
+    "Fort William": [
+      56.82,
+      -5.108
+    ],
+    "Glasgow": [
+      55.861,
+      -4.25
+    ],
+    "Innerleithen": [
+      55.62,
+      -3.06
+    ],
+    "Inverness": [
+      57.477,
+      -4.225
+    ],
+    "Killin": [
+      56.466,
+      -4.318
+    ],
+    "Kingussie": [
+      57.08,
+      -4.05
+    ],
+    "Lochgoilhead": [
+      56.17,
+      -4.9
+    ],
+    "New Galloway": [
+      55.075,
+      -4.14
+    ],
+    "Oban": [
+      56.415,
+      -5.47
+    ],
+    "Orkney": [
+      58.984,
+      -2.96
+    ],
+    "Paisley": [
+      55.846,
+      -4.423
+    ],
+    "Perth": [
+      56.396,
+      -3.43
+    ],
+    "Portree": [
+      57.413,
+      -6.195
+    ],
+    "Stirling": [
+      56.119,
+      -3.94
+    ],
+    "Strathpeffer": [
+      57.59,
+      -4.54
+    ],
+    "Dübendorf": [
+      47.397,
+      8.62
+    ],
+    "Anchorage, AK": [
+      61.22,
+      -149.9
+    ],
+    "Beacon, NY": [
+      41.5,
+      -73.97
+    ],
+    "Berkeley, CA": [
+      37.87,
+      -122.27
+    ],
+    "Bozeman, MT": [
+      45.68,
+      -111.04
+    ],
+    "Charleston, IL": [
+      39.5,
+      -88.18
+    ],
+    "Corvallis, OR": [
+      44.56,
+      -123.26
+    ],
+    "Council Bluffs, IA": [
+      41.26,
+      -95.86
+    ],
+    "Cumberland, RI": [
+      41.97,
+      -71.43
+    ],
+    "Danville, KY": [
+      37.65,
+      -84.77
+    ],
+    "Des Moines, IA": [
+      41.59,
+      -93.62
+    ],
+    "Dunedin, FL": [
+      28.02,
+      -82.77
+    ],
+    "East Lansing, MI": [
+      42.74,
+      -84.48
+    ],
+    "Elgin, IL": [
+      42.04,
+      -88.28
+    ],
+    "Emporia, KS": [
+      38.4,
+      -96.18
+    ],
+    "Evanston, IL": [
+      42.045,
+      -87.69
+    ],
+    "Fairbanks, AK": [
+      64.84,
+      -147.72
+    ],
+    "Felton, CA": [
+      37.05,
+      -122.07
+    ],
+    "Grass Valley, CA": [
+      39.22,
+      -121.06
+    ],
+    "Green Lake, WI": [
+      43.844,
+      -88.96
+    ],
+    "Hilo, HI": [
+      19.72,
+      -155.09
+    ],
+    "Joplin, MO": [
+      37.08,
+      -94.51
+    ],
+    "Minneapolis, MN": [
+      44.978,
+      -93.27
+    ],
+    "New York, NY": [
+      40.72,
+      -74
+    ],
+    "Old Saybrook, CT": [
+      41.29,
+      -72.38
+    ],
+    "Overland Park, KS": [
+      38.98,
+      -94.67
+    ],
+    "Plymouth, MA": [
+      41.96,
+      -70.67
+    ],
+    "Seattle, WA": [
+      47.61,
+      -122.33
+    ],
+    "Somerville, MA": [
+      42.39,
+      -71.1
+    ],
+    "St Louis, MO": [
+      38.63,
+      -90.2
+    ],
+    "Tualatin, OR": [
+      45.38,
+      -122.76
+    ],
+    "Vienna, VA": [
+      38.9,
+      -77.26
+    ],
+    "Waimea, HI": [
+      20.02,
+      -155.67
+    ],
+    "Walla Walla, WA": [
+      46.06,
+      -118.34
+    ],
+    "Whitefish Bay, WI": [
+      43.11,
+      -87.9
+    ],
+    "Wilmington, OH": [
+      39.45,
+      -83.83
+    ],
+    "Winter Springs, FL": [
+      28.7,
+      -81.31
+    ],
+    "Bochum": [
+      51.48,
+      7.22
+    ],
+    "Stuttgart": [
+      48.78,
+      9.18
+    ],
+    "München": [
+      48.14,
+      11.58
+    ],
+    "Leipzig": [
+      51.34,
+      12.37
+    ],
+    "Berlin": [
+      52.52,
+      13.405
+    ],
+    "Köln": [
+      50.94,
+      6.96
+    ],
+    "Hannover": [
+      52.37,
+      9.74
+    ],
+    "Newcastle upon Tyne": [
+      54.978,
+      -1.617
+    ],
+    "Dundee": [
+      56.46,
+      -2.97
+    ],
+    "Falkirk": [
+      56,
+      -3.78
+    ],
+    "Dunfermline": [
+      56.07,
+      -3.46
+    ],
+    "Livingston": [
+      55.89,
+      -3.52
+    ],
+    "Dumfries": [
+      55.07,
+      -3.61
+    ],
+    "Ayr": [
+      55.46,
+      -4.63
+    ],
+    "Galashiels": [
+      55.62,
+      -2.81
+    ],
+    "St Andrews": [
+      56.34,
+      -2.8
+    ],
+    "Portobello": [
+      55.952,
+      -3.115
+    ],
+    "Leith": [
+      55.975,
+      -3.17
+    ],
+    "North Berwick": [
+      56.059,
+      -2.72
+    ],
+    "Liverpool": [
+      53.41,
+      -2.98
+    ],
+    "Birmingham": [
+      52.48,
+      -1.89
+    ],
+    "York": [
+      53.96,
+      -1.08
+    ],
+    "Bristol": [
+      51.455,
+      -2.59
+    ],
+    "Cardiff": [
+      51.48,
+      -3.18
+    ],
+    "Cork": [
+      51.9,
+      -8.47
+    ]
+  },
+  "venues": {
+    "Glasgow|Kelvingrove Art Gallery and Museum": [
+      55.8686,
+      -4.2906
+    ],
+    "Glasgow|Barrowland Ballroom": [
+      55.85525,
+      -4.2369
+    ],
+    "Glasgow|SWG3": [
+      55.8657,
+      -4.307
+    ],
+    "Glasgow|Royal Concert Hall": [
+      55.8645,
+      -4.2529
+    ],
+    "Glasgow|Royal Concert Hall, New Auditorium": [
+      55.8645,
+      -4.2529
+    ],
+    "Glasgow|Citizens Theatre": [
+      55.851,
+      -4.2524
+    ],
+    "Glasgow|Òran Mór": [
+      55.8777,
+      -4.2895
+    ],
+    "Glasgow|City Halls": [
+      55.85827,
+      -4.2441
+    ],
+    "Glasgow|Old Fruitmarket": [
+      55.8586,
+      -4.2443
+    ],
+    "Glasgow|Saint Luke’s": [
+      55.8549,
+      -4.2355
+    ],
+    "Edinburgh|Usher Hall": [
+      55.94675,
+      -3.2042
+    ],
+    "Edinburgh|Stramash": [
+      55.9481,
+      -3.1866
+    ],
+    "Stirling|Albert Halls": [
+      56.1169,
+      -3.9424
+    ],
+    "Stirling|Tolbooth": [
+      56.12,
+      -3.943
+    ],
+    "Aberdeen|Music Hall": [
+      57.1454,
+      -2.1057
+    ],
+    "Inverness|Eden Court": [
+      57.4727,
+      -4.2305
+    ],
+    "Inverness|Eden Court Theatre": [
+      57.4727,
+      -4.2305
+    ],
+    "Inverness|Eden Court, Empire Theatre": [
+      57.4727,
+      -4.2305
+    ],
+    "Inverness|Northern Meeting Park": [
+      57.473,
+      -4.233
+    ],
+    "Perth|Perth Theatre and Concert Hall": [
+      56.3975,
+      -3.4287
+    ],
+    "Fort William|Nevis Centre": [
+      56.823,
+      -5.102
+    ],
+    "Oban|The Corran Halls": [
+      56.418,
+      -5.476
+    ]
+  },
+  "relatedActs": {
+    "related-causeway-trio": "Causeway Trio",
+    "related-babelfish": "Babelfish"
+  },
+  "instruments": [
+    "melodeon",
+    "organ",
+    "trumpet",
+    "accordion",
+    "acoustic-guitar",
+    "backing-vocals",
+    "bagpipes",
+    "balafon",
+    "banjo",
+    "bansuri",
+    "bass",
+    "bass-guitar",
+    "bodhran",
+    "bombarde",
+    "bouzouki",
+    "cajon",
+    "cello",
+    "clarinet",
+    "clarsach",
+    "concertina",
+    "dhol",
+    "double-bass",
+    "drums",
+    "electric-baritone-guitar",
+    "electric-guitar",
+    "electric-piano",
+    "electric-tenor-guitar",
+    "electronics",
+    "fiddle",
+    "five-string-fiddle",
+    "flute",
+    "guitar",
+    "harp",
+    "highland-pipes",
+    "keys",
+    "kora",
+    "mandola",
+    "mandolin",
+    "omnichord",
+    "percussion",
+    "piano",
+    "pipes",
+    "samples",
+    "saxophone",
+    "synth",
+    "tenor-guitar",
+    "uilleann-pipes",
+    "ukulele",
+    "vibraphone",
+    "viola",
+    "violin",
+    "vocals",
+    "whistle"
+  ]
+}

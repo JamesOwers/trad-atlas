@@ -1,0 +1,15 @@
+{
+  "id": "m-anna-massie",
+  "name": "Anna Massie",
+  "order": 173,
+  "facts": [
+    {
+      "order": 29,
+      "field": "origin",
+      "value": "Black Isle",
+      "sources": [
+        "s086"
+      ]
+    }
+  ]
+}

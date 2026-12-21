@@ -1,0 +1,35 @@
+{
+  "id": "393213-shooglenifty",
+  "name": "Shooglenifty",
+  "order": 15,
+  "editorial": {
+    "electronics": 52,
+    "vocals": 39,
+    "note": "Fiddle, banjo and a loose, syncopated groove"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Edinburgh"
+    ],
+    "label": "Edinburgh · Highland and Orkney roots",
+    "source": "https://www.shooglenifty.com/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "393213-shooglenifty",
+    "followers": 3676,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "10448386-shooglenifty",
+    "followers": "10.6K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 15,
+  "inactive": null
+}

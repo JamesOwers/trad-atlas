@@ -1,0 +1,15 @@
+{
+  "id": "m-innes-strachan",
+  "name": "Innes Strachan",
+  "order": 23,
+  "facts": [
+    {
+      "order": 19,
+      "field": "alias",
+      "value": "LUSA",
+      "sources": [
+        "s072"
+      ]
+    }
+  ]
+}

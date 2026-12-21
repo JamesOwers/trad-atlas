@@ -1,0 +1,38 @@
+{
+  "id": "related-rant",
+  "name": "RANT",
+  "order": 59,
+  "editorial": {
+    "electronics": 4,
+    "vocals": 4,
+    "note": "Try Live in Glasgow if you like Blazin’ Fiddles. Four fiddles share the work of carrying the tune, harmonising and marking time."
+  },
+  "recording": "https://rantfiddles.bandcamp.com/album/live-in-glasgow",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.565,
+        -3.585
+      ]
+    ],
+    "label": "Dunkeld · early gathering at the Niel Gow Festival",
+    "source": "https://www.robadamsjournalist.com/rant",
+    "conflict": null
+  },
+  "context": {
+    "search": "Live in Glasgow",
+    "label": "Quartet biography",
+    "source": "https://www.rantfiddles.com/about"
+  },
+  "songkick": null,
+  "bandsintown": {
+    "slug": "15600891-rant",
+    "followers": "241",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

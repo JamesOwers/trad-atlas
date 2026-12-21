@@ -1,0 +1,15 @@
+{
+  "id": "m-ceitlin-lilidh",
+  "name": "Ceitlin Lilidh",
+  "order": 236,
+  "facts": [
+    {
+      "order": 1,
+      "field": "education",
+      "value": "Graduate of the Royal Conservatoire of Scotland",
+      "sources": [
+        "s102"
+      ]
+    }
+  ]
+}

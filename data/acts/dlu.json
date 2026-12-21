@@ -1,0 +1,35 @@
+{
+  "id": "dlu",
+  "name": "DLÙ",
+  "order": 48,
+  "editorial": {
+    "electronics": 63,
+    "vocals": 49,
+    "note": "For the dance pulse of LUSA with a live band, try DLÙ’s mix of disco, funk, Gaelic song and fiddle tunes. Start with Lumina."
+  },
+  "recording": "https://dluband.bandcamp.com/track/lumina",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · founders met at Glasgow Gaelic School",
+    "source": "https://projects.handsupfortrad.scot/handsupfortrad/battle-of-the-folk-bands-2018-dlu/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "9861014-dlu",
+    "followers": 540,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "15537989-dlu",
+    "followers": "558",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

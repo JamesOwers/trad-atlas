@@ -1,0 +1,15 @@
+{
+  "id": "m-ros-t",
+  "name": "Ros T",
+  "order": 28,
+  "facts": [
+    {
+      "order": 11,
+      "field": "origin",
+      "value": "Isle of Skye",
+      "sources": [
+        "s079"
+      ]
+    }
+  ]
+}

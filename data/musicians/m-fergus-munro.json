@@ -1,0 +1,15 @@
+{
+  "id": "m-fergus-munro",
+  "name": "Fergus Munro",
+  "order": 103,
+  "facts": [
+    {
+      "order": 36,
+      "field": "origin",
+      "value": "Glasgow",
+      "sources": [
+        "s031"
+      ]
+    }
+  ]
+}

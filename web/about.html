@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About &amp; credits · Trad Atlas</title>
+<link rel="stylesheet" href="/src/styles/style.css">
+<style>
+main{max-width:800px}h2{margin-top:1.1em}p{margin:12px 0}
+summary{cursor:pointer;font-weight:600;padding:9px 0}
+details{border-top:1px solid var(--grid)}
+li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
+#musicians{overflow-wrap:anywhere}
+#credit-picker{display:block;width:100%;max-width:30rem;margin:8px 0}
+#credit-evidence section{border-left:3px solid var(--band);padding-left:14px;margin:18px 0}
+#credit-evidence h4,#credit-evidence p{margin:5px 0}
+.credit-refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:4px 12px;align-items:center}
+.credit-refs small,#credit-coverage{color:var(--quiet)}
+</style>
+</head>
+<body>
+<main>
+<nav class="row"><a href="./">← Back to the map</a><span class="site-links"><a href="network.html">Musician network</a><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><span aria-current="page">About &amp; credits</span></span></nav>
+<h1>About &amp; credits</h1>
+<p class="panel">Written by ChatGPT (6.3 Astra Medium via the ChatGPT iOS app, as credited by James) in collaboration with <strong>James Owers-Bardsley</strong>.</p>
+<section id="privacy">
+<h2>Usage analytics &amp; privacy</h2>
+<p>We use <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> to see which parts of Trad Atlas people use and improve the maps. Only the site owner can see the dashboard. We keep statistics for 730 days (about 24 months).</p>
+<div class="row"><button id="analytics-toggle" type="button">Turn off analytics</button> <span role="status" id="analytics-status"></span></div>
+<p>This choice applies to this browser. Turning analytics off saves a local preference and stops future counts. We also respect Do Not Track and Global Privacy Control. All features work with analytics off.</p>
+<details><summary>What gets counted?</summary>
+<p>We count page loads, map switches, acts and events opened (including act links in musician credits), filter use, Near Me requests and clicks on listing, listening, sharing and calendar controls. A click cannot tell us if you bought a ticket or saved a date.</p>
+<p>We send predefined names, public catalogue identifiers and selected referring domains. Analytics requests omit search text, map coordinates, account details, full URLs and link destinations.</p>
+<p>GoatCounter receives your IP address and browser headers to estimate country, browser, operating system and visits. It <a href="https://www.goatcounter.com/help/sessions">matches visits in memory for eight hours</a> without tracking cookies. Visits are estimates and repeat actions may be grouped. We don’t build individual histories.</p>
+</details></section>
+<h2>From three bands to a map</h2>
+<p>James wanted to find the sounds between Elephant Sessions, Talisk and Niteworks. He suggested putting similar artists close together, sizing the circles by popularity and using colour to show how often they play live. That brief inspired the design. The site grew out of our original interactive ChatGPT chart. The original sound chart was written for Trad Atlas. The geographic map builds on Leaflet as described below.</p>
+<p>Sound positions are editorial estimates. For the additions in <a href="https://github.com/JamesOwers/trad-atlas/issues/14">#14</a> we used recording credits, act biographies and festival descriptions. Move right for more electronics and down for more singing. The three lines connect the shortest straight-line distances in those coordinates, before the map scales to fit your screen. On small screens the menu includes every artist, even where a label won’t fit.</p>
+<h2>Thanks to the music community</h2>
+<p>Thanks to the acts sharing their recordings on Bandcamp and Apple Music, to <a href="https://www.hebceltfest.com/artist/lusa">HebCelt</a> for the LUSA line-up, and to <a href="https://www.shunyamusic.com/">Shunya</a>, <a href="https://www.bethmalcolm.com/about/">Beth Malcolm</a>, <a href="https://www.siobhanmiller.com/shop/p/strata-cd">Siobhan Miller</a> and <a href="https://blazinfiddles.com/product/xxv/">Blazin’ Fiddles</a> for their stories and recording notes. Solo projects have their own act profiles. A performer appearing on a record doesn’t automatically get a separate point.</p>
+<details><summary>Recordings used for listening suggestions</summary><ul id="recordings"></ul></details>
+<p>Thanks to the artists, fans and editors of <a href="https://www.songkick.com/">Songkick</a> for gig histories through 19 December 2026 and concert alert counts. Thanks to <a href="https://www.bandsintown.com/">Bandsintown</a> for a second measure of audience size. Darker teal means more listings since 1 January 2026. Outlined circles lack gig counts. Dashed circles use a fixed size when a follower count is unavailable. Grey marks inactive artists. <a href="https://open.spotify.com/">Spotify</a> powers the listening links.</p>
+<p>Choose one platform at a time. Circle radius grows on a logarithmic scale so that acts with smaller followings stay visible. We use log(1 + followers / 1,000) to scale from a minimum radius to the largest circle on the selected service. A circle twice as wide does not mean twice as many followers. Both measures reflect people who follow an artist on that service. They do not measure streams or ticket sales. The services have different audiences, so we never add their counts together or substitute one for the other.</p>
+<p>We collected these snapshots on 19–21 December 2026. Public profile pages can be cached and may show different totals over time. Bandsintown often rounds to thousands, shown as K. The daily event refresh leaves these counts unchanged. We leave uncertain namesakes blank. The original artist links still work.</p>
+<details><summary>Bandsintown profiles and followers</summary><ul id="bitProfiles"></ul></details>
+<details><summary>Songkick profiles and gig histories</summary><ul id="profiles"></ul></details>
+<p>For musical context and discovery, thanks to <a href="https://www.last.fm/music/Rura/+similar">Last.fm</a>,
+<a href="https://www.elephantsessions.com/about">Elephant Sessions</a>,
+<a href="https://www.projectsmok.com/about">Project Smok</a>,
+<a href="https://www.valtosband.co.uk/">Valtos</a>,
+<a href="https://www.andannsadub.com/">An Dannsa Dub</a>,
+<a href="https://www.manxmusic.com/performers/manx-bands/mec-lir/">Manx Music</a>,
+<a href="https://niteworksband.bandcamp.com/track/farewell">Niteworks on Bandcamp</a> and
+<a href="https://news.stv.tv/entertainment/gaelic-band-niteworks-announce-final-show-in-glasgow-after-17-years-together">STV News</a>.</p>
+<p>The electronic trail draws on <a href="https://www.celticconnections.com/event/1/mal-special-guests/">Celtic Connections on MAL</a> and <a href="https://www.celticconnections.com/event/1/face-the-west-and-emma-scalpay/">Face the West</a>, <a href="https://ra.co/dj/kintra">Resident Advisor</a> and <a href="https://www.youtube.com/channel/UCfqhzICgZwgy7qJRNV_pm6A">KINTRA</a>,
+<a href="https://www.cirquejulesverne.fr/evenement/fleuves/">Cirque Jules Verne on Fleuves</a>,
+<a href="https://www.plantec.fr/en">Plantec</a>,
+<a href="https://realworldrecords.com/releases/seed/">Real World Records on Afro Celt Sound System</a>,
+<a href="https://www.mmvv.cat/en/artist/baiuca/1522">Mercat de Música Viva de Vic on Baiuca</a> and
+<a href="https://projects.handsupfortrad.scot/hall-of-fame/martyn-bennett/">Hands Up for Trad on Martyn Bennett</a>.</p>
+<p>For the folk and ceilidh side, thanks to <a href="https://www.christymoore.com/planxty-live-dvd/">Christy Moore on Planxty</a>, <a href="https://andyirvinenews.wordpress.com/2017/08/20/archive-2005-planxty-live-at-the-barbican-london/">Andy Irvine’s archive</a>, <a href="https://www.ticketmaster.co.uk/peat-and-diesel-tickets/artist/5278161">Ticketmaster on Peat and Diesel</a>, <a href="https://skipinnish.com/">Skipinnish</a>, <a href="https://www.northseagas.co.uk/">North Sea Gas</a>, <a href="https://www.musichoro.com/">Hò-rò</a>, <a href="https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-2026-beinn-lee/">Hands Up for Trad on Beinn Lee</a>, <a href="https://stirlingevents.org/event/blazin-fiddles-with-natalie-macmaster-and-donnell-leahy-574410/">Stirling Events on Blazin’ Fiddles</a> and <a href="https://www.daimh.net/">Dàimh</a>.</p>
+<section id="network">
+<h2>Reading the musician network</h2>
+<p>The <a href="network.html">network</a> uses the sourced credits below. Circles represent acts and rings represent musicians. Each colour on a ring represents one instrument family across the matching credits. Choose a connection to see which instruments were documented for that act. Unspecified instruments stay unknown.</p>
+<p>Shared musicians counts each person once per pair of acts. A path is the fewest links through the selected credits. Membership only includes historical and published line-ups, including solo projects. All credits also includes guests, writing, production, live and recording work. A shared festival alone creates no link. Dates can be incomplete and two people may have played in different decades.</p>
+<p>Better documented acts can appear more connected. Explore adds direct neighbours of open nodes. Closing a branch removes nodes that lose their route back to the start. Profiles show full credits even when the graph is filtered. The graph includes mapped acts, so missing links can reflect gaps in research. Improve layout tries swapping pairs of points while keeping the starting point fixed. It accepts fewer crossings only when the total overlap of the labelled boxes does not increase. It can leave a layout unchanged. Positions help separate labels and carry no musical meaning. The network uses browser SVG and a custom layout in JavaScript.</p>
+<p>For the new listening notes we used release credits and descriptions linked from each profile. Chronicles is located at island level from Manx Music. For The Fearless Flyers we use <a href="https://www.allmusic.com/artist/the-fearless-flyers-mn0003782849">AllMusic’s Ann Arbor attribution</a>. <a href="https://en.wikipedia.org/wiki/The_Fearless_Flyers">Wikipedia lists Los Angeles</a>, so the exact origin remains uncertain. De Dannan includes historical credits under both spellings. <a href="https://www.ceolas.org/artists/De_Dannan.html">Ceolas</a> dates the group to 1974, while <a href="https://en.wikipedia.org/wiki/De_Dannan">Wikipedia</a> gives 1975. No continuity of membership is assumed.</p>
+</section>
+<section id="musicians">
+<h2>Musicians &amp; sources</h2>
+<p>Thanks to the musicians, bands, labels, archives and festival teams who documented these line-ups. Each group of names below shares the evidence linked directly beneath it. “Indexed text” means we could check a search excerpt from the source but couldn’t read the full page directly.</p>
+<p>All histories are partial. A roster reflects what a band published when we checked it. A recording, guest spot or tour only establishes that particular connection. Dates beside credits refer to the source, release or performance. Unless given explicitly, joining and leaving dates are unknown.</p>
+<details id="credit-index">
+<summary id="credit-summary">Browse the evidence by act</summary>
+<label for="credit-picker">Choose an act</label>
+<select id="credit-picker"></select>
+<p id="credit-coverage" role="status"></p>
+<div id="credit-evidence"></div>
+</details>
+</section>
+<h2>Where the dates come from</h2>
+<p>Thanks to every artist, venue, festival, promoter, tourism board, listings editor and ticket office linked below. The saved calendar covers 20 December 2026 to 20 June 2027. It includes shared bills and festival windows. Times are local to the venue. Prices, availability and cancellations can change. Follow the listing before booking.</p>
+<details><summary id="sourceTitle">Saved listing sources</summary><div id="sources"></div></details>
+<p>Our <a href="https://github.com/JamesOwers/trad-atlas/actions/workflows/refresh.yml">daily GitHub Actions job</a> checks the <a href="https://skipinnish.com/live">Skipinnish tour diary</a> and MusicBrainz. The <a href="https://flook.co.uk/tour/">Flook tour diary</a> supplied saved dates. It can add shows beyond June. The browser reads the latest results from GitHub. If recent results for the artist are missing, it may send your selected artist’s name and a date range to the <a href="https://musicbrainz.org/doc/MusicBrainz_API/Search">MusicBrainz public API</a>. Thanks to <a href="https://metabrainz.org/">MetaBrainz</a> and the <a href="https://musicbrainz.org/doc/About/Data_License">MusicBrainz contributors</a> for open event data. We check performer names, hide expired dates and combine matching shows. Results are reused for 15 minutes in this tab. Community listings can be incomplete or mix up namesakes. They supplement the saved calendar and cannot automatically correct it. The Scotland filter can miss live entries without location details.</p>
+<p>Thanks also to <a href="https://www.bandsintown.com/">Bandsintown</a> and Songkick for further tour searches. Their links open external sites. We don’t poll those services.</p>
+<h2>What the pins mean</h2>
+<p>James suggested a second map to show where artists come from and where they play. Select a gig or festival to trace its artists, or select an artist to highlight their mapped dates within the filters. Select the same marker again to clear the connections. The lines link places, not travel itineraries. A festival groups the listed performances in a town. Filters keep its other artists visible in the line-up for discovery. Dates describe the performances we know about and may cover only part of a festival.</p>
+<p>Artist origin means where a band formed when we could establish it. Where that’s unclear, we show the home region, an early base or a documented collaboration. For solo artists we use musical roots or a working base. Several pins may share a town. Ireland covers the whole island, including Northern Ireland. Cross-border collaborations can count in two filters. The Isle of Man is under Other. Elephant Sessions have Highland roots and <a href="https://www.shetlandfolkfestival.com/archive/2019/visiting/elephant-sessions">Shetland Folk Festival</a> describes the band coming together at Newcastle University.</p>
+<details><summary>Origin references for each artist</summary><ul id="rootSources"></ul></details>
+<p>Thanks to <a href="https://leafletjs.com/">Leaflet</a> (BSD-2-Clause, bundled with the site) for the interactive map and <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> for the background map and tiles. The map setup follows the <a href="https://leafletjs.com/examples-v1/quick-start/">Leaflet quick start</a>, including its standard import and tile layer pattern. We wrote the grouping, connections and filters for this site.</p>
+<p>We placed pins by hand using towns and venue information from the listings, including location references for <a href="https://en.wikipedia.org/wiki/Glasgow_Royal_Concert_Hall">Glasgow Royal Concert Hall</a> and <a href="https://en.wikipedia.org/wiki/Usher_Hall">Usher Hall</a>. Treat venue pins as approximate. Distances use the pin, so a gig near a radius boundary may fall on either side.</p>
+<p>Town searches use our local index first. For other towns the query goes to <a href="https://open-meteo.com/en/docs/geocoding-api">Open-Meteo</a> using <a href="https://www.geonames.org/">GeoNames</a> data (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Near me uses your browser’s location with permission. Map tiles are requested for the area you view. We leave your device location out of shared URLs.</p>
+<p>Thanks to <a href="https://www.maxkohler.com/posts/calendar-links/">Max Kohler’s calendar link guide</a>. Google Calendar opens an editable draft. The .ics alternative works with calendar apps. A supplied start without a finish gets an estimated two-hour slot. Doors may be the earliest time given. Missing times and multi-day listings become all-day reminders. Check the organiser’s details before saving.</p>
+<h2>How we built it</h2>
+<p>The map uses native HTML, CSS, JavaScript, SVG and the browser Fetch API. The sound map runs without external libraries. The geographic view adds Leaflet. Thanks to the open-source projects behind our development and testing tools, including <a href="https://github.com/actions/checkout">actions/checkout</a>, <a href="https://www.python.org/">Python</a>, <a href="https://nodejs.org/">Node.js</a>, <a href="https://git-scm.com/">Git</a>, <a href="https://www.gnu.org/software/bash/">Bash</a>, <a href="https://www.gnu.org/software/coreutils/">GNU Coreutils</a>, <a href="https://www.gnu.org/software/grep/">GNU grep</a>, <a href="https://playwright.dev/">Playwright</a> and <a href="https://www.chromium.org/">Chromium</a>.</p>
+<p>Thanks to OpenAI for ChatGPT and its original chart preview, Google Sheets for organising the calendar, and GitHub for version control, Actions and Pages hosting.</p>
+<section id="licensing">
+<h2>Using Trad Atlas in your own work</h2>
+<p>Credit <a href="https://jamesowers.github.io/trad-atlas/">Trad Atlas by James Owers-Bardsley</a>. You can reuse our original writing and protected catalogue material for non-commercial projects under <a href="CC-BY-NC-SA-4.0.txt">CC BY-NC-SA 4.0</a>. Link to the licence, describe your changes and share adaptations under the same or compatible terms. Our source code uses <a href="PolyForm-Noncommercial-1.0.0.txt">PolyForm Noncommercial 1.0.0</a>.</p>
+<p><strong>Promoting your own music or folk festival?</strong> Bands, independent musicians and folk festival organisers can use short excerpts and static images of our visualisations, even to sell tickets. For example, you can put your band’s network on a gig poster. The <a href="Trad-Atlas.txt">community permission and credit instructions</a> explain what’s covered.</p>
+<p>Third-party material, including map tiles, keeps its own terms. See the <a href="Third-party.txt">software notices</a> and source credits above. For other commercial uses outside these permissions, <a href="https://github.com/JamesOwers/trad-atlas/issues/new?title=Commercial%20use%20request">request permission in a public GitHub issue</a>. Leave out confidential details.</p>
+</section>
+<footer class="row"><a href="./">Explore the map</a><a href="https://github.com/JamesOwers/trad-atlas">Source code</a><a href="https://github.com/JamesOwers/trad-atlas/issues">Suggest a correction</a></footer>
+</main>
+<script type="module" src="/src/about.ts"></script>
+</body>
+</html>

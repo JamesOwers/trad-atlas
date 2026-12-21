@@ -1,0 +1,42 @@
+{
+  "id": "related-the-poozies",
+  "name": "The Poozies",
+  "order": 60,
+  "editorial": {
+    "electronics": 21,
+    "vocals": 76,
+    "note": "For a route from Dàimh into harmony singing, try Into the Well. Listen for Eilidh Shaw’s fiddle and voice in the 2015 line-up."
+  },
+  "recording": "https://thepoozies1.bandcamp.com/album/into-the-well-2",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.5,
+        -4.2
+      ]
+    ],
+    "label": "Scotland · approximate country marker",
+    "source": "https://thepoozies1.bandcamp.com/music",
+    "conflict": null
+  },
+  "context": {
+    "search": "Into the Well",
+    "label": "Festival biography",
+    "source": "https://www.knockengorroch.org.uk/artist/the-poozies/"
+  },
+  "songkick": {
+    "slug": "356113-poozies",
+    "followers": 951,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "112552",
+    "followers": "1.52K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "beth-malcolm",
+  "name": "Beth Malcolm",
+  "order": 46,
+  "editorial": {
+    "electronics": 21,
+    "vocals": 97,
+    "note": "Piano, Scots song and spoken stories trace a musical upbringing on FOLKMOSIS. Hear the same voice over LUSA’s synths on Play Hats."
+  },
+  "recording": "https://bethmalcolm.bandcamp.com/album/folkmosis-2",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Perth"
+    ],
+    "label": "Perth · home town",
+    "source": "https://scotlandonline.org/musicians-abc/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": {
+    "slug": "5666697-beth-malcolm",
+    "followers": "535",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "m-claire-hastings",
+  "name": "Claire Hastings",
+  "order": 209,
+  "facts": [
+    {
+      "order": 5,
+      "field": "origin",
+      "value": "Dumfries",
+      "sources": [
+        "s081"
+      ]
+    },
+    {
+      "order": 6,
+      "field": "education",
+      "value": "Scottish Music degree at the Royal Conservatoire of Scotland",
+      "sources": [
+        "s081"
+      ]
+    },
+    {
+      "order": 7,
+      "field": "tradition",
+      "value": "Scots song",
+      "sources": [
+        "s081"
+      ]
+    }
+  ]
+}

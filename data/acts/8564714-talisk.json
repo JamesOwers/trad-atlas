@@ -1,0 +1,35 @@
+{
+  "id": "8564714-talisk",
+  "name": "Talisk",
+  "order": 7,
+  "editorial": {
+    "electronics": 29,
+    "vocals": 9,
+    "note": "Concertina, fiddle and guitar building to huge peaks"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow",
+    "source": "https://au.rollingstone.com/music/music-features/talisk-scotland-folk-band-new-zealand-australia-tour-interview-74024/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8564714-talisk",
+    "followers": 9111,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "11779222-talisk",
+    "followers": "35.3K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 14,
+  "inactive": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "5502348-elephant-sessions",
+  "name": "Elephant Sessions",
+  "order": 0,
+  "editorial": {
+    "electronics": 57,
+    "vocals": 18,
+    "note": "Fiddle and mandolin over funk bass, drums and samples"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      2
+    ],
+    "points": [
+      [
+        54.978,
+        -1.617
+      ]
+    ],
+    "label": "Newcastle upon Tyne · Scottish Highland roots",
+    "source": "https://www.shetlandfolkfestival.com/archive/2019/visiting/elephant-sessions",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "5502348-elephant-sessions",
+    "followers": 8837,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "2698023-elephant-sessions",
+    "followers": "27.7K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 18,
+  "inactive": null
+}

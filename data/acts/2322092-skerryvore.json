@@ -1,0 +1,38 @@
+{
+  "id": "2322092-skerryvore",
+  "name": "Skerryvore",
+  "order": 17,
+  "editorial": {
+    "electronics": 58,
+    "vocals": 88,
+    "note": "Big rock choruses, pipes and accordion"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.49,
+        -6.88
+      ]
+    ],
+    "label": "Isle of Tiree",
+    "source": "https://news.nmu.edu/skerryvore-singer-previews-nmu-concert",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "2322092-skerryvore",
+    "followers": 8980,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "191670-skerryvore",
+    "followers": "54K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 46,
+  "inactive": null
+}
