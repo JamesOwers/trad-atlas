@@ -2,7 +2,7 @@
 name = "trad-atlas"
 version = "0.1.0"
 requires-python = ">=3.13,<3.14"
-dependencies = ["cyclopts>=4,<5","pydantic>=2.12,<3"]
+dependencies = ["cyclopts>=4,<5", "pydantic>=2.12,<3"]
 
 [project.scripts]
 trad-atlas = "trad_atlas.cli:app"
@@ -12,13 +12,28 @@ requires = ["uv_build>=0.9,<0.14"]
 build-backend = "uv_build"
 
 [dependency-groups]
-dev = ["ruff", "ty", "pytest", "pre-commit", "rust-just"]
+dev = [
+    "ruff",
+    "ty",
+    "pytest",
+    "pre-commit",
+    "rust-just",
+    "skills-ref>=0.1.1",
+]
 
 [tool.ruff]
 line-length = 100
 [tool.ruff.lint]
-select = ["E4","E7","E9","F","I"]
+select = ["ANN", "D", "E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D417"]
+
 [tool.ty.src]
-include = ["src","tests"]
+include = ["src", "tests"]
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests", "src/trad_atlas"]
+addopts = "--doctest-modules"

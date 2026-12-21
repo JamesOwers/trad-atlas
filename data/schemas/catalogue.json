@@ -2,6 +2,7 @@
   "$defs": {
     "Act": {
       "additionalProperties": false,
+      "description": "Represent one mapped project under its permanent ID.",
       "properties": {
         "id": {
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
@@ -109,6 +110,7 @@
     },
     "Bandsintown": {
       "additionalProperties": false,
+      "description": "Preserve the original rounded Bandsintown display value.",
       "properties": {
         "slug": {
           "pattern": "\\S",
@@ -136,6 +138,7 @@
     },
     "Context": {
       "additionalProperties": false,
+      "description": "Connect a listening suggestion to its supporting source.",
       "properties": {
         "search": {
           "pattern": "\\S",
@@ -163,6 +166,7 @@
     },
     "Credit": {
       "additionalProperties": false,
+      "description": "Group players with the same source, scope and date precision.",
       "properties": {
         "act": {
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
@@ -258,6 +262,7 @@
     },
     "Editorial": {
       "additionalProperties": false,
+      "description": "Keep subjective sound coordinates separate from measured data.",
       "properties": {
         "electronics": {
           "maximum": 100,
@@ -287,6 +292,7 @@
     },
     "Event": {
       "additionalProperties": false,
+      "description": "Preserve a sourced gig or festival in its starting year.",
       "properties": {
         "start": {
           "format": "date",
@@ -371,6 +377,7 @@
     },
     "Fact": {
       "additionalProperties": false,
+      "description": "Associate an individual biographical claim with its evidence.",
       "properties": {
         "order": {
           "minimum": 0,
@@ -417,6 +424,7 @@
     },
     "Musician": {
       "additionalProperties": false,
+      "description": "Identify a person independently of their acts and aliases.",
       "properties": {
         "id": {
           "pattern": "^m-[a-z0-9]+(-[a-z0-9]+)*$",
@@ -452,6 +460,7 @@
     },
     "Origin": {
       "additionalProperties": false,
+      "description": "Distinguish a sourced location from a disputed alternative.",
       "properties": {
         "regions": {
           "items": {
@@ -527,6 +536,7 @@
     },
     "Player": {
       "additionalProperties": false,
+      "description": "Record the instruments and roles credited for one observation.",
       "properties": {
         "person": {
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
@@ -571,6 +581,7 @@
     },
     "Reference": {
       "additionalProperties": false,
+      "description": "Index shared geography, instruments and research-only acts.",
       "properties": {
         "regions": {
           "items": {
@@ -653,6 +664,7 @@
     },
     "Songkick": {
       "additionalProperties": false,
+      "description": "Record a dated Songkick follower count.",
       "properties": {
         "slug": {
           "pattern": "\\S",
@@ -680,6 +692,7 @@
     },
     "Source": {
       "additionalProperties": false,
+      "description": "Identify the evidence reviewed for a claim.",
       "properties": {
         "url": {
           "pattern": "^https://[^/\\s]+[^\\s]*$",
@@ -706,6 +719,7 @@
     }
   },
   "additionalProperties": false,
+  "description": "Validate relationships across the assembled public records.",
   "properties": {
     "acts": {
       "items": {

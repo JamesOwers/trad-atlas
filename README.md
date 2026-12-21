@@ -1,8 +1,8 @@
 # Trad Atlas
 
-[Explore the maps](https://jamesowers.github.io/trad-atlas/) · [Sources](https://jamesowers.github.io/trad-atlas/about.html) · [Maintenance](docs/maintaining.md) · [Architecture and deployment](docs/operations.md)
+[Explore the maps](https://jamesowers.github.io/trad-atlas/) · [Sources](https://jamesowers.github.io/trad-atlas/about.html) · [Development standards](docs/development.md) · [Maintenance](docs/maintaining.md) · [Architecture and deployment](docs/operations.md)
 
-Use Git, uv, Node 24 with npm and Chrome on macOS or Linux. The project pins Python 3.13.5 and installs Just through uv. Set CHROMIUM_PATH to use a local Chromium executable instead of Chrome.
+Use Git, uv, Node 24 with npm and Chrome on macOS or Linux. The project pins Python in .python-version and installs Just through uv. Set CHROMIUM_PATH to use a local Chromium executable instead of Chrome.
 
 ```sh
 uv run --locked just setup

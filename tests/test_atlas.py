@@ -1,9 +1,14 @@
+"""Protect catalogue evidence, public cache publication and private exports."""
+
 import io
 import json
 import shutil
 from datetime import date
+from pathlib import Path
+from urllib.request import Request
 
 import pytest
+import skills_ref
 
 from trad_atlas import analytics, refresh
 from trad_atlas.catalogue import DATA, ROOT, load
@@ -11,7 +16,7 @@ from trad_atlas.cli import app
 from trad_atlas.models import Catalogue
 
 
-def test_add_act_dry_run(tmp_path):
+def test_add_act_dry_run(tmp_path: Path) -> None:
     """Promote a real research ID in a throwaway fixture using synthetic values."""
     shutil.copytree(DATA, tmp_path / "data")
     root = tmp_path / "data"
@@ -56,18 +61,22 @@ def test_add_act_dry_run(tmp_path):
         ("acts", "id", "bad id"),
     ],
 )
-def test_bad_data(section, key, value):
+def test_bad_data(section: str, key: str, value: object) -> None:
+    """Reject invalid dates, identities and missing evidence before publication."""
     d = load().model_dump(mode="json")
     d[section][0][key] = value
     with pytest.raises(ValueError):
         Catalogue.model_validate_json(json.dumps(d))
 
 
-def test_cache(tmp_path, monkeypatch):
+def test_cache(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """Keep the last usable cache on failure and exercise the CLI dry run."""
     output = tmp_path / "events.json"
     output.write_text("previous")
 
-    def unavailable(*args):
+    def unavailable(url: str, timeout: int) -> bytes:
         raise OSError()
 
     delays = []
@@ -77,7 +86,7 @@ def test_cache(tmp_path, monkeypatch):
         refresh.gigs(output=output)
     assert delays == [0, 6, 18, 35] and output.read_text() == "previous"
 
-    def mock(url, timeout):
+    def mock(url: str, timeout: int) -> bytes:
         if "skipinnish" in url:
             return "<p>11 Mar 2099 Hall · Scotland Buy</p>".encode()
         return b'{"events":[{"name":"Test","id":"test","private":1,"relations":[{"artist":{"name":"Talisk","junk":1}}]}]}'
@@ -85,19 +94,24 @@ def test_cache(tmp_path, monkeypatch):
     monkeypatch.setattr(refresh, "download", mock)
     app(["refresh", "gigs", "--dry-run", "--output", str(output)], result_action="return_value")
     assert output.read_text() == "previous"
+    assert not capsys.readouterr().out
     app(["refresh", "gigs", "--output", str(output)], result_action="return_value")
     cache = json.loads(output.read_text())
     assert cache["events"] == [
         dict(name="Test", id="test", relations=[dict(artist=dict(name="Talisk"))])
     ]
     assert cache["tours"] == {"Skipinnish": [["2099-03-11", "Hall", "Scotland"]]}
-    monkeypatch.setattr(refresh, "musicbrainz", lambda *_: None)
+    monkeypatch.setattr(refresh, "musicbrainz", lambda today, names: None)
     refresh.gigs(output=output)
     assert json.loads(output.read_text())["events"] is None
 
 
-def test_private_export(monkeypatch):
-    def fake(request, timeout):
+def test_private_export(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    """Keep credentials off redirects and output, and escape spreadsheet formulas."""
+
+    def fake(request: Request, timeout: int) -> io.BytesIO:
         assert "Authorization" not in request.headers
         assert request.unredirected_hdrs["Authorization"] == "Bearer test-token"
         return io.BytesIO(
@@ -110,20 +124,22 @@ def test_private_export(monkeypatch):
         ("2026-12-20", "event", "'=bad", 3)
     ]
 
+    monkeypatch.setattr(analytics, "getpass", lambda prompt: "test-token")
+    app(["analytics", "export", str(day), str(day)])
+    assert capsys.readouterr().out.splitlines() == [
+        "day,type,path,daily_count",
+        "2026-12-20,event,'=bad,3",
+    ]
 
-def test_skills():
+
+def test_skills() -> None:
+    """Verify that all promised workflows are discoverable by an Agent Skills client."""
     expected: set[str] = set(
         "add-act discover-related-acts research-musicians refresh-gigs update-audience publish-changelog validate-changes create-feature-issue review-sound-placement audit-data-quality review-pr".split()
     )
-    for path in (ROOT / ".agents/skills").glob("*/SKILL.md"):
-        name = path.parent.name
-        if name not in expected:
-            continue
-        expected.remove(name)
-        text = path.read_text()
-        assert text.startswith(f"---\nname: {name}\ndescription: ")
-        assert all(
-            "## " + section in text
-            for section in ("Inputs", "Steps", "Output", "Validation", "Human review")
-        )
-    assert not expected
+    root = ROOT / ".agents/skills"
+    assert expected <= {p.name for p in root.iterdir()}
+    for directory in root.iterdir():
+        if directory.is_dir():
+            errors = skills_ref.validate(directory)
+            assert not errors, (directory, errors)
