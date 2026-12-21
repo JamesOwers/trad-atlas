@@ -61,6 +61,9 @@ nav.row,#side>.row{justify-content:space-between}
  .switch svg{width:16px}
  .originRow{font-size:12px}
 }
+.home a{display:inline-flex;align-items:flex-start;gap:7px;min-height:40px;padding:9px 0;max-width:100%;overflow-wrap:anywhere}
+.home svg{flex:none;width:18px;height:18px;margin-top:2px}
+@media(max-width:520px){.row.home{display:grid;justify-items:start;gap:2px}.home a{min-height:44px;padding:11px 0}}
 .home,.cal{font-size:14px;gap:6px 14px;margin-top:10px;flex-wrap:wrap}
 .cal a:first-child{color:var(--band);font-weight:650}.cal small{font-size:12px;width:100%}
 #shows article{grid-template-columns:145px minmax(0,1fr) minmax(120px,23%)}.sources a{overflow-wrap:anywhere}
