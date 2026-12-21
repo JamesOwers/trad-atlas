@@ -42,7 +42,7 @@
         seen.add(p.person);
         const row=element('li','');
         const person=element('a',people[p.person]);
-        person.href='musicians.html#'+p.person;
+        person.href='network.html#'+p.person;
         row.append(person);
         const parts=[...p.instruments,...p.roles].map(display);
         if(parts.length)row.append(' · '+parts.join(', '));

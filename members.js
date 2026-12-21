@@ -45,7 +45,7 @@ const memberPanel=(()=>{
     for(const player of group.players){
       const row=node('li'),name=node('a',people[player.person]);
       name.className='person-link';
-      name.href='musicians.html#'+player.person;
+      name.href='network.html#'+player.person;
       const parts=[...player.instruments,...player.roles].map(creditLabel);
       row.append(name,node('span',parts.join(', ')||'Role not specified'),connections(player.person,group.act));
       list.append(row);

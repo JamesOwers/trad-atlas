@@ -77,7 +77,7 @@ async function journey(browser,width){
   await p.locator('#find').fill('SECRET');
   await p.locator('#find').fill('Adam Rhodes');
   await p.locator('#people a').first().click();
-  await check('/trad-atlas/musicians.html');
+  await check('/trad-atlas/network.html');
   await p.goto(site+'about.html');
   await check('/trad-atlas/about.html');
   await p.locator('#analytics-toggle').click();

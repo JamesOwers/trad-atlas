@@ -104,3 +104,15 @@ assert.equal(deDannan.size,3);
 assert(deDannan.get('m-donal-lunny').some(r=>r.roles.includes('production')));
 const members=networkGraph(all.filter(r=>['member','historical','former','snapshot','solo'].includes(r.type)),true);
 assert.equal(members.adj.get('planxty').get('related-de-danann').people.size,2);
+
+const {neighbourhood}=require('../graph.js');
+const diamond=networkGraph(['ax','ay','bx','by','bz'].map(([act,person])=>({act,person})),false);
+function visible(expanded){
+  return neighbourhood(diamond,'a',new Set(expanded)).ids.sort().join('');
+}
+assert.equal(visible(''),'a');
+assert.equal(visible('a'),'axy');
+assert.equal(visible('axb'),'abxyz');
+assert.equal(visible('ayb'),'abxyz');
+assert.equal(visible('ab'),'axy');
+assert.equal(neighbourhood(diamond,'a',new Set('ax')).edges.length,4);

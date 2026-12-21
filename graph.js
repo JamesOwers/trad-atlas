@@ -53,3 +53,14 @@ function networkGraph(rows,shared){
   return {adj,edges,path,grouped};
 }
 if(typeof module!=='undefined')module.exports={networkGraph,familyOf};
+
+// Only expanded vertices reveal neighbours. Include every documented edge
+// between visible vertices, even when it was discovered by a different route.
+function neighbourhood(graph,start,open){
+  const visible=new Set([start]);
+  for(const id of visible){
+    if(open.has(id))for(const other of graph.adj.get(id)?.keys()||[])visible.add(other);
+  }
+  return {ids:[...visible],edges:graph.edges.filter(e=>visible.has(e.a)&&visible.has(e.b))};
+}
+if(typeof module!=='undefined')module.exports.neighbourhood=neighbourhood;
