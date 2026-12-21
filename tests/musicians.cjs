@@ -88,3 +88,19 @@ for(const patch of [{sources:[]},{sources:['missing']},{act:'unknown'},{start:'2
   assert.throws(()=>validate(copy));
 }
 console.log(a.byPerson.size,'people,',a.acts.size,'acts,',Object.keys(data.sources).length,'sources');
+
+const {networkGraph,familyOf}=require('../graph.js');
+for(const i of data.instruments)assert(familyOf(i));
+const all=bands.flatMap(b=>a.byAct.get(b.id));
+const graph=networkGraph(all,false);
+assert.equal(graph.path('related-barrule','9115129-imar').length,3);
+assert.deepEqual(graph.path('related-barrule','missing'),[]);
+const shared=networkGraph([...all,...all],true);
+const pair=shared.adj.get('related-vulfpeck').get('related-fearless-flyers');
+assert.equal(pair.people.size,2);
+assert(pair.people.has('m-blake-mills')&&pair.people.has('m-joe-dart'));
+const deDannan=shared.adj.get('planxty').get('related-de-danann').people;
+assert.equal(deDannan.size,3);
+assert(deDannan.get('m-donal-lunny').some(r=>r.roles.includes('production')));
+const members=networkGraph(all.filter(r=>['member','historical','former','snapshot','solo'].includes(r.type)),true);
+assert.equal(members.adj.get('planxty').get('related-de-danann').people.size,2);

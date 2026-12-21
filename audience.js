@@ -21,6 +21,11 @@ const songkickProfiles={
   "Dàimh": ["192917-daimh",1524]
 };
 const bandsintownProfiles={
+  // Additional public profile snapshots checked 21 December 2026.
+  "Lau": ["176585-lau","34.7K"],
+  "Admiral Fallow": ["954174-admiral-fallow","25.9K"],
+  "Vulfpeck": ["2957241-vulfpeck","432K"],
+  "The Fearless Flyers": ["15353060-the-fearless-flyers","47.3K"],
   "Sian": ["15500126-sian-gaelic","813"],
   "Treacherous Orchestra": ["745744-treacherous-orchestra","3.84K"],
   "The Poozies": ["112552","1.52K"],

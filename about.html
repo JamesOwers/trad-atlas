@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About &amp; credits · Trad Atlas</title>
-<link rel="stylesheet" href="style.css?v=people11">
+<link rel="stylesheet" href="style.css?v=network12">
 <style>
 main{max-width:800px}h2{margin-top:1.1em}p{margin:12px 0}
 summary{cursor:pointer;font-weight:600;padding:9px 0}
@@ -41,7 +41,7 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <details><summary>Recordings used for listening suggestions</summary><ul id="recordings"></ul></details>
 <p>Thanks to the artists, fans and editors of <a href="https://www.songkick.com/">Songkick</a> for gig histories through 19 December 2026 and concert alert counts. Thanks to <a href="https://www.bandsintown.com/">Bandsintown</a> for a second measure of audience size. Darker teal means more listings since 1 January 2026. Outlined circles lack gig counts. Dashed circles use a fixed size when a follower count is unavailable. Grey marks inactive artists. <a href="https://open.spotify.com/">Spotify</a> powers the listening links.</p>
 <p>Choose one platform at a time. Each map scales circle area to the largest following on that platform, with a small minimum for visibility. Both measures reflect people who follow an artist on that service. They do not measure streams or ticket sales. The services have different audiences, so we never add their counts together or substitute one for the other.</p>
-<p>We collected these snapshots on 19–20 December 2026. Public profile pages can be cached and may show different totals over time. Bandsintown often rounds to thousands, shown as K. The daily event refresh leaves these counts unchanged. We leave uncertain namesakes blank. The original artist links still work.</p>
+<p>We collected these snapshots on 19–21 December 2026. Public profile pages can be cached and may show different totals over time. Bandsintown often rounds to thousands, shown as K. The daily event refresh leaves these counts unchanged. We leave uncertain namesakes blank. The original artist links still work.</p>
 <details><summary>Bandsintown profiles and followers</summary><ul id="bitProfiles"></ul></details>
 <details><summary>Songkick profiles and gig histories</summary><ul id="profiles"></ul></details>
 <p>For musical context and discovery, thanks to <a href="https://www.last.fm/music/Rura/+similar">Last.fm</a>,
@@ -59,6 +59,13 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <a href="https://www.mmvv.cat/en/artist/baiuca/1522">Mercat de Música Viva de Vic on Baiuca</a> and
 <a href="https://projects.handsupfortrad.scot/hall-of-fame/martyn-bennett/">Hands Up for Trad on Martyn Bennett</a>.</p>
 <p>For the folk and ceilidh side, thanks to <a href="https://www.christymoore.com/planxty-live-dvd/">Christy Moore on Planxty</a>, <a href="https://andyirvinenews.wordpress.com/2017/08/20/archive-2005-planxty-live-at-the-barbican-london/">Andy Irvine’s archive</a>, <a href="https://www.ticketmaster.co.uk/peat-and-diesel-tickets/artist/5278161">Ticketmaster on Peat and Diesel</a>, <a href="https://skipinnish.com/">Skipinnish</a>, <a href="https://www.northseagas.co.uk/">North Sea Gas</a>, <a href="https://www.musichoro.com/">Hò-rò</a>, <a href="https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-2026-beinn-lee/">Hands Up for Trad on Beinn Lee</a>, <a href="https://stirlingevents.org/event/blazin-fiddles-with-natalie-macmaster-and-donnell-leahy-574410/">Stirling Events on Blazin’ Fiddles</a> and <a href="https://www.daimh.net/">Dàimh</a>.</p>
+<section id="network">
+<h2>Reading the musician network</h2>
+<p>The <a href="network.html">network</a> uses the sourced credits below. Circles represent acts and rings represent musicians. Each colour on a ring represents one instrument family across the matching credits. Choose a connection to see which instruments were documented for that act. Unspecified instruments stay unknown.</p>
+<p>Shared musicians counts each person once per pair of acts. A path is the fewest links through the selected credits. Membership only includes historical and published line-ups, including solo projects. All credits also includes guests, writing, production, live and recording work. A shared festival alone creates no link. Dates can be incomplete and two people may have played in different decades.</p>
+<p>Better documented acts can appear more connected. The graph includes mapped acts, so missing links can reflect gaps in research. Positions help separate labels and carry no musical meaning. The network uses browser SVG and a custom layout in JavaScript.</p>
+<p>For the new listening notes we used release credits and descriptions linked from each profile. Chronicles is located at island level from Manx Music. For The Fearless Flyers we use <a href="https://www.allmusic.com/artist/the-fearless-flyers-mn0003782849">AllMusic’s Ann Arbor attribution</a>. <a href="https://en.wikipedia.org/wiki/The_Fearless_Flyers">Wikipedia lists Los Angeles</a>, so the exact origin remains uncertain. De Dannan includes historical credits under both spellings. <a href="https://www.ceolas.org/artists/De_Dannan.html">Ceolas</a> dates the group to 1974, while <a href="https://en.wikipedia.org/wiki/De_Dannan">Wikipedia</a> gives 1975. No continuity of membership is assumed.</p>
+</section>
 <section id="musicians">
 <h2>Musicians &amp; sources</h2>
 <p>Thanks to the musicians, bands, labels, archives and festival teams who documented these line-ups. Each group of names below shares the evidence linked directly beneath it. “Indexed text” means we could check a search excerpt from the source but couldn’t read the full page directly.</p>
@@ -89,10 +96,10 @@ li{margin:6px 0}ul{padding-left:22px}a{overflow-wrap:anywhere}
 <p>Thanks to OpenAI for ChatGPT and its original chart preview, Google Sheets for organising the calendar, and GitHub for version control, Actions and Pages hosting.</p>
 <footer class="row"><a href="./">Explore the map</a><a href="https://github.com/JamesOwers/trad-atlas">Source code</a><a href="https://github.com/JamesOwers/trad-atlas/issues">Suggest a correction</a></footer>
 </main>
-<script src="origins.js?v=acts22"></script>
-<script src="artists.js?v=acts22"></script>
-<script src="audience.js?v=acts22"></script>
-<script src="listings.js?v=acts22"></script>
+<script src="origins.js?v=network12"></script>
+<script src="artists.js?v=network12"></script>
+<script src="audience.js?v=network12"></script>
+<script src="listings.js?v=network12"></script>
 <script>
 function link(url,text){
   const a=document.createElement('a');a.href=url;a.textContent=text;return a;
@@ -138,9 +145,9 @@ for(const [site,entries] of [...sources].sort(([a],[b])=>a.localeCompare(b))){
   details.append(summary,ul);document.getElementById('sources').append(details);
 }
 </script>
-<script src="musicians.js?v=acts22"></script>
+<script src="musicians.js?v=network12"></script>
 <script src="archive.js?v=people11"></script>
 <script src="evidence.js?v=people11"></script>
-<script src="analytics.js?v=13" data-page="about"></script>
+<script src="analytics.js?v=network12" data-page="about"></script>
 </body>
 </html>

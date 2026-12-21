@@ -3,6 +3,12 @@
 // Use null for missing listings. The disbanded artists are listed separately below.
 const artists = [
 ['Elephant Sessions',57,18,8837,18,'5502348-elephant-sessions','Fiddle and mandolin over funk bass, drums and samples'],
+["The Fearless Flyers",51,6,null,null,"related-fearless-flyers","For the instrumental side of Vulfpeck’s groove, try the self-titled EP. Two guitars interlock over Joe Dart’s bass and Nate Smith’s drums.","https://vulf.bandcamp.com/album/the-fearless-flyers"],
+["Vulfpeck",55,48,null,null,"related-vulfpeck","Follow Joe Dart from the olllam into funk. Thrill of the Arts puts electric bass and keys behind both grooves and guest singers.","https://vulfpeck.bandcamp.com/album/thrill-of-the-arts"],
+["Chronicles",7,10,null,null,"related-chronicles","Like Barrule, this Manx duo draws on island tunes. On Prologue the pairing is trumpet and organ. The link describes the EP.","https://www.russellgilmour.co.uk/projects/chronicles/"],
+["De Dannan",10,41,null,null,"related-de-danann","From Planxty follow Dolores Keane into the debut line-up. Fiddle-led sets alternate with songs. Look for the spelling De Danann too. Later line-ups differ.","https://music.apple.com/us/artist/dedanann/564801752"],
+["Admiral Fallow",53,91,null,null,"related-admiral-fallow","For another side of Siobhan Miller’s co-writer Louis Abbott, try The Paper Trench. Clarinet and flute colour guitar-led indie songs.","https://www.youtube.com/watch?v=v9Hj8bVqcig"],
+["Lau",48,45,null,null,"related-lau","Hear fiddle, guitar and accordion meet electronics on Midnight and Closedown. Try Lau between the acoustic sets of Ímar and the loops of Talisk.","https://lau-music.bandcamp.com/"],
 ['Talisk',29,9,9111,14,'8564714-talisk','Concertina, fiddle and guitar building to huge peaks'],
 ['Niteworks',94,63,5028,0,'3489411-niteworks','Gaelic vocals, pipes and atmospheric electronica'],
 ['Valtos',90,43,6028,20,'10180239-valtos','Skye trad melodies, guest vocals and club beats'],
@@ -60,12 +66,19 @@ const artists = [
 ["Ciarán Ryan Band",35,19,null,null,"related-ciaran-ryan-band","Follow Dallahan’s Ciarán Ryan into banjo-led sets near Project Smok. Banjaxed is Ryan’s solo record. The live band came together after its release.","https://ciaranryan.bandcamp.com/album/banjaxed"]
 ];
 const inactiveActs = new Map([
+  ['Chronicles','Listed as inactive by Manx Music'],
   ['Barrule','Listed as inactive by Manx Music'],
   ['King Chiaullee','Listed as inactive by Manx Music'],
   ['Jamie Smith’s Mabon','Farewell tour in 2021'],
   ['Planxty','Last reunion shows in 2005'],['Niteworks','Farewell in 2024'],['Martyn Bennett','Died in 2005']]);
 // Recording search terms and context for the listening notes.
 const listeningNotes={
+  "The Fearless Flyers": ["The Fearless Flyers","Background","https://www.allmusic.com/artist/the-fearless-flyers-mn0003782849"],
+  "Vulfpeck": ["Thrill of the Arts","Background","https://en.wikipedia.org/wiki/Vulfpeck"],
+  "Chronicles": ["Prologue trumpet organ","Background","https://manxmusic.com/performers/manx-bands/chronicles-trumpet-and-organ-duo/"],
+  "De Dannan": ["De Danann","Background","https://www.ceolas.org/artists/De_Dannan.html"],
+  "Admiral Fallow": ["The Paper Trench","Background","https://www.allmusic.com/artist/admiral-fallow-mn0002483942"],
+  "Lau": ["Midnight and Closedown","Background","https://www.lau-music.co.uk/about/"],
   "Sian": ["araon","Band biography","https://sianmusic.com/about"],
   "Barrule": ["Barrule","Trio biography","https://barruletrio.com/about/"],
   "King Chiaullee": ["Nish","Line-up and status","https://www.manxmusic.com/performers/manx-bands/king-chiaullee/"],

@@ -1,5 +1,6 @@
 // Approximate settlement centres, [latitude, longitude].
 const towns = {
+ "Los Angeles, CA": [34.05, -118.24],
  "Petworth": [50.987, -0.61],
  "Reeth": [54.389, -1.942],
  "Carsphairn": [55.212, -4.26],

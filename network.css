@@ -1,0 +1,40 @@
+#explorer{margin-top:14px;--accent:#b76530}
+.selectors,.tools,#zoom,#rows li,#legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.selectors label{flex:1;min-width:0;font-size:13px;font-weight:650}
+.selectors input,.selectors select{display:block;width:100%;font:500 16px system-ui;color:var(--ink);background:var(--paper);border:1px solid var(--quiet);border-radius:8px;padding:9px;min-height:44px}
+.tools{margin:8px 0;font-size:14px}
+.tools button,.tools select{padding:6px 10px;width:auto}
+#whole[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#filters{font-size:14px;margin:4px 0}
+#filters summary{cursor:pointer;padding:8px 0;font-weight:bold}
+#families{display:flex;flex-wrap:wrap;font-size:12px;gap:5px 12px}
+#families span,#legend span{border-left:9px solid;padding-left:5px}
+#canvas{position:relative;height:clamp(340px,52svh,560px);overflow:hidden;border:1px solid var(--grid);border-radius:16px;background:radial-gradient(circle,var(--grid) 1px,transparent 1px) 0 0 / 22px 22px,var(--wash)}
+#plot{display:block;touch-action:none;width:100%;height:100%;user-select:none;cursor:grab}
+#drawing g{cursor:pointer}
+#drawing text{fill:var(--ink);font:600 14px system-ui;stroke:var(--wash);stroke-width:5px;stroke-linejoin:round;paint-order:stroke}
+#drawing g:hover text{text-decoration:underline}
+#zoom{position:absolute;bottom:6px;right:6px;gap:4px}
+#zoom button{min-width:44px}
+#sheet{padding:4px 0;overflow-wrap:anywhere}
+#sheet .intro,#result,#links{font-size:14px}
+#links a{margin-right:14px}
+#rows{list-style:none;padding:0}
+#rows li{border-top:1px solid var(--grid);padding:8px 0}
+#rows li button{font-size:14px}
+#rows li button:last-child{margin-left:auto}
+#evidence:not(:empty){padding:12px;background:var(--wash);border-radius:12px;margin:12px 0}
+#evidence article{padding:10px 0;border-top:1px solid var(--grid)}
+#evidence small{display:block}
+body.expanded{overflow:hidden}
+.expanded #explorer{position:fixed;inset:0;margin:0;padding:10px 12px max(12px,env(safe-area-inset-bottom));background:var(--paper);display:grid;grid-template-rows:auto 1fr 30%;z-index:20}
+.expanded .controls{max-height:40dvh;overflow:auto}
+.expanded #canvas{height:auto;min-height:0}
+.expanded #sheet{overflow:auto}
+@media(max-width:640px){
+ #filters label{flex-basis:45%}
+ .tools{font-size:12px;gap:4px}
+ .tools button,.tools select{padding:6px 5px}
+ .selectors input{padding:6px}
+ #mode{flex:1;min-width:0}
+}
