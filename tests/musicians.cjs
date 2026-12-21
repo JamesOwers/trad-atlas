@@ -116,3 +116,15 @@ assert.equal(visible('axb'),'abxyz');
 assert.equal(visible('ayb'),'abxyz');
 assert.equal(visible('ab'),'axy');
 assert.equal(neighbourhood(diamond,'a',new Set('ax')).edges.length,4);
+
+// A bow tie with a fixed starting point, plus a contact at a common vertex.
+const {improveLayout,crossingPairs}=require('../crossing.js');
+const tangled=new Map([['a',{x:0,y:0}],['b',{x:200,y:200}],['c',{x:0,y:200}],['d',{x:200,y:0}]]);
+const links=[{a:'a',b:'b'},{a:'b',b:'c'},{a:'c',b:'d'}];
+const sizes=new Map([...tangled.keys()].map(id=>[id,{x:-40,y:-30,width:80,height:60}]));
+const fixed=improveLayout(tangled,links,'a',sizes);
+assert.equal(fixed.before,1);
+assert.equal(fixed.after,0);
+assert.deepEqual(fixed.points.get('a'),tangled.get('a'));
+assert.deepEqual(improveLayout(fixed.points,links,'a',sizes).points,fixed.points);
+assert.equal(crossingPairs(tangled,links).length,1);

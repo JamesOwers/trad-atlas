@@ -105,7 +105,7 @@ function toggle(id){
   if(view==='grow'){
     const neighbours=graph.adj.get(id);
     if(opened.has(id)||[...neighbours?.keys()||[]].some(k=>!ids.includes(k))){
-      undo.push({opened:new Set(opened),selected});
+      undo.push({opened:new Set(opened),selected,positions:copyPositions()});
       if(opened.has(id)){
         opened.delete(id);
         const keep=neighbourhood(graph,focus,opened).ids;
@@ -118,10 +118,23 @@ function toggle(id){
 }
 $('undo').onclick=()=>{
   if(!undo.length)return;
-  ({opened,selected}=undo.pop());animate=true;save();
+  const last=undo.pop();
+  if(last.arrangement){
+    cancelAnimationFrame(frame);
+    points=last.positions;
+    ({x,y,scale}=last.camera);
+    repaint();project();
+    $('undo').disabled=!undo.length;
+    $('message').textContent='Previous layout restored.';
+    return;
+  }
+  ({opened,selected}=last);
+  restorePositions=last.positions;
+  animate=true;save();
 };
 for(const k of ['grow','route','whole'])$(k).onclick=()=>{
   if(view===k)return;
+  undo=undo.filter(entry=>!entry.arrangement);
   view=k;to='';selected=focus;save();
   if(view==='route')$('to').focus();
 };
@@ -146,6 +159,7 @@ for(const k of ['from','to']){
   field.onkeydown=e=>{if(e.key==='Enter')choose(true);};
 }
 for(const k of filters)$(k).onchange=()=>{
+  undo=[];
   if(k==='mode'){
     if(isPerson(focus))focus=credits.find(r=>r.person===focus).act;
     if(isPerson(to))to='';
@@ -254,6 +268,7 @@ function render(){
   for(const k of ['grow','route','whole'])$(k).setAttribute('aria-pressed',String(view===k));
   $('target').hidden=view!=='route';
   $('from').parentElement.hidden=whole;
+  $('improve').hidden=view!=='grow';
   $('undo').hidden=view!=='grow';
   $('undo').disabled=!undo.length;
   $('hint').textContent=whole?'Tap a name for its profile. Pinch to zoom or drag to pan.':
@@ -337,12 +352,31 @@ function fit(){
   scale=Math.min(1.45,w/(r-l+176),h/(b-t+124));
   x=w/2-scale*(l+r)/2;y=h/2-scale*(t+b+24)/2;project();
 }
-let frame;
+let frame,restorePositions;
+function copyPositions(){
+  return new Map([...points].map(([id,p])=>[id,{...p}]));
+}
+$('improve').onclick=()=>{
+  const bounds=new Map([...$('drawing').querySelectorAll('[data-id]')].map(node=>[node.dataset.id,node.getBBox()]));
+  const result=improveLayout(points,edges,focus,bounds);
+  if(result.after===result.before){
+    $('message').textContent=result.before?'No clearer arrangement found.':'No crossing lines in this view.';
+    return;
+  }
+  cancelAnimationFrame(frame);
+  undo.push({arrangement:true,positions:copyPositions(),camera:{x,y,scale}});
+  $('undo').disabled=false;
+  const previous=points;
+  points=result.points;
+  repaint();
+  transition(previous);
+  $('message').textContent='Line crossings reduced from '+result.before+' to '+result.after+'.';
+};
 function draw(){
   cancelAnimationFrame(frame);
   const previous=animate?points:new Map();
   animate=false;
-  const root=$('drawing');root.replaceChildren();points=layout(previous);
+  const root=$('drawing');root.replaceChildren();points=restorePositions||layout(previous);restorePositions=null;
   const nodes=new Map(),linesByEdge=new Map();
   for(const e of edges){
     const a=points.get(e.a),b=points.get(e.b),g=svg('g',root,{});
@@ -418,6 +452,9 @@ function draw(){
     });
   }
   repaint=paint;
+  transition(previous);
+}
+function transition(previous){
   const camera={x,y,scale};
   fit();
   if(!previous.size||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -431,7 +468,7 @@ function draw(){
       return [id,{x:mix(a.x,b.x),y:mix(a.y,b.y)}];
     }));
     x=mix(camera.x,goal.x);y=mix(camera.y,goal.y);scale=mix(camera.scale,goal.scale);
-    paint();project();
+    repaint();project();
     if(t<1)frame=requestAnimationFrame(tick);
   }
   tick(begin);
@@ -442,7 +479,7 @@ function zoom(k,cx=$('plot').clientWidth/2,cy=$('plot').clientHeight/2){
   const next=Math.max(.025,Math.min(5,scale*k));
   x=cx+(x-cx)*next/scale;y=cy+(y-cy)*next/scale;scale=next;project();
 }
-$('plus').onclick=()=>zoom(1.4);$('minus').onclick=()=>zoom(1/1.4);$('fit').onclick=fit;
+$('plus').onclick=()=>zoom(1.4);$('minus').onclick=()=>zoom(1/1.4);$('fit').onclick=()=>{cancelAnimationFrame(frame);fit();};
 const plot=$('plot'),touches=new Map();
 let moved=false;
 plot.addEventListener('wheel',e=>{
