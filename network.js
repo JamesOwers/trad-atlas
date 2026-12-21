@@ -110,6 +110,13 @@ $('expand').onclick=expand;
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&document.body.classList.contains('expanded'))expand();
 });
+// The fragment stores the selected act or person. Move keyboard focus
+// without letting the in-page shortcut overwrite that shareable selection.
+$('skip').onclick=event=>{
+  event.preventDefault();
+  $('connections').focus({preventScroll:true});
+  $('connections').scrollIntoView({block:'start'});
+};
 $('copy').onclick=async()=>{
   try{await navigator.clipboard.writeText(location.href);$('message').textContent='Link copied';}
   catch{const field=tag('input');field.value=location.href;$('message').replaceChildren(field);field.select();}
