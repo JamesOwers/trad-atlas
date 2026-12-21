@@ -66,6 +66,7 @@
     }
   }
   function show(id){
+    get('networkPerson').href='network.html#'+id;
     get('name').textContent=people[id];
     const rows=byPerson.get(id);
     const groups=unique(rows.map(r=>r.act)).length;

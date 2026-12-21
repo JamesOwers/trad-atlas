@@ -4,7 +4,7 @@
   'use strict';
   const account = 'jamesowers';
   const page = document.currentScript.dataset.page;
-  const paths = {sound:'/trad-atlas/',geo:'/trad-atlas/map.html',about:'/trad-atlas/about.html',guide:'/trad-atlas/guide.html',changelog:'/trad-atlas/changelog.html',musicians:'/trad-atlas/musicians.html'};
+  const paths = {network:'/trad-atlas/network.html',sound:'/trad-atlas/',geo:'/trad-atlas/map.html',about:'/trad-atlas/about.html',guide:'/trad-atlas/guide.html',changelog:'/trad-atlas/changelog.html',musicians:'/trad-atlas/musicians.html'};
   const production = location.origin === 'https://jamesowers.github.io' &&
     (location.pathname === paths[page] || page==='sound' && location.pathname==='/trad-atlas/index.html');
   const key = 'trad-atlas:analytics-off';

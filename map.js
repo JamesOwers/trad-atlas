@@ -275,6 +275,8 @@ function render(){
   el('summary').textContent=artist?artist+' · '+count+' matching '+(count===1?'event':'events'):chosen?chosen.title+' · '+chosen.names.length+' artist'+(chosen.names.length>1?'s':''):pins.length+' markers match your filters';
   el('lines').textContent=artist?'Show all dates':'Show all origins';
   el('lines').hidden=el('close').hidden=!(chosen||artist);
+  const focus=artist?bandByName.get(artist).id:acts.size===1?[...acts][0]:'';
+  el('networkLink').href='network.html'+(focus?'#'+focus:'');
   el('sound').href=artist?soundLink(artist):'./'+address(new URLSearchParams())+(acts.size===1?'#'+[...acts][0]:'');
   sync();
 }

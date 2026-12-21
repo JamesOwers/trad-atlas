@@ -6,13 +6,13 @@
 <title>From fiddle tunes to the dance floor</title>
 <meta name="description" content="Explore artists across Scottish trad, European folk and electronica by sound, following and live activity.">
 <!-- ATLAS START -->
-<link rel="stylesheet" href="style.css?v=people11">
+<link rel="stylesheet" href="style.css?v=network12">
 </head>
 <body>
 <main>
 <nav class="row" style="justify-content:space-between"><div class="eyebrow">TRAD ATLAS &nbsp; / &nbsp; <span id="count"></span> ARTISTS</div><span class="site-links"><a href="musicians.html">Musicians</a><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><a href="about.html">About &amp; credits</a></span></nav>
 <h1>From fiddle tunes to the dance floor</h1>
-<nav class="switch" aria-label="Map views"><span aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>Sound map</span><a id="toMap" href="map.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Geographic map</a></nav>
+<nav class="switch" aria-label="Map views"><span aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>Sound map</span><a id="toMap" href="map.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Geographic map</a><a id="networkLink" href="network.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7l6 11 6-11"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="12" cy="19" r="3"/></svg>Musician network</a></nav>
 <details class="originFilter">
 <summary>Artist origin <span id="regionStatus">All regions</span></summary>
 <div class="originRow" id="origins"></div>
@@ -23,7 +23,7 @@
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="permalink">Link to this band</a></div>
-<div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
+<div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a><a id="networkAct">Musician network →</a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
 <p id="info" aria-live="polite"></p>
 <div class="row" id="near"></div>
 <details class="profile-fold" id="members">
@@ -46,12 +46,12 @@
 <footer>Follower snapshots collected 19–20 December 2026. Gig counts through 19 December 2026. Saved listings compiled 20 December 2026 through 20 June 2027. Daily checks of MusicBrainz and the Skipinnish tour diary can add dates. Coverage varies and festival ranges may span several days. Check the organiser before travelling. <a href="about.html">Sources &amp; credits</a></footer>
 <footer class="row"><a href="about.html#privacy">Usage analytics &amp; privacy</a> <button id="analytics-toggle" type="button">Turn off analytics</button> <span role="status" id="analytics-status"></span></footer>
 </main>
-<script src="artists.js?v=acts22"></script>
+<script src="artists.js?v=network12"></script>
 <script src="audience.js?v=acts22"></script>
 <script src="listings.js?v=acts22"></script>
 <script src="shows.js?v=acts22"></script>
-<script src="places.js?v=acts22"></script><script src="origins.js?v=acts22"></script><script src="common.js?v=mobile2"></script>
-<script src="musicians.js?v=acts22"></script>
+<script src="places.js?v=acts22"></script><script src="origins.js?v=network12"></script><script src="common.js?v=mobile2"></script>
+<script src="musicians.js?v=network12"></script>
 <script src="archive.js?v=people11"></script>
 <script src="members.js?v=people11"></script>
 <script>
@@ -99,6 +99,7 @@ function selectBand(b){
   selected=b;
   menu.value=b.id;
   byId('profile-sources').open=false;
+  byId('networkLink').href=byId('networkAct').href='network.html#'+b.id;
   memberPanel.show(b);
   byId('birth').textContent=roots[b.name][2]+' ↗';
   byId('birth').href=roots[b.name][3];byId('birth').target='_blank';
@@ -112,7 +113,7 @@ function selectBand(b){
   byId('context').hidden=!note;
   byId('context').textContent=note?note[1]+' ↗':'';
   byId('context').href=note?.[2]||'';
-  byId('recording').textContent=b.music?.startsWith('https://music.apple.com/')?'Apple Music ↗':'Bandcamp ↗';
+  byId('recording').textContent=b.music?.startsWith('https://music.apple.com/')?'Apple Music ↗':b.name==='Chronicles'?'EP notes ↗':b.name==='Admiral Fallow'?'YouTube ↗':'Bandcamp ↗';
   byId('recording').hidden=!b.music;
   const searchName=b.name==='Ciarán Ryan Band'?'Ciarán Ryan':b.name;
   const query=note&&note[0]!==searchName?searchName+' '+note[0]:searchName;
@@ -212,6 +213,6 @@ originControls(()=>{
 restore();
 window.addEventListener('resize',draw);
 </script>
-<script src="analytics.js?v=members10" data-page="sound"></script>
+<script src="analytics.js?v=network12" data-page="sound"></script>
 </body>
 </html>

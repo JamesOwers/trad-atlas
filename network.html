@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musician network · Trad Atlas</title>
+<link rel="stylesheet" href="style.css?v=network12">
+<link rel="stylesheet" href="network.css">
+</head>
+<body>
+<main>
+<nav class="row"><a class="eyebrow" href="./">TRAD ATLAS</a><span class="site-links"><a href="musicians.html">Musicians</a><a href="guide.html">Quick start</a><a href="changelog.html">What’s new</a><a href="about.html">About &amp; credits</a></span></nav>
+<h1>Musician network</h1>
+<nav class="switch" aria-label="Map views"><a id="sound" href="./">Sound map</a><a id="geo" href="map.html">Geographic map</a><span aria-current="page">Musician network</span></nav>
+<noscript>Enable JavaScript to explore connections.</noscript>
+<section id="explorer">
+<div class="controls">
+<div class="selectors">
+<label>Explore from<input type="search" id="from" list="names" autocomplete="off"></label>
+<label>Find shortest path to<input type="search" id="to" list="names" placeholder="Optional destination" autocomplete="off"></label>
+<datalist id="names"></datalist>
+</div>
+<div class="tools">
+<select id="mode" aria-label="Network view"><option value="both">Musicians &amp; bands</option><option value="shared">Shared musicians</option></select>
+<button id="whole" aria-pressed="false">All acts</button>
+<button id="expand">Full screen</button>
+</div>
+<details id="filters"><summary>Filters &amp; key</summary>
+<div class="selectors">
+<label>Credits<select id="role"><option value="">All credits</option><option value="membership">Membership only</option></select></label>
+<label>Instrument family<select id="family"><option value="">All instruments</option></select></label>
+<label>Act origin<select id="origin"><option value="">All origins</option></select></label>
+<label>Activity<select id="status"><option value="">Any status</option><option value="inactive">Listed inactive</option><option value="other">Active or unknown</option></select></label>
+</div>
+<p id="legend"></p>
+<p>Act shading follows gig counts on the sound map. Grey means inactive, a pale centre with a teal outline means unknown. Larger circles have more direct links in this filtered network. Thicker links between acts mean more shared people.</p>
+<p>Solid lines show rosters and solo projects, dashes show former or historical roles and dots show appearances or studio work. A mixed link uses the strongest roster evidence. Open it to check every role.</p>
+</details>
+</div>
+<div id="canvas">
+<svg id="plot" role="img" aria-label="Connections between musicians and bands. The same links are listed below."><g id="drawing"></g></svg>
+<div id="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button></div>
+</div>
+<div id="sheet">
+<div class="tools"><button id="reset">Reset</button><button id="copy">Copy link</button><a href="#connections" id="skip">Connections list ↓</a></div>
+<p role="status" id="message"></p>
+<h2 id="heading"></h2>
+<div id="links"></div>
+<p id="result"></p>
+<div id="evidence" tabindex="-1"></div>
+<p class="intro">Select a name to explore or a line for evidence. Ring colours show instrument families. Shared credits can span different years. <a href="about.html#network">How to read this map</a></p>
+<h3 id="connections" tabindex="-1">Connections</h3>
+<ul id="rows"></ul>
+</div>
+</section>
+<footer><a href="about.html#privacy">Privacy &amp; analytics</a></footer>
+</main>
+<script src="artists.js?v=network12"></script><script src="origins.js?v=network12"></script>
+<script src="musicians.js?v=network12"></script><script src="archive.js?v=people11"></script>
+<script src="graph.js"></script><script src="network.js"></script>
+<script src="analytics.js?v=network12" data-page="network"></script>
+</body></html>
