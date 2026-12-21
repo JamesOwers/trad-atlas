@@ -408,7 +408,32 @@ const base='http://127.0.0.1:8080/';
    assert(await dot('9115129-imar').count());
    await enter(p.locator('#undo'));
    assert.equal(p.url(),expandedUrl);
+   // Grow several branches, untangle the resulting view and undo exactly.
+   await p.goto(base+'network.html?open=related-barrule,m-adam-rhodes,10174995-mec-lir#related-barrule');
+   const positions=()=>p.locator('#drawing [data-id]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.id,n.getAttribute('transform')]));
+   const original=await positions(),url=p.url();
+   const measureCrossings=()=>p.evaluate(()=>{
+    const pairs=[...document.querySelectorAll('#drawing line[stroke="transparent"]')];
+    const pts=new Map(),edges=[];
+    for(const l of pairs){
+     for(const i of [1,2])pts.set(l.id+i+'-'+edges.length,{x:l['x'+i].baseVal.value,y:l['y'+i].baseVal.value});
+     edges.push({a:'1-'+edges.length,b:'2-'+edges.length});
+    }
+    return crossingPairs(pts,edges).length;
+   });
+   const initialCrossings=await measureCrossings();
+   await p.locator('#expand').click();
+   await p.locator('#improve').click();
+   assert(await measureCrossings()<initialCrossings);
+   assert.equal(p.url(),url);
+   assert.equal(await p.locator('#cards details').count(),original.length);
+   await p.locator('#undo').click();
+   assert.deepEqual(await positions(),original);
+   await fits();
+   await p.keyboard.press('Escape');
+   await p.goto(expandedUrl);
    await p.locator('#route').click();
+   assert(await p.locator('#improve').isHidden());
    await p.locator('#to').fill('Ímar');
    assert.match(await p.locator('#result').innerText(),/^2 links/);
    await p.locator('#mode').selectOption('shared');
@@ -437,6 +462,8 @@ const base='http://127.0.0.1:8080/';
    await p.locator('#mode').selectOption('shared');
    await dot('9115129-imar').click();
    assert(await p.locator('#cards details').count()>5);
+   await p.locator('#improve').click();
+   assert(await p.locator('#message').innerText());
    await fits();
    assert.equal(errors.length,0);
    console.log('Passed at width',width);
