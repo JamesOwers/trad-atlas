@@ -17,7 +17,8 @@ and run all three guide journeys with keyboard controls.
 ## Updating the map
 
 - Edit data/acts/<id>.json. Coordinates are editorial judgements. Higher electronics moves right and higher vocals moves down. Numeric IDs with a slug originally came from Songkick. Preserve all IDs. Use null for unknown counts and record evidence for inactive status.
-- index.html draws the SVG and computes the three closest acts by Euclidean distance in original coordinates. Map counts are a Songkick snapshot through 19 December 2026. Update the year, legend, footer and credits when refreshing counts.
+- Compare representative releases with nearby acts on both 0–100 scales. Distinguish electric arrangements from synth-led production and judge how prominently singing carries the repertoire. Record the evidence, uncertainty and before/after neighbours. Keep the [worked example](../web/about.html#sound-placement) in sync with the scores.
+- web/src/maps/sound/index.ts draws the SVG and computes the three closest acts by Euclidean distance in original coordinates. Map counts are a Songkick snapshot through 19 December 2026. Update the year, legend, footer and credits when refreshing counts.
 - data/events/<year>.json uses the start year. Use ISO dates, null for an unknown end or secondary URL, and stable act IDs in bill order. Use Scotland for Scottish dates. Update coverage dates in web/index.html and web/about.html when extending the snapshot. The source directory is generated automatically.
 - web/src/shows.ts checks MusicBrainz on selection, with a per-tab cooldown and cache. Only matching artist relationships with complete dates are shown. MAL requires additional disambiguation. The saved rows remain available offline. Review both sources for schedule changes and namesakes.
 - style.css is shared across all pages.

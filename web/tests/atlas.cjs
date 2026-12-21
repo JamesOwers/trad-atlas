@@ -302,6 +302,13 @@ const assert = require('node:assert/strict');
         /dates=20270603%2F20270604/,
       );
       await p.goto(base + 'about.html');
+      const example = p.locator('#sound-placement');
+      assert.match(await example.innerText(), /Closest sounds/);
+      const lau = example.locator('a[href="./#related-lau"]');
+      await lau.focus();
+      await p.keyboard.press('Enter');
+      await p.waitForURL(base + '#related-lau');
+      await p.goBack();
       const terms = p.locator('#licensing a[href$=".txt"]');
       assert.equal(await terms.count(), 4);
       for (const link of await terms.all()) {
