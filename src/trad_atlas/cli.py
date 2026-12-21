@@ -116,3 +116,15 @@ def missing_sources() -> dict[str, list[str]]:
         if source.indexed:
             results.setdefault(key, []).append("indexed text only")
     return results
+
+
+@report.command
+def stages() -> str:
+    """List covered bills and counts before date and profile filtering."""
+    from .stages import connections, resolve
+
+    rows = ["bill\tacts\tpairs\tsources"]
+    for bill in resolve(load()):
+        acts = {p.act for p in bill.sets.values() if p.status in ("performed", "billed")}
+        rows.append(f"{bill.id}\t{len(acts)}\t{len(connections(bill))}\t{len(bill.sources)}")
+    return "\n".join(rows)

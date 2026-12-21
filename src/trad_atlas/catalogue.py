@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from .models import Catalogue, require
+from .stages import connections, resolve
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
@@ -60,6 +61,7 @@ def load(root: Path = DATA) -> Catalogue:
         events=events,
         credits=read(root / "credits.json"),
         sources=read(root / "sources/catalogue.json"),
+        live=read(root / "live.json"),
         reference=read(root / "reference.json"),
     )
     return Catalogue.model_validate_json(json.dumps(raw))
@@ -77,8 +79,13 @@ def publish() -> None:
     """Write the validated browser dataset without filling absent optional fields."""
     path = WEB / "src/generated/data.ts"
     path.parent.mkdir(exist_ok=True, parents=True)
+    catalogue = load()
+    catalogue.live.bills = resolve(catalogue)
+    pairs = {b.id: connections(b) for b in catalogue.live.bills}
     path.write_text(
         "import type { Catalogue } from './catalogue';\nexport const data: Catalogue = "
-        + load().model_dump_json(exclude_unset=True)
-        + "\n"
+        + catalogue.model_dump_json(exclude_unset=True)
+        + ";\nexport const pairs: Record<string, [string, string, number][]> = "
+        + json.dumps(pairs)
+        + ";\n"
     )

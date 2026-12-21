@@ -10,6 +10,7 @@ export interface Catalogue {
   credits: Credit[];
   sources: Sources;
   reference: Reference;
+  live: LiveArchive;
 }
 /**
  * Represent one mapped project under its permanent ID.
@@ -186,4 +187,50 @@ export interface Venues {
 }
 export interface Relatedacts {
   [k: string]: string;
+}
+/**
+ * Stable identities are independent of sound-map placement.
+ */
+export interface LiveArchive {
+  festivals: Festivals;
+  related: Related;
+  off_map: string[];
+  bills: Bill[];
+}
+export interface Festivals {
+  [k: string]: string;
+}
+export interface Related {
+  [k: string]: string;
+}
+/**
+ * One independently ticketed gig or one complete festival edition.
+ */
+export interface Bill {
+  id: string;
+  festival?: string | null;
+  venue: string;
+  start: string;
+  end: string;
+  checked: string;
+  /**
+   * @minItems 1
+   */
+  sources: [string, ...string[]];
+  sets: Sets;
+  calendar?: boolean;
+  stages?: string[];
+}
+export interface Sets {
+  [k: string]: Performance;
+}
+/**
+ * A sourced appearance, with stage names scoped to this edition.
+ */
+export interface Performance {
+  act: string;
+  day?: string | null;
+  stage?: string | null;
+  role?: 'headline' | 'support' | 'bill';
+  status?: 'billed' | 'performed' | 'cancelled' | 'unconfirmed';
 }

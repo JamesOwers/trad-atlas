@@ -213,6 +213,78 @@ def require(ok: bool, description: str) -> None:
         raise ValueError(description)
 
 
+class Performance(Record):
+    """A sourced appearance, with stage names scoped to this edition."""
+
+    act: ID
+    day: date | None = None
+    stage: Text | None = None
+    role: Literal["headline", "support", "bill"] = "bill"
+    status: Literal["billed", "performed", "cancelled", "unconfirmed"] = "billed"
+
+
+class Bill(Record):
+    """One independently ticketed gig or one complete festival edition."""
+
+    id: ID
+    festival: ID | None = None
+    venue: Text
+    start: date
+    end: date
+    checked: date
+    sources: Annotated[list[URL], Field(min_length=1)]
+    sets: dict[ID, Performance]
+    calendar: bool = False
+    stages: list[Text] = Field(default_factory=list)
+
+    @property
+    def days(self) -> int:
+        """Count inclusive calendar days."""
+        return (self.end - self.start).days + 1
+
+
+class LiveArchive(Record):
+    """Stable identities are independent of sound-map placement."""
+
+    festivals: dict[ID, Text]
+    related: dict[ID, Text]
+    off_map: list[ID]
+    bills: list[Bill]
+
+    def validate_bills(self, acts: set[str], reserved: set[str]) -> None:
+        """Check references and prevent repeated bills from inflating scores."""
+        require(not (reserved & self.related.keys()), "duplicate related ID")
+        require(
+            not ((reserved | self.related.keys()) & self.festivals.keys()), "duplicate festival ID"
+        )
+        require(set(self.off_map) <= acts, "unknown off-map act")
+        require(len(set(self.festivals.values())) == len(self.festivals), "duplicate festival")
+        require(len({b.id for b in self.bills}) == len(self.bills), "duplicate bill ID")
+        keys = set()
+        for bill in self.bills:
+            require(bill.days > 0, "reversed bill dates")
+            if bill.festival:
+                require(bill.festival in self.festivals, "unknown festival")
+                key = (bill.festival, bill.start.year)
+            else:
+                require(bool(bill.sets) and not bill.calendar, "missing gig bill")
+                key = (
+                    bill.venue.casefold(),
+                    bill.start,
+                    tuple(sorted(p.act for p in bill.sets.values())),
+                )
+            require(key not in keys, "duplicate bill")
+            keys.add(key)
+            for appearance in bill.sets.values():
+                require(
+                    appearance.act in acts or appearance.act in self.related, "unknown live act"
+                )
+                if appearance.day:
+                    require(bill.start <= appearance.day <= bill.end, "set outside bill")
+                if appearance.status == "performed":
+                    require((appearance.day or bill.end) <= bill.checked, "future performance")
+
+
 class Catalogue(Record):
     """Validate relationships across the assembled public records."""
 
@@ -222,6 +294,7 @@ class Catalogue(Record):
     credits: list[Credit]
     sources: dict[ID, Source]
     reference: Reference
+    live: LiveArchive
 
     @model_validator(mode="after")
     def validate_links(self) -> Self:
@@ -243,6 +316,7 @@ class Catalogue(Record):
                 all(not isinstance(p, str) or p in ref.towns for p in a.origin.points),
                 a.id + " unknown town",
             )
+        self.live.validate_bills(all_acts, all_acts | people)
         for event in self.events:
             require(
                 bool(event.acts or event.festival.strip()), "only festivals can await a line-up"

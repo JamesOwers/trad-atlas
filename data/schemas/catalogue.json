@@ -136,6 +136,92 @@
       "title": "Bandsintown",
       "type": "object"
     },
+    "Bill": {
+      "additionalProperties": false,
+      "description": "One independently ticketed gig or one complete festival edition.",
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "festival": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Festival"
+        },
+        "venue": {
+          "pattern": "\\S",
+          "title": "Venue",
+          "type": "string"
+        },
+        "start": {
+          "format": "date",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "format": "date",
+          "title": "End",
+          "type": "string"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "pattern": "^https://[^/\\s]+[^\\s]*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        },
+        "sets": {
+          "patternProperties": {
+            "^[a-z0-9]+(-[a-z0-9]+)*$": {
+              "$ref": "#/$defs/Performance"
+            }
+          },
+          "title": "Sets",
+          "type": "object"
+        },
+        "calendar": {
+          "default": false,
+          "title": "Calendar",
+          "type": "boolean"
+        },
+        "stages": {
+          "items": {
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Stages",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "venue",
+        "start",
+        "end",
+        "checked",
+        "sources",
+        "sets"
+      ],
+      "title": "Bill",
+      "type": "object"
+    },
     "Context": {
       "additionalProperties": false,
       "description": "Connect a listening suggestion to its supporting source.",
@@ -421,6 +507,55 @@
       "title": "Fact",
       "type": "object"
     },
+    "LiveArchive": {
+      "additionalProperties": false,
+      "description": "Stable identities are independent of sound-map placement.",
+      "properties": {
+        "festivals": {
+          "patternProperties": {
+            "^[a-z0-9]+(-[a-z0-9]+)*$": {
+              "pattern": "\\S",
+              "type": "string"
+            }
+          },
+          "title": "Festivals",
+          "type": "object"
+        },
+        "related": {
+          "patternProperties": {
+            "^[a-z0-9]+(-[a-z0-9]+)*$": {
+              "pattern": "\\S",
+              "type": "string"
+            }
+          },
+          "title": "Related",
+          "type": "object"
+        },
+        "off_map": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Off Map",
+          "type": "array"
+        },
+        "bills": {
+          "items": {
+            "$ref": "#/$defs/Bill"
+          },
+          "title": "Bills",
+          "type": "array"
+        }
+      },
+      "required": [
+        "festivals",
+        "related",
+        "off_map",
+        "bills"
+      ],
+      "title": "LiveArchive",
+      "type": "object"
+    },
     "Musician": {
       "additionalProperties": false,
       "description": "Identify a person independently of their acts and aliases.",
@@ -531,6 +666,69 @@
         "conflict"
       ],
       "title": "Origin",
+      "type": "object"
+    },
+    "Performance": {
+      "additionalProperties": false,
+      "description": "A sourced appearance, with stage names scoped to this edition.",
+      "properties": {
+        "act": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Act",
+          "type": "string"
+        },
+        "day": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Day"
+        },
+        "stage": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stage"
+        },
+        "role": {
+          "default": "bill",
+          "enum": [
+            "headline",
+            "support",
+            "bill"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "status": {
+          "default": "billed",
+          "enum": [
+            "billed",
+            "performed",
+            "cancelled",
+            "unconfirmed"
+          ],
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "act"
+      ],
+      "title": "Performance",
       "type": "object"
     },
     "Player": {
@@ -759,6 +957,9 @@
     },
     "reference": {
       "$ref": "#/$defs/Reference"
+    },
+    "live": {
+      "$ref": "#/$defs/LiveArchive"
     }
   },
   "required": [
@@ -767,7 +968,8 @@
     "events",
     "credits",
     "sources",
-    "reference"
+    "reference",
+    "live"
   ],
   "title": "Catalogue",
   "type": "object"
