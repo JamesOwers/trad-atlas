@@ -162,3 +162,17 @@ display names match. The directory indexes names, aliases, acts, instruments
 and roles locally. The fixed page counter excludes the fragment and searches.
 The dated list sorts by observation date or the earliest documented membership
 boundary. Undated credits stay separate. No ongoing membership is inferred.
+
+## Shared stages
+
+Start with festival programmes and cross-check retrospective accounts, artist diaries and venue bills. Check the programme year, cancellations, aliases, competing namesakes and date precision. Record only sourced observations. Review new editions before publishing and revisit the bills after each festival. The automated gig feed cannot confirm performances.
+
+Use data/live.json. Its festival keys persist across years. Each bill ID represents one edition or standalone gig. Merge duplicate sources into its sources array. Set keys within a bill are stable performance IDs. Use a suffix for repeat sets. Store an exact day only when known. A stage name is local to one edition. Keep venues as text. Set calendar to true to reuse reviewed listings with matching festival name and dates. Allowlist only verified stage names in stages. A multi-venue catch-all or generic festival site cannot establish a shared stage.
+
+A published bill is sufficient for billed status. Reserve performed for retrospective evidence. Record cancelled or unconfirmed for withdrawals or unresolved conflicts. Inspect uv run --locked trad-atlas report stages for unexpected counts. The report includes future bills. Only elapsed editions count for historical ranking. Scores use one point per gig, or the reciprocal of inclusive festival days plus one if the two acts share any stage across those days. Multiple sets do not accumulate bonuses. Apply a four-year half-life from the closing date.
+
+### Admission and promotion
+
+Keep incidental names in research notes. Admit a verified identity to live.related for a direct bill, shared stage, repeat festival editions, a musician connection or explicit editorial selection. Reuse existing IDs, including reference.relatedActs. Record links on the bill. Keep namesakes separate. No origin, audience or sound values are required. Promotion needs verified musical relevance to trad, representative recordings, an explained neighbour comparison and editorial review. Move the same ID into data/acts, preserving every reference. Use off_map to retain researched records and incoming links for acts outside the default selection. Never expand the entire roster just because a festival has published a poster.
+
+Initial historical coverage is selective. Skye Live spans 2022–26. Other Scottish festivals are sampled with emphasis on 2026. Absence of a shared bill is not evidence that two acts have never appeared together.

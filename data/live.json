@@ -1,0 +1,800 @@
+{
+  "festivals": {
+    "skye-live": "Skye Live",
+    "hebcelt": "HebCelt",
+    "tiree": "Tiree Music Festival",
+    "gathering": "The Gathering",
+    "orkney": "Orkney Folk Festival",
+    "celtic": "Celtic Connections",
+    "fynefest": "FyneFest",
+    "stonehaven": "Stonehaven Folk Festival",
+    "belladrum": "Belladrum Tartan Heart Festival",
+    "winterlight": "Winterlight"
+  },
+  "related": {
+    "tom-campbell-trio": "The Tom Campbell Trio",
+    "heisk": "HEISK",
+    "beluga-lagoon": "Beluga Lagoon",
+    "kim-carnie": "Kim Carnie"
+  },
+  "off_map": [
+    "related-vulfpeck",
+    "related-fearless-flyers"
+  ],
+  "bills": [
+    {
+      "id": "skye-live-2022",
+      "venue": "Portree",
+      "start": "2022-05-12",
+      "end": "2022-05-14",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.jambase.com/festival/skye-live-2022"
+      ],
+      "sets": {
+        "3705826-manran": {
+          "act": "3705826-manran",
+          "day": "2022-05-12"
+        },
+        "heisk": {
+          "act": "heisk",
+          "day": "2022-05-13"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "day": "2022-05-13"
+        },
+        "3489411-niteworks": {
+          "act": "3489411-niteworks",
+          "day": "2022-05-13"
+        },
+        "10199692-project-smok": {
+          "act": "10199692-project-smok",
+          "day": "2022-05-13"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2022-05-13"
+        },
+        "blazin-fiddles": {
+          "act": "blazin-fiddles",
+          "day": "2022-05-14"
+        },
+        "daimh": {
+          "act": "daimh",
+          "day": "2022-05-14"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions",
+          "day": "2022-05-14"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller",
+          "day": "2022-05-14"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west",
+          "day": "2022-05-14"
+        }
+      },
+      "festival": "skye-live"
+    },
+    {
+      "id": "skye-live-2023",
+      "venue": "Portree",
+      "start": "2023-05-11",
+      "end": "2023-05-13",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.jambase.com/festival/skye-live-2023"
+      ],
+      "sets": {
+        "9687144-peat-and-diesel": {
+          "act": "9687144-peat-and-diesel",
+          "day": "2023-05-11"
+        },
+        "583842-breabach": {
+          "act": "583842-breabach",
+          "day": "2023-05-12"
+        },
+        "dlu": {
+          "act": "dlu",
+          "day": "2023-05-12"
+        },
+        "9115129-imar": {
+          "act": "9115129-imar",
+          "day": "2023-05-12"
+        },
+        "393213-shooglenifty": {
+          "act": "393213-shooglenifty",
+          "day": "2023-05-12"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "day": "2023-05-12"
+        },
+        "claire-hastings": {
+          "act": "claire-hastings",
+          "day": "2023-05-13"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "day": "2023-05-13"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir",
+          "day": "2023-05-13"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2023-05-13"
+        }
+      },
+      "festival": "skye-live"
+    },
+    {
+      "id": "skye-live-2024",
+      "venue": "Portree",
+      "start": "2024-05-09",
+      "end": "2024-05-11",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.jambase.com/festival/skye-live-2024"
+      ],
+      "sets": {
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines",
+          "day": "2024-05-09"
+        },
+        "beth-malcolm": {
+          "act": "beth-malcolm",
+          "day": "2024-05-10"
+        },
+        "related-croft-no-five": {
+          "act": "related-croft-no-five",
+          "day": "2024-05-10"
+        },
+        "heisk": {
+          "act": "heisk",
+          "day": "2024-05-10"
+        },
+        "3489411-niteworks": {
+          "act": "3489411-niteworks",
+          "day": "2024-05-10"
+        },
+        "beinn-lee": {
+          "act": "beinn-lee",
+          "day": "2024-05-11"
+        },
+        "8489988-dallahan": {
+          "act": "8489988-dallahan",
+          "day": "2024-05-11"
+        },
+        "42898-peatbog-faeries": {
+          "act": "42898-peatbog-faeries",
+          "day": "2024-05-11"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "day": "2024-05-11"
+        },
+        "lusa": {
+          "act": "lusa",
+          "day": "2024-05-11"
+        }
+      },
+      "festival": "skye-live"
+    },
+    {
+      "id": "gathering-2024",
+      "venue": "Northern Meeting Park, Inverness",
+      "start": "2024-06-01",
+      "end": "2024-06-01",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/?amp=1"
+      ],
+      "sets": {
+        "related-sian": {
+          "act": "related-sian",
+          "day": "2024-06-01"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west",
+          "day": "2024-06-01"
+        }
+      },
+      "festival": "gathering"
+    },
+    {
+      "id": "skye-live-2025",
+      "venue": "Portree",
+      "start": "2025-05-08",
+      "end": "2025-05-10",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.jambase.com/festival/skye-live-2025",
+        "https://clashfinder.com/s/sl2025/"
+      ],
+      "sets": {
+        "skipinnish": {
+          "act": "skipinnish",
+          "day": "2025-05-08",
+          "stage": "Main Stage"
+        },
+        "beth-malcolm": {
+          "act": "beth-malcolm",
+          "day": "2025-05-08",
+          "stage": "Main Stage"
+        },
+        "10199692-project-smok": {
+          "act": "10199692-project-smok",
+          "day": "2025-05-09",
+          "stage": "Main Stage"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2025-05-09",
+          "stage": "Main Stage"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "day": "2025-05-09",
+          "stage": "Main Stage"
+        },
+        "beluga-lagoon": {
+          "act": "beluga-lagoon",
+          "day": "2025-05-10",
+          "stage": "Main Stage"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions",
+          "day": "2025-05-10",
+          "stage": "Main Stage"
+        },
+        "8658699-gnoss": {
+          "act": "8658699-gnoss",
+          "day": "2025-05-10",
+          "stage": "Main Stage"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "day": "2025-05-10",
+          "stage": "Main Stage"
+        },
+        "lusa": {
+          "act": "lusa",
+          "day": "2025-05-10",
+          "stage": "Main Stage"
+        }
+      },
+      "festival": "skye-live"
+    },
+    {
+      "id": "orkney-2025",
+      "venue": "Orkney",
+      "start": "2025-05-22",
+      "end": "2025-05-25",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://orkneyfolkfestival.com/news/2025programme/"
+      ],
+      "sets": {
+        "8658699-gnoss": {
+          "act": "8658699-gnoss"
+        },
+        "10199692-project-smok": {
+          "act": "10199692-project-smok"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir"
+        }
+      },
+      "festival": "orkney"
+    },
+    {
+      "id": "tiree-2025",
+      "venue": "Isle of Tiree",
+      "start": "2025-07-11",
+      "end": "2025-07-13",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.jambase.com/festival/tiree-music-festival-2025"
+      ],
+      "sets": {
+        "skipinnish": {
+          "act": "skipinnish"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west"
+        },
+        "3705826-manran": {
+          "act": "3705826-manran"
+        }
+      },
+      "festival": "tiree"
+    },
+    {
+      "id": "hebcelt-2025",
+      "venue": "Stornoway",
+      "start": "2025-07-16",
+      "end": "2025-07-19",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.jambase.com/festival/hebcelt-2025"
+      ],
+      "sets": {
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines",
+          "day": "2025-07-17"
+        },
+        "beluga-lagoon": {
+          "act": "beluga-lagoon",
+          "day": "2025-07-18"
+        },
+        "lusa": {
+          "act": "lusa",
+          "day": "2025-07-18"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west",
+          "day": "2025-07-18"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "day": "2025-07-19"
+        }
+      },
+      "festival": "hebcelt"
+    },
+    {
+      "id": "celtic-2026",
+      "venue": "Glasgow",
+      "start": "2026-01-15",
+      "end": "2026-02-01",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.celticconnections.com/news/celtic-connections-2026-unveils-packed-programme-of-unmissable-world-and-roots-music/",
+        "https://www.celticconnections.com/media/i2rn15yk/news-release-celtic-connections-2026-new-wave-of-shows-201125.pdf#page=1"
+      ],
+      "sets": {
+        "duncan-chisholm": {
+          "act": "duncan-chisholm",
+          "day": "2026-01-21",
+          "stage": "Old Fruitmarket"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "day": "2026-01-21",
+          "stage": "Old Fruitmarket"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura",
+          "day": "2026-01-21",
+          "stage": "Old Fruitmarket"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller",
+          "day": "2026-01-21",
+          "stage": "Old Fruitmarket"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "stage": "Emirates Arena"
+        }
+      },
+      "festival": "celtic"
+    },
+    {
+      "id": "skye-live-2026",
+      "venue": "Portree",
+      "start": "2026-05-07",
+      "end": "2026-05-09",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://ra.co/events/2273341"
+      ],
+      "sets": {
+        "beluga-lagoon": {
+          "act": "beluga-lagoon",
+          "day": "2026-05-07"
+        },
+        "dougie-maclean": {
+          "act": "dougie-maclean",
+          "day": "2026-05-07"
+        },
+        "10207875-an-dannsa-dub": {
+          "act": "10207875-an-dannsa-dub"
+        },
+        "583842-breabach": {
+          "act": "583842-breabach"
+        },
+        "fara": {
+          "act": "fara"
+        },
+        "lusa": {
+          "act": "lusa"
+        },
+        "mal-harp": {
+          "act": "mal-harp"
+        },
+        "3705826-manran": {
+          "act": "3705826-manran"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west"
+        }
+      },
+      "festival": "skye-live"
+    },
+    {
+      "id": "birnam-talisk-2026-05-14",
+      "venue": "Birnam Arts",
+      "start": "2026-05-14",
+      "end": "2026-05-14",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://birnamarts.com/event-Talisk-id718"
+      ],
+      "sets": {
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2026-05-14",
+          "role": "headline"
+        },
+        "tom-campbell-trio": {
+          "act": "tom-campbell-trio",
+          "day": "2026-05-14",
+          "role": "support"
+        }
+      }
+    },
+    {
+      "id": "orkney-2026",
+      "venue": "Orkney",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://orkneyfolkfestival.com/news/our-2026-line-up/",
+        "https://orkneyfolkfestival.com/news/our-full-2026-programme/",
+        "https://www.efestivals.co.uk/festivals/orkney/2026/"
+      ],
+      "sets": {
+        "duncan-chisholm": {
+          "act": "duncan-chisholm"
+        },
+        "blazin-fiddles": {
+          "act": "blazin-fiddles"
+        },
+        "session-a9": {
+          "act": "session-a9"
+        },
+        "claire-hastings": {
+          "act": "claire-hastings"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions"
+        }
+      },
+      "festival": "orkney"
+    },
+    {
+      "id": "fynefest-2026",
+      "venue": "Cairndow",
+      "start": "2026-05-28",
+      "end": "2026-05-31",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.fyneales.com/blog/fynefest-2026-brewery-line-up/",
+        "https://fynefest.com/music/"
+      ],
+      "sets": {
+        "copper-dogs": {
+          "act": "copper-dogs",
+          "day": "2026-05-28",
+          "status": "performed"
+        }
+      },
+      "festival": "fynefest"
+    },
+    {
+      "id": "gathering-2026",
+      "venue": "Northern Meeting Park, Inverness",
+      "start": "2026-05-30",
+      "end": "2026-05-30",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.efestivals.co.uk/festivals/thegathering/2026/",
+        "https://igi.gs/2026/06/the-gathering-2026-review/?amp=1"
+      ],
+      "sets": {
+        "kim-carnie": {
+          "act": "kim-carnie",
+          "day": "2026-05-30",
+          "stage": "Main Stage",
+          "status": "performed"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "day": "2026-05-30",
+          "stage": "Main Stage",
+          "status": "performed"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "day": "2026-05-30",
+          "status": "performed"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2026-05-30",
+          "status": "performed"
+        },
+        "beluga-lagoon": {
+          "act": "beluga-lagoon",
+          "day": "2026-05-30",
+          "status": "performed"
+        }
+      },
+      "festival": "gathering"
+    },
+    {
+      "id": "tiree-2026",
+      "venue": "Isle of Tiree",
+      "start": "2026-07-10",
+      "end": "2026-07-12",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://tireemusicfestival.co.uk/lineup/",
+        "https://tickets.tireemusicfestival.co.uk/events/tireemusicfestival/1972894"
+      ],
+      "sets": {
+        "9687144-peat-and-diesel": {
+          "act": "9687144-peat-and-diesel",
+          "status": "performed"
+        },
+        "skipinnish": {
+          "act": "skipinnish",
+          "status": "performed"
+        },
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines",
+          "status": "performed"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "status": "performed"
+        },
+        "dougie-maclean": {
+          "act": "dougie-maclean",
+          "status": "performed"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura",
+          "status": "performed"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir",
+          "status": "performed"
+        },
+        "dlu": {
+          "act": "dlu",
+          "status": "performed"
+        }
+      },
+      "festival": "tiree"
+    },
+    {
+      "id": "stonehaven-2026",
+      "venue": "Stonehaven",
+      "start": "2026-07-10",
+      "end": "2026-07-12",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://stonehavenfolkfestival.co.uk/"
+      ],
+      "sets": {
+        "583842-breabach": {
+          "act": "583842-breabach"
+        },
+        "related-sian": {
+          "act": "related-sian"
+        },
+        "beth-malcolm": {
+          "act": "beth-malcolm"
+        }
+      },
+      "festival": "stonehaven"
+    },
+    {
+      "id": "hebcelt-2026",
+      "venue": "Stornoway",
+      "start": "2026-07-15",
+      "end": "2026-07-18",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://hebceltfest.com/festival/artists",
+        "https://www.hebceltfest.com/index.php/news/news/4/hebcelt-announces-locally-produced-green-hydrogen-power-first",
+        "https://clashfinder.com/s/hc26/"
+      ],
+      "sets": {
+        "fara": {
+          "act": "fara",
+          "day": "2026-07-16",
+          "stage": "Main Stage"
+        },
+        "42898-peatbog-faeries": {
+          "act": "42898-peatbog-faeries",
+          "day": "2026-07-16",
+          "stage": "Main Stage"
+        },
+        "3705826-manran": {
+          "act": "3705826-manran",
+          "day": "2026-07-16",
+          "stage": "Main Stage"
+        },
+        "beinn-lee": {
+          "act": "beinn-lee",
+          "day": "2026-07-16",
+          "stage": "Islands Stage"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "day": "2026-07-17",
+          "stage": "Main Stage"
+        },
+        "heisk": {
+          "act": "heisk",
+          "day": "2026-07-17",
+          "stage": "Islands Stage"
+        },
+        "dlu": {
+          "act": "dlu",
+          "day": "2026-07-18",
+          "stage": "Main Stage"
+        },
+        "related-sian": {
+          "act": "related-sian",
+          "day": "2026-07-18",
+          "stage": "Main Stage"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir",
+          "day": "2026-07-18",
+          "stage": "Main Stage"
+        }
+      },
+      "festival": "hebcelt"
+    },
+    {
+      "id": "belladrum-2026",
+      "venue": "Belladrum Estate",
+      "start": "2026-07-30",
+      "end": "2026-08-01",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.efestivals.co.uk/festivals/tartanheart/2026/",
+        "https://clashfinder.com/m/bella26/?user=211fxk.dc"
+      ],
+      "sets": {
+        "8836504-trail-west": {
+          "act": "8836504-trail-west",
+          "day": "2026-07-31",
+          "stage": "Hot House Stage"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "day": "2026-08-01",
+          "stage": "Hot House Stage"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos"
+        }
+      },
+      "festival": "belladrum"
+    },
+    {
+      "id": "winterlight-2026",
+      "venue": "Stirling",
+      "start": "2026-12-27",
+      "end": "2026-12-31",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.yourstirling.com/whats-on/all-events/11843/"
+      ],
+      "sets": {},
+      "festival": "winterlight",
+      "calendar": true,
+      "stages": [
+        "Albert Halls"
+      ]
+    },
+    {
+      "id": "celtic-2027",
+      "venue": "Glasgow",
+      "start": "2027-01-14",
+      "end": "2027-01-31",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.celticconnections.com/news/here-comes-the-fun-celtic-connections-presents-2027-programme-powered-by-spirit-of-discovery/"
+      ],
+      "sets": {},
+      "festival": "celtic",
+      "calendar": true,
+      "stages": [
+        "Barrowland Ballroom",
+        "Old Fruitmarket",
+        "Tramway",
+        "Saint Luke’s",
+        "SWG3",
+        "Òran Mór"
+      ]
+    },
+    {
+      "id": "skye-live-2027",
+      "venue": "Portree",
+      "start": "2027-05-06",
+      "end": "2027-05-08",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.skyelive.co.uk/lineup"
+      ],
+      "sets": {},
+      "festival": "skye-live",
+      "calendar": true,
+      "stages": []
+    },
+    {
+      "id": "orkney-2027",
+      "venue": "Orkney",
+      "start": "2027-05-27",
+      "end": "2027-05-30",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://orkneyfolkfestival.com/news/orkney-folk-festival-announces-2027-line-up/"
+      ],
+      "sets": {},
+      "festival": "orkney",
+      "calendar": true,
+      "stages": []
+    },
+    {
+      "id": "gathering-2027",
+      "venue": "Northern Meeting Park, Inverness",
+      "start": "2027-05-29",
+      "end": "2027-05-29",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://igi.gs/2026/10/trail-west-to-headline-the-gathering-2027-as-inverness-favourites-return/"
+      ],
+      "sets": {},
+      "festival": "gathering",
+      "calendar": true,
+      "stages": []
+    },
+    {
+      "id": "fynefest-2027",
+      "venue": "Cairndow",
+      "start": "2027-06-04",
+      "end": "2027-06-06",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://fynefest.com/tickets/"
+      ],
+      "sets": {},
+      "festival": "fynefest",
+      "calendar": true,
+      "stages": []
+    }
+  ]
+}
