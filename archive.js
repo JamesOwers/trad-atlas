@@ -5,6 +5,10 @@ const creditTypes = {
   historical:'Historical line-up', snapshot:'Line-up in source', touring:'Touring',
   live:'Live line-up', guest:'Guest', recording:'Recording credit'
 };
+const creditLabels={bodhran:'bodhrán',cajon:'cajón',dj:'DJ',keys:'keyboards',
+  musicbrainz:'MusicBrainz',wikidata:'Wikidata',spotify:'Spotify',origin:'Home area',
+  alias:'Also known as',birthplace:'Birthplace',education:'Education',tradition:'Tradition'};
+const creditLabel=s=>creditLabels[s]||s.replaceAll('-',' ');
 function buildArchive(data, roster){
   const {people,relatedActs,sources,credits,facts}=data;
   const acts=new Map([...roster.map(b=>[b.id,b.name]), ...Object.entries(relatedActs)]);

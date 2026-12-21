@@ -9,7 +9,6 @@ const memberPanel=(()=>{
     ['Touring & live appearances',['touring','live']],
     ['Guests & recordings',['guest','recording']]
   ];
-  const labels={bodhran:'bodhrán',cajon:'cajón',dj:'DJ',keys:'keyboards'};
   function connections(person,id){
     const others=new Map();
     for(const r of byPerson.get(person)){
@@ -44,8 +43,10 @@ const memberPanel=(()=>{
     block.append(node('h4',[creditTypes[group.type],...dates].join(' · ')),node('p',group.scope));
     const list=node('ul');
     for(const player of group.players){
-      const row=node('li'),name=node('strong',people[player.person]);
-      const parts=[...player.instruments,...player.roles].map(s=>labels[s]||s.replaceAll('-',' '));
+      const row=node('li'),name=node('a',people[player.person]);
+      name.className='person-link';
+      name.href='musicians.html#'+player.person;
+      const parts=[...player.instruments,...player.roles].map(creditLabel);
       row.append(name,node('span',parts.join(', ')||'Role not specified'),connections(player.person,group.act));
       list.append(row);
     }
@@ -96,6 +97,11 @@ const memberPanel=(()=>{
   // Save the precise link, even if the same musician has several credits.
   const links=()=>[...body.querySelectorAll('a[data-act]')];
   body.addEventListener('click',e=>{
+    const person=e.target.closest('.person-link');
+    if(person&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+      history.replaceState({fromPerson:[...body.querySelectorAll('.person-link')].indexOf(person)},'');
+      return;
+    }
     const a=e.target.closest('a[data-act]');
     if(!a||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     e.preventDefault();
@@ -105,7 +111,7 @@ const memberPanel=(()=>{
     restore();
   });
   function resume(){
-    const link=links()[history.state?.fromCredit];
+    const link=body.querySelectorAll('.person-link')[history.state?.fromPerson]||links()[history.state?.fromCredit];
     if(link){
       panel.open=true;
       link.closest('details').open=true;

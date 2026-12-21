@@ -73,6 +73,11 @@ async function journey(browser,width){
   await p.goto(site+'guide.html?example=SECRET#gigs');
   await p.goto(site+'changelog.html#SECRET');
   await check('/trad-atlas/guide.html','/trad-atlas/changelog.html');
+  await p.goto(site+'musicians.html');
+  await p.locator('#find').fill('SECRET');
+  await p.locator('#find').fill('Adam Rhodes');
+  await p.locator('#people a').first().click();
+  await check('/trad-atlas/musicians.html');
   await p.goto(site+'about.html');
   await check('/trad-atlas/about.html');
   await p.locator('#analytics-toggle').click();
@@ -81,6 +86,7 @@ async function journey(browser,width){
   await p.locator('#recording').click();
   await p.goto(site+'guide.html');
   await p.goto(site+'changelog.html');
+  await p.goto(site+'musicians.html#m-adam-rhodes');
   await p.goto(site+'about.html#privacy');
   await check();
   assert.equal(await p.locator('#analytics-toggle').innerText(),'Allow analytics');

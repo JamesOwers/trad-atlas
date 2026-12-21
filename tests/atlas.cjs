@@ -280,6 +280,71 @@ const base='http://127.0.0.1:8080/';
     assert.match(await p.locator('#member-list a').filter({hasText:'Babelfish'}).getAttribute('href'),/about.html\?act=related-babelfish/);
     await fits();
    }
+   await p.goto(base+'?size=songkick&regions=05#related-barrule');
+   await enter(p.locator('#members>summary'));
+   const adam=p.locator('.person-link').filter({hasText:'Adam Rhodes'});
+   await enter(adam);
+   await p.waitForURL(base+'musicians.html#m-adam-rhodes');
+   await p.locator('#profile').waitFor();
+   assert.equal(await p.locator('#name').innerText(),'Adam Rhodes');
+   assert.equal(await p.locator('#history li').count(),5);
+   assert.match(await p.locator('#history').innerText(),/Undated credits/);
+   await fits();
+   await p.goBack();
+   await adam.waitFor();
+   assert.equal(await p.locator('#measure').inputValue(),'songkick');
+   await enter(p.getByRole('link',{name:'Musicians',exact:true}));
+   await p.locator('#find').waitFor();
+   await fits();
+   const directory=p.locator('#people li');
+   const all=require('../musicians.js');
+   assert.equal(await directory.count(),Object.keys(all.people).length);
+   for(const [query,id] of [['imar bouzouki','m-adam-rhodes'],['Shunya','m-alan-keary'],['production LUSA','m-innes-strachan']]){
+    await p.locator('#find').fill(query);
+    assert(await p.locator('#people a[href="#'+id+'"]').count());
+   }
+   await p.locator('#find').fill('Bill Whelan');
+   await enter(directory.locator('a').first());
+   await p.locator('#profile').waitFor();
+   assert.deepEqual(await p.locator('.when').allTextContents(),['Joined 1980 · Left 1981','1983-04-16']);
+   await enter(p.locator('#return'));
+   assert.equal(await p.locator('#find').inputValue(),'Bill Whelan');
+   await p.locator('#reset').click();
+   await p.goto(base+'musicians.html#m-innes-strachan');
+   await p.reload();
+   await p.locator('#profile').waitFor();
+   assert.match(await p.locator('#history').innerText(),/Live line-up/);
+   assert.match(await p.locator('#history').innerText(),/Recording credit/);
+   await p.evaluate(()=>Object.defineProperty(navigator,'clipboard',{value:undefined,configurable:true}));
+   await enter(p.locator('#copy'));
+   assert.equal(await p.locator('#message input').inputValue(),base+'musicians.html#m-innes-strachan');
+   await fits();
+   await p.goto(base+'musicians.html#missing');
+   await p.locator('#missing').waitFor();
+   await p.emulateMedia({colorScheme:'light'});
+   if(width===355){
+    // Compare every rendered credit and its evidence with the archive, without network requests.
+    const failures=await p.evaluate(()=>{
+     const a=buildArchive(musicianArchive,bands),errors=[];
+     const date=r=>r.at||r.start||r.end||'z';
+     for(const [id,records] of a.byPerson){
+      history.replaceState(null,'','#'+id);
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+      const entries=[...document.querySelectorAll('#history li')];
+      const expected=[...records].sort((x,y)=>date(x).localeCompare(date(y)));
+      if(document.getElementById('name').textContent!==a.people[id]||entries.length!==records.length||
+         document.documentElement.scrollWidth>innerWidth+1)errors.push(id);
+      expected.forEach((r,i)=>{
+       const li=entries[i];
+       const values=[a.acts.get(r.act),creditTypes[r.type],r.scope,r.at,r.start,r.end,...[...r.roles,...r.instruments].map(creditLabel)].filter(Boolean);
+       if(!li||values.some(v=>!li.textContent.includes(v))||
+          r.sources.some(k=>![...li.querySelectorAll('.refs a')].some(l=>l.getAttribute('href')===a.sources[k].url)))errors.push(id);
+      });
+     }
+     return errors;
+    });
+    assert.deepEqual(failures,[]);
+   }
    assert.equal(errors.length,0);
    console.log('Passed at width',width);
    await p.close();
