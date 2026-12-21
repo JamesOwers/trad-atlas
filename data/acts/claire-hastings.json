@@ -1,0 +1,35 @@
+{
+  "id": "claire-hastings",
+  "name": "Claire Hastings",
+  "order": 49,
+  "editorial": {
+    "electronics": 6,
+    "vocals": 84,
+    "note": "Like Beth Malcolm, Hastings tells stories through traditional Scots song and her own writing. Listen for the lighter sound of ukulele alongside her voice."
+  },
+  "recording": "https://clairehastings.bandcamp.com/",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Dumfries"
+    ],
+    "label": "Dumfries · home town",
+    "source": "https://www.clairehastings.com/bio",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8364218-claire-hastings",
+    "followers": 602,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "10370855-claire-hastings",
+    "followers": "1.38K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

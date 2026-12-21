@@ -1,0 +1,15 @@
+{
+  "id": "m-murdo-cameron",
+  "name": "Murdo Cameron",
+  "order": 180,
+  "facts": [
+    {
+      "order": 26,
+      "field": "alias",
+      "value": "Yogi",
+      "sources": [
+        "s068"
+      ]
+    }
+  ]
+}

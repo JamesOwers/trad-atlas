@@ -1,0 +1,40 @@
+{
+  "id": "6919329-olllam",
+  "name": "the olllam",
+  "order": 19,
+  "editorial": {
+    "electronics": 53,
+    "vocals": 3,
+    "note": "Uilleann pipes and whistles over intricate electric bass lines"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      1,
+      4
+    ],
+    "points": [
+      "Belfast",
+      [
+        42.33,
+        -83.05
+      ]
+    ],
+    "label": "Belfast and Detroit · transatlantic collaboration",
+    "source": "https://www.theolllam.com/about",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "6919329-olllam",
+    "followers": 5860,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "3663475-the-olllam",
+    "followers": "9.58K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 34,
+  "inactive": null
+}

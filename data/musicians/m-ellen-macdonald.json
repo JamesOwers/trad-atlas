@@ -1,0 +1,23 @@
+{
+  "id": "m-ellen-macdonald",
+  "name": "Ellen MacDonald",
+  "order": 181,
+  "facts": [
+    {
+      "order": 0,
+      "field": "education",
+      "value": "Traditional Music Course at Sabhal Mòr Ostaig",
+      "sources": [
+        "s102"
+      ]
+    },
+    {
+      "order": 31,
+      "field": "birthplace",
+      "value": "Inverness",
+      "sources": [
+        "s068"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+[
+  {
+    "start": "2026-12-20",
+    "end": null,
+    "acts": [
+      "5502348-elephant-sessions"
+    ],
+    "town": "Aberdeen",
+    "country": "Scotland",
+    "venue": "Music Hall",
+    "festival": "",
+    "notes": "19:00",
+    "source": "https://www.skiddle.com/whats-on/Aberdeen/The-Music-Hall-Aberdeen/Elephant-Sessions/42375423/",
+    "secondary": null
+  },
+  {
+    "start": "2026-12-20",
+    "end": null,
+    "acts": [
+      "10180239-valtos"
+    ],
+    "town": "Inverness",
+    "country": "Scotland",
+    "venue": "An Seòmar",
+    "festival": "",
+    "notes": "19:00 · Sold out",
+    "source": "https://www.bandsintown.com/e/1039807121-valtos-at-an-seomar",
+    "secondary": null
+  },
+  {
+    "start": "2026-12-28",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Stirling",
+    "country": "Scotland",
+    "venue": "Albert Halls",
+    "festival": "Winterlight",
+    "notes": "18:30 doors · £32",
+    "source": "https://stirlingevents.org/event/manran-529010/",
+    "secondary": null
+  },
+  {
+    "start": "2026-12-29",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Strathpeffer",
+    "country": "Scotland",
+    "venue": "Pavilion",
+    "festival": "",
+    "notes": "18:45 doors · Mànran 20:50",
+    "source": "https://events.humanitix.com/manran-at-strathpeffer-pavilion-2026",
+    "secondary": null
+  },
+  {
+    "start": "2026-12-29",
+    "end": null,
+    "acts": [
+      "8564714-talisk",
+      "10180239-valtos"
+    ],
+    "town": "Stirling",
+    "country": "Scotland",
+    "venue": "Albert Halls",
+    "festival": "Winterlight",
+    "notes": "18:30 doors · Sold out, box office returns list",
+    "source": "https://stirlingevents.org/event/talisk-529210/",
+    "secondary": "https://www.yourstirling.com/whats-on/all-events/11843/"
+  },
+  {
+    "start": "2026-12-29",
+    "end": "2027-01-01",
+    "acts": [
+      "39528-flook",
+      "8373383-east-pointers"
+    ],
+    "town": "Woodford, QLD",
+    "country": "Australia",
+    "venue": "Woodfordia",
+    "festival": "Woodford Folk Festival",
+    "notes": "Artist dates within festival · Check daily set times",
+    "source": "https://australianmusic-scene.squarespace.com/news/the-east-pointers-australian-tour-2027",
+    "secondary": "https://flook.co.uk/tour/"
+  },
+  {
+    "start": "2026-12-30",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Kingussie",
+    "country": "Scotland",
+    "venue": "Badenoch Centre",
+    "festival": "",
+    "notes": "19:30 · With Beluga Lagoon",
+    "source": "https://events.humanitix.com/manran-at-the-badenoch-centre-2026",
+    "secondary": null
+  },
+  {
+    "start": "2026-12-30",
+    "end": null,
+    "acts": [
+      "3921031-rura",
+      "siobhan-miller"
+    ],
+    "town": "Stirling",
+    "country": "Scotland",
+    "venue": "Albert Halls",
+    "festival": "Winterlight",
+    "notes": "18:30 doors · £32",
+    "source": "https://stirlingevents.org/event/siobhan-miller-band-and-rura-529410/",
+    "secondary": null
+  },
+  {
+    "start": "2026-12-31",
+    "end": null,
+    "acts": [
+      "3921031-rura"
+    ],
+    "town": "Edinburgh",
+    "country": "Scotland",
+    "venue": "Street Party, Scottish Stage",
+    "festival": "Edinburgh’s Hogmanay",
+    "notes": "20:00 event · Set time unconfirmed",
+    "source": "https://www.whatsoninedinburgh.co.uk/news/2026/11/09/sophie-ellis-bextor-to-headline-edinburgh-hogmanay-street-party-dj-stage/",
+    "secondary": "https://www.rura.co.uk/"
+  },
+  {
+    "start": "2026-12-31",
+    "end": null,
+    "acts": [
+      "10180239-valtos"
+    ],
+    "town": "Fort William",
+    "country": "Scotland",
+    "venue": "Nevis Centre",
+    "festival": "Hogmanay",
+    "notes": "20:00–01:00",
+    "source": "https://www.tickettailor.com/events/neviscentre/2481967",
+    "secondary": null
+  }
+]

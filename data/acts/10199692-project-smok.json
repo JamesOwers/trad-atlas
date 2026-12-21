@@ -1,0 +1,35 @@
+{
+  "id": "10199692-project-smok",
+  "name": "Project Smok",
+  "order": 13,
+  "editorial": {
+    "electronics": 39,
+    "vocals": 26,
+    "note": "Whistle-led tunes with guitar, bodhrán and indie-pop phrasing"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · began as a duo at Folklub",
+    "source": "https://folkandroots.co.uk/project-smok/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "10199692-project-smok",
+    "followers": 4308,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "15188410-project-smok",
+    "followers": "4.46K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

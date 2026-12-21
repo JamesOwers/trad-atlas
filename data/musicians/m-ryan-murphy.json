@@ -1,0 +1,15 @@
+{
+  "id": "m-ryan-murphy",
+  "name": "Ryan Murphy",
+  "order": 53,
+  "facts": [
+    {
+      "order": 12,
+      "field": "birthplace",
+      "value": "Cork",
+      "sources": [
+        "s017"
+      ]
+    }
+  ]
+}

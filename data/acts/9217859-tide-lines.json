@@ -1,0 +1,35 @@
+{
+  "id": "9217859-tide-lines",
+  "name": "Tide Lines",
+  "order": 22,
+  "editorial": {
+    "electronics": 72,
+    "vocals": 97,
+    "note": "Highland songs with big indie-rock arrangements"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · Highland and island roots",
+    "source": "https://www.thelineofbestfit.com/features/interviews/tide-lines-on-the-rise",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "9217859-tide-lines",
+    "followers": 9802,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "13645430-tide-lines",
+    "followers": "38.8K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 27,
+  "inactive": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "10180239-valtos",
+  "name": "Valtos",
+  "order": 9,
+  "editorial": {
+    "electronics": 90,
+    "vocals": 43,
+    "note": "Skye trad melodies, guest vocals and club beats"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.39,
+        -6.36
+      ]
+    ],
+    "label": "Isle of Skye · duo’s home island",
+    "source": "https://www.valtosband.co.uk/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "10180239-valtos",
+    "followers": 6028,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "15513569-valtos",
+    "followers": "8.38K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 20,
+  "inactive": null
+}

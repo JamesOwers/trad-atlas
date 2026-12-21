@@ -1,0 +1,35 @@
+{
+  "id": "583842-breabach",
+  "name": "Breabach",
+  "order": 16,
+  "editorial": {
+    "electronics": 9,
+    "vocals": 60,
+    "note": "Twin pipes, fiddle and Gaelic song"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · formed as students",
+    "source": "https://worldmusiccentral.org/artist-profiles-breabach/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "583842-breabach",
+    "followers": 5618,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "49679-breabach",
+    "followers": "33.4K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 38,
+  "inactive": null
+}

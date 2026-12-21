@@ -1,0 +1,34 @@
+{
+  "id": "related-king-chiaullee",
+  "name": "King Chiaullee",
+  "order": 55,
+  "editorial": {
+    "electronics": 16,
+    "vocals": 12,
+    "note": "Try Nish! alongside Ímar. Fiddles and whistles lead the Manx sets, with bouzouki, bodhrán and double bass underneath."
+  },
+  "recording": "https://music.apple.com/us/album/nish/258829333",
+  "origin": {
+    "regions": [
+      5
+    ],
+    "points": [
+      [
+        54.15,
+        -4.48
+      ]
+    ],
+    "label": "Douglas, Isle of Man · formed at St Ninian’s High School",
+    "source": "https://livrepository.liverpool.ac.uk/3173900/3/703118.pdf#page=167",
+    "conflict": null
+  },
+  "context": {
+    "search": "Nish",
+    "label": "Line-up and status",
+    "source": "https://www.manxmusic.com/performers/manx-bands/king-chiaullee/"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": "Listed as inactive by Manx Music"
+}

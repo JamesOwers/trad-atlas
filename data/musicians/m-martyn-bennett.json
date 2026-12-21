@@ -1,0 +1,39 @@
+{
+  "id": "m-martyn-bennett",
+  "name": "Martyn Bennett",
+  "order": 140,
+  "facts": [
+    {
+      "order": 15,
+      "field": "birthplace",
+      "value": "St John’s, Newfoundland",
+      "sources": [
+        "s054"
+      ]
+    },
+    {
+      "order": 16,
+      "field": "education",
+      "value": "Early piping tuition from David Taylor",
+      "sources": [
+        "s054"
+      ]
+    },
+    {
+      "order": 17,
+      "field": "musicbrainz",
+      "value": "63847332-6618-40dd-ba1f-f57b388866ea",
+      "sources": [
+        "s105"
+      ]
+    },
+    {
+      "order": 18,
+      "field": "wikidata",
+      "value": "Q3997302",
+      "sources": [
+        "s106"
+      ]
+    }
+  ]
+}

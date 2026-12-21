@@ -1,0 +1,35 @@
+{
+  "id": "3921031-rura",
+  "name": "RURA",
+  "order": 11,
+  "editorial": {
+    "electronics": 22,
+    "vocals": 30,
+    "note": "Pipes, flute and fiddle with expansive builds"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · early Celtic Connections appearance",
+    "source": "https://www.rura.co.uk/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "3921031-rura",
+    "followers": 5502,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "690713-rura",
+    "followers": "34.6K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 1,
+  "inactive": null
+}

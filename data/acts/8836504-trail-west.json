@@ -1,0 +1,38 @@
+{
+  "id": "8836504-trail-west",
+  "name": "Trail West",
+  "order": 21,
+  "editorial": {
+    "electronics": 31,
+    "vocals": 79,
+    "note": "West coast ceilidh sets alongside singalong songs"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.49,
+        -6.88
+      ]
+    ],
+    "label": "Isle of Tiree",
+    "source": "https://projects.handsupfortrad.scot/scotstradmusicawards/wait-til-i-tell-john-alec-by-trail-west/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8836504-trail-west",
+    "followers": 3022,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "1408238-trail-west",
+    "followers": "23.5K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 3,
+  "inactive": null
+}

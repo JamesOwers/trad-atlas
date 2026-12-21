@@ -1,0 +1,38 @@
+{
+  "id": "daimh",
+  "name": "Dàimh",
+  "order": 43,
+  "editorial": {
+    "electronics": 17,
+    "vocals": 68,
+    "note": "West Highland piping, fiddle and Gaelic song"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.93,
+        -5.8
+      ]
+    ],
+    "label": "West Lochaber and Skye · regional base",
+    "source": "https://www.daimh.net/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "192917-daimh",
+    "followers": 1524,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "166159-daimh",
+    "followers": "3.95K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

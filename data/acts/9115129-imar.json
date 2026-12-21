@@ -1,0 +1,35 @@
+{
+  "id": "9115129-imar",
+  "name": "Ímar",
+  "order": 12,
+  "editorial": {
+    "electronics": 9,
+    "vocals": 12,
+    "note": "Fast concertina, fiddle and pipes with a crisp rhythmic pulse"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · musicians from across Britain and Ireland",
+    "source": "https://en.wikipedia.org/wiki/%C3%8Dmar_%28band%29",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "9115129-imar",
+    "followers": 3658,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "13045897-imar",
+    "followers": "25.3K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 8,
+  "inactive": null
+}

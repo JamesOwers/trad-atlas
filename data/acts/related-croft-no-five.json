@@ -1,0 +1,31 @@
+{
+  "id": "related-croft-no-five",
+  "name": "Croft No. Five",
+  "order": 58,
+  "editorial": {
+    "electronics": 62,
+    "vocals": 16,
+    "note": "Try Legless next to Elephant Sessions. Croft No. Five paired accordion and whistles with synths, drums and programming."
+  },
+  "recording": "https://footstompinrecords.bandcamp.com/track/legless",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Inverness"
+    ],
+    "label": "Inverness area · roots of the Somervilles and Barry Reid",
+    "source": "https://www.artshub.co.uk/news/features/scottish-fusions-fight-to-be-heard-65835-1213482/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Legless",
+    "label": "Line-up and instruments",
+    "source": "https://www.artshub.co.uk/news/features/scottish-fusions-fight-to-be-heard-65835-1213482/"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": null
+}

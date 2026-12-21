@@ -1,0 +1,31 @@
+{
+  "id": "ho-ro",
+  "name": "Hò-rò",
+  "order": 40,
+  "editorial": {
+    "electronics": 33,
+    "vocals": 39,
+    "note": "Highland tunes and Gaelic song driven by fiddle, accordion and pipes"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Inverness"
+    ],
+    "label": "Inverness · early base",
+    "source": "https://news.cision.com/hebridean-celtic-festival/r/hurrah-for-ho-ro-as-young-group-wins-hebcelt-talent-contest%2Cc9580764",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": {
+    "slug": "6838197-h-r",
+    "followers": "11.4K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

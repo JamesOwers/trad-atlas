@@ -1,0 +1,38 @@
+{
+  "id": "4368-plantec",
+  "name": "Plantec",
+  "order": 32,
+  "editorial": {
+    "electronics": 81,
+    "vocals": 19,
+    "note": "Breton fest-noz rhythms with acoustic attack and electronic layers"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      3
+    ],
+    "points": [
+      [
+        47.55,
+        -2.56
+      ]
+    ],
+    "label": "Ambon, Brittany, France",
+    "source": "https://celticlifeintl.com/plantec/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "4368-plantec",
+    "followers": 1908,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "653689-plantec",
+    "followers": "2.19K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

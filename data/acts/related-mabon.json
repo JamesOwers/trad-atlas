@@ -1,0 +1,34 @@
+{
+  "id": "related-mabon",
+  "name": "Jamie Smith’s Mabon",
+  "order": 56,
+  "editorial": {
+    "electronics": 26,
+    "vocals": 41,
+    "note": "Follow Barrule’s accordion into Windblown. Jamie Smith’s band mixes dance tunes with songs, close to the balance in Gnoss."
+  },
+  "recording": "https://music.apple.com/us/album/windblown/1617350977",
+  "origin": {
+    "regions": [
+      2
+    ],
+    "points": [
+      [
+        52.3,
+        -3.7
+      ]
+    ],
+    "label": "Wales · approximate country marker",
+    "source": "https://klofmag.com/2021/10/mabons-final-tour-dates/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Windblown",
+    "label": "Band biography",
+    "source": "https://www.folkandhoney.co.uk/artists/jamie-smiths-mabon-a134/"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": "Farewell tour in 2021"
+}

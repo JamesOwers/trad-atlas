@@ -1,0 +1,31 @@
+{
+  "id": "shunya",
+  "name": "Shunya",
+  "order": 44,
+  "editorial": {
+    "electronics": 79,
+    "vocals": 36,
+    "note": "On Alva Dances, follow the link between fiddle and electronics. Like LUSA, Alan Keary builds around synth textures, adding Irish violin, jazz bass and drum machines."
+  },
+  "recording": "https://shunyasound.bandcamp.com/album/abha-smiles-alva-dances",
+  "origin": {
+    "regions": [
+      2
+    ],
+    "points": [
+      "Manchester"
+    ],
+    "label": "Manchester · project base, Alan Keary is from Limerick",
+    "source": "https://www.bandsintown.com/a/15490000-shunyamusic",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": {
+    "slug": "15490000-shunyamusic",
+    "followers": "123",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

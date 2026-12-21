@@ -1,0 +1,31 @@
+{
+  "id": "m-kristan-harvey",
+  "name": "Kristan Harvey",
+  "order": 174,
+  "facts": [
+    {
+      "order": 2,
+      "field": "origin",
+      "value": "Birsay, Orkney",
+      "sources": [
+        "s104"
+      ]
+    },
+    {
+      "order": 3,
+      "field": "education",
+      "value": "Studied traditional fiddle with Jean Leonard through the Orkney Traditional Music Project.",
+      "sources": [
+        "s104"
+      ]
+    },
+    {
+      "order": 4,
+      "field": "tradition",
+      "value": "Orkney fiddle music",
+      "sources": [
+        "s104"
+      ]
+    }
+  ]
+}

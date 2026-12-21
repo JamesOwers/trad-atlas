@@ -1,0 +1,35 @@
+{
+  "id": "fara",
+  "name": "FARA",
+  "order": 51,
+  "editorial": {
+    "electronics": 12,
+    "vocals": 28,
+    "note": "Three Orkney fiddles and piano echo the layered playing of Blazin’ Fiddles. FARA carry that harmony over into their singing."
+  },
+  "recording": "https://faramusic.bandcamp.com/",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Orkney"
+    ],
+    "label": "Orkney · roots of the fiddle players",
+    "source": "https://faramusic.bandcamp.com/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8532769-fara",
+    "followers": 1193,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "502436-fara",
+    "followers": "3.75K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

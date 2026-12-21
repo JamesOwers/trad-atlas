@@ -1,0 +1,30 @@
+{
+  "id": "kintra",
+  "name": "KINTRA",
+  "order": 30,
+  "editorial": {
+    "electronics": 99,
+    "vocals": 31,
+    "note": "Scottish twin DJs threading electric violin through techno"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.4,
+        -4.2
+      ]
+    ],
+    "label": "Scotland · regional pin only",
+    "source": "https://ra.co/dj/kintra",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": null
+}

@@ -1,0 +1,35 @@
+{
+  "id": "10377732-kinnaris-q",
+  "name": "Kinnaris Q",
+  "order": 27,
+  "editorial": {
+    "electronics": 15,
+    "vocals": 3,
+    "note": "Three fiddles, mandolin and guitar in tightly woven arrangements"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · home base",
+    "source": "https://www.kinnarisq.com/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "10377732-kinnaris-q",
+    "followers": 964,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "15495117-kinnaris-q",
+    "followers": "1,249",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 10,
+  "inactive": null
+}

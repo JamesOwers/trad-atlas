@@ -1,0 +1,15 @@
+{
+  "id": "m-gabe-mcvarish",
+  "name": "Gabe McVarish",
+  "order": 178,
+  "facts": [
+    {
+      "order": 30,
+      "field": "origin",
+      "value": "Northern California",
+      "sources": [
+        "s068"
+      ]
+    }
+  ]
+}

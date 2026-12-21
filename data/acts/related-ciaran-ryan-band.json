@@ -1,0 +1,31 @@
+{
+  "id": "related-ciaran-ryan-band",
+  "name": "Ciarán Ryan Band",
+  "order": 61,
+  "editorial": {
+    "electronics": 35,
+    "vocals": 19,
+    "note": "Follow Dallahan’s Ciarán Ryan into banjo-led sets near Project Smok. Banjaxed is Ryan’s solo record. The live band came together after its release."
+  },
+  "recording": "https://ciaranryan.bandcamp.com/album/banjaxed",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Edinburgh"
+    ],
+    "label": "Edinburgh · band formed after Banjaxed",
+    "source": "https://www.offsiteproductions.org/ciaran-ryan-band/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Banjaxed",
+    "label": "Band biography",
+    "source": "https://www.offsiteproductions.org/ciaran-ryan-band/"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": null
+}

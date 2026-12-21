@@ -1,0 +1,23 @@
+{
+  "id": "m-alan-keary",
+  "name": "Alan Keary",
+  "order": 188,
+  "facts": [
+    {
+      "order": 9,
+      "field": "origin",
+      "value": "Limerick, Ireland",
+      "sources": [
+        "s071"
+      ]
+    },
+    {
+      "order": 10,
+      "field": "alias",
+      "value": "Shunya",
+      "sources": [
+        "s071"
+      ]
+    }
+  ]
+}

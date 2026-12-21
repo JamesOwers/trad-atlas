@@ -1,0 +1,35 @@
+{
+  "id": "north-sea-gas",
+  "name": "North Sea Gas",
+  "order": 39,
+  "editorial": {
+    "electronics": 7,
+    "vocals": 94,
+    "note": "Scottish folk songs carried by three-part harmonies and acoustic strings"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Edinburgh"
+    ],
+    "label": "Edinburgh",
+    "source": "https://www.northseagas.co.uk/?page_id=1542",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "341392-north-sea-gas",
+    "followers": 1246,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "98037-north-sea-gas",
+    "followers": "1.4K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

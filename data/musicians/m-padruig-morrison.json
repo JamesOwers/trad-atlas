@@ -1,0 +1,15 @@
+{
+  "id": "m-padruig-morrison",
+  "name": "Pàdruig Morrison",
+  "order": 165,
+  "facts": [
+    {
+      "order": 32,
+      "field": "origin",
+      "value": "Grimsay, Uist",
+      "sources": [
+        "s093"
+      ]
+    }
+  ]
+}

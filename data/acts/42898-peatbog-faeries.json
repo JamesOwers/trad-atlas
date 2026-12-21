@@ -1,0 +1,38 @@
+{
+  "id": "42898-peatbog-faeries",
+  "name": "Peatbog Faeries",
+  "order": 10,
+  "editorial": {
+    "electronics": 74,
+    "vocals": 27,
+    "note": "Pipes and fiddle over layered dance grooves"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.28,
+        -6.1
+      ]
+    ],
+    "label": "Isle of Skye",
+    "source": "https://en.wikipedia.org/wiki/Peatbog_Faeries",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "42898-peatbog-faeries",
+    "followers": 6680,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "13257-peatbog-faeries",
+    "followers": "32.9K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 10,
+  "inactive": null
+}

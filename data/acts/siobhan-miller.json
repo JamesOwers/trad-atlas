@@ -1,0 +1,38 @@
+{
+  "id": "siobhan-miller",
+  "name": "Siobhan Miller",
+  "order": 50,
+  "editorial": {
+    "electronics": 18,
+    "vocals": 87,
+    "note": "If you like Beth Malcolm’s way with old songs, try Strata for fresh arrangements of ballads Miller grew up singing."
+  },
+  "recording": "https://siobhanmiller.bandcamp.com/",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        55.831,
+        -3.224
+      ]
+    ],
+    "label": "Penicuik, Midlothian · home town",
+    "source": "https://ayrshiremagazine.com/siobhan-miller/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8252123-siobhan-miller",
+    "followers": 9155,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "177467-siobhan-miller",
+    "followers": "9.71K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

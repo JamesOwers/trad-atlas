@@ -1,0 +1,11 @@
+.venv/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.egg-info/
+node_modules/
+web/dist/
+web/src/generated/data.ts
+*.csv
+.env*
+test-results/

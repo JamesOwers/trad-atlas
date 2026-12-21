@@ -1,0 +1,15 @@
+{
+  "id": "m-tomas-callister",
+  "name": "Tomás Callister",
+  "order": 51,
+  "facts": [
+    {
+      "order": 21,
+      "field": "alias",
+      "value": "Tom Callister",
+      "sources": [
+        "s036"
+      ]
+    }
+  ]
+}

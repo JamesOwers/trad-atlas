@@ -1,0 +1,34 @@
+{
+  "id": "beinn-lee",
+  "name": "Beinn Lee",
+  "order": 41,
+  "editorial": {
+    "electronics": 47,
+    "vocals": 62,
+    "note": "Uist dance sets and Gaelic vocals with a contemporary rhythm section"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.4,
+        -7.3
+      ]
+    ],
+    "label": "Uist, Outer Hebrides",
+    "source": "https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-2026-beinn-lee/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": {
+    "slug": "14767007-beinn-lee",
+    "followers": "3K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

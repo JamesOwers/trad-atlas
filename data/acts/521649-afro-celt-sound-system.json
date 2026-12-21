@@ -1,0 +1,38 @@
+{
+  "id": "521649-afro-celt-sound-system",
+  "name": "Afro Celt Sound System",
+  "order": 33,
+  "editorial": {
+    "electronics": 73,
+    "vocals": 58,
+    "note": "Irish melodies and West African rhythms over dance grooves"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      2
+    ],
+    "points": [
+      [
+        51.415,
+        -2.25
+      ]
+    ],
+    "label": "Box, Wiltshire · early Real World studio sessions",
+    "source": "https://realworldrecords.com/releases/capture/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "521649-afro-celt-sound-system",
+    "followers": 21787,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "13226",
+    "followers": "29.6K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

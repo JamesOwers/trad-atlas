@@ -1,0 +1,38 @@
+{
+  "id": "10174995-mec-lir",
+  "name": "Mec Lir",
+  "order": 24,
+  "editorial": {
+    "electronics": 77,
+    "vocals": 7,
+    "note": "Manx fiddle tunes, synth hooks and driving drums"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      5
+    ],
+    "points": [
+      [
+        54.22,
+        -4.55
+      ]
+    ],
+    "label": "Isle of Man · Manx roots",
+    "source": "https://projects.handsupfortrad.scot/folkwaves/the-grackle-by-mec-lir/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "10174995-mec-lir",
+    "followers": 1006,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "10548315-mec-lir",
+    "followers": "3.87K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 4,
+  "inactive": null
+}

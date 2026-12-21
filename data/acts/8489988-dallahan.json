@@ -1,0 +1,35 @@
+{
+  "id": "8489988-dallahan",
+  "name": "Dallahan",
+  "order": 20,
+  "editorial": {
+    "electronics": 6,
+    "vocals": 42,
+    "note": "Acoustic strings and accordion with Irish and Balkan rhythms"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Edinburgh"
+    ],
+    "label": "Edinburgh · early base",
+    "source": "https://www.indiegogo.com/en/projects/janilang/dallahan-debut-album-when-the-day-is-on-the-turn",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8489988-dallahan",
+    "followers": 842,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "8681461-dallahan",
+    "followers": "2.9K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 13,
+  "inactive": null
+}

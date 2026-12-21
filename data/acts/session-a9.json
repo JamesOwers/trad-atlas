@@ -1,0 +1,38 @@
+{
+  "id": "session-a9",
+  "name": "Session A9",
+  "order": 52,
+  "editorial": {
+    "electronics": 21,
+    "vocals": 14,
+    "note": "Like Blazin’ Fiddles, four fiddles lead the tunes over guitar and piano. Percussion adds a firm beat underneath."
+  },
+  "recording": "https://sessiona9.bandcamp.com/album/session-a9",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.94,
+        -4.24
+      ]
+    ],
+    "label": "A9 corridor · approximate marker for sessions along the road",
+    "source": "https://fatea-records.co.uk/magazineOld/SessionA9.html",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "331796-session-a9",
+    "followers": 689,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "49693-session-a9",
+    "followers": "2.53K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

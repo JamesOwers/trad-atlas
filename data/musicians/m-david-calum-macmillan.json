@@ -1,0 +1,16 @@
+{
+  "id": "m-david-calum-macmillan",
+  "name": "David Calum Macmillan",
+  "order": 122,
+  "facts": [
+    {
+      "order": 25,
+      "field": "alias",
+      "value": "DC Macmillan",
+      "sources": [
+        "s044",
+        "s045"
+      ]
+    }
+  ]
+}

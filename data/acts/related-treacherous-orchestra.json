@@ -1,0 +1,39 @@
+{
+  "id": "related-treacherous-orchestra",
+  "name": "Treacherous Orchestra",
+  "order": 57,
+  "editorial": {
+    "electronics": 43,
+    "vocals": 12,
+    "note": "Try March of the Troutsmen on Origins. A rock riff gives way to pipes and fiddle, with the drive of Elephant Sessions on a much larger scale."
+  },
+  "recording": "https://music.apple.com/us/artist/treacherous-orchestra/419730794",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · formed on the session scene",
+    "source": "https://treacherousorchestra.co.uk/sunday-herald-reviewcomment-by-rob-adams/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Origins",
+    "label": "Origins review",
+    "source": "https://www.theguardian.com/music/2012/feb/16/treacherous-orchestra-origins-review"
+  },
+  "songkick": {
+    "slug": "2357832-treacherous-orchestra",
+    "followers": 1447,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "745744-treacherous-orchestra",
+    "followers": "3.84K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

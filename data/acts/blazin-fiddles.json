@@ -1,0 +1,38 @@
+{
+  "id": "blazin-fiddles",
+  "name": "Blazin’ Fiddles",
+  "order": 42,
+  "editorial": {
+    "electronics": 13,
+    "vocals": 19,
+    "note": "Regional Scottish fiddle styles in harmony over guitar and piano"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.39,
+        -4.48
+      ]
+    ],
+    "label": "Scottish Highlands · formed for the Highland Festival",
+    "source": "https://kristanharvey.com/project/blazin-fiddles/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "143606-blazin-fiddles",
+    "followers": 3267,
+    "checked": "2026-12-20"
+  },
+  "bandsintown": {
+    "slug": "49769-blazin%27-fiddles",
+    "followers": "14.9K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

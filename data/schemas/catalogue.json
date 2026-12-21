@@ -1,0 +1,757 @@
+{
+  "$defs": {
+    "Act": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "order": {
+          "minimum": 0,
+          "title": "Order",
+          "type": "integer"
+        },
+        "editorial": {
+          "$ref": "#/$defs/Editorial"
+        },
+        "recording": {
+          "anyOf": [
+            {
+              "pattern": "^https://[^/\\s]+[^\\s]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Recording"
+        },
+        "origin": {
+          "$ref": "#/$defs/Origin"
+        },
+        "context": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Context"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "songkick": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Songkick"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bandsintown": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Bandsintown"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gigs2026": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Gigs2026"
+        },
+        "inactive": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Inactive"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order",
+        "editorial",
+        "recording",
+        "origin",
+        "context",
+        "songkick",
+        "bandsintown",
+        "gigs2026",
+        "inactive"
+      ],
+      "title": "Act",
+      "type": "object"
+    },
+    "Bandsintown": {
+      "additionalProperties": false,
+      "properties": {
+        "slug": {
+          "pattern": "\\S",
+          "title": "Slug",
+          "type": "string"
+        },
+        "followers": {
+          "pattern": "^[0-9,]+(\\.\\d+)?K?$",
+          "title": "Followers",
+          "type": "string"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slug",
+        "followers",
+        "checked"
+      ],
+      "title": "Bandsintown",
+      "type": "object"
+    },
+    "Context": {
+      "additionalProperties": false,
+      "properties": {
+        "search": {
+          "pattern": "\\S",
+          "title": "Search",
+          "type": "string"
+        },
+        "label": {
+          "pattern": "\\S",
+          "title": "Label",
+          "type": "string"
+        },
+        "source": {
+          "pattern": "^https://[^/\\s]+[^\\s]*$",
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "search",
+        "label",
+        "source"
+      ],
+      "title": "Context",
+      "type": "object"
+    },
+    "Credit": {
+      "additionalProperties": false,
+      "properties": {
+        "act": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Act",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "member",
+            "solo",
+            "former",
+            "historical",
+            "snapshot",
+            "touring",
+            "live",
+            "guest",
+            "recording"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "scope": {
+          "pattern": "\\S",
+          "title": "Scope",
+          "type": "string"
+        },
+        "start": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Start"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "End"
+        },
+        "at": {
+          "anyOf": [
+            {
+              "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "At"
+        },
+        "sources": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        },
+        "players": {
+          "items": {
+            "$ref": "#/$defs/Player"
+          },
+          "minItems": 1,
+          "title": "Players",
+          "type": "array"
+        }
+      },
+      "required": [
+        "act",
+        "type",
+        "scope",
+        "start",
+        "end",
+        "at",
+        "sources",
+        "players"
+      ],
+      "title": "Credit",
+      "type": "object"
+    },
+    "Editorial": {
+      "additionalProperties": false,
+      "properties": {
+        "electronics": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Electronics",
+          "type": "number"
+        },
+        "vocals": {
+          "maximum": 100,
+          "minimum": 0,
+          "title": "Vocals",
+          "type": "number"
+        },
+        "note": {
+          "pattern": "\\S",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "electronics",
+        "vocals",
+        "note"
+      ],
+      "title": "Editorial",
+      "type": "object"
+    },
+    "Event": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "format": "date",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "End"
+        },
+        "acts": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Acts",
+          "type": "array"
+        },
+        "town": {
+          "pattern": "\\S",
+          "title": "Town",
+          "type": "string"
+        },
+        "country": {
+          "pattern": "\\S",
+          "title": "Country",
+          "type": "string"
+        },
+        "venue": {
+          "title": "Venue",
+          "type": "string"
+        },
+        "festival": {
+          "title": "Festival",
+          "type": "string"
+        },
+        "notes": {
+          "title": "Notes",
+          "type": "string"
+        },
+        "source": {
+          "pattern": "^https://[^/\\s]+[^\\s]*$",
+          "title": "Source",
+          "type": "string"
+        },
+        "secondary": {
+          "anyOf": [
+            {
+              "pattern": "^https://[^/\\s]+[^\\s]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Secondary"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "acts",
+        "town",
+        "country",
+        "venue",
+        "festival",
+        "notes",
+        "source",
+        "secondary"
+      ],
+      "title": "Event",
+      "type": "object"
+    },
+    "Fact": {
+      "additionalProperties": false,
+      "properties": {
+        "order": {
+          "minimum": 0,
+          "title": "Order",
+          "type": "integer"
+        },
+        "field": {
+          "enum": [
+            "origin",
+            "education",
+            "tradition",
+            "birthplace",
+            "alias",
+            "musicbrainz",
+            "wikidata",
+            "spotify"
+          ],
+          "title": "Field",
+          "type": "string"
+        },
+        "value": {
+          "pattern": "\\S",
+          "title": "Value",
+          "type": "string"
+        },
+        "sources": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "order",
+        "field",
+        "value",
+        "sources"
+      ],
+      "title": "Fact",
+      "type": "object"
+    },
+    "Musician": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^m-[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "pattern": "\\S",
+          "title": "Name",
+          "type": "string"
+        },
+        "order": {
+          "minimum": 0,
+          "title": "Order",
+          "type": "integer"
+        },
+        "facts": {
+          "items": {
+            "$ref": "#/$defs/Fact"
+          },
+          "title": "Facts",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "order",
+        "facts"
+      ],
+      "title": "Musician",
+      "type": "object"
+    },
+    "Origin": {
+      "additionalProperties": false,
+      "properties": {
+        "regions": {
+          "items": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "minItems": 1,
+          "title": "Regions",
+          "type": "array"
+        },
+        "points": {
+          "items": {
+            "anyOf": [
+              {
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "maximum": 90,
+                    "minimum": -90,
+                    "type": "number"
+                  },
+                  {
+                    "maximum": 180,
+                    "minimum": -180,
+                    "type": "number"
+                  }
+                ],
+                "type": "array"
+              },
+              {
+                "pattern": "\\S",
+                "type": "string"
+              }
+            ]
+          },
+          "minItems": 1,
+          "title": "Points",
+          "type": "array"
+        },
+        "label": {
+          "pattern": "\\S",
+          "title": "Label",
+          "type": "string"
+        },
+        "source": {
+          "pattern": "^https://[^/\\s]+[^\\s]*$",
+          "title": "Source",
+          "type": "string"
+        },
+        "conflict": {
+          "anyOf": [
+            {
+              "pattern": "^https://[^/\\s]+[^\\s]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Conflict"
+        }
+      },
+      "required": [
+        "regions",
+        "points",
+        "label",
+        "source",
+        "conflict"
+      ],
+      "title": "Origin",
+      "type": "object"
+    },
+    "Player": {
+      "additionalProperties": false,
+      "properties": {
+        "person": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Person",
+          "type": "string"
+        },
+        "instruments": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Instruments",
+          "type": "array"
+        },
+        "roles": {
+          "items": {
+            "enum": [
+              "production",
+              "remix",
+              "composition",
+              "songwriting",
+              "step-dance",
+              "mixing",
+              "arrangement",
+              "sound-design",
+              "mastering",
+              "dj"
+            ],
+            "type": "string"
+          },
+          "title": "Roles",
+          "type": "array"
+        }
+      },
+      "required": [
+        "person",
+        "instruments",
+        "roles"
+      ],
+      "title": "Player",
+      "type": "object"
+    },
+    "Reference": {
+      "additionalProperties": false,
+      "properties": {
+        "regions": {
+          "items": {
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Regions",
+          "type": "array"
+        },
+        "towns": {
+          "additionalProperties": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "maximum": 90,
+                "minimum": -90,
+                "type": "number"
+              },
+              {
+                "maximum": 180,
+                "minimum": -180,
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "title": "Towns",
+          "type": "object"
+        },
+        "venues": {
+          "additionalProperties": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "maximum": 90,
+                "minimum": -90,
+                "type": "number"
+              },
+              {
+                "maximum": 180,
+                "minimum": -180,
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "title": "Venues",
+          "type": "object"
+        },
+        "relatedActs": {
+          "additionalProperties": {
+            "pattern": "\\S",
+            "type": "string"
+          },
+          "title": "Relatedacts",
+          "type": "object"
+        },
+        "instruments": {
+          "items": {
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "title": "Instruments",
+          "type": "array"
+        }
+      },
+      "required": [
+        "regions",
+        "towns",
+        "venues",
+        "relatedActs",
+        "instruments"
+      ],
+      "title": "Reference",
+      "type": "object"
+    },
+    "Songkick": {
+      "additionalProperties": false,
+      "properties": {
+        "slug": {
+          "pattern": "\\S",
+          "title": "Slug",
+          "type": "string"
+        },
+        "followers": {
+          "minimum": 0,
+          "title": "Followers",
+          "type": "integer"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        }
+      },
+      "required": [
+        "slug",
+        "followers",
+        "checked"
+      ],
+      "title": "Songkick",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "pattern": "^https://[^/\\s]+[^\\s]*$",
+          "title": "Url",
+          "type": "string"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        },
+        "indexed": {
+          "default": false,
+          "title": "Indexed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "url",
+        "checked"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "acts": {
+      "items": {
+        "$ref": "#/$defs/Act"
+      },
+      "title": "Acts",
+      "type": "array"
+    },
+    "musicians": {
+      "items": {
+        "$ref": "#/$defs/Musician"
+      },
+      "title": "Musicians",
+      "type": "array"
+    },
+    "events": {
+      "items": {
+        "$ref": "#/$defs/Event"
+      },
+      "title": "Events",
+      "type": "array"
+    },
+    "credits": {
+      "items": {
+        "$ref": "#/$defs/Credit"
+      },
+      "title": "Credits",
+      "type": "array"
+    },
+    "sources": {
+      "additionalProperties": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Sources",
+      "type": "object"
+    },
+    "reference": {
+      "$ref": "#/$defs/Reference"
+    }
+  },
+  "required": [
+    "acts",
+    "musicians",
+    "events",
+    "credits",
+    "sources",
+    "reference"
+  ],
+  "title": "Catalogue",
+  "type": "object"
+}

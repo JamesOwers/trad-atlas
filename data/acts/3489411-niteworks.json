@@ -1,0 +1,38 @@
+{
+  "id": "3489411-niteworks",
+  "name": "Niteworks",
+  "order": 8,
+  "editorial": {
+    "electronics": 94,
+    "vocals": 63,
+    "note": "Gaelic vocals, pipes and atmospheric electronica"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.35,
+        -6.29
+      ]
+    ],
+    "label": "Isle of Skye · school friends",
+    "source": "https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-2024-niteworks/",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "3489411-niteworks",
+    "followers": 5028,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "711492-niteworks",
+    "followers": "18K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 0,
+  "inactive": "Farewell in 2024"
+}

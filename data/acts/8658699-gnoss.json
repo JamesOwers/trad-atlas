@@ -1,0 +1,35 @@
+{
+  "id": "8658699-gnoss",
+  "name": "Gnoss",
+  "order": 23,
+  "editorial": {
+    "electronics": 23,
+    "vocals": 51,
+    "note": "Orkney-rooted tunes and songs with interlocking acoustic parts"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Orkney"
+    ],
+    "label": "Orkney · founding duo’s roots",
+    "source": "https://www.britishunderground.net/bu-culture/gnoss",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": {
+    "slug": "8658699-gnoss",
+    "followers": 9029,
+    "checked": "2026-12-19"
+  },
+  "bandsintown": {
+    "slug": "10927598-gnoss",
+    "followers": "7.14K",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": 40,
+  "inactive": null
+}

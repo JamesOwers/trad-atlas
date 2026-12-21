@@ -1,0 +1,31 @@
+{
+  "id": "mal-harp",
+  "name": "MAL",
+  "order": 28,
+  "editorial": {
+    "electronics": 97,
+    "vocals": 14,
+    "note": "Harp and pipes meet techno, house and jungle"
+  },
+  "recording": null,
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Glasgow"
+    ],
+    "label": "Glasgow · project base",
+    "source": "https://www.crowdfunder.co.uk/p/cbad---mals-debut-album",
+    "conflict": null
+  },
+  "context": null,
+  "songkick": null,
+  "bandsintown": {
+    "slug": "15679135-mal",
+    "followers": "12",
+    "checked": "2026-12-20"
+  },
+  "gigs2026": null,
+  "inactive": null
+}
