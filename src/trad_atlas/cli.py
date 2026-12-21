@@ -103,7 +103,7 @@ def missing_sources() -> dict[str, list[str]]:
     for act in catalogue.acts:
         gaps = [
             key
-            for key in ("recording", "context", "songkick", "bandsintown", "gigs2026")
+            for key in ("recording", "context", "songkick", "bandsintown")
             if getattr(act, key) is None
         ]
         if act.origin.conflict:

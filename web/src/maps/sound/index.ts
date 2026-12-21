@@ -1,3 +1,4 @@
+import { activity } from '../../activity';
 import { excluded, soundStages, profileUrl } from '../../stages';
 import { onDayChange } from '../../dates';
 import { bands as catalogue, roots, listeningNotes, musicianArchive, inactiveActs, Band } from '../../data';
@@ -58,12 +59,7 @@ function audienceChanged() {
 }
 measure.onchange = audienceChanged;
 function describe(b: Band) {
-  const gigs = inactiveActs.has(b.name)
-    ? inactiveActs.get(b.name)
-    : b.g === null
-      ? '2026 gig count unavailable'
-      : b.g + ' listing' + (b.g === 1 ? '' : 's') + ' in 2026';
-  return gigs;
+  return [inactiveActs.get(b.name), activity(b.id).label].filter(Boolean).join(' · ');
 }
 for (const [target, source] of [
   ['artistMap', 'toMap'],
@@ -265,15 +261,16 @@ function draw() {
     if (b === selected)
       add('circle', { cx: x, cy: y, r: r + 4, fill: 'none', stroke: ink, 'stroke-width': 1.6 }, g);
     const inactive = inactiveActs.has(b.name);
+    const { count, opacity } = activity(b.id);
     add(
       'circle',
       {
         cx: x,
         cy: y,
         r,
-        fill: inactive ? 'var(--gray)' : b.g === null ? 'var(--paper)' : blue,
-        opacity: inactive || b.g === null || b.g >= 20 ? 1 : b.g >= 10 ? 0.65 : 0.35,
-        stroke: fans(b) === null ? ink : b.g === null && !inactive ? blue : 'none',
+        fill: inactive ? 'var(--gray)' : !count ? 'var(--paper)' : blue,
+        opacity: inactive || !count ? 1 : opacity,
+        stroke: fans(b) === null ? ink : !count && !inactive ? blue : 'none',
         'stroke-dasharray': fans(b) === null ? '3 3' : 'none',
         'stroke-width': fans(b) === null ? 1.5 : 2,
       },
@@ -324,7 +321,11 @@ originControls(() => {
 }, bands);
 restore();
 onDayChange(() => {
-  if (selected) element('stageSummary').replaceChildren(soundStages(selected.id));
+  if (selected) {
+    element('stageSummary').replaceChildren(soundStages(selected.id));
+    element('info').textContent = selected.s + ' · ' + describe(selected);
+    draw();
+  }
 });
 window.addEventListener('resize', () => {
   labelWidths.clear();

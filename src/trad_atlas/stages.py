@@ -1,37 +1,100 @@
 """Resolve calendar references and group repeated sets into unique bills."""
 
+import re
 from collections import defaultdict
+from hashlib import sha256
 from itertools import combinations
 
-from .models import Bill, Catalogue, Performance, require
+from .models import Bill, Catalogue, Event, Performance, require
+
+
+def _key(row: Event) -> tuple[str, ...]:
+    """Preserve separately timed shows and avoid inferring support from a shared venue."""
+    location = (row.country.casefold(), row.town.casefold())
+    if row.festival:
+        return (*location, row.festival.casefold(), str(row.start.year))
+    clock = re.search(r"\b\d{1,2}:\d{2}\b", row.notes)
+    return (
+        *location,
+        row.venue.casefold(),
+        row.start.isoformat(),
+        clock[0] if clock else "",
+        *sorted(row.acts),
+    )
+
+
+def _merge(bill: Bill, row: Event) -> None:
+    for source in [row.source, row.secondary]:
+        if source and source not in bill.sources:
+            bill.sources.append(source)
+    for act in row.acts:
+        stage = row.venue if row.venue in bill.stages else None
+        day = None if row.end and row.end != row.start else row.start
+        existing = [p for p in bill.sets.values() if p.act == act]
+        # Reviewed withdrawals and set details take precedence over a calendar listing.
+        if any(
+            (p.day in (None, day) or day is None) and (p.stage in (None, stage) or stage is None)
+            for p in existing
+        ):
+            continue
+        key = f"{act}-{row.start}-{bill.stages.index(stage) if stage else 'unknown'}"
+        bill.sets[key] = Performance(act=act, day=day, stage=stage)
 
 
 def resolve(catalogue: Catalogue) -> list[Bill]:
-    """Fold reviewed diary entries into their edition without copying the source data."""
-    result = []
-    for original in catalogue.live.bills:
-        bill = original.model_copy(deep=True)
-        if bill.calendar and bill.festival:
-            name = catalogue.live.festivals[bill.festival]
-            rows = [
-                e
-                for e in catalogue.events
-                if e.festival == name and bill.start <= e.start <= bill.end
+    """Combine reviewed history and calendar rows into one chronological bill list.
+
+    Festival dates in a diary can describe just one set. Only full editions with
+    reviewed dates can contribute a festival score.
+    """
+    archive = [b.model_copy(deep=True) for b in catalogue.live.bills]
+    festivals = catalogue.live.festivals
+    matched = set()
+    listings: dict[tuple[str, ...], Bill] = {}
+    for row in catalogue.events:
+        if row.festival:
+            candidates = [
+                b
+                for b in archive
+                if b.festival
+                and festivals[b.festival] == row.festival
+                and b.start <= row.start <= b.end
             ]
-            require(bool(rows), "missing calendar edition " + bill.id)
-            for row in rows:
-                for source in [row.source, row.secondary]:
-                    if source and source not in bill.sources:
-                        bill.sources.append(source)
-                for act in row.acts:
-                    # A generic festival site is not evidence of a particular stage.
-                    stage = row.venue if row.venue in bill.stages else None
-                    day = None if row.end and row.end != row.start else row.start
-                    key = f"{act}-{row.start}-{bill.stages.index(stage) if stage else 'unknown'}"
-                    if key not in bill.sets:
-                        bill.sets[key] = Performance(act=act, day=day, stage=stage)
-        result.append(bill)
-    return result
+        else:
+            candidates = [
+                b
+                for b in archive
+                if not b.festival
+                and b.start == row.start
+                and b.venue.casefold()
+                in (row.venue.casefold(), (row.venue + ", " + row.town).casefold())
+                and set(row.acts) <= {p.act for p in b.sets.values()}
+            ]
+        require(len(candidates) <= 1, "ambiguous bill " + row.venue)
+        if candidates:
+            bill = candidates[0]
+            matched.add(bill.id)
+        else:
+            key = _key(row)
+            if key not in listings:
+                digest = sha256(repr(key).encode()).hexdigest()[:20]
+                listings[key] = Bill(
+                    id="diary-" + digest,
+                    venue=", ".join(dict.fromkeys(filter(None, [row.venue, row.town]))),
+                    start=row.start,
+                    end=row.end or row.start,
+                    checked=None,
+                    sources=[row.source],
+                    sets={},
+                    listing_festival=row.festival or None,
+                )
+            bill = listings[key]
+            bill.start = min(bill.start, row.start)
+            bill.end = max(bill.end, row.end or row.start)
+        _merge(bill, row)
+    for bill in archive:
+        require(not bill.calendar or bill.id in matched, "missing calendar edition " + bill.id)
+    return sorted([*archive, *listings.values()], key=lambda b: b.start)
 
 
 def connections(bill: Bill) -> list[tuple[str, str, float]]:
@@ -43,6 +106,8 @@ def connections(bill: Bill) -> list[tuple[str, str, float]]:
     Returns:
         Stable act IDs and the contribution before four-year decay.
     """
+    if bill.listing_festival:
+        return []
     stages: dict[str, set[str]] = defaultdict(set)
     for p in bill.sets.values():
         if p.status in ("billed", "performed"):

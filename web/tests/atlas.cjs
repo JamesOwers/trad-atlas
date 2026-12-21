@@ -692,7 +692,34 @@ const assert = require('node:assert/strict');
       await p.goto(base + 'about.html');
       assert.doesNotMatch(await p.locator('#sources').textContent(), /2026-12-20|2026-05-28/);
       assert.match(await p.locator('#sources').textContent(), /2026-12-28/);
+      await openExample('stages');
+      await p.waitForSelector('#drawing [data-id="8564714-talisk"]');
+      assert.equal(await p.locator('#drawing [data-id]').count(), 11);
+      const distances = await p.locator('#drawing line:not([stroke="transparent"])').evaluateAll((lines) =>
+        lines
+          .map((l) => ({
+            w: Number(l.getAttribute('stroke-width')),
+            d: Math.hypot(l.x1.baseVal.value - l.x2.baseVal.value, l.y1.baseVal.value - l.y2.baseVal.value),
+          }))
+          .sort((a, b) => b.w - a.w),
+      );
+      const sum = (xs) => xs.reduce((s, x) => s + x.d, 0);
+      assert(distances[0].w > 2 * distances.at(-1).w);
+      assert(sum(distances.slice(0, 5)) < sum(distances.slice(5)));
+      await p.selectOption('#limit', '5');
+      assert.equal(await p.locator('#drawing [data-id]').count(), 6);
+      await p.selectOption('#limit', '0');
+      assert((await p.locator('#drawing [data-id]').count()) > 26);
+      assert(
+        await p
+          .locator('#drawing [data-id]')
+          .evaluateAll((nodes) =>
+            nodes.every((n) => n.querySelector('circle[fill="var(--band)"],circle[fill="var(--gray)"]')),
+          ),
+      );
+      await fits();
       await p.goto(base + '#8564714-talisk');
+      assert.match(await p.locator('#info').innerText(), /13 past bills/);
       await p.locator('#stageSummary>details>summary').click();
       await p.locator('#stageSummary .stage-rank summary').first().click();
       await p.waitForSelector('#stageSummary .bill');

@@ -31,7 +31,7 @@ export const bands = data.acts.map((a) => {
     y: editorial.vocals,
     s: editorial.note,
     music: a.recording ?? undefined,
-    g: a.gigs2026,
+
     sk: songkick?.slug ?? null,
     f: songkick?.followers ?? null,
     bit: bit ? 'https://www.bandsintown.com/a/' + bit.slug : null,

@@ -88,6 +88,12 @@
   stroke-linejoin: round;
   paint-order: stroke;
 }
+[data-stages] #drawing [data-id] > text {
+  font-size: 17px;
+}
+[data-stages] #mode {
+  min-width: 9em;
+}
 #drawing g:hover text {
   text-decoration: underline;
 }

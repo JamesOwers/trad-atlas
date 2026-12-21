@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest';
-import { stageGraph, decay } from '../src/stages';
+import { pastCounts } from '../src/activity';
+import { bills, stageGraph, decay } from '../src/stages';
 const day = '2026-12-21';
 it('halves each four years', () => {
   expect(decay('2022-12-21', day)).toBeCloseTo(0.5);
@@ -15,6 +16,22 @@ it('shares symmetric evidence, excludes future shows and respects thresholds', (
     expect(items.every((i) => i.bill.end < day)).toBe(true);
   }
   expect(stageGraph({ min: 100 }, day).edges).toHaveLength(0);
-  expect(stageGraph({ festivals: true }, day).adj.get('fynefest')?.size).toBe(1);
+  expect(stageGraph({ festivals: true }, day).adj.get('fynefest')?.size).toBe(3);
   expect(graph.path('8564714-talisk', 'tom-campbell-trio')).toHaveLength(2);
+});
+
+it('counts one completed edition per act including repeat sets and solo appearances', () => {
+  const c = pastCounts(day);
+  for (const e of stageGraph({}, day).edges) {
+    for (const id of [e.a, e.b]) expect(c.get(id)).toBeGreaterThanOrEqual(e.history!.items.length);
+  }
+  const b = bills.find((x) => x.id === 'tiree-2022')!;
+  expect(pastCounts(b.end, [b]).size).toBe(0);
+  expect(pastCounts(day, [b]).get('8836504-trail-west')).toBe(1);
+  expect(c.get('copper-dogs')).toBe(1);
+  expect(
+    pastCounts(day, [
+      { ...b, sets: { one: { act: 'x', status: 'cancelled' }, two: { act: 'y', status: 'unconfirmed' } } },
+    ]).size,
+  ).toBe(0);
 });
