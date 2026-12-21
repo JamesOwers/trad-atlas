@@ -3,10 +3,11 @@
 import io
 import json
 import shutil
-from datetime import date
+from datetime import UTC, date, datetime
 from email.message import Message
 from pathlib import Path
 from urllib.error import HTTPError
+from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request
 
 import pytest
@@ -103,6 +104,38 @@ def test_musicbrainz_busy(monkeypatch: pytest.MonkeyPatch) -> None:
     assert delays == []
 
 
+def test_discovery_window(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Page through inclusive endpoints and deduplicate a repeated event."""
+
+    def page(url: str, timeout: int) -> bytes:
+        params = parse_qs(urlsplit(url).query)
+        assert params["query"][0].endswith("begin:[2028-02-29 TO 2029-02-28]")
+        dates = {
+            "0": ["2028-02-28", "2028-02-29"],
+            "2": ["2028-02-29", "2029-02-28", "2029-03-01"],
+        }[params["offset"][0]]
+        events = [{"id": d, "life-span": {"begin": d}} for d in dates]
+        return json.dumps({"count": 5, "events": events}).encode()
+
+    monkeypatch.setattr(refresh.time, "sleep", lambda delay: None)
+    monkeypatch.setattr(refresh, "download", page)
+    events = refresh.musicbrainz("2028-02-29", ["Talisk"])
+    assert events and [e["id"] for e in events] == ["2028-02-29", "2029-02-28"]
+
+
+def test_incomplete_pagination(monkeypatch: pytest.MonkeyPatch) -> None:
+    """A failed second page must not advertise a partial feed as complete."""
+
+    def partial(url: str, timeout: int) -> bytes:
+        if "offset=0" in url:
+            return b'{"count":2,"events":[{"id":"one","life-span":{"begin":"2027-01-01"}}]}'
+        return b'{"count":2,"events":[]}'
+
+    monkeypatch.setattr(refresh.time, "sleep", lambda delay: None)
+    monkeypatch.setattr(refresh, "download", partial)
+    assert refresh.musicbrainz("2026-12-21", ["Talisk"]) is None
+
+
 def test_cache(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
 ) -> None:
@@ -120,10 +153,23 @@ def test_cache(
         refresh.gigs(output=output)
     assert delays == [6, 18, 35, 60] and output.read_text() == "previous"
 
+    now = datetime.now(UTC).date()
+    cutoff = date.fromisoformat(refresh.horizon(now.isoformat()))
+
     def mock(url: str, timeout: int) -> bytes:
         if "skipinnish" in url:
-            return "<p>11 Mar 2099 Hall · Scotland Buy</p>".encode()
-        return b'{"events":[{"name":"Test","id":"test","private":1,"relations":[{"artist":{"name":"Talisk","junk":1}}]}]}'
+            return (
+                f"<p>{cutoff:%d %b %Y} Hall · Scotland Buy</p>"
+                "<p>11 Mar 2099 Too far · Scotland Buy</p>"
+            ).encode()
+        event = {
+            "name": "Test",
+            "id": "test",
+            "private": 1,
+            "life-span": {"begin": now.isoformat()},
+            "relations": [{"artist": {"name": "Talisk", "junk": 1}}],
+        }
+        return json.dumps({"events": [event]}).encode()
 
     monkeypatch.setattr(refresh, "download", mock)
     app(["refresh", "gigs", "--dry-run", "--output", str(output)], result_action="return_value")
@@ -132,9 +178,14 @@ def test_cache(
     app(["refresh", "gigs", "--output", str(output)], result_action="return_value")
     cache = json.loads(output.read_text())
     assert cache["events"] == [
-        dict(name="Test", id="test", relations=[dict(artist=dict(name="Talisk"))])
+        {
+            "name": "Test",
+            "id": "test",
+            "life-span": {"begin": now.isoformat()},
+            "relations": [{"artist": {"name": "Talisk"}}],
+        }
     ]
-    assert cache["tours"] == {"Skipinnish": [["2099-03-11", "Hall", "Scotland"]]}
+    assert cache["tours"] == {"Skipinnish": [[cutoff.isoformat(), "Hall", "Scotland"]]}
     monkeypatch.setattr(refresh, "musicbrainz", lambda today, names: None)
     refresh.gigs(output=output)
     assert json.loads(output.read_text())["events"] is None

@@ -3,7 +3,7 @@
 import json
 import sys
 import time
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 from http.client import HTTPException
 from pathlib import Path
 from urllib.error import HTTPError
@@ -70,21 +70,70 @@ def public_event(event: dict) -> dict:
     return result
 
 
+def horizon(today: str) -> str:
+    """Return the inclusive twelve-month anniversary, clamping leap day.
+
+    Args:
+        today: Run date in ISO format.
+
+    Returns:
+        Final search date in ISO format.
+
+    Examples:
+        >>> horizon("2028-02-29")
+        '2029-02-28'
+        >>> horizon("2026-12-21")
+        '2027-12-21'
+    """
+    start = date.fromisoformat(today)
+    try:
+        return start.replace(year=start.year + 1).isoformat()
+    except ValueError:
+        return start.replace(year=start.year + 1, day=28).isoformat()
+
+
 def musicbrainz(today: str, names: list[str]) -> list[dict] | None:
-    """Query active acts together to limit requests to the community service.
+    """Fetch all pages for active acts through the inclusive calendar anniversary.
 
     Args:
         today: Earliest event date in ISO format.
         names: Active act names.
 
     Returns:
-        Public events, or None if every attempt failed.
+        Unique public events or None if a complete feed could not be fetched.
     """
     terms = " OR ".join(f'artist:"{name}"' for name in names)
-    query = f"({terms}) AND begin:[{today} TO 2999-12-31]"
-    url = "https://musicbrainz.org/ws/2/event/?" + urlencode(
-        dict(query=query, fmt="json", limit=100)
-    )
+    cutoff = horizon(today)
+    query = f"({terms}) AND begin:[{today} TO {cutoff}]"
+    results: dict[str, dict] = {}
+    offset = 0
+    while True:
+        url = "https://musicbrainz.org/ws/2/event/?" + urlencode(
+            dict(query=query, fmt="json", limit=100, offset=offset)
+        )
+        page = _page(url)
+        if page is None:
+            return None
+        events, count = page
+        for event in events:
+            start = (event.get("life-span") or {}).get("begin") or ""
+            if not isinstance(start, str) or len(start) != 10:
+                continue
+            try:
+                date.fromisoformat(start)
+            except ValueError:
+                continue
+            if today <= start <= cutoff:
+                results[event["id"]] = event
+        offset += len(events)
+        if offset >= count:
+            return list(results.values())
+        if not events:
+            return None
+        time.sleep(1.1)
+
+
+def _page(url: str) -> tuple[list[dict], int] | None:
     # Allow one more attempt after the observed four consecutive 503s.
     retry_after = 0
     for attempt, delay in enumerate((0, 6, 18, 35, 60), start=1):
@@ -92,10 +141,18 @@ def musicbrainz(today: str, names: list[str]) -> list[dict] | None:
             time.sleep(max(delay, retry_after))
         retry_after = 0
         try:
-            events = json.loads(download(url, 18))["events"]
+            payload = json.loads(download(url, 18))
+            events = payload["events"]
             if not isinstance(events, list):
                 raise ValueError("Unexpected data")
-            return [public_event(e) for e in events]
+            if any(
+                not isinstance(e.get("id"), str)
+                or not e["id"]
+                or not isinstance(e.get("life-span", {}), dict)
+                for e in events
+            ):
+                raise ValueError("Malformed event")
+            return [public_event(e) for e in events], int(payload.get("count", len(events)))
         except HTTPError as exc:
             print(f"MusicBrainz attempt {attempt}: HTTP {exc.code}", file=sys.stderr)
             if exc.code < 500 and exc.code not in (408, 429):
@@ -130,7 +187,8 @@ def gigs(*, output: Path | None = None, dry_run: bool = False) -> None:
     tours = {}
     try:
         html = download("https://skipinnish.com/live", 15).decode("utf8", "replace")
-        rows = [r for r in parse(html) if r[0] >= today]
+        cutoff = horizon(today)
+        rows = [r for r in parse(html) if today <= r[0] <= cutoff]
         print("Skipinnish", len(rows), file=sys.stderr)
         if rows:
             tours["Skipinnish"] = rows

@@ -1,5 +1,6 @@
 import { listings, inactiveActs, position, Band, Row } from './data';
 import { node, get, element } from './dom';
+import { today, upcoming, addMonths, onDayChange } from './dates';
 import { calendars } from './common';
 interface Relation {
   artist?: { name: string; disambiguation?: string };
@@ -24,8 +25,6 @@ export interface Feed {
 export const songkick = (b: Band) =>
   'https://www.songkick.com/' +
   (b.sk ? 'artists/' + b.sk : 'search?type=artists&query=' + encodeURIComponent(b.name));
-export const today = () =>
-  new Intl.DateTimeFormat('sv-SE', { year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 export const shortDate = (d: string) =>
   new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', {
     timeZone: 'UTC',
@@ -48,6 +47,8 @@ let current: Band,
   notice = '';
 export function fromMusicBrainz(events: LiveEvent[], b: Band) {
   const result: Row[] = [];
+  const first = today(),
+    last = addMonths(first, 12);
   for (const event of events) {
     const rel = event.relations || [],
       span = event['life-span'] || {};
@@ -58,7 +59,8 @@ export function fromMusicBrainz(events: LiveEvent[], b: Band) {
       !end ||
       !/^\d{4}-\d\d-\d\d$/.test(start) ||
       !/^\d{4}-\d\d-\d\d$/.test(end) ||
-      end < today() ||
+      end < first ||
+      start > last ||
       event.cancelled ||
       /cancelled|canceled/i.test(event.name)
     )
@@ -103,9 +105,11 @@ export function fromMusicBrainz(events: LiveEvent[], b: Band) {
   return result;
 }
 export function merged(b: Band, live: Row[]) {
-  const rows = listings.filter((r) => r[2].split(' + ').includes(b.name) && (r[1] || r[0]) >= today());
+  const first = today(),
+    last = addMonths(first, 12);
+  const rows = listings.filter((r) => upcoming(r, first) && r[2].split(' + ').includes(b.name));
   for (const r of live) {
-    if ((r[1] || r[0]) < today()) continue;
+    if (!upcoming(r, first) || r[0] > last) continue;
     if (
       r[10] === 'diary' &&
       rows.some(
@@ -252,7 +256,8 @@ async function checkLive(b: Band) {
   const ctrl = new AbortController(),
     timeout = setTimeout(() => ctrl.abort(), 9000);
   try {
-    const query = 'artist:"' + b.name + '" AND begin:[' + today() + ' TO 2999-12-31]';
+    const first = today();
+    const query = 'artist:"' + b.name + '" AND begin:[' + first + ' TO ' + addMonths(first, 12) + ']';
     const res = await fetch(
       'https://musicbrainz.org/ws/2/event/?' + new URLSearchParams({ query, fmt: 'json', limit: '100' }),
       { signal: ctrl.signal, credentials: 'omit' },
@@ -327,10 +332,6 @@ export function showArtist(b: Band) {
   }
   renderDates();
 }
-let lastDay = today();
-document.addEventListener('visibilitychange', () => {
-  if (!document.hidden && current && lastDay !== today()) {
-    lastDay = today();
-    showArtist(current);
-  }
+onDayChange(() => {
+  if (current) showArtist(current);
 });
