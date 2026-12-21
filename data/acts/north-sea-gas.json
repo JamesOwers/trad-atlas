@@ -7,7 +7,7 @@
     "vocals": 94,
     "note": "Scottish folk songs carried by three-part harmonies and acoustic strings"
   },
-  "recording": null,
+  "recording": "https://music.apple.com/us/album/live-from-edinburgh/305889301",
   "origin": {
     "regions": [
       0
@@ -19,7 +19,11 @@
     "source": "https://www.northseagas.co.uk/?page_id=1542",
     "conflict": null
   },
-  "context": null,
+  "context": {
+    "search": "Live from Edinburgh",
+    "label": "Touring line-up",
+    "source": "https://brtri.org/concert/north-sea-gas-2/"
+  },
   "songkick": {
     "slug": "341392-north-sea-gas",
     "followers": 1246,

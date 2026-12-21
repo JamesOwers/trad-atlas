@@ -1,0 +1,42 @@
+{
+  "id": "dougie-maclean",
+  "name": "Dougie MacLean",
+  "order": 64,
+  "editorial": {
+    "electronics": 11,
+    "vocals": 97,
+    "note": "Start with Caledonia. Follow the words and the space around a single voice, then compare the harmonies of North Sea Gas."
+  },
+  "recording": "https://music.apple.com/us/song/440514125",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        56.19,
+        -3.96
+      ]
+    ],
+    "label": "Dunblane · birthplace",
+    "source": "https://en.wikipedia.org/wiki/Dougie_MacLean",
+    "conflict": null
+  },
+  "context": {
+    "search": "Caledonia",
+    "label": "Background",
+    "source": "https://projects.handsupfortrad.scot/hall-of-fame/dougie-maclean/"
+  },
+  "songkick": {
+    "slug": "69118-dougie-maclean",
+    "followers": 12662,
+    "checked": "2026-12-21"
+  },
+  "bandsintown": {
+    "slug": "45915-dougie-maclean",
+    "followers": "15.9K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

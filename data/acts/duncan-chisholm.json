@@ -1,0 +1,39 @@
+{
+  "id": "duncan-chisholm",
+  "name": "Duncan Chisholm",
+  "order": 65,
+  "editorial": {
+    "electronics": 18,
+    "vocals": 5,
+    "note": "On Black Cuillin the fiddle carries the narrative. Compare its long melodic lines with the massed fiddles of Blazin’ Fiddles."
+  },
+  "recording": "https://music.apple.com/us/album/black-cuillin/1650770962",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Inverness"
+    ],
+    "label": "Near Inverness · childhood home",
+    "source": "https://projects.handsupfortrad.scot/scotstradmusicawards/mg-alba-scots-trad-music-awards-duncan-chisholm/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Black Cuillin",
+    "label": "Background",
+    "source": "https://www.duncanchisholm.com/"
+  },
+  "songkick": {
+    "slug": "417958-duncan-chisholm",
+    "followers": 5901,
+    "checked": "2026-12-21"
+  },
+  "bandsintown": {
+    "slug": "249342-duncan-chisholm",
+    "followers": "4.17K",
+    "checked": "2026-12-21"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

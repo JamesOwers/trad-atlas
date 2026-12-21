@@ -1,5 +1,19 @@
 [
   {
+    "start": "2026-05-28",
+    "end": null,
+    "acts": [
+      "copper-dogs"
+    ],
+    "town": "Cairndow",
+    "country": "Scotland",
+    "venue": "Fyne Ales, Achadunan",
+    "festival": "FyneFest",
+    "notes": "Thursday early access before the 29–31 May weekend",
+    "source": "https://fynefest.com/music/",
+    "secondary": "https://fynefest.com/musician/grace-dee/"
+  },
+  {
     "start": "2026-12-20",
     "end": null,
     "acts": [

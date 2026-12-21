@@ -102,10 +102,7 @@ export interface Fact {
 export interface Event {
   start: string;
   end: string | null;
-  /**
-   * @minItems 1
-   */
-  acts: [string, ...string[]];
+  acts: string[];
   town: string;
   country: string;
   venue: string;

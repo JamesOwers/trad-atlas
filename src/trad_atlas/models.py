@@ -182,7 +182,7 @@ class Event(Record):
 
     start: date
     end: date | None
-    acts: Refs
+    acts: list[ID]
     town: Text
     country: Text
     venue: str
@@ -244,6 +244,9 @@ class Catalogue(Record):
                 a.id + " unknown town",
             )
         for event in self.events:
+            require(
+                bool(event.acts or event.festival.strip()), "only festivals can await a line-up"
+            )
             require(
                 set(event.acts) <= acts.keys() and len(set(event.acts)) == len(event.acts),
                 str(event.start) + " unknown or duplicate act",

@@ -23,7 +23,7 @@ export interface Feed {
 
 export const songkick = (b: Band) =>
   'https://www.songkick.com/' +
-  (/^\d+-/.test(b.id) ? 'artists/' + b.id : 'search?type=artists&query=' + encodeURIComponent(b.name));
+  (b.sk ? 'artists/' + b.sk : 'search?type=artists&query=' + encodeURIComponent(b.name));
 export const today = () =>
   new Intl.DateTimeFormat('sv-SE', { year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 export const shortDate = (d: string) =>
@@ -68,6 +68,7 @@ export function fromMusicBrainz(events: LiveEvent[], b: Band) {
         (r) =>
           r.artist &&
           fold(r.artist.name) === fold(b.name) &&
+          (b.name !== 'Copper Dogs' || /oban|argyll/i.test(r.artist.disambiguation + ' ' + event.name)) &&
           (b.name !== 'Sian' ||
             /gaelic|gàidhlig|cormack|ceitlin/i.test(r.artist.disambiguation + ' ' + event.name)) &&
           (b.name !== 'RANT' ||

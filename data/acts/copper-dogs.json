@@ -1,0 +1,31 @@
+{
+  "id": "copper-dogs",
+  "name": "Copper Dogs",
+  "order": 66,
+  "editorial": {
+    "electronics": 48,
+    "vocals": 92,
+    "note": "Try Brave Souls on the Oban band’s debut EP. Like Peat and Diesel, they put stories up front, here with punk riffs behind the singing."
+  },
+  "recording": "https://copperdogs.bandcamp.com/album/copper-dogs-ep",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      "Oban"
+    ],
+    "label": "Oban, Argyll",
+    "source": "https://heartlandfestival.co.uk/lineup/copper-dogs-2/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Brave Souls",
+    "label": "Background",
+    "source": "https://fynefest.com/musician/grace-dee/"
+  },
+  "songkick": null,
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": null
+}

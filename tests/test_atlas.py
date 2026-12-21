@@ -71,6 +71,16 @@ def test_bad_data(section: str, key: str, value: object) -> None:
         Catalogue.model_validate_json(json.dumps(d))
 
 
+def test_pending_festival() -> None:
+    """A festival can precede its line-up, but a gig needs a performer."""
+    data = load().model_dump(mode="json")
+    pending = next(e for e in data["events"] if not e["acts"])
+    assert pending["festival"] == "FyneFest"
+    pending["festival"] = ""
+    with pytest.raises(ValueError, match="only festivals"):
+        Catalogue.model_validate_json(json.dumps(data))
+
+
 def test_musicbrainz_busy(monkeypatch: pytest.MonkeyPatch) -> None:
     """Recover from four 503s and distinguish an empty response from an outage."""
     delays = []

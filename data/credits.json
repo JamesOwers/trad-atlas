@@ -4083,5 +4083,166 @@
         "roles": []
       }
     ]
+  },
+  {
+    "act": "capercaillie",
+    "type": "member",
+    "scope": "Band biography · core players",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s129"
+    ],
+    "players": [
+      {
+        "person": "m-karen-matheson",
+        "instruments": [
+          "vocals"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-donald-shaw",
+        "instruments": [
+          "accordion",
+          "keys"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-charlie-mckerron",
+        "instruments": [
+          "fiddle"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-manus-lunny",
+        "instruments": [
+          "bouzouki",
+          "guitar"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-michael-mcgoldrick",
+        "instruments": [
+          "flute",
+          "pipes"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-ewen-vernal",
+        "instruments": [
+          "bass"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-david-robertson",
+        "instruments": [
+          "percussion"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "capercaillie",
+    "type": "guest",
+    "scope": "Band biography · special guests",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s129"
+    ],
+    "players": [
+      {
+        "person": "m-sorren-maclean",
+        "instruments": [
+          "guitar"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-james-mackintosh",
+        "instruments": [
+          "drums"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "runrig",
+    "type": "historical",
+    "scope": "Founding brothers",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s130"
+    ],
+    "players": [
+      {
+        "person": "m-rory-macdonald",
+        "instruments": [
+          "bass",
+          "vocals"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-calum-macdonald",
+        "instruments": [
+          "percussion"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "dougie-maclean",
+    "type": "solo",
+    "scope": "Solo repertoire",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s131"
+    ],
+    "players": [
+      {
+        "person": "m-dougie-maclean",
+        "instruments": [
+          "vocals",
+          "guitar"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "duncan-chisholm",
+    "type": "solo",
+    "scope": "Fiddle and composition",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s132"
+    ],
+    "players": [
+      {
+        "person": "m-duncan-chisholm",
+        "instruments": [
+          "fiddle"
+        ],
+        "roles": []
+      }
+    ]
   }
 ]

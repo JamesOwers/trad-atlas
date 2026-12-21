@@ -1,6 +1,15 @@
 import { bands, roots, listings, inactiveActs, towns, position, Row, Point } from '../../data';
 import { node, get, element } from '../../dom';
-import { params, included, originPoints, address, originControls, addDays, calendars } from '../../common';
+import {
+  params,
+  allRegions,
+  included,
+  originPoints,
+  address,
+  originControls,
+  addDays,
+  calendars,
+} from '../../common';
 import { diaryRows, fromMusicBrainz, today, shortDate, fold, merged, latestData, Feed } from '../../shows';
 import { analytics } from '../../analytics';
 import * as L from 'leaflet';
@@ -29,7 +38,7 @@ const cleanPoint = (p: unknown): p is Point =>
   Math.abs(p[1]) <= 180;
 const readPoint = (s: string | null) => (s ? s.split(',').map(Number) : null);
 const coord = (p: Point) => p.map((v) => v.toFixed(5)).join(',');
-const allNames = (r: Row) => r[2].split(' + ');
+const allNames = (r: Row) => r[2].split(' + ').filter(Boolean);
 let data: Feed | null = null,
   chosen: Show | null = null,
   artist: string | null = null,
@@ -130,7 +139,9 @@ function build() {
       group.precision = 'Multiple venues · area pin';
     }
   }
-  events = [...groups.values()].filter((g) => g.rows.some((r) => allNames(r).some(matches)));
+  events = [...groups.values()].filter((g) =>
+    g.rows.some((r) => (r[2] ? allNames(r).some(matches) : !acts.size && allRegions())),
+  );
   for (const g of events) g.names = [...new Set(g.rows.flatMap(allNames))];
   pins.push(...events);
   if (get('homes', 'input').checked)
@@ -224,9 +235,12 @@ function card(g: Pin) {
   if (linked) {
     if (first[7]) wrap.append(node('small', first[7]));
     if (rows.length === 1) wrap.append(calendars(first));
-  } else if (first[6] && chosen !== g) wrap.append(node('small', g.names.join(' · ')));
+  } else if (first[6] && chosen !== g)
+    wrap.append(node('small', g.names.join(' · ') || 'Programme to follow'));
   if (chosen === g) {
-    wrap.append(node('small', g.precision + ' · Choose an artist to see their dates'));
+    wrap.append(
+      node('small', g.names.length ? g.precision + ' · Choose an artist to see their dates' : g.precision),
+    );
     for (const r of g.rows) {
       const perf = node('div');
       perf.className = 'performance';
@@ -451,7 +465,9 @@ function render() {
   element('summary').textContent = artist
     ? artist + ' · ' + count + ' matching ' + (count === 1 ? 'event' : 'events')
     : chosen
-      ? chosen.title + ' · ' + chosen.names.length + ' artist' + (chosen.names.length > 1 ? 's' : '')
+      ? !chosen.names.length
+        ? chosen.title
+        : chosen.title + ' · ' + chosen.names.length + ' artist' + (chosen.names.length > 1 ? 's' : '')
       : pins.length + ' markers match your filters';
   get('lines', 'button').textContent = artist ? 'Show all dates' : 'Show all origins';
   get('lines', 'button').hidden = get('close', 'button').hidden = !(chosen || artist);

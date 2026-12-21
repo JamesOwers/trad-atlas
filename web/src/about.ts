@@ -35,13 +35,13 @@ for (const b of bands.filter((b) => b.bit)) {
   element('bitProfiles').append(item);
 }
 const sources = new Map<string, Map<string, string[]>>();
-for (const [date, , artist, city, , , , , url, second] of listings) {
+for (const [date, , artist, city, , , festival, , url, second] of listings) {
   for (const href of [url, second].filter(Boolean)) {
     const site = new URL(href).hostname.replace(/^www\./, '');
     if (!sources.has(site)) sources.set(site, new Map());
     const entries = sources.get(site)!;
     if (!entries.has(href)) entries.set(href, []);
-    entries.get(href)!.push([artist, city, date].join(' · '));
+    entries.get(href)!.push([artist || festival, city, date].join(' · '));
   }
 }
 element('sourceTitle').textContent = listings.length + ' saved listings · ' + sources.size + ' source sites';
