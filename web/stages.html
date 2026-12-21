@@ -24,6 +24,7 @@
 <datalist id="names"></datalist>
 </div>
 <div class="tools">
+<label>Per branch <select id="limit"><option value="10">Top 10</option><option value="5">Top 5</option><option value="0">All</option></select></label>
 <select id="mode" aria-label="Network view"><option value="shared">Act to act</option><option value="both">Acts &amp; festivals</option></select>
 <button id="expand">Full screen</button>
 </div>
@@ -34,7 +35,7 @@
 <label>Act origin<select id="origin"><option value="">All origins</option></select></label>
 <label>Bill ended since<select id="status"><option value="">All history</option><option value="2025-01-01">2025</option><option value="2026-01-01">2026</option></select></label>
 </div>
-<p>Thicker lines mean stronger connections. Larger circles have more neighbours. Dashed circles are related acts and gold diamonds are festivals. Festival mode links each act to the festivals it played.</p>
+<p>Thicker lines pull stronger connections closer. Explore shows links from open branches. Whole network shows all filtered links. Darker teal means more past bills across the archive (1–2, 3–6, 7+). Grey marks inactive acts. Hollow means no past bill recorded. Larger circles have more neighbours. Dashed circles are related acts and gold diamonds are festivals. Festival mode links each act to the festivals it played.</p>
 </details>
 </div>
 <p id="hint"></p>

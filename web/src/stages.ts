@@ -1,3 +1,4 @@
+import { activity, performers } from './activity';
 import { data, pairs } from './generated/data';
 import type { Bill } from './generated/catalogue';
 import { bands, regions, roots } from './data';
@@ -16,9 +17,6 @@ export const festivalId = (name: string) => Object.keys(festivals).find((id) => 
 export const profileUrl = (id: string) => 'stages.html' + (festivals[id] ? '?mode=both' : '') + '#' + id;
 const time = (day: string) => Date.parse(day + 'T00:00:00Z') / 86400000;
 export const decay = (end: string, day: string) => 2 ** (-(time(day) - time(end)) / (4 * 365.25));
-export function performers(b: Bill) {
-  return Object.values(b.sets).filter((p) => p.status !== 'cancelled' && p.status !== 'unconfirmed');
-}
 export type Contribution = { bill: Bill; base: number; points: number };
 export type History = { total: number; items: Contribution[] };
 type Options = { festivals?: boolean; from?: string; kind?: string; origin?: string; min?: number };
@@ -75,7 +73,7 @@ const actLink = (id: string) => link(stageNames.get(id)!, profileUrl(id));
 const when = (bill: Bill) => bill.start + (bill.end !== bill.start ? ' – ' + bill.end : '');
 function citation(parent: HTMLElement, bill: Bill) {
   const d = node('details');
-  d.append(node('summary', 'Sources · checked ' + bill.checked));
+  d.append(node('summary', bill.checked ? 'Sources · checked ' + bill.checked : 'Listing sources'));
   for (const url of bill.sources)
     d.append(link(new URL(url).hostname.replace(/^www\./, ''), url), document.createTextNode(' '));
   parent.append(d);
@@ -84,6 +82,7 @@ function appearance(parent: HTMLElement, bill: Bill, ids?: string[]) {
   const box = node('article');
   box.className = 'bill';
   if (bill.festival) box.append(actLink(bill.festival), ' · ');
+  if (bill.listing_festival) box.append(bill.listing_festival + ' · listed dates · ');
   box.append(bill.venue, node('small', when(bill)));
   const list = performers(bill).filter((p) => !ids || ids.includes(p.act));
   for (const p of list) {
@@ -97,7 +96,15 @@ function appearance(parent: HTMLElement, bill: Bill, ids?: string[]) {
     );
     box.append(row);
   }
-  if (!list.length) box.append(node('p', 'No performers recorded for this edition yet.'));
+  if (!list.length)
+    box.append(
+      node(
+        'p',
+        bill.end < today()
+          ? 'No matching acts documented for this edition.'
+          : 'No performers recorded for this edition yet.',
+      ),
+    );
   citation(box, bill);
   parent.append(box);
 }
@@ -182,7 +189,7 @@ export function liveProfile(parent: HTMLElement, id: string, graph: ReturnType<t
     past = records.filter((b) => b.end < now).sort((a, b) => b.end.localeCompare(a.end)),
     future = records.filter((b) => b.end >= now);
   if (!festival) {
-    parent.append(node('h4', 'Historical connections'));
+    parent.append(node('p', activity(id).label), node('h4', 'Historical connections'));
     ranking(parent, id, graph);
   }
   if (future.length) {

@@ -231,7 +231,8 @@ class Bill(Record):
     venue: Text
     start: date
     end: date
-    checked: date
+    checked: date | None
+    listing_festival: Text | None = None
     sources: Annotated[list[URL], Field(min_length=1)]
     sets: dict[ID, Performance]
     calendar: bool = False
@@ -262,6 +263,9 @@ class LiveArchive(Record):
         require(len({b.id for b in self.bills}) == len(self.bills), "duplicate bill ID")
         keys = set()
         for bill in self.bills:
+            require(
+                bill.checked is not None and not bill.listing_festival, "unreviewed archive bill"
+            )
             require(bill.days > 0, "reversed bill dates")
             if bill.festival:
                 require(bill.festival in self.festivals, "unknown festival")
@@ -282,7 +286,10 @@ class LiveArchive(Record):
                 if appearance.day:
                     require(bill.start <= appearance.day <= bill.end, "set outside bill")
                 if appearance.status == "performed":
-                    require((appearance.day or bill.end) <= bill.checked, "future performance")
+                    require(
+                        bill.checked is not None and (appearance.day or bill.end) <= bill.checked,
+                        "future performance",
+                    )
 
 
 class Catalogue(Record):

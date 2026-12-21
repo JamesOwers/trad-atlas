@@ -23,6 +23,31 @@
   ],
   "bills": [
     {
+      "id": "celtic-2022",
+      "venue": "Glasgow",
+      "start": "2022-01-20",
+      "end": "2022-02-06",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://projects.handsupfortrad.scot/handsupfortrad/celtic-connections-returns-for-2022/",
+        "https://fallback.jpi.prod.brightsites.co.uk/whats-on/arts-and-entertainment/celtic-connections-review-dallahan-and-stundom-glasgow-royal-concert-hall-3539120",
+        "https://klofmag.com/2022/02/rura-celtic-connections-2022-review/"
+      ],
+      "sets": {
+        "8489988-dallahan": {
+          "act": "8489988-dallahan",
+          "stage": "Glasgow Royal Concert Hall",
+          "status": "performed"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura",
+          "day": "2022-02-05",
+          "status": "performed"
+        }
+      },
+      "festival": "celtic"
+    },
+    {
       "id": "skye-live-2022",
       "venue": "Portree",
       "start": "2022-05-12",
@@ -80,6 +105,256 @@
       "festival": "skye-live"
     },
     {
+      "id": "orkney-2022",
+      "venue": "Orkney",
+      "start": "2022-05-26",
+      "end": "2022-05-29",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://orkneyfolkfestival.com/wp-content/uploads/2022/03/OFF-22.pdf#page=7",
+        "https://www.setlist.fm/festival/2022/orkney-folk-festival-2022-73d5cedd.html",
+        "https://www.orkney.com/news/orkney-folk-festival-2022"
+      ],
+      "sets": {
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "day": "2022-05-26",
+          "stage": "Stromness Town Hall"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2022-05-26",
+          "stage": "Stromness Town Hall"
+        },
+        "fara": {
+          "act": "fara",
+          "day": "2022-05-26",
+          "stage": "Firth Community Centre"
+        },
+        "8658699-gnoss": {
+          "act": "8658699-gnoss",
+          "day": "2022-05-26",
+          "stage": "Firth Community Centre"
+        },
+        "daimh": {
+          "act": "daimh",
+          "day": "2022-05-28",
+          "stage": "Holm Community Centre"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller",
+          "day": "2022-05-28",
+          "stage": "Holm Community Centre"
+        },
+        "blazin-fiddles": {
+          "act": "blazin-fiddles",
+          "day": "2022-05-28",
+          "stage": "Pickaquoy Centre"
+        }
+      },
+      "festival": "orkney"
+    },
+    {
+      "id": "gathering-2022",
+      "venue": "Northern Meeting Park, Inverness",
+      "start": "2022-05-28",
+      "end": "2022-05-28",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.music-news.com/news/Tickets/144107/Line-up-announced-for-The-Gathering-Festival-2022"
+      ],
+      "sets": {
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions"
+        },
+        "capercaillie": {
+          "act": "capercaillie"
+        }
+      },
+      "festival": "gathering"
+    },
+    {
+      "id": "fynefest-2022",
+      "venue": "Cairndow",
+      "start": "2022-06-02",
+      "end": "2022-06-05",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://thelodge-lochfyne.co.uk/fyne-fest-2020/",
+        "https://www.fyneales.com/blog/fynefest22-everything-else/"
+      ],
+      "sets": {},
+      "festival": "fynefest"
+    },
+    {
+      "id": "stonehaven-2022",
+      "venue": "Stonehaven",
+      "start": "2022-07-07",
+      "end": "2022-07-10",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://manuals.plus/m/c2e1355e1d97835089aedd9532bd5574fd0a959858db35d032b7f442ab494578.pdf#page=4",
+        "https://www.pressandjournal.co.uk/fp/entertainment/4504165/eurovision-is-coming-to-the-north-east-thanks-to-the-stonehaven-folk-festival/"
+      ],
+      "sets": {
+        "393213-shooglenifty": {
+          "act": "393213-shooglenifty"
+        },
+        "39528-flook": {
+          "act": "39528-flook"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura"
+        }
+      },
+      "festival": "stonehaven"
+    },
+    {
+      "id": "tiree-2022",
+      "venue": "Isle of Tiree",
+      "start": "2022-07-08",
+      "end": "2022-07-10",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://projects.handsupfortrad.scot/handsupfortrad/tiree-music-festival-returns-for-2022/",
+        "https://festicket.com/festivals/tiree-music-festival-2022/14495/lineup",
+        "https://www.setlist.fm/festival/2022/tiree-music-festival-2022-3bd5cc70.html"
+      ],
+      "sets": {
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "stage": "Big Top"
+        },
+        "skipinnish": {
+          "act": "skipinnish",
+          "stage": "Big Top"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions",
+          "day": "2022-07-08"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west",
+          "day": "2022-07-08"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2022-07-09"
+        },
+        "8836504-trail-west-second": {
+          "act": "8836504-trail-west",
+          "day": "2022-07-09"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos"
+        }
+      },
+      "festival": "tiree"
+    },
+    {
+      "id": "hebcelt-2022",
+      "venue": "Stornoway",
+      "start": "2022-07-13",
+      "end": "2022-07-16",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.hebceltfest.com/en/news/news/16/sponsor-spotlight-mclaughlin-plant-haulage-stornoway-skip-hire",
+        "https://ftp.hebceltfest.com/news/news/5/hebcelt-adds-more-artists-2022-bill"
+      ],
+      "sets": {
+        "skipinnish": {
+          "act": "skipinnish"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west"
+        },
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines"
+        },
+        "related-admiral-fallow": {
+          "act": "related-admiral-fallow"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions"
+        },
+        "heisk": {
+          "act": "heisk"
+        }
+      },
+      "festival": "hebcelt"
+    },
+    {
+      "id": "belladrum-2022",
+      "venue": "Belladrum Estate",
+      "start": "2022-07-28",
+      "end": "2022-07-30",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://discoverymusicscotland.com/preview-belladrum-tartan-heart-festival-2022/",
+        "https://clashfinder.com/s/bdm2022/",
+        "https://clashfinder.com/s/bdm2022/"
+      ],
+      "sets": {
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines",
+          "day": "2022-07-29",
+          "stage": "Garden Stage"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller",
+          "day": "2022-07-29",
+          "stage": "Garden Stage"
+        },
+        "10199692-project-smok": {
+          "act": "10199692-project-smok",
+          "day": "2022-07-29"
+        },
+        "8373383-east-pointers": {
+          "act": "8373383-east-pointers"
+        },
+        "related-admiral-fallow": {
+          "act": "related-admiral-fallow"
+        }
+      },
+      "festival": "belladrum"
+    },
+    {
+      "id": "celtic-2023",
+      "venue": "Glasgow",
+      "start": "2023-01-19",
+      "end": "2023-02-05",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.celticconnections.com/media/32ce5fuz/cc-online-programme.pdf#page=2",
+        "https://www.celticconnections.com/media/3qkhfdsy/cc-online-programme-13-jan.pdf#page=4"
+      ],
+      "sets": {
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "stage": "SWG3"
+        },
+        "10199692-project-smok": {
+          "act": "10199692-project-smok",
+          "stage": "SWG3"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "stage": "Oran Mor"
+        },
+        "10199692-project-smok-second": {
+          "act": "10199692-project-smok",
+          "stage": "Oran Mor"
+        }
+      },
+      "festival": "celtic"
+    },
+    {
       "id": "skye-live-2023",
       "venue": "Portree",
       "start": "2023-05-11",
@@ -131,6 +406,222 @@
         }
       },
       "festival": "skye-live"
+    },
+    {
+      "id": "orkney-2023",
+      "venue": "Orkney",
+      "start": "2023-05-25",
+      "end": "2023-05-28",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.orkney.com/news/orkney-folk-festival-2023",
+        "https://www.setlist.fm/festival/2023/orkney-folk-festival-2023-5bd5cfbc.html"
+      ],
+      "sets": {
+        "583842-breabach": {
+          "act": "583842-breabach",
+          "day": "2023-05-26",
+          "stage": "Pickaquoy Centre"
+        },
+        "capercaillie": {
+          "act": "capercaillie",
+          "day": "2023-05-26",
+          "stage": "Pickaquoy Centre"
+        },
+        "fara": {
+          "act": "fara",
+          "day": "2023-05-26",
+          "stage": "Pickaquoy Centre"
+        },
+        "claire-hastings": {
+          "act": "claire-hastings",
+          "day": "2023-05-26",
+          "stage": "Birsay Community Hall"
+        }
+      },
+      "festival": "orkney"
+    },
+    {
+      "id": "gathering-2023",
+      "venue": "Northern Meeting Park, Inverness",
+      "start": "2023-05-27",
+      "end": "2023-05-27",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://festicket.com/festivals/the-gathering-2023/11396/lineup",
+        "https://old-inverness.wtshappening.co.uk/the-gathering-festival-2023/"
+      ],
+      "sets": {
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines"
+        },
+        "beinn-lee": {
+          "act": "beinn-lee"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk"
+        },
+        "393213-shooglenifty": {
+          "act": "393213-shooglenifty"
+        },
+        "ho-ro": {
+          "act": "ho-ro"
+        },
+        "related-rant": {
+          "act": "related-rant"
+        }
+      },
+      "festival": "gathering"
+    },
+    {
+      "id": "stonehaven-2023",
+      "venue": "Stonehaven",
+      "start": "2023-07-07",
+      "end": "2023-07-09",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.tmsa.scot/event/stonehaven-folk-festival"
+      ],
+      "sets": {
+        "blazin-fiddles": {
+          "act": "blazin-fiddles"
+        }
+      },
+      "festival": "stonehaven"
+    },
+    {
+      "id": "hebcelt-2023",
+      "venue": "Stornoway",
+      "start": "2023-07-12",
+      "end": "2023-07-15",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.hebceltfest.com/index.php/news/news/13/mary-wallopers-valtos-fulu-fara-and-colin-macleod-join-hebcelt-line-",
+        "https://hebceltfest.com/news/news/13/proclaimers-top-hebcelt-2023-bill",
+        "https://hebceltfest.com/news/news/12/the-shires"
+      ],
+      "sets": {
+        "fara": {
+          "act": "fara",
+          "day": "2023-07-13",
+          "status": "performed"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller",
+          "day": "2023-07-13"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "day": "2023-07-13",
+          "status": "performed"
+        },
+        "9687144-peat-and-diesel": {
+          "act": "9687144-peat-and-diesel",
+          "day": "2023-07-14",
+          "stage": "Main Stage",
+          "status": "performed"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2023-07-14",
+          "stage": "Main Stage",
+          "status": "performed"
+        },
+        "dlu": {
+          "act": "dlu",
+          "day": "2023-07-14",
+          "stage": "Islands Stage"
+        },
+        "kim-carnie": {
+          "act": "kim-carnie",
+          "day": "2023-07-14",
+          "stage": "Islands Stage",
+          "status": "performed"
+        },
+        "10199692-project-smok": {
+          "act": "10199692-project-smok",
+          "day": "2023-07-14",
+          "stage": "Islands Stage",
+          "status": "performed"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "day": "2023-07-15",
+          "stage": "Main Stage",
+          "status": "performed"
+        },
+        "3489411-niteworks": {
+          "act": "3489411-niteworks",
+          "day": "2023-07-15",
+          "stage": "Main Stage",
+          "status": "performed"
+        }
+      },
+      "festival": "hebcelt"
+    },
+    {
+      "id": "belladrum-2023",
+      "venue": "Belladrum Estate",
+      "start": "2023-07-27",
+      "end": "2023-07-29",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://tartanheartfestival.com/news/2022/11/18/first-announcement-for-2023",
+        "https://www.concertarchives.org/concerts/belladrum-festival-2023"
+      ],
+      "sets": {
+        "9687144-peat-and-diesel": {
+          "act": "9687144-peat-and-diesel"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos"
+        }
+      },
+      "festival": "belladrum"
+    },
+    {
+      "id": "celtic-2024",
+      "venue": "Glasgow",
+      "start": "2024-01-18",
+      "end": "2024-02-04",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.celticconnections.com/media/udpfk1ii/media-rel_celtic-connections-2024-programme-launch_final.pdf#page=3",
+        "https://www.celticconnections.com/media/c51jdaho/media-rel_celtic-connections-2024-closing-release-05-02-24.pdf#page=1"
+      ],
+      "sets": {
+        "8489988-dallahan": {
+          "act": "8489988-dallahan"
+        },
+        "related-rant": {
+          "act": "related-rant"
+        },
+        "583842-breabach": {
+          "act": "583842-breabach"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir"
+        },
+        "heisk": {
+          "act": "heisk"
+        },
+        "session-a9": {
+          "act": "session-a9"
+        },
+        "beth-malcolm": {
+          "act": "beth-malcolm"
+        },
+        "fara": {
+          "act": "fara"
+        }
+      },
+      "festival": "celtic"
     },
     {
       "id": "skye-live-2024",
@@ -186,6 +677,53 @@
       "festival": "skye-live"
     },
     {
+      "id": "orkney-2024",
+      "venue": "Orkney",
+      "start": "2024-05-23",
+      "end": "2024-05-26",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://orkneyfolkfestival.com/news/announcing-our-2024-line-up/",
+        "https://www.setlist.fm/festival/2024/orkney-folk-festival-2024-7bd5f2b0.html"
+      ],
+      "sets": {
+        "8373383-east-pointers": {
+          "act": "8373383-east-pointers",
+          "day": "2024-05-25",
+          "stage": "Stromness Academy"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura",
+          "day": "2024-05-25",
+          "stage": "Pickaquoy Centre"
+        },
+        "related-rant": {
+          "act": "related-rant",
+          "day": "2024-05-25",
+          "stage": "Swannay Brewery"
+        }
+      },
+      "festival": "orkney"
+    },
+    {
+      "id": "fynefest-2024",
+      "venue": "Cairndow",
+      "start": "2024-05-31",
+      "end": "2024-06-02",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.westcoasttoday.co.uk/leisure/plan-your-2024-festival-adventure-heres-your-guide-to-festivals-events-and-concerts-across-argyll-and-the-west-highlands-in-2024",
+        "https://www.fyneales.com/blog/fynefest-2025-vics-picks-with-vic-galloway/"
+      ],
+      "sets": {
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions",
+          "status": "performed"
+        }
+      },
+      "festival": "fynefest"
+    },
+    {
       "id": "gathering-2024",
       "venue": "Northern Meeting Park, Inverness",
       "start": "2024-06-01",
@@ -205,6 +743,163 @@
         }
       },
       "festival": "gathering"
+    },
+    {
+      "id": "stonehaven-2024",
+      "venue": "Stonehaven",
+      "start": "2024-07-11",
+      "end": "2024-07-14",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.tmsa.scot/wp-content/uploads/2024/04/Digital-Event-Calendar-2024.pdf#page=11"
+      ],
+      "sets": {},
+      "festival": "stonehaven"
+    },
+    {
+      "id": "tiree-2024",
+      "venue": "Isle of Tiree",
+      "start": "2024-07-12",
+      "end": "2024-07-14",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://tireemusicfestival.co.uk/2024-lineup/",
+        "https://www.jambase.com/festival/tiree-music-festival-2024",
+        "https://tireemusicfestival.co.uk/wp-content/uploads/2024/07/TMF-2024-programme.pdf#page=14"
+      ],
+      "sets": {
+        "10199692-project-smok": {
+          "act": "10199692-project-smok",
+          "day": "2024-07-12",
+          "stage": "Big Top Tent"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "day": "2024-07-12",
+          "stage": "Big Top Tent"
+        },
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines",
+          "day": "2024-07-12",
+          "stage": "Big Top Tent"
+        },
+        "heisk": {
+          "act": "heisk",
+          "day": "2024-07-12",
+          "stage": "Elevate Stage"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west",
+          "day": "2024-07-13"
+        },
+        "beinn-lee": {
+          "act": "beinn-lee",
+          "day": "2024-07-13"
+        },
+        "face-the-west": {
+          "act": "face-the-west",
+          "day": "2024-07-14"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
+          "day": "2024-07-14"
+        }
+      },
+      "festival": "tiree"
+    },
+    {
+      "id": "hebcelt-2024",
+      "venue": "Stornoway",
+      "start": "2024-07-17",
+      "end": "2024-07-20",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://hebceltfest.com/news/news/10/first-acts-hebcelt-2024-star-studded-bill-announced",
+        "https://welovestornoway.com/index.php/articles/34589-hebcelt-starts-belting-out-some-music"
+      ],
+      "sets": {
+        "face-the-west": {
+          "act": "face-the-west"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir"
+        },
+        "related-sian": {
+          "act": "related-sian"
+        },
+        "8658699-gnoss": {
+          "act": "8658699-gnoss",
+          "day": "2024-07-19"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos",
+          "day": "2024-07-19"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "day": "2024-07-19",
+          "stage": "Main Stage"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions",
+          "day": "2024-07-20",
+          "stage": "Main Stage"
+        }
+      },
+      "festival": "hebcelt"
+    },
+    {
+      "id": "belladrum-2024",
+      "venue": "Belladrum Estate",
+      "start": "2024-07-25",
+      "end": "2024-07-27",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://tartanheartfestival.com/line-up-2024",
+        "https://tartanheartfestival.com/news/epic-acts-amp-endless-fun-belladrum-2024-updated-line-up-announced"
+      ],
+      "sets": {
+        "8564714-talisk": {
+          "act": "8564714-talisk"
+        },
+        "3489411-niteworks": {
+          "act": "3489411-niteworks"
+        },
+        "8836504-trail-west": {
+          "act": "8836504-trail-west"
+        },
+        "related-croft-no-five": {
+          "act": "related-croft-no-five"
+        }
+      },
+      "festival": "belladrum"
+    },
+    {
+      "id": "celtic-2025",
+      "venue": "Glasgow",
+      "start": "2025-01-16",
+      "end": "2025-02-02",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.celticconnections.com/media/jc0nwjmw/media-rel_celtic-connections-2025-programme-launch.pdf#page=5"
+      ],
+      "sets": {
+        "8836504-trail-west": {
+          "act": "8836504-trail-west"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir",
+          "stage": "Barrowland Ballroom"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "stage": "Barrowland Ballroom"
+        }
+      },
+      "festival": "celtic"
     },
     {
       "id": "skye-live-2025",
@@ -293,6 +988,62 @@
       "festival": "orkney"
     },
     {
+      "id": "gathering-2025",
+      "venue": "Northern Meeting Park, Inverness",
+      "start": "2025-05-24",
+      "end": "2025-05-24",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://netsounds.co.uk/the-gathering-festival-2025-lineup-announced"
+      ],
+      "sets": {
+        "skipinnish": {
+          "act": "skipinnish"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q"
+        },
+        "claire-hastings": {
+          "act": "claire-hastings"
+        }
+      },
+      "festival": "gathering"
+    },
+    {
+      "id": "fynefest-2025",
+      "venue": "Cairndow",
+      "start": "2025-05-30",
+      "end": "2025-06-01",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.efestivals.co.uk/festivals/fynefest/2025/",
+        "https://www.fyneales.com/blog/fynefest-2025-vics-picks-with-vic-galloway/"
+      ],
+      "sets": {
+        "8564714-talisk": {
+          "act": "8564714-talisk"
+        }
+      },
+      "festival": "fynefest"
+    },
+    {
+      "id": "stonehaven-2025",
+      "venue": "Stonehaven",
+      "start": "2025-07-10",
+      "end": "2025-07-13",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.efestivals.co.uk/festivals/stonehaven/2025"
+      ],
+      "sets": {
+        "3705826-manran": {
+          "act": "3705826-manran",
+          "day": "2025-07-10"
+        }
+      },
+      "festival": "stonehaven"
+    },
+    {
       "id": "tiree-2025",
       "venue": "Isle of Tiree",
       "start": "2025-07-11",
@@ -352,6 +1103,25 @@
         }
       },
       "festival": "hebcelt"
+    },
+    {
+      "id": "belladrum-2025",
+      "venue": "Belladrum Estate",
+      "start": "2025-07-31",
+      "end": "2025-08-02",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://news.stv.tv/highlands-islands/belladrum-tartan-heart-festival-kicks-off-in-the-highlands-as-event-celebrates-21st-year"
+      ],
+      "sets": {
+        "skipinnish": {
+          "act": "skipinnish"
+        },
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines"
+        }
+      },
+      "festival": "belladrum"
     },
     {
       "id": "celtic-2026",

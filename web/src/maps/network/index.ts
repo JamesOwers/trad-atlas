@@ -1,3 +1,4 @@
+import { activity } from '../../activity';
 import { bands, roots, musicianArchive, inactiveActs, regions, Entry } from '../../data';
 import { get, element, vector } from '../../dom';
 import { buildArchive, creditTypes, creditLabel } from '../../profiles/archive';
@@ -27,7 +28,7 @@ const live = document.body.hasAttribute('data-stages');
   const names = live ? new Map(stageNames) : new Map([...mapped.keys()].map((id) => [id, acts.get(id)!]));
   const credits = [...byAct.values()].flat().filter((r) => mapped.has(r.act));
   if (!live) for (const r of credits) names.set(r.person, people[r.person]);
-  const filters = ['mode', 'family', 'origin', 'role', 'status'];
+  const filters = ['mode', 'family', 'origin', 'role', 'status', ...(live ? ['limit'] : [])];
   const start = live ? 'session-a9' : 'related-barrule';
   const isSecondary = (id: string) => (live ? Object.hasOwn(festivals, id) : Object.hasOwn(people, id));
   function tag<K extends keyof HTMLElementTagNameMap>(type: K, label?: string) {
@@ -175,14 +176,34 @@ const live = document.body.hasAttribute('data-stages');
     }
     save();
   }
+  function neighbours(id: string) {
+    const entries = [...(graph.adj.get(id) || [])];
+    if (!live) return entries;
+    const limit = Number(get('limit', 'select').value);
+    return entries
+      .sort(([, a], [, b]) => b.history!.total - a.history!.total)
+      .slice(0, limit || entries.length);
+  }
+  function branches() {
+    if (!live) return neighbourhood(graph, focus, opened);
+    // Only draw the links revealed by expanding a branch. Keep every pair in the profile.
+    const visible = new Set([focus]),
+      shown = new Set<Edge>();
+    for (const id of visible)
+      if (opened.has(id))
+        for (const [other, e] of neighbours(id)) {
+          visible.add(other);
+          shown.add(e);
+        }
+    return { ids: [...visible], edges: [...shown].sort((a, b) => b.history!.total - a.history!.total) };
+  }
   function toggle(id: string) {
     if (view === 'grow') {
-      const neighbours = graph.adj.get(id);
-      if (opened.has(id) || [...(neighbours?.keys() || [])].some((k) => !ids.includes(k))) {
+      if (opened.has(id) || neighbours(id).some(([k]) => !ids.includes(k))) {
         undo.push({ opened: new Set(opened), selected, positions: copyPositions() });
         if (opened.has(id)) {
           opened.delete(id);
-          const keep = neighbourhood(graph, focus, opened).ids;
+          const keep = branches().ids;
           opened = new Set([...opened].filter((k) => keep.includes(k)));
         } else opened.add(id);
         animate = true;
@@ -353,7 +374,7 @@ const live = document.body.hasAttribute('data-stages');
   function action(id: string) {
     if (view !== 'grow') return 'Explore from here';
     if (opened.has(id)) return 'Collapse';
-    const count = [...(graph.adj.get(id)?.keys() || [])].filter((k) => !ids.includes(k)).length;
+    const count = neighbours(id).filter(([k]) => !ids.includes(k)).length;
     return count ? 'Expand +' + count : '';
   }
   function cards() {
@@ -404,6 +425,7 @@ const live = document.body.hasAttribute('data-stages');
   function render() {
     const shared = get('mode', 'select').value === 'shared';
     whole = view === 'whole';
+    if (live) get('limit', 'select').parentElement!.hidden = view !== 'grow';
     get('role', 'select').disabled = live && !shared;
     graph = live
       ? stageGraph({
@@ -421,7 +443,7 @@ const live = document.body.hasAttribute('data-stages');
     } else if (view === 'route') {
       ids = path.length ? path : [focus];
       edges = path.slice(1).map((id, i) => graph.adj.get(path[i])!.get(id)!);
-    } else ({ ids, edges } = neighbourhood(graph, focus, opened));
+    } else ({ ids, edges } = branches());
     if (!ids.includes(selected)) selected = focus;
     for (const k of ['grow', 'route', 'whole']) element(k).setAttribute('aria-pressed', String(view === k));
     element('target').hidden = view !== 'route';
@@ -534,14 +556,16 @@ const live = document.body.hasAttribute('data-stages');
         force(
           result.get(e.a)!,
           result.get(e.b)!,
-          e.history ? 195 / (1 + 0.4 * Math.sqrt(e.history.total)) : 155,
-          e.history ? 0.035 + 0.035 * Math.min(2, e.history.total) : 0.055,
+          e.history ? 72 + 284 / (1 + e.history.total ** 2) : 155,
+          e.history ? 0.025 + (0.16 * e.history.total) / (1 + e.history.total) : 0.055,
         );
       for (let i = 0; i < n; i++)
         for (let j = 0; j < i; j++) {
           const a = ps[i],
             b = ps[j];
-          if (Math.abs(a.x - b.x) < 165 && Math.abs(a.y - b.y) < 115) force(a, b, 183, 0.18);
+          if (live) {
+            if (Math.abs(a.x - b.x) < 147 && Math.abs(a.y - b.y) < 91) force(a, b, 153, 0.29);
+          } else if (Math.abs(a.x - b.x) < 165 && Math.abs(a.y - b.y) < 115) force(a, b, 183, 0.18);
         }
       for (const [id, old] of previous) {
         const p = result.get(id)!;
@@ -634,9 +658,11 @@ const live = document.body.hasAttribute('data-stages');
       svg('line', g, {
         ...coords,
         stroke: 'var(--quiet)',
-        'stroke-width': Math.min(10, 1 + (e.history ? 3 * Math.sqrt(e.history.total) : e.people.size)),
+        'stroke-width': e.history
+          ? 0.8 + (12 * e.history.total ** 3) / (5 + e.history.total ** 3)
+          : Math.min(10, 1 + e.people.size),
         'stroke-dasharray': dash,
-        'stroke-opacity': live && view === 'grow' && !opened.has(e.a) && !opened.has(e.b) ? 0.23 : 1,
+        'stroke-opacity': e.history ? 0.42 + 0.58 * Math.min(1, e.history.total / 1.7) : 1,
         'stroke-linecap': 'round',
       });
       svg('line', g, { ...coords, stroke: 'transparent', 'stroke-width': 22 });
@@ -656,34 +682,31 @@ const live = document.body.hasAttribute('data-stages');
       nodes.set(id, g);
       g.dataset.id = id;
       g.classList.toggle('picked', selected === id);
-      const r = 11 + Math.min(16, Math.sqrt(graph.adj.get(id)?.size || 0) * 4);
+      const r = live
+        ? 7 + Math.min(7, Math.sqrt(graph.adj.get(id)?.size || 0) * 1.4)
+        : 11 + Math.min(16, Math.sqrt(graph.adj.get(id)?.size || 0) * 4);
       if (view === 'grow' ? opened.has(id) : id === selected || id === to)
         svg('circle', g, { r: r + 6, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.5 });
       const b = mapped.get(id);
-      if (b) {
-        const inactive = inactiveActs.has(b.name);
+      if (b || (live && !isSecondary(id))) {
+        const inactive = b && inactiveActs.has(b.name);
+        const { count, opacity, label } = activity(id);
+        svg('title', g, {}).textContent = names.get(id) + ' · ' + label;
+        if (live) svg('circle', g, { r, fill: 'var(--paper)' });
         svg('circle', g, {
           r,
-          fill: inactive ? 'var(--gray)' : b.g === null ? 'var(--paper)' : 'var(--band)',
-          'fill-opacity': inactive || b.g === null || b.g >= 20 ? 1 : b.g >= 10 ? 0.65 : 0.35,
+          fill: inactive ? 'var(--gray)' : !count ? 'var(--paper)' : 'var(--band)',
+          'fill-opacity': inactive || !count ? 1 : opacity,
+          'stroke-dasharray': b ? 'none' : '4 3',
           stroke: inactive ? 'var(--gray)' : 'var(--band)',
           'stroke-width': 2,
         });
       } else if (live) {
-        if (isSecondary(id))
-          svg('path', g, {
-            d: 'M0 ' + -r + ' L' + r + ' 0 0 ' + r + ' ' + -r + ' 0Z',
-            fill: '#dea639',
-            stroke: 'var(--ink)',
-          });
-        else
-          svg('circle', g, {
-            r,
-            fill: 'var(--paper)',
-            stroke: 'var(--band)',
-            'stroke-width': 2,
-            'stroke-dasharray': '4 3',
-          });
+        svg('path', g, {
+          d: 'M0 ' + -r + ' L' + r + ' 0 0 ' + r + ' ' + -r + ' 0Z',
+          fill: '#dea639',
+          stroke: 'var(--ink)',
+        });
       } else {
         const roles = [...(graph.grouped.get(id)?.values() || [])].flat();
         const instruments = [...new Set(roles.flatMap((row) => row.instruments))];
@@ -713,7 +736,8 @@ const live = document.body.hasAttribute('data-stages');
         lines[lines.length - 1] += (lines.at(-1) ? ' ' : '') + word;
       }
       lines.forEach(
-        (line, i) => (svg('text', g, { y: r + 23 + i * 16, 'text-anchor': 'middle' }).textContent = line),
+        (line, i) =>
+          (svg('text', g, { y: r + 23 + i * (live ? 19 : 16), 'text-anchor': 'middle' }).textContent = line),
       );
       const label = action(id);
       if (label.startsWith('Expand')) {
@@ -852,7 +876,7 @@ const live = document.body.hasAttribute('data-stages');
   }).observe(plot);
   window.addEventListener('popstate', load);
   load();
-  if (live) onDayChange(render);
+  onDayChange(render);
 })();
 
 analytics(live ? 'stages' : 'network');

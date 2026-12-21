@@ -212,7 +212,8 @@ export interface Bill {
   venue: string;
   start: string;
   end: string;
-  checked: string;
+  checked: string | null;
+  listing_festival?: string | null;
   /**
    * @minItems 1
    */

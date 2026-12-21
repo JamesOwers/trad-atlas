@@ -174,9 +174,29 @@
           "type": "string"
         },
         "checked": {
-          "format": "date",
-          "title": "Checked",
-          "type": "string"
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Checked"
+        },
+        "listing_festival": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Listing Festival"
         },
         "sources": {
           "items": {

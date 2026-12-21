@@ -45,3 +45,36 @@ def test_invalid_bills() -> None:
     bill["sets"]["new"] = {"act": "unknown"}
     with pytest.raises(ValueError, match="unknown live act"):
         Catalogue.model_validate_json(json.dumps(d))
+
+
+def test_calendar_merge() -> None:
+    """Match the archive without duplicating sets or losing distinct timed shows."""
+    catalogue = load()
+    row = next(e for e in catalogue.events if e.festival == "FyneFest" and e.acts)
+    catalogue.events.append(row.model_copy(update={"source": "https://example.org/festival"}))
+    bills = resolve(catalogue)
+    fyne = next(b for b in bills if b.id == "fynefest-2026")
+    assert len(fyne.sets) == 1
+    assert fyne.sets["copper-dogs"].status == "performed"
+    assert "https://example.org/festival" in fyne.sources
+    assert (
+        len(
+            [
+                b
+                for b in bills
+                if b.venue.startswith("Blue Note Los Angeles") and str(b.start) == "2027-01-19"
+            ]
+        )
+        == 2
+    )
+    assert len([b for b in bills if b.listing_festival == "Moonshine Music Fest"]) == 1
+    assert all(not connections(b) for b in bills if b.listing_festival)
+
+
+def test_verified_history() -> None:
+    """Retain the shared stage across days without awarding it to other stages."""
+    bills = {b.id: b for b in resolve(load())}
+    assert "tiree-2023" not in bills
+    weights = {(a, b): w for a, b, w in connections(bills["hebcelt-2023"])}
+    assert weights["10377732-kinnaris-q", "8564714-talisk"] == 1.25
+    assert weights["8564714-talisk", "kim-carnie"] == 0.25
