@@ -6,7 +6,7 @@
 <title>From fiddle tunes to the dance floor</title>
 <meta name="description" content="Explore artists across Scottish trad, European folk and electronica by sound, following and live activity.">
 <!-- ATLAS START -->
-<link rel="stylesheet" href="style.css?v=network12">
+<link rel="stylesheet" href="style.css?v=acticons">
 </head>
 <body>
 <main>
@@ -23,7 +23,7 @@
 <svg id="field" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an artist"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="permalink">Link to this band</a></div>
-<div class="row home"><a id="birth"></a><a id="artistMap">View on geographic map →</a><a id="networkAct">Musician network →</a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
+<div class="row home"><a id="birth"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span id="birthLabel"></span></a><a id="artistMap">View on geographic map →</a><a id="networkAct">Musician network →</a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
 <p id="info" aria-live="polite"></p>
 <div class="row" id="near"></div>
 <details class="profile-fold" id="members">
@@ -95,13 +95,16 @@ function describe(b){
   const gigs=inactiveActs.has(b.name)?inactiveActs.get(b.name):b.g===null?'2026 gig count unavailable':b.g+' listing'+(b.g===1?'':'s')+' in 2026';
   return gigs;
 }
+for(const [target,source] of [['artistMap','toMap'],['networkAct','networkLink']]){
+  byId(target).prepend(byId(source).querySelector('svg').cloneNode(true));
+}
 function selectBand(b){
   selected=b;
   menu.value=b.id;
   byId('profile-sources').open=false;
   byId('networkLink').href=byId('networkAct').href='network.html#'+b.id;
   memberPanel.show(b);
-  byId('birth').textContent=roots[b.name][2]+' ↗';
+  byId('birthLabel').textContent=roots[b.name][2]+' ↗';
   byId('birth').href=roots[b.name][3];byId('birth').target='_blank';
   byId('artistMap').href='map.html?acts='+b.id+'&fit=1';
   byId('toMap').href='map.html'+address(new URLSearchParams());
