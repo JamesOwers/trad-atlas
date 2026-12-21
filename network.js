@@ -75,6 +75,7 @@ function normalize(s){
 for(const k of ['from','to']){
   const field=$(k);
   field.onfocus=()=>field.select();
+  field.onblur=()=>{field.value=labels.get(k==='from'?focus:to)||'';};
   function choose(enter){
     const value=normalize(field.value);
     if(!value&&k==='to'){to='';save();return;}
@@ -134,7 +135,7 @@ function inspect(e){
       panel.append(entry);
     }
   }
-  panel.focus({preventScroll:true});panel.scrollIntoView({block:'nearest'});
+  panel.focus({preventScroll:true});panel.scrollIntoView({block:'start'});
 }
 function render(){
   const shared=$('mode').value==='shared';
@@ -166,7 +167,11 @@ function render(){
   for(const e of edges){
     const li=tag('li');
     const ends=[e.a,e.b].filter(id=>whole||to||id!==focus);
-    for(const id of ends)li.append(button(labels.get(id),()=>explore(id)));
+    for(const id of ends)li.append(button(labels.get(id),()=>{
+      explore(id);
+      $('heading').focus({preventScroll:true});
+      if(!document.body.classList.contains('expanded'))$('explorer').scrollIntoView();
+    }));
     const details=button(shared?e.people.size+' shared':'Evidence',()=>inspect(e));
     details.setAttribute('aria-label',details.textContent+' · '+names.get(e.a)+' and '+names.get(e.b));
     li.append(details);$('rows').append(li);
@@ -180,6 +185,14 @@ function layout(){
   ids.forEach((id,i)=>{
     const a=whole?i*2.4:(i-1)*2*Math.PI/Math.max(1,n-1)-Math.PI/2;
     const r=whole?80*Math.sqrt(i):i?Math.max(126,(n-1)*28):0;
+    // Use the height of narrow phones to keep labels legible for small groups.
+    if(!whole&&!to&&n<=6&&$('plot').clientWidth<500){
+      const slots=[[[0,0]],[[0,0],[0,-115]],[[0,0],[0,-115],[0,115]],
+        [[0,0],[0,-115],[-78,110],[78,110]],
+        [[0,0],[-78,-115],[78,-115],[-78,110],[78,110]],
+        [[0,0],[-78,-115],[78,-115],[-85,85],[85,85],[0,185]]];
+      const [x,y]=slots[n-1][i];points.set(id,{x,y});return;
+    }
     points.set(id,to?{x:(i%2)*140,y:i*100}:{x:r*Math.cos(a),y:r*Math.sin(a)});
   });
   if(!whole)return points;
@@ -222,6 +235,7 @@ function draw(){
     svg('line',g,{...coords,stroke:'transparent','stroke-width':22});
     g.onclick=()=>inspect(e);
   }
+  const visible=new Set();
   for(const [id,p] of points){
     const g=svg('g',root,{transform:'translate('+p.x+' '+p.y+')'});
     const r=11+Math.min(16,Math.sqrt(graph.adj.get(id)?.size||0)*4);
@@ -235,6 +249,7 @@ function draw(){
       const roles=[...graph.grouped.get(id)?.values()||[]].flat();
       const instruments=[...new Set(roles.flatMap(row=>row.instruments))];
       const colors=families.filter(f=>(instruments.length?instruments:['']).some(i=>familyOf(i)===f[0]));
+      colors.forEach(f=>visible.add(f[0]));
       svg('circle',g,{r,fill:'var(--paper)'});
       colors.forEach(([,color],i)=>svg('circle',g,{r,fill:'none',stroke:color,'stroke-width':6,
         pathLength:colors.length,'stroke-dasharray':'1 '+(colors.length-1),'stroke-dashoffset':-i,transform:'rotate(-90)'}));
@@ -247,6 +262,11 @@ function draw(){
     }
     lines.forEach((line,i)=>svg('text',g,{y:r+23+i*16,'text-anchor':'middle'}).textContent=line);
     g.onclick=()=>explore(id);
+  }
+  $('families').replaceChildren();
+  for(const [name,color] of families){
+    if(!visible.has(name))continue;
+    const item=tag('span',name);item.style.borderColor=color;$('families').append(item);
   }
   fit();
 }
@@ -280,7 +300,12 @@ plot.onpointermove=e=>{
 };
 plot.onpointerup=plot.onpointercancel=e=>touches.delete(e.pointerId);
 plot.addEventListener('click',e=>{if(moved)e.stopPropagation();},true);
-new ResizeObserver(fit).observe(plot);
+let lastWidth=0;
+new ResizeObserver(()=>{
+  if(!whole&&points&&ids.length<=6&&(lastWidth<500)!==(plot.clientWidth<500))draw();
+  else fit();
+  lastWidth=plot.clientWidth;
+}).observe(plot);
 window.addEventListener('popstate',load);
 load();
 })();
