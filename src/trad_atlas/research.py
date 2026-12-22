@@ -3,6 +3,7 @@
 import json
 from datetime import date
 from pathlib import Path
+from typing import Literal
 
 from .catalogue import DATA, unique
 from .models import ID, URL, Bill, Catalogue, Record, Text, require
@@ -15,6 +16,18 @@ class Source(Record):
 
     reviewed: date
     source: URL
+    daily: Literal[
+        "manual",
+        "monitor",
+        "structured",
+        "skipinnish",
+        "flook",
+        "trail",
+        "admiral",
+        "miller",
+        "dlu",
+        "peatbog",
+    ]
 
 
 class Diary(Source):
@@ -55,6 +68,14 @@ def register(catalogue: Catalogue, path: Path = DATA / "research.json") -> Regis
         | catalogue.reference.relatedActs.keys()
     )
     require(book.acts.keys() == known - set(catalogue.live.off_map), "act register mismatch")
+    for key, source in (book.festivals | book.venues).items():
+        require(source.daily in ("manual", "monitor"), "host cannot supply act diary " + key)
+    eligible = {a.id for a in catalogue.acts if not a.inactive}
+    for key, source in book.acts.items():
+        require(
+            source.daily in ("manual", "monitor") or key in eligible,
+            "inactive or related diary " + key,
+        )
     aliases = [venue_key(s) for name, v in book.venues.items() for s in [name, *v.aliases]]
     require(len(aliases) == len(set(aliases)), "duplicate venue alias")
     return book
@@ -76,7 +97,7 @@ def report(catalogue: Catalogue, day: date) -> str:
         "",
         f"Completed bills by start year and saved bookings in progress or due through {end}. Each act counts once per bill. Host totals count bills with at least one matched act. A zero means no record here. The live feed is separate.",
         "",
-        "Use the links to check for additions. The review date records a research pass. Some sites only provide background or individual listings. Venue totals cover standalone bills under known names. Festival totals use reviewed editions. Neither implies a complete programme.",
+        "Source links show the daily check. Manual sources need individual research. Monitor checks flag changes for review. Other labels identify tour parsers. The review date records a research pass. Some sites only provide background or individual listings. Venue totals cover standalone bills under known names. Festival totals use reviewed editions. Neither implies a complete programme.",
         "",
         "Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are marked for historical research only. Review the calendar again after 30 days.",
         "",
@@ -98,7 +119,7 @@ def report(catalogue: Catalogue, day: date) -> str:
         past = [b.start.year for b in bills if b.end < day]
         future = sorted(b.start for b in bills if b.end >= day and b.start <= end)
         values = [str(past.count(y)) for y in years]
-        links = [f"[Source]({source.source})"]
+        links = [f"[{source.daily}]({source.source})"]
         if isinstance(source, Diary):
             if source.archive:
                 links.append(f"[History]({source.archive})")

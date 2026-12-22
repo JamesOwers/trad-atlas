@@ -26,7 +26,14 @@ const assert = require('node:assert/strict');
         }),
       );
       await p.route('https://raw.githubusercontent.com/**', (route) =>
-        route.fulfill({ json: { date: '2026-12-20', events: [], tours: {} } }),
+        route.fulfill({
+          json: {
+            date: '2026-12-20',
+            events: [],
+            tours: { Ímar: [['2027-11-02', 'Tuchfabrik Trier', 'Germany']] },
+            sources: { Ímar: 'https://imarband.com/gigs/' },
+          },
+        }),
       );
       const fits = async () =>
         assert(
@@ -184,6 +191,10 @@ const assert = require('node:assert/strict');
       await p.locator('#measure').selectOption('songkick');
       assert.equal(await unknown.count(), 21);
       await checkSizes();
+      await p.locator('#artist').selectOption({ label: 'Ímar' });
+      await p.locator('#status').filter({ hasText: 'Tour diary' }).waitFor({ state: 'attached' });
+      if (await p.locator('#more').isVisible()) await p.locator('#more').click();
+      assert.match(await p.locator('#dates').textContent(), /Tuchfabrik Trier/);
       await p.locator('#artist').selectOption({ label: 'Skipinnish' });
       await p.locator('#profile-sources summary').click();
       assert.match(await p.locator('#counts').innerText(), /9,218/);

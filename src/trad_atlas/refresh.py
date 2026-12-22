@@ -13,7 +13,6 @@ from urllib.request import Request, urlopen
 from cyclopts import App
 
 from .catalogue import load
-from .tours import parse
 
 app = App(name="refresh", help="Update the public event cache.")
 
@@ -168,11 +167,19 @@ def _page(url: str) -> tuple[list[dict], int] | None:
 
 
 @app.command
-def gigs(*, output: Path | None = None, dry_run: bool = False) -> None:
+def gigs(
+    *,
+    output: Path | None = None,
+    dry_run: bool = False,
+    state: Path | None = None,
+    summary: Path | None = None,
+) -> None:
     """Refresh public gigs from MusicBrainz and official tour diaries.
 
     Args:
         output: Destination JSON file. Required unless running a dry run.
+        state: Persistent source status and history JSON.
+        summary: Optional job summary file.
         dry_run: Fetch and check feeds without writing even if a path is supplied.
 
     Raises:
@@ -182,23 +189,39 @@ def gigs(*, output: Path | None = None, dry_run: bool = False) -> None:
     if not dry_run and output is None:
         raise ValueError("Supply --output or --dry-run")
     today = datetime.now(UTC).date().isoformat()
-    events = musicbrainz(today, [a.name for a in load().acts if not a.inactive])
-    print("MusicBrainz", len(events) if events is not None else "unavailable", file=sys.stderr)
-    tours = {}
-    try:
-        html = download("https://skipinnish.com/live", 15).decode("utf8", "replace")
-        cutoff = horizon(today)
-        rows = [r for r in parse(html) if today <= r[0] <= cutoff]
-        print("Skipinnish", len(rows), file=sys.stderr)
-        if rows:
-            tours["Skipinnish"] = rows
-    except (OSError, HTTPException, ValueError) as exc:
-        print("Skipinnish", type(exc).__name__, file=sys.stderr)
-    if events is None and not tours:
+    from . import watch
+
+    catalogue = load()
+    previous = json.loads(state.read_text()) if state and state.exists() else {}
+    events = musicbrainz(today, [a.name for a in catalogue.acts if not a.inactive])
+    feed, snapshot = watch.scan(catalogue, today, horizon(today), download, previous)
+    print(
+        "MusicBrainz",
+        len(events) if events is not None else "unavailable",
+        "diaries",
+        len(feed["tours"]),
+        file=sys.stderr,
+    )
+    if events is not None:
+        snapshot["musicbrainz"] = {"checked": today, "events": events}
+    elif "musicbrainz" in previous:
+        mb = previous["musicbrainz"]
+        snapshot["musicbrainz"] = mb
+        if (date.fromisoformat(today) - date.fromisoformat(mb["checked"])).days <= 3:
+            feed["stale"].append("MusicBrainz")
+            feed["events"] = [
+                event for event in mb["events"] if event["life-span"]["begin"] >= today
+            ]
+    snapshot["musicbrainz_available"] = events is not None
+    if summary and not dry_run:
+        watch.summary(snapshot, summary)
+    if events is None and not any(
+        "rows" in s and not s.get("error") for s in snapshot["sources"].values()
+    ):
         raise RuntimeError("All feeds unavailable")
     if not dry_run and output is not None:
-        temp = output.with_suffix(".json.tmp")
-        temp.write_text(
-            json.dumps(dict(date=today, events=events, tours=tours), ensure_ascii=False)
-        )
-        temp.replace(output)
+        for path, data in [(output, {"date": today, "events": events, **feed}), (state, snapshot)]:
+            if path:
+                temp = path.with_suffix(".json.tmp")
+                temp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+                temp.replace(path)

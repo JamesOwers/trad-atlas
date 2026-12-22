@@ -2866,9 +2866,9 @@
     "country": "Ireland",
     "venue": "Matt Molloy’s",
     "festival": "",
-    "notes": "20:00",
+    "notes": "Date disputed · Ticket seller lists 21 April, diary lists 23 April. Confirm before booking.",
     "source": "https://www.tickettailor.com/events/artistslive/2587799",
-    "secondary": null
+    "secondary": "https://imarband.com/gigs/"
   },
   {
     "start": "2027-04-24",
@@ -3552,6 +3552,20 @@
     "secondary": null
   },
   {
+    "start": "2027-07-04",
+    "end": null,
+    "acts": [
+      "42898-peatbog-faeries"
+    ],
+    "town": "Fairlie",
+    "country": "Scotland",
+    "venue": "Kelburn Castle and Estate",
+    "festival": "Kelburn Garden Party",
+    "notes": "",
+    "source": "https://peatbogfaeries.com/",
+    "secondary": "https://www.kelburngardenparty.com/tickets/"
+  },
+  {
     "start": "2027-07-14",
     "end": "2027-07-17",
     "acts": [
@@ -3592,6 +3606,20 @@
     "notes": "",
     "source": "https://www.folkbytheoak.com/kim-carnie/",
     "secondary": null
+  },
+  {
+    "start": "2027-08-07",
+    "end": null,
+    "acts": [
+      "42898-peatbog-faeries"
+    ],
+    "town": "Lisse",
+    "country": "Netherlands",
+    "venue": "Kasteel Keukenhof",
+    "festival": "Castlefest",
+    "notes": "",
+    "source": "https://castlefest.nl/en/line-up/peatbog-faeries",
+    "secondary": "https://peatbogfaeries.com/"
   },
   {
     "start": "2027-08-28",

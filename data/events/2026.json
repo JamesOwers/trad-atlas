@@ -129,6 +129,20 @@
     "secondary": null
   },
   {
+    "start": "2026-12-30",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Edinburgh",
+    "country": "Scotland",
+    "venue": "McEwan Hall",
+    "festival": "Edinburgh’s Hogmanay",
+    "notes": "18:00 · With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/event/edinburghs-winter-festival-mcewan-hall-edinburgh-with-julie-fowlis/",
+    "secondary": null
+  },
+  {
     "start": "2026-12-31",
     "end": null,
     "acts": [
