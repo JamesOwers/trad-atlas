@@ -2,10 +2,12 @@
 
 import csv
 import sys
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 from cyclopts import App
 
-from . import analytics, refresh
+from . import analytics, refresh, research
 from .catalogue import load, publish, schemas
 
 app = App(name="trad-atlas", help=__doc__, result_action="print_non_none_return_zero")
@@ -29,6 +31,7 @@ def validate(*, act: str | None = None) -> str:
         ValueError: The data is invalid or the requested ID is absent.
     """
     catalogue = load()
+    research.register(catalogue)
     if act is not None and not any(a.id == act for a in catalogue.acts):
         raise ValueError(f"Unknown mapped act {act}")
     credits = sum(len(group.players) for group in catalogue.credits)
@@ -128,3 +131,17 @@ def stages() -> str:
         acts = {p.act for p in bill.sets.values() if p.status in ("performed", "billed")}
         rows.append(f"{bill.id}\t{len(acts)}\t{len(connections(bill))}\t{len(bill.sources)}")
     return "\n".join(rows)
+
+
+@report.command(result_action=print)
+def live_coverage(*, as_of: str | None = None) -> str:
+    """List past and upcoming bills by act, festival and venue.
+
+    Args:
+        as_of: Optional ISO date for a reproducible report, defaulting to today in Scotland.
+
+    Returns:
+        Markdown tables with links for the next review.
+    """
+    day = date.fromisoformat(as_of) if as_of else datetime.now(ZoneInfo("Europe/London")).date()
+    return research.report(load(), day)

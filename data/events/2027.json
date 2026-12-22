@@ -337,6 +337,20 @@
     "secondary": null
   },
   {
+    "start": "2027-01-15",
+    "end": null,
+    "acts": [
+      "heisk"
+    ],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "Old Fruitmarket",
+    "festival": "Celtic Connections",
+    "notes": "20:00",
+    "source": "https://www.celticconnections.com/event/1/house-of-biird-and-heisk/",
+    "secondary": null
+  },
+  {
     "start": "2027-01-16",
     "end": null,
     "acts": [
@@ -418,6 +432,34 @@
     "festival": "Celtic Connections",
     "notes": "19:30 · With Le Vent du Nord · From £23.90",
     "source": "https://www.celticconnections.com/event/1/breabach-le-vent-du-nord/",
+    "secondary": null
+  },
+  {
+    "start": "2027-01-17",
+    "end": null,
+    "acts": [
+      "8658699-gnoss"
+    ],
+    "town": "Philadelphia, PA",
+    "country": "USA",
+    "venue": "Old Pine Street Presbyterian Church",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43562311-gnoss-at-old-pine-street-presbyterian-church",
+    "secondary": null
+  },
+  {
+    "start": "2027-01-17",
+    "end": null,
+    "acts": [
+      "related-rant"
+    ],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "The Barony Hall",
+    "festival": "Celtic Connections",
+    "notes": "",
+    "source": "https://www.celticconnections.com/event/1/rant-guests-with-fraser-fifield-the-inchcolm-antiphoner/",
     "secondary": null
   },
   {
@@ -519,6 +561,20 @@
     "secondary": null
   },
   {
+    "start": "2027-01-21",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "London",
+    "country": "England",
+    "venue": "Kings Place",
+    "festival": "",
+    "notes": "20:00",
+    "source": "https://www.duncanchisholm.com/welcome/",
+    "secondary": null
+  },
+  {
     "start": "2027-01-22",
     "end": null,
     "acts": [
@@ -545,6 +601,20 @@
     "notes": "19:30 · 20 Years with Fyfe Dangerfield · £28",
     "source": "https://www.celticconnections.com/event/1/admiral-fallow-20-years-and-fyfe-dangerfield/",
     "secondary": "https://www.admiralfallow.com/"
+  },
+  {
+    "start": "2027-01-22",
+    "end": null,
+    "acts": [
+      "kim-carnie"
+    ],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "The Barony Hall",
+    "festival": "Celtic Connections",
+    "notes": "19:30",
+    "source": "https://www.celticconnections.com/event/1/kim-carnie-and-support/",
+    "secondary": null
   },
   {
     "start": "2027-01-23",
@@ -659,6 +729,20 @@
     "secondary": null
   },
   {
+    "start": "2027-01-23",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Inverness",
+    "country": "Scotland",
+    "venue": "Eden Court Empire Theatre",
+    "festival": "",
+    "notes": "19:30",
+    "source": "https://www.duncanchisholm.com/welcome/",
+    "secondary": null
+  },
+  {
     "start": "2027-01-24",
     "end": null,
     "acts": [
@@ -670,6 +754,20 @@
     "festival": "",
     "notes": "",
     "source": "https://myriadartists.com/skerryvore/",
+    "secondary": null
+  },
+  {
+    "start": "2027-01-24",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "City Halls",
+    "festival": "Celtic Connections",
+    "notes": "19:30",
+    "source": "https://www.duncanchisholm.com/welcome/",
     "secondary": null
   },
   {
@@ -726,6 +824,20 @@
     "festival": "",
     "notes": "Seated",
     "source": "https://www.thrasheroperahouse.com/event/2027-skerryvore-thursday-seated/",
+    "secondary": null
+  },
+  {
+    "start": "2027-01-28",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "City Halls",
+    "festival": "Celtic Connections",
+    "notes": "19:30 · With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/welcome/",
     "secondary": null
   },
   {
@@ -855,6 +967,20 @@
     "secondary": null
   },
   {
+    "start": "2027-02-02",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Kirkland, WA",
+    "country": "USA",
+    "venue": "Kirkland Performance Center",
+    "festival": "",
+    "notes": "With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/welcome/",
+    "secondary": null
+  },
+  {
     "start": "2027-02-03",
     "end": null,
     "acts": [
@@ -866,6 +992,20 @@
     "festival": "",
     "notes": "",
     "source": "https://myriadartists.com/skerryvore/",
+    "secondary": null
+  },
+  {
+    "start": "2027-02-03",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Vashon, WA",
+    "country": "USA",
+    "venue": "Vashon Center for the Arts",
+    "festival": "",
+    "notes": "With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/welcome/",
     "secondary": null
   },
   {
@@ -925,6 +1065,20 @@
     "secondary": null
   },
   {
+    "start": "2027-02-05",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Loveland, CO",
+    "country": "USA",
+    "venue": "Rialto Theatre",
+    "festival": "",
+    "notes": "With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/welcome/",
+    "secondary": null
+  },
+  {
     "start": "2027-02-06",
     "end": null,
     "acts": [
@@ -951,6 +1105,48 @@
     "notes": "Saturday per Talisk",
     "source": "https://purchase.seetickets.com/event/uk-west-coast-folk-festival/imperial-hotel/3698646",
     "secondary": "https://www.talisk.co.uk/homeofficial-1"
+  },
+  {
+    "start": "2027-02-06",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Tabernash, CO",
+    "country": "USA",
+    "venue": "Grand Concert Series",
+    "festival": "",
+    "notes": "With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/welcome/",
+    "secondary": null
+  },
+  {
+    "start": "2027-02-07",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "Colorado Springs, CO",
+    "country": "USA",
+    "venue": "University of Colorado",
+    "festival": "",
+    "notes": "With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/welcome/",
+    "secondary": null
+  },
+  {
+    "start": "2027-02-09",
+    "end": null,
+    "acts": [
+      "duncan-chisholm"
+    ],
+    "town": "St Paul, MN",
+    "country": "USA",
+    "venue": "Celtic Junction Arts Centre",
+    "festival": "",
+    "notes": "With Julie Fowlis",
+    "source": "https://www.duncanchisholm.com/welcome/",
+    "secondary": null
   },
   {
     "start": "2027-02-11",
@@ -1107,6 +1303,34 @@
     "secondary": null
   },
   {
+    "start": "2027-02-26",
+    "end": null,
+    "acts": [
+      "daimh"
+    ],
+    "town": "Fürstenfeldbruck",
+    "country": "Germany",
+    "venue": "Veranstaltungsforum Fürstenfeld",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43240995-tulsk-at-veranstaltungsforum-furstenfeld",
+    "secondary": null
+  },
+  {
+    "start": "2027-02-26",
+    "end": "2027-02-28",
+    "acts": [
+      "dlu"
+    ],
+    "town": "Cobargo, NSW",
+    "country": "Australia",
+    "venue": "Festival site",
+    "festival": "Cobargo Folk Festival",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
+    "secondary": null
+  },
+  {
     "start": "2027-02-27",
     "end": null,
     "acts": [
@@ -1177,6 +1401,20 @@
     "secondary": null
   },
   {
+    "start": "2027-03-03",
+    "end": null,
+    "acts": [
+      "dlu"
+    ],
+    "town": "Ballarat, VIC",
+    "country": "Australia",
+    "venue": "Volta",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
+    "secondary": null
+  },
+  {
     "start": "2027-03-04",
     "end": null,
     "acts": [
@@ -1188,6 +1426,20 @@
     "festival": "",
     "notes": "",
     "source": "https://www.roadtalesco.com/skerryvore-beautiful-mistakes-album-tour-2027",
+    "secondary": null
+  },
+  {
+    "start": "2027-03-04",
+    "end": null,
+    "acts": [
+      "dlu"
+    ],
+    "town": "Geelong, VIC",
+    "country": "Australia",
+    "venue": "Barwon Club",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
     "secondary": null
   },
   {
@@ -1230,6 +1482,20 @@
     "festival": "",
     "notes": "",
     "source": "https://www.bandsintown.com/a/10370855-claire-hastings",
+    "secondary": null
+  },
+  {
+    "start": "2027-03-05",
+    "end": "2027-03-08",
+    "acts": [
+      "dlu"
+    ],
+    "town": "Port Fairy, VIC",
+    "country": "Australia",
+    "venue": "Festival site",
+    "festival": "Port Fairy Folk Festival",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
     "secondary": null
   },
   {
@@ -1317,6 +1583,34 @@
     "secondary": null
   },
   {
+    "start": "2027-03-08",
+    "end": null,
+    "acts": [
+      "daimh"
+    ],
+    "town": "Neustadt am Rübenberge",
+    "country": "Germany",
+    "venue": "Schloss Landestrost",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43485537-tulsk-at-schloss-landestrost",
+    "secondary": null
+  },
+  {
+    "start": "2027-03-09",
+    "end": null,
+    "acts": [
+      "daimh"
+    ],
+    "town": "Neustadt am Rübenberge",
+    "country": "Germany",
+    "venue": "Schloss Landestrost",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43485538-tulsk-at-schloss-landestrost",
+    "secondary": null
+  },
+  {
     "start": "2027-03-10",
     "end": null,
     "acts": [
@@ -1370,6 +1664,20 @@
     "festival": "",
     "notes": "19:30",
     "source": "https://www2.tickettomato.com/event/10184/imar-celtic-super-group-nbsp-returns",
+    "secondary": null
+  },
+  {
+    "start": "2027-03-11",
+    "end": null,
+    "acts": [
+      "dlu"
+    ],
+    "town": "Canberra, ACT",
+    "country": "Australia",
+    "venue": "Smith’s Alternative",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
     "secondary": null
   },
   {
@@ -1569,6 +1877,20 @@
     "secondary": null
   },
   {
+    "start": "2027-03-16",
+    "end": null,
+    "acts": [
+      "blazin-fiddles"
+    ],
+    "town": "London",
+    "country": "England",
+    "venue": "Union Chapel",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43506618-blazin-fiddles-at-union-chapel",
+    "secondary": "https://www.dmpuk.com/events/2027-03-16-blazin-fiddles-and-natalie-mcmaster-and-donnell-leahy-union-chapel"
+  },
+  {
     "start": "2027-03-17",
     "end": null,
     "acts": [
@@ -1594,6 +1916,20 @@
     "festival": "",
     "notes": "",
     "source": "https://www.roadtalesco.com/skerryvore-beautiful-mistakes-album-tour-2027",
+    "secondary": null
+  },
+  {
+    "start": "2027-03-17",
+    "end": null,
+    "acts": [
+      "dlu"
+    ],
+    "town": "Melbourne, VIC",
+    "country": "Australia",
+    "venue": "Festival site",
+    "festival": "Melbourne Celtic Festival",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
     "secondary": null
   },
   {
@@ -1695,6 +2031,20 @@
     "secondary": null
   },
   {
+    "start": "2027-03-19",
+    "end": null,
+    "acts": [
+      "dlu"
+    ],
+    "town": "Cairns, QLD",
+    "country": "Australia",
+    "venue": "Tanks Arts Centre",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
+    "secondary": null
+  },
+  {
     "start": "2027-03-20",
     "end": null,
     "acts": [
@@ -1762,6 +2112,20 @@
     "festival": "",
     "notes": "",
     "source": "https://www.roadtalesco.com/skerryvore-beautiful-mistakes-album-tour-2027",
+    "secondary": null
+  },
+  {
+    "start": "2027-03-21",
+    "end": null,
+    "acts": [
+      "dlu"
+    ],
+    "town": "Brisbane, QLD",
+    "country": "Australia",
+    "venue": "SoundsFolk",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.dluband.com/tour",
     "secondary": null
   },
   {
@@ -1986,6 +2350,20 @@
     "festival": "",
     "notes": "19:30",
     "source": "https://www.tenpoundfiddle.org/event/gnoss-from-scotland/",
+    "secondary": null
+  },
+  {
+    "start": "2027-04-09",
+    "end": null,
+    "acts": [
+      "beth-malcolm"
+    ],
+    "town": "Dornoch",
+    "country": "Scotland",
+    "venue": "Dornoch Cathedral",
+    "festival": "",
+    "notes": "19:30",
+    "source": "https://www.dornochgatherings.com/event-details-registration/beth-malcolm",
     "secondary": null
   },
   {
@@ -2224,6 +2602,20 @@
     "festival": "",
     "notes": "20:00",
     "source": "https://www.universe.com/events/imar-tickets-K051SP",
+    "secondary": null
+  },
+  {
+    "start": "2027-04-17",
+    "end": null,
+    "acts": [
+      "8658699-gnoss"
+    ],
+    "town": "Portland, OR",
+    "country": "USA",
+    "venue": "Jack London Revue",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43575785-gnoss-at-jack-london-revue",
     "secondary": null
   },
   {
@@ -2689,6 +3081,20 @@
     "secondary": "https://liveinlochgoil.co.uk/"
   },
   {
+    "start": "2027-05-02",
+    "end": null,
+    "acts": [
+      "fara"
+    ],
+    "town": "York",
+    "country": "England",
+    "venue": "National Centre For Early Music (NCEM)",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43526348-fara-at-national-centre-for-early-music",
+    "secondary": null
+  },
+  {
     "start": "2027-05-04",
     "end": null,
     "acts": [
@@ -2836,6 +3242,20 @@
     "secondary": null
   },
   {
+    "start": "2027-05-12",
+    "end": null,
+    "acts": [
+      "kim-carnie"
+    ],
+    "town": "Findhorn",
+    "country": "Scotland",
+    "venue": "Universal Hall",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43561851-kim-carnie-at-universal-hall",
+    "secondary": "https://wegottickets.com/f/33887"
+  },
+  {
     "start": "2027-05-15",
     "end": null,
     "acts": [
@@ -2883,7 +3303,8 @@
     "acts": [
       "10180239-valtos",
       "8658699-gnoss",
-      "39528-flook"
+      "39528-flook",
+      "beth-malcolm"
     ],
     "town": "Orkney",
     "country": "Scotland",
@@ -2891,7 +3312,7 @@
     "festival": "Orkney Folk Festival",
     "notes": "Festival window · Individual dates unconfirmed",
     "source": "https://orkneyfolkfestival.com/news/orkney-folk-festival-announces-2027-line-up/",
-    "secondary": null
+    "secondary": "https://orkneyfolkfestival.com/line-up/beth-malcolm/"
   },
   {
     "start": "2027-05-27",
@@ -3089,6 +3510,20 @@
     "secondary": null
   },
   {
+    "start": "2027-06-24",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "London",
+    "country": "England",
+    "venue": "Kings Place",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43451744-manran-at-kings-place",
+    "secondary": null
+  },
+  {
     "start": "2027-06-25",
     "end": null,
     "acts": [
@@ -3101,5 +3536,300 @@
     "notes": "Friday set",
     "source": "https://heartlandfestival.co.uk/lineup/copper-dogs-2/",
     "secondary": "https://heartlandfestival.co.uk/festival-info/"
+  },
+  {
+    "start": "2027-06-25",
+    "end": null,
+    "acts": [
+      "8564714-talisk"
+    ],
+    "town": "Ballinluig",
+    "country": "Scotland",
+    "venue": "Main Stage",
+    "festival": "Heartland Festival",
+    "notes": "",
+    "source": "https://heartlandfestival.co.uk/lineup/talisk/",
+    "secondary": null
+  },
+  {
+    "start": "2027-07-14",
+    "end": "2027-07-17",
+    "acts": [
+      "dougie-maclean"
+    ],
+    "town": "Stornoway",
+    "country": "Scotland",
+    "venue": "Festival site",
+    "festival": "HebCelt",
+    "notes": "Festival window · Individual date unconfirmed",
+    "source": "https://news.stv.tv/highlands-islands/kt-tunstall-and-nathan-evans-among-headliners-for-hebcelt-anniversary-festival",
+    "secondary": null
+  },
+  {
+    "start": "2027-07-17",
+    "end": null,
+    "acts": [
+      "2322092-skerryvore"
+    ],
+    "town": "Stornoway",
+    "country": "Scotland",
+    "venue": "Festival site",
+    "festival": "HebCelt",
+    "notes": "Saturday headline",
+    "source": "https://www.hebceltfest.com/news/news/1/nathan-evans-and-saint-phnx-band-kt-tunstall-and-skerryvore-lead-hebcelt-30th-anniversary-celebrations",
+    "secondary": null
+  },
+  {
+    "start": "2027-07-18",
+    "end": null,
+    "acts": [
+      "kim-carnie"
+    ],
+    "town": "Hatfield",
+    "country": "England",
+    "venue": "Hatfield Park",
+    "festival": "Folk by the Oak",
+    "notes": "",
+    "source": "https://www.folkbytheoak.com/kim-carnie/",
+    "secondary": null
+  },
+  {
+    "start": "2027-08-28",
+    "end": null,
+    "acts": [
+      "9217859-tide-lines",
+      "10180239-valtos"
+    ],
+    "town": "Edinburgh",
+    "country": "Scotland",
+    "venue": "Royal Highland Centre",
+    "festival": "Heather on the Hill",
+    "notes": "Valtos presents High Water Mark",
+    "source": "https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-05",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "Bochum",
+    "country": "Germany",
+    "venue": "Zeche Bochum",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-06",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "Stuttgart",
+    "country": "Germany",
+    "venue": "Im Wizemann (Club)",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-07",
+    "end": null,
+    "acts": [
+      "39528-flook"
+    ],
+    "town": "Bury Saint Edmunds",
+    "country": "England",
+    "venue": "Apex",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43556416-flook-at-apex",
+    "secondary": "https://flook.co.uk/tour/"
+  },
+  {
+    "start": "2027-10-07",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "München",
+    "country": "Germany",
+    "venue": "Technikum",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-08",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "Leipzig",
+    "country": "Germany",
+    "venue": "der ANKER",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-09",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "Berlin",
+    "country": "Germany",
+    "venue": "Columbia Theater",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-11",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "Köln",
+    "country": "Germany",
+    "venue": "Bürgerhaus Stollwerck",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-12",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "Hannover",
+    "country": "Germany",
+    "venue": "Musikzentrum",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-13",
+    "end": null,
+    "acts": [
+      "skipinnish"
+    ],
+    "town": "Hamburg",
+    "country": "Germany",
+    "venue": "Grünspan",
+    "festival": "",
+    "notes": "",
+    "source": "https://skipinnish.com/live",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-15",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Lindau",
+    "country": "Germany",
+    "venue": "Club Vaudeville",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43142047-manran-at-club-vaudeville",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-18",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Aschaffenburg",
+    "country": "Germany",
+    "venue": "Colos-Saal",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43458689-manran-at-colossaal",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-23",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Ludwigsburg",
+    "country": "Germany",
+    "venue": "Scala",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43262194-manran-at-scala",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-26",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Unna",
+    "country": "Germany",
+    "venue": "Kühlschiff in der Lindenbrauerei",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43513669-manran-at-kuhlschiff-in-der-lindenbrauerei",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-28",
+    "end": null,
+    "acts": [
+      "3705826-manran"
+    ],
+    "town": "Hamburg",
+    "country": "Germany",
+    "venue": "Knust",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43252142-manran-at-knust",
+    "secondary": null
+  },
+  {
+    "start": "2027-10-30",
+    "end": null,
+    "acts": [
+      "8836504-trail-west"
+    ],
+    "town": "Oban",
+    "country": "Scotland",
+    "venue": "Corran Halls",
+    "festival": "",
+    "notes": "19:00",
+    "source": "https://tickets.trail-west.com/",
+    "secondary": null
+  },
+  {
+    "start": "2027-11-10",
+    "end": null,
+    "acts": [
+      "9115129-imar"
+    ],
+    "town": "Hohenems",
+    "country": "Austria",
+    "venue": "Löwensaal",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.songkick.com/concerts/43502976-imar-at-lowensaal",
+    "secondary": null
   }
 ]

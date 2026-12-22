@@ -45,7 +45,7 @@ export const bands = data.acts.map((a) => {
   };
 });
 export type Band = (typeof bands)[number];
-const names = new Map(bands.map((b) => [b.id, b.name]));
+const names = new Map([...bands.map((b) => [b.id, b.name] as const), ...Object.entries(data.live.related)]);
 export const listings: Row[] = data.events.map((e) => [
   e.start,
   e.end || '',

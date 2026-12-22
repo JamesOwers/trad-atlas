@@ -329,7 +329,8 @@ class Catalogue(Record):
                 bool(event.acts or event.festival.strip()), "only festivals can await a line-up"
             )
             require(
-                set(event.acts) <= acts.keys() and len(set(event.acts)) == len(event.acts),
+                set(event.acts) <= (acts.keys() | self.live.related.keys())
+                and len(set(event.acts)) == len(event.acts),
                 str(event.start) + " unknown or duplicate act",
             )
             require(event.end is None or event.start <= event.end, "event ends before start")

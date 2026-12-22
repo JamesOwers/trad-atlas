@@ -193,6 +193,7 @@ export function liveProfile(parent: HTMLElement, id: string, graph: ReturnType<t
     ranking(parent, id, graph);
   }
   if (future.length) {
+    if (related[id]) parent.append(link('Gigs', 'map.html?acts=' + id + '&fit=1'));
     const d = node('details');
     d.open = !!festival;
     d.append(node('summary', 'Upcoming or in progress · ' + future.length));
@@ -203,7 +204,12 @@ export function liveProfile(parent: HTMLElement, id: string, graph: ReturnType<t
     const d = node('details');
     d.open = !!festival;
     d.append(node('summary', festival ? 'Previous performers' : 'Past bills · ' + past.length));
-    for (const bill of past) appearance(d, bill, festival ? undefined : [id]);
+    const showPast = () => {
+      if (d.open && d.childElementCount === 1)
+        for (const bill of past) appearance(d, bill, festival ? undefined : [id]);
+    };
+    d.ontoggle = showPast;
+    showPast();
     parent.append(d);
   }
 }

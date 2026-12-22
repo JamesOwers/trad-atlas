@@ -61,13 +61,19 @@ def resolve(catalogue: Catalogue) -> list[Bill]:
                 and b.start <= row.start <= b.end
             ]
         else:
+            country = (
+                "UK"
+                if row.country in {"Scotland", "Wales", "England", "Northern Ireland"}
+                else row.country
+            )
+            place = row.venue + ", " + row.town
+            venues = {s.casefold() for s in (row.venue, place, place + ", " + country)}
             candidates = [
                 b
                 for b in archive
                 if not b.festival
                 and b.start == row.start
-                and b.venue.casefold()
-                in (row.venue.casefold(), (row.venue + ", " + row.town).casefold())
+                and b.venue.casefold() in venues
                 and set(row.acts) <= {p.act for p in b.sets.values()}
             ]
         require(len(candidates) <= 1, "ambiguous bill " + row.venue)

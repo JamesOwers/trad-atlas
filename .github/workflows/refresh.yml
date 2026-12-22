@@ -19,6 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - uses: ./.github/actions/setup-python
+      - name: List saved dates and sources due for review
+        run: uv run --locked --no-dev trad-atlas report live-coverage >> "$GITHUB_STEP_SUMMARY"
       - name: Refresh MusicBrainz and official tour diaries
         run: uv run --locked --no-dev trad-atlas refresh gigs --output "$RUNNER_TEMP/events.json"
       - name: Publish JSON to a separate data branch

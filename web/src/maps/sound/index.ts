@@ -64,6 +64,7 @@ function describe(b: Band) {
 for (const [target, source] of [
   ['artistMap', 'toMap'],
   ['networkAct', 'networkLink'],
+  ['stagesAct', 'stagesLink'],
 ]) {
   element(target).prepend(element(source).querySelector('svg')!.cloneNode(true));
 }
@@ -108,7 +109,7 @@ function selectBand(b: Band) {
   profileCounts(b);
   showArtist(b);
   element('stageSummary').replaceChildren(soundStages(b.id));
-  get('stagesLink', 'a').href = profileUrl(b.id);
+  get('stagesLink', 'a').href = get('stagesAct', 'a').href = profileUrl(b.id);
   get('permalink', 'a').href = '#' + b.id;
   const row = element('near');
   row.textContent = 'Closest sounds';

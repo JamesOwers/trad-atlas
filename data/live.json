@@ -9,7 +9,16 @@
     "fynefest": "FyneFest",
     "stonehaven": "Stonehaven Folk Festival",
     "belladrum": "Belladrum Tartan Heart Festival",
-    "winterlight": "Winterlight"
+    "winterlight": "Winterlight",
+    "shetland": "Shetland Folk Festival",
+    "reeling": "The Reeling",
+    "heartland": "Heartland Festival",
+    "heather": "Heather on the Hill",
+    "oak": "Folk by the Oak",
+    "cobargo": "Cobargo Folk Festival",
+    "blue-mountains": "Blue Mountains Music Festival",
+    "port-fairy": "Port Fairy Folk Festival",
+    "trail-west-fest": "Trail West Fest"
   },
   "related": {
     "tom-campbell-trio": "The Tom Campbell Trio",
@@ -332,7 +341,10 @@
       "checked": "2026-12-21",
       "sources": [
         "https://www.celticconnections.com/media/32ce5fuz/cc-online-programme.pdf#page=2",
-        "https://www.celticconnections.com/media/3qkhfdsy/cc-online-programme-13-jan.pdf#page=4"
+        "https://www.celticconnections.com/media/3qkhfdsy/cc-online-programme-13-jan.pdf#page=4",
+        "https://www.songkick.com/concerts/40753542-valtos-at-oran-mor",
+        "https://www.songkick.com/concerts/40684685-peatbog-faeries-at-old-fruitmarket",
+        "https://bagpipe.news/2023/01/22/treacherous-orchestra-rock-the-fruitmarket-at-celtic-connections-2023/"
       ],
       "sets": {
         "8564714-talisk": {
@@ -341,15 +353,33 @@
         },
         "10199692-project-smok": {
           "act": "10199692-project-smok",
-          "stage": "SWG3"
+          "stage": "Oran Mor",
+          "day": "2023-01-27"
         },
         "10180239-valtos": {
           "act": "10180239-valtos",
-          "stage": "Oran Mor"
+          "stage": "Oran Mor",
+          "day": "2023-01-27"
         },
         "10199692-project-smok-second": {
           "act": "10199692-project-smok",
           "stage": "Oran Mor"
+        },
+        "42898-peatbog-faeries": {
+          "act": "42898-peatbog-faeries",
+          "day": "2023-02-03",
+          "stage": "Old Fruitmarket"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir",
+          "day": "2023-02-03",
+          "stage": "Old Fruitmarket"
+        },
+        "related-treacherous-orchestra": {
+          "act": "related-treacherous-orchestra",
+          "day": "2023-01-21",
+          "stage": "Old Fruitmarket",
+          "status": "performed"
         }
       },
       "festival": "celtic"
@@ -593,7 +623,10 @@
       "checked": "2026-12-21",
       "sources": [
         "https://www.celticconnections.com/media/udpfk1ii/media-rel_celtic-connections-2024-programme-launch_final.pdf#page=3",
-        "https://www.celticconnections.com/media/c51jdaho/media-rel_celtic-connections-2024-closing-release-05-02-24.pdf#page=1"
+        "https://www.celticconnections.com/media/c51jdaho/media-rel_celtic-connections-2024-closing-release-05-02-24.pdf#page=1",
+        "https://www.concertarchives.org/concerts/heisk-calum-stewart",
+        "https://www.songkick.com/concerts/41471143-talisk-at-barrowland-ballroom",
+        "https://www.songkick.com/concerts/41470795-rura-at-barrowland-ballroom"
       ],
       "sets": {
         "8489988-dallahan": {
@@ -609,7 +642,9 @@
           "act": "10174995-mec-lir"
         },
         "heisk": {
-          "act": "heisk"
+          "act": "heisk",
+          "day": "2024-01-25",
+          "stage": "Tramway"
         },
         "session-a9": {
           "act": "session-a9"
@@ -619,9 +654,46 @@
         },
         "fara": {
           "act": "fara"
+        },
+        "8564714-talisk": {
+          "act": "8564714-talisk",
+          "day": "2024-01-26",
+          "stage": "Barrowland Ballroom"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller",
+          "day": "2024-01-26",
+          "stage": "Barrowland Ballroom"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura",
+          "day": "2024-01-27",
+          "stage": "Barrowland Ballroom"
+        },
+        "6919329-olllam": {
+          "act": "6919329-olllam",
+          "day": "2024-01-27",
+          "stage": "Barrowland Ballroom"
         }
       },
       "festival": "celtic"
+    },
+    {
+      "id": "shetland-2024",
+      "venue": "Shetland",
+      "start": "2024-05-02",
+      "end": "2024-05-05",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.shetlandfolkfestival.com/archive/2024/visiting/ciaran-ryan-band",
+        "https://www.shetlandfolkfestival.com/news/dates-for-the-42nd-shetland-folk-festival-2024"
+      ],
+      "sets": {
+        "related-ciaran-ryan-band": {
+          "act": "related-ciaran-ryan-band"
+        }
+      },
+      "festival": "shetland"
     },
     {
       "id": "skye-live-2024",
@@ -881,7 +953,9 @@
       "end": "2025-02-02",
       "checked": "2026-12-21",
       "sources": [
-        "https://www.celticconnections.com/media/jc0nwjmw/media-rel_celtic-connections-2025-programme-launch.pdf#page=5"
+        "https://www.celticconnections.com/media/jc0nwjmw/media-rel_celtic-connections-2025-programme-launch.pdf#page=5",
+        "https://www.songkick.com/concerts/42299757-an-dannsa-dub-at-tramway",
+        "https://www.songkick.com/concerts/42229018-kinnaris-q-at-barrowland-ballroom"
       ],
       "sets": {
         "8836504-trail-west": {
@@ -892,11 +966,23 @@
         },
         "10174995-mec-lir": {
           "act": "10174995-mec-lir",
-          "stage": "Barrowland Ballroom"
+          "stage": "Barrowland Ballroom",
+          "day": "2025-01-17"
         },
         "10377732-kinnaris-q": {
           "act": "10377732-kinnaris-q",
-          "stage": "Barrowland Ballroom"
+          "stage": "Barrowland Ballroom",
+          "day": "2025-01-17"
+        },
+        "10207875-an-dannsa-dub": {
+          "act": "10207875-an-dannsa-dub",
+          "day": "2025-01-30",
+          "stage": "Tramway"
+        },
+        "dlu": {
+          "act": "dlu",
+          "day": "2025-01-30",
+          "stage": "Tramway"
         }
       },
       "festival": "celtic"
@@ -1027,6 +1113,44 @@
       "festival": "fynefest"
     },
     {
+      "id": "reeling-2025",
+      "venue": "Rouken Glen Park",
+      "start": "2025-06-06",
+      "end": "2025-06-08",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.concertarchives.org/bands/heisk?year=2025",
+        "https://www.whatsoneastrenfrewshire.co.uk/event/115994-the-reeling/"
+      ],
+      "sets": {
+        "8658699-gnoss": {
+          "act": "8658699-gnoss"
+        },
+        "39528-flook": {
+          "act": "39528-flook"
+        },
+        "583842-breabach": {
+          "act": "583842-breabach"
+        },
+        "393213-shooglenifty": {
+          "act": "393213-shooglenifty"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos"
+        },
+        "heisk": {
+          "act": "heisk"
+        },
+        "9217859-tide-lines": {
+          "act": "9217859-tide-lines"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller"
+        }
+      },
+      "festival": "reeling"
+    },
+    {
       "id": "stonehaven-2025",
       "venue": "Stonehaven",
       "start": "2025-07-10",
@@ -1111,7 +1235,9 @@
       "end": "2025-08-02",
       "checked": "2026-12-21",
       "sources": [
-        "https://news.stv.tv/highlands-islands/belladrum-tartan-heart-festival-kicks-off-in-the-highlands-as-event-celebrates-21st-year"
+        "https://news.stv.tv/highlands-islands/belladrum-tartan-heart-festival-kicks-off-in-the-highlands-as-event-celebrates-21st-year",
+        "https://www.bandsintown.com/a/15596880-lusa",
+        "https://www.setlist.fm/setlists/ho-ro-43dd97af.html"
       ],
       "sets": {
         "skipinnish": {
@@ -1119,9 +1245,43 @@
         },
         "9217859-tide-lines": {
           "act": "9217859-tide-lines"
+        },
+        "lusa": {
+          "act": "lusa"
+        },
+        "ho-ro": {
+          "act": "ho-ro",
+          "day": "2025-07-31",
+          "stage": "Grassroots Stage"
         }
       },
       "festival": "belladrum"
+    },
+    {
+      "id": "trail-west-fest-2025",
+      "venue": "Barrowland Ballroom, Glasgow",
+      "start": "2025-09-05",
+      "end": "2025-09-06",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://tickets.trail-west.com/events/trailwest/1535350",
+        "https://www.isthismusic.com/trail-west-3"
+      ],
+      "sets": {
+        "8836504-trail-west": {
+          "act": "8836504-trail-west",
+          "day": "2025-09-05",
+          "stage": "Barrowland Ballroom",
+          "status": "performed"
+        },
+        "beinn-lee": {
+          "act": "beinn-lee",
+          "day": "2025-09-05",
+          "stage": "Barrowland Ballroom",
+          "status": "performed"
+        }
+      },
+      "festival": "trail-west-fest"
     },
     {
       "id": "celtic-2026",
@@ -1511,6 +1671,45 @@
       ]
     },
     {
+      "id": "cobargo-2027",
+      "venue": "Cobargo, NSW",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.dluband.com/tour"
+      ],
+      "sets": {},
+      "festival": "cobargo",
+      "calendar": true
+    },
+    {
+      "id": "port-fairy-2027",
+      "venue": "Port Fairy, VIC",
+      "start": "2027-03-05",
+      "end": "2027-03-08",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.dluband.com/tour"
+      ],
+      "sets": {},
+      "festival": "port-fairy",
+      "calendar": true
+    },
+    {
+      "id": "blue-mountains-2027",
+      "venue": "Katoomba, NSW",
+      "start": "2027-03-12",
+      "end": "2027-03-14",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.dluband.com/tour"
+      ],
+      "sets": {},
+      "festival": "blue-mountains",
+      "calendar": true
+    },
+    {
       "id": "skye-live-2027",
       "venue": "Portree",
       "start": "2027-05-06",
@@ -1565,6 +1764,65 @@
       "festival": "fynefest",
       "calendar": true,
       "stages": []
+    },
+    {
+      "id": "heartland-2027",
+      "venue": "Ballinluig",
+      "start": "2027-06-25",
+      "end": "2027-06-27",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://heartlandfestival.co.uk/lineup/talisk/",
+        "https://heartlandfestival.co.uk/lineup/copper-dogs-2/",
+        "https://linktr.ee/CopperDogs"
+      ],
+      "sets": {},
+      "festival": "heartland",
+      "calendar": true,
+      "stages": [
+        "Discovery Stage",
+        "Main Stage"
+      ]
+    },
+    {
+      "id": "hebcelt-2027",
+      "festival": "hebcelt",
+      "venue": "Stornoway",
+      "start": "2027-07-14",
+      "end": "2027-07-17",
+      "checked": "2026-12-21",
+      "calendar": true,
+      "sources": [
+        "https://www.hebceltfest.com/news/news/1/nathan-evans-and-saint-phnx-band-kt-tunstall-and-skerryvore-lead-hebcelt-30th-anniversary-celebrations",
+        "https://news.stv.tv/highlands-islands/kt-tunstall-and-nathan-evans-among-headliners-for-hebcelt-anniversary-festival"
+      ],
+      "sets": {}
+    },
+    {
+      "id": "oak-2027",
+      "venue": "Hatfield Park",
+      "start": "2027-07-18",
+      "end": "2027-07-18",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.folkbytheoak.com/kim-carnie/"
+      ],
+      "sets": {},
+      "festival": "oak",
+      "calendar": true
+    },
+    {
+      "id": "heather-2027",
+      "venue": "Royal Highland Centre, Edinburgh",
+      "start": "2027-08-28",
+      "end": "2027-08-28",
+      "checked": "2026-12-21",
+      "sources": [
+        "https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill"
+      ],
+      "sets": {},
+      "festival": "heather",
+      "calendar": true
     }
   ]
 }

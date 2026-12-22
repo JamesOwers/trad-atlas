@@ -1,4 +1,4 @@
-import { festivalId, profileUrl } from '../../stages';
+import { festivalId, profileUrl, related } from '../../stages';
 import { bands, roots, listings, inactiveActs, towns, position, Row, Point } from '../../data';
 import { node, get, element } from '../../dom';
 import {
@@ -26,8 +26,17 @@ type Show = {
 };
 type Pin = Show | { point: Point; title: string; type: 'origin'; names: string[] };
 
-const bandByName = new Map(bands.map((b) => [b.name, b]));
-const acts = new Set((params.get('acts') || '').split(',').filter((id) => bands.some((b) => b.id === id)));
+const allNames = (r: Row) => r[2].split(' + ').filter(Boolean);
+const calendarActs = [
+  ...bands,
+  ...Object.entries(related)
+    .filter(([, name]) => listings.some((r) => allNames(r).includes(name)))
+    .map(([id, name]) => ({ id, name })),
+];
+const bandByName = new Map(calendarActs.map((b) => [b.name, b]));
+const acts = new Set(
+  (params.get('acts') || '').split(',').filter((id) => calendarActs.some((b) => b.id === id)),
+);
 const layerIds = ['gigs', 'festivals', 'homes'];
 const soundLink = (name: string) => './' + address(new URLSearchParams()) + '#' + bandByName.get(name)!.id;
 const keyFor = (r: Row) => [r[0], r[2], r[5]].join('|');
@@ -40,7 +49,6 @@ const cleanPoint = (p: unknown): p is Point =>
   Math.abs(p[1]) <= 180;
 const readPoint = (s: string | null) => (s ? s.split(',').map(Number) : null);
 const coord = (p: Point) => p.map((v) => v.toFixed(5)).join(',');
-const allNames = (r: Row) => r[2].split(' + ').filter(Boolean);
 let data: Feed | null = null,
   chosen: Show | null = null,
   artist: string | null = null,
@@ -92,7 +100,7 @@ function dates() {
   return [start, '9999-12-31'];
 }
 function matches(name: string) {
-  return included(name) && (!acts.size || acts.has(bandByName.get(name)!.id));
+  return (included(name) ?? allRegions()) && (!acts.size || acts.has(bandByName.get(name)!.id));
 }
 function within(p: Point) {
   return (
@@ -193,12 +201,17 @@ function artistLinks(names: string[]) {
 }
 function artistCard(name: string) {
   const wrap = node('div'),
-    sound = node('a', 'Sound map →');
+    sound = node('a', roots[name] ? 'Sound map →' : 'Shared stages →');
   sound.className = 'sound-link';
-  sound.href = soundLink(name);
+  sound.href = roots[name] ? soundLink(name) : profileUrl(bandByName.get(name)!.id);
   wrap.className = 'card' + (artist === name ? ' chosen' : '');
   if ((chosen && !chosen.names.includes(name)) || (artist && artist !== name)) wrap.classList.add('muted');
-  wrap.append(artistLinks([name]), node('p', roots[name][2]), sound);
+  wrap.append(artistLinks([name]), node('p', roots[name]?.[2] ?? 'Related act'), sound);
+  if (roots[name]) {
+    const stages = node('a', 'Shared stages →');
+    stages.href = profileUrl(bandByName.get(name)!.id);
+    wrap.append(' · ', stages);
+  }
   return wrap;
 }
 function artistRows(g: Show) {
@@ -472,10 +485,17 @@ function render() {
   get('lines', 'button').textContent = artist ? 'Show all dates' : 'Show all origins';
   get('lines', 'button').hidden = get('close', 'button').hidden = !(chosen || artist);
   const focus = artist ? bandByName.get(artist)!.id : acts.size === 1 ? [...acts][0] : '';
-  get('networkLink', 'a').href = 'network.html' + (focus ? '#' + focus : '');
-  get('sound', 'a').href = artist
-    ? soundLink(artist)
-    : './' + address(new URLSearchParams()) + (acts.size === 1 ? '#' + [...acts][0] : '');
+  const festival = chosen?.type === 'festival' && festivalId(chosen.title);
+  get('stagesLink', 'a').href = focus ? profileUrl(focus) : festival ? profileUrl(festival) : 'stages.html';
+  if (related[focus]) {
+    get('sound', 'a').href = './' + address(new URLSearchParams());
+    get('networkLink', 'a').href = 'network.html';
+  } else {
+    get('networkLink', 'a').href = 'network.html' + (focus ? '#' + focus : '');
+    get('sound', 'a').href = artist
+      ? soundLink(artist)
+      : './' + address(new URLSearchParams()) + (acts.size === 1 ? '#' + [...acts][0] : '');
+  }
   sync();
 }
 function reset() {
@@ -587,7 +607,7 @@ function setup() {
     }
   };
   for (const t of Object.keys(towns).sort()) get('towns', 'datalist').append(new Option(t, t));
-  for (const { name, id } of [...bands].sort((a, b) => a.name.localeCompare(b.name, 'en'))) {
+  for (const { name, id } of [...calendarActs].sort((a, b) => a.name.localeCompare(b.name, 'en'))) {
     const label = node('label'),
       box = node('input');
     box.type = 'checkbox';
@@ -664,7 +684,7 @@ function setup() {
   element('fresh').textContent = 'Checking daily feeds…';
   build();
   const wanted = params.get('event');
-  const wantedArtist = bands.find((b) => b.id === params.get('artist'))?.name;
+  const wantedArtist = calendarActs.find((b) => b.id === params.get('artist'))?.name;
   function reveal() {
     const target = wanted && events.find((g) => g.rows.some((r) => keyFor(r) === wanted));
     if (wantedArtist) {

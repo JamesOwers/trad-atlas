@@ -1,0 +1,6854 @@
+[
+  {
+    "id": "gig-40739829",
+    "venue": "Dabadaba, San Sebastián, Spain",
+    "start": "2023-01-06",
+    "end": "2023-01-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40739829-baiuca-at-dabadaba"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-40787951",
+    "venue": "Inverurie Town Hall, Inverurie, UK",
+    "start": "2023-01-13",
+    "end": "2023-01-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40787951-peat-and-diesel-at-inverurie-town-hall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40771205",
+    "venue": "The Jazz Cafe, Camden, UK",
+    "start": "2023-01-13",
+    "end": "2023-01-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40771205-el-buho-at-jazz-cafe"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-40787954",
+    "venue": "Banchory Town Hall, Banchory, UK",
+    "start": "2023-01-14",
+    "end": "2023-01-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40787954-peat-and-diesel-at-banchory-town-hall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40850880",
+    "venue": "Ironworks, Inverness, UK",
+    "start": "2023-01-26",
+    "end": "2023-01-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40850880-peat-and-diesel-at-ironworks"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40711035",
+    "venue": "La Riviera, Madrid, Spain",
+    "start": "2023-01-26",
+    "end": "2023-01-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40711035-baiuca-at-la-riviera"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-40711032",
+    "venue": "Sala Paral·lel 62, Barcelona, Spain",
+    "start": "2023-01-27",
+    "end": "2023-01-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40711032-baiuca-at-sala-parallel-62"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-40748389",
+    "venue": "Assembly Rooms, Edinburgh, UK",
+    "start": "2023-01-29",
+    "end": "2023-01-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40748389-kinnaris-q-at-assembly-rooms"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-40803001",
+    "venue": "Ironworks, Inverness, UK",
+    "start": "2023-02-04",
+    "end": "2023-02-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40803001-elephant-sessions-at-ironworks"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-40694370",
+    "venue": "Shank Hall, Milwaukee, US",
+    "start": "2023-02-07",
+    "end": "2023-02-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40694370-talisk-at-shank-hall"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40816207",
+    "venue": "Old Town School of Folk Music, Chicago, US",
+    "start": "2023-02-08",
+    "end": "2023-02-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40816207-breabach-at-old-town-school-of-folk-music"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40707354",
+    "venue": "SPACE, Evanston, US",
+    "start": "2023-02-08",
+    "end": "2023-02-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40707354-talisk-at-space"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40562957",
+    "venue": "Pruis Hall, Ball State University, Muncie, US",
+    "start": "2023-02-09",
+    "end": "2023-02-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40562957-breabach-at-pruis-hall-ball-state-university"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40881784",
+    "venue": "Crathes Public Hall, Banchory, UK",
+    "start": "2023-02-10",
+    "end": "2023-02-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40881784-gnoss-at-crathes-public-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40694858",
+    "venue": "The Ark, Ann Arbor, US",
+    "start": "2023-02-10",
+    "end": "2023-02-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40694858-breabach-at-ark"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40694859",
+    "venue": "Holland Theatre, Bellefontaine, US",
+    "start": "2023-02-11",
+    "end": "2023-02-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40694859-breabach-at-holland-theatre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40822422",
+    "venue": "Newcastle Upon Tyne, Newcastle Upon Tyne, UK",
+    "start": "2023-02-11",
+    "end": "2023-02-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40822422-kinnaris-q-at-unknown-venue"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-40711594",
+    "venue": "Meadows Cc, Belper, UK",
+    "start": "2023-02-12",
+    "end": "2023-02-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40711594-fara-at-meadows-cc"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-40745089",
+    "venue": "Crafthouse Stage & Grill, Pittsburgh, US",
+    "start": "2023-02-13",
+    "end": "2023-02-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40745089-talisk-at-crafthouse-stage-and-grill"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40835420",
+    "venue": "BOMBYX Center for Arts & Equity, Northampton, US",
+    "start": "2023-02-14",
+    "end": "2023-02-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40835420-breabach-at-bombyx-center-for-arts-and-equity"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40833890",
+    "venue": "The Burren, Somerville, US",
+    "start": "2023-02-15",
+    "end": "2023-02-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40833890-breabach-at-burren"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40769297",
+    "venue": "Crystal Ballroom, Somerville Theatre, Somerville, US",
+    "start": "2023-02-16",
+    "end": "2023-02-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40769297-talisk-at-crystal-ballroom-somerville-theatre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40816208",
+    "venue": "The Katherine Hepburn Cultural Arts Center, Old Saybrook, US",
+    "start": "2023-02-16",
+    "end": "2023-02-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40816208-breabach-at-katherine-hepburn-cultural-arts-center"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40816211",
+    "venue": "Recital Hall, University of Vermont, Burlington, US",
+    "start": "2023-02-17",
+    "end": "2023-02-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40816211-breabach-at-recital-hall-university-of-vermont"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40816216",
+    "venue": "Loreto Theater, Sheen Center for Thought & Culture, Manhattan, US",
+    "start": "2023-02-18",
+    "end": "2023-02-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40816216-breabach-at-loreto-theater-sheen-center-for-thought-and-culture"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40624679",
+    "venue": "Moca Westport, Westport, US",
+    "start": "2023-02-18",
+    "end": "2023-02-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40624679-talisk-at-moca-westport"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40681766",
+    "venue": "Ardmore Music Hall, Ardmore, US",
+    "start": "2023-02-19",
+    "end": "2023-02-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40681766-talisk-at-ardmore-music-hall"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40816221",
+    "venue": "Roy's Hall, Blairstown, US",
+    "start": "2023-02-19",
+    "end": "2023-02-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40816221-breabach-at-roys-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40872501",
+    "venue": "City Winery - NYC, Manhattan, US",
+    "start": "2023-02-20",
+    "end": "2023-02-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40872501-talisk-at-city-winery-nyc"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40816224",
+    "venue": "Saint Mark Presbyterian Church, Rockville, US",
+    "start": "2023-02-20",
+    "end": "2023-02-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40816224-breabach-at-saint-mark-presbyterian-church"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40833888",
+    "venue": "The Tin Pan, Richmond, US",
+    "start": "2023-02-21",
+    "end": "2023-02-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40833888-breabach-at-tin-pan"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40768439",
+    "venue": "Old Fire Station, Carlisle, UK",
+    "start": "2023-02-22",
+    "end": "2023-02-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40768439-peat-and-diesel-at-old-fire-station"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40833895",
+    "venue": "Potter's Craft Cider, Charlottesville, US",
+    "start": "2023-02-22",
+    "end": "2023-02-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40833895-breabach-at-potters-craft-cider"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40694860",
+    "venue": "Davidson College, Davidson, US",
+    "start": "2023-02-23",
+    "end": "2023-02-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40694860-breabach-at-davidson-college"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40765911",
+    "venue": "Real Time Live, Chesterfield, UK",
+    "start": "2023-02-23",
+    "end": "2023-02-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40765911-peat-and-diesel-at-real-time-live"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40765912",
+    "venue": "The Parish, Huddersfield, UK",
+    "start": "2023-02-24",
+    "end": "2023-02-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40765912-peat-and-diesel-at-parish"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40671892",
+    "venue": "University of Georgia, Athens, US",
+    "start": "2023-02-24",
+    "end": "2023-02-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40671892-breabach-at-university-of-georgia"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40671891",
+    "venue": "Kelly-Strayhorn Theater, Pittsburgh, US",
+    "start": "2023-02-25",
+    "end": "2023-02-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40671891-breabach-at-kellystrayhorn-theater"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40881808",
+    "venue": "West Barns Village Hall, Dunbar, UK",
+    "start": "2023-02-25",
+    "end": "2023-02-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40881808-gnoss-at-west-barns-village-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40783340",
+    "venue": "Fire Station, Sunderland, UK",
+    "start": "2023-02-26",
+    "end": "2023-02-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40783340-blazin-fiddles-at-fire-station"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-40926923",
+    "venue": "The Points, Belfast, UK",
+    "start": "2023-02-26",
+    "end": "2023-02-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926923-imar-at-points"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40926925",
+    "venue": "Oriel Centre, Dundalk Gaol, Dundalk, Ireland",
+    "start": "2023-02-27",
+    "end": "2023-02-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926925-imar-at-oriel-centre-dundalk-gaol"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40803831",
+    "venue": "Whelan's, Dublin, Ireland",
+    "start": "2023-02-28",
+    "end": "2023-02-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40803831-imar-at-whelans"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40926927",
+    "venue": "Dolan's Pub & Restaurant, Limerick, Ireland",
+    "start": "2023-03-01",
+    "end": "2023-03-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926927-imar-at-dolans-pub-and-restaurant"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40926940",
+    "venue": "Monroe's Live, Galway, Ireland",
+    "start": "2023-03-02",
+    "end": "2023-03-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926940-imar-at-monroes-live"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40719636",
+    "venue": "Weinberg Center for the Arts, Frederick, US",
+    "start": "2023-03-02",
+    "end": "2023-03-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40719636-skerryvore-at-weinberg-center-for-the-arts"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40751893",
+    "venue": "The Egg, Albany, US",
+    "start": "2023-03-03",
+    "end": "2023-03-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40751893-skerryvore-at-egg"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40938460",
+    "venue": "Adults Only, Los Angeles (LA), US",
+    "start": "2023-03-05",
+    "end": "2023-03-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40938460-fara-at-adults-only"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-40801669",
+    "venue": "Skive Theater, Skive, Denmark",
+    "start": "2023-03-05",
+    "end": "2023-03-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40801669-manran-at-skive-theater"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-40651458",
+    "venue": "Grand Hall, Kilmarnock, UK",
+    "start": "2023-03-09",
+    "end": "2023-03-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40651458-tide-lines-at-grand-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40651475",
+    "venue": "Aberdeen Music Hall, Aberdeen, UK",
+    "start": "2023-03-10",
+    "end": "2023-03-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40651475-tide-lines-at-aberdeen-music-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40826940",
+    "venue": "Kultunariet, Haslev, Denmark",
+    "start": "2023-03-10",
+    "end": "2023-03-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40826940-manran-at-kultunariet"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-40785948",
+    "venue": "Pawn Shop Live, Edmonton, Canada",
+    "start": "2023-03-10",
+    "end": "2023-03-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40785948-martin-kerr-at-pawn-shop-live"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40904061",
+    "venue": "Théâtre de Cornouaille, Quimper, France",
+    "start": "2023-03-10",
+    "end": "2023-03-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40904061-ndiaz-at-theatre-de-cornouaille"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-40797882",
+    "venue": "The Tunnels, Aberdeen, UK",
+    "start": "2023-03-11",
+    "end": "2023-03-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40797882-rura-at-tunnels"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-40651479",
+    "venue": "Usher Hall, Edinburgh, UK",
+    "start": "2023-03-11",
+    "end": "2023-03-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40651479-tide-lines-at-usher-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40650869",
+    "venue": "Northumbria Students' Union, Newcastle Upon Tyne, UK",
+    "start": "2023-03-14",
+    "end": "2023-03-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650869-tide-lines-at-northumbria-students-union"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40650992",
+    "venue": "O2 Academy 2 Liverpool, Liverpool, UK",
+    "start": "2023-03-15",
+    "end": "2023-03-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650992-tide-lines-at-o2-academy-2-liverpool"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40650867",
+    "venue": "Band on the Wall, Manchester, UK",
+    "start": "2023-03-16",
+    "end": "2023-03-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650867-tide-lines-at-band-on-the-wall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40724155",
+    "venue": "ARC, Stockton-on-tees, UK",
+    "start": "2023-03-17",
+    "end": "2023-03-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40724155-peatbog-faeries-at-arc"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-40614869",
+    "venue": "Le Safran, Brie Comte Robert, France",
+    "start": "2023-03-17",
+    "end": "2023-03-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40614869-manran-at-le-safran"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-40904185",
+    "venue": "Baud, Baud, France",
+    "start": "2023-03-18",
+    "end": "2023-03-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40904185-ndiaz-at-unknown-venue"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-40755536",
+    "venue": "Pickaquoy Centre (Picky), Kirkwall, UK",
+    "start": "2023-03-18",
+    "end": "2023-03-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40755536-skerryvore-at-pickaquoy-centre"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40650868",
+    "venue": "Trinity Centre, Bristol, UK",
+    "start": "2023-03-18",
+    "end": "2023-03-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650868-tide-lines-at-trinity-centre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40884986",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2023-03-18",
+    "end": "2023-03-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40884986-fara-at-universal-hall"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-40720035",
+    "venue": "Islington Assembly Hall, London, UK",
+    "start": "2023-03-19",
+    "end": "2023-03-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40720035-peatbog-faeries-at-islington-assembly-hall"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-40926031",
+    "venue": "Richmond Music Hall, Richmond, US",
+    "start": "2023-03-19",
+    "end": "2023-03-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926031-talisk-at-richmond-music-hall"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40774272",
+    "venue": "Strathpeffer Pavilion, Strathpeffer, UK",
+    "start": "2023-03-19",
+    "end": "2023-03-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40774272-skerryvore-at-strathpeffer-pavilion"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40651478",
+    "venue": "Clwb Ifor Bach, Cardiff, UK",
+    "start": "2023-03-20",
+    "end": "2023-03-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40651478-tide-lines-at-clwb-ifor-bach"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40900243",
+    "venue": "Southern Café & Music Hall, Charlottesville, US",
+    "start": "2023-03-21",
+    "end": "2023-03-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40900243-talisk-at-southern-cafe-and-music-hall"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40650991",
+    "venue": "Brighton Komedia, Brighton, UK",
+    "start": "2023-03-22",
+    "end": "2023-03-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650991-tide-lines-at-brighton-komedia"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40778592",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2023-03-22",
+    "end": "2023-03-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40778592-fara-at-greystones"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-40765909",
+    "venue": "The Tivoli, Buckley, UK",
+    "start": "2023-03-22",
+    "end": "2023-03-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40765909-peat-and-diesel-at-tivoli"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40650866",
+    "venue": "Electric Ballroom, Camden, UK",
+    "start": "2023-03-23",
+    "end": "2023-03-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650866-tide-lines-at-electric-ballroom"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40765910",
+    "venue": "Sin City, Swansea, UK",
+    "start": "2023-03-23",
+    "end": "2023-03-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40765910-peat-and-diesel-at-sin-city"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40837400",
+    "venue": "The Hamilton Live, Washington, US",
+    "start": "2023-03-23",
+    "end": "2023-03-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40837400-talisk-at-hamilton-live"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40891417",
+    "venue": "Fox & Firkin, Lewisham, UK",
+    "start": "2023-03-24",
+    "end": "2023-03-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40891417-alpha-steppa-at-fox-and-firkin"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-40765914",
+    "venue": "Gloucester Guildhall, Gloucester, UK",
+    "start": "2023-03-24",
+    "end": "2023-03-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40765914-peat-and-diesel-at-gloucester-guildhall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40757603",
+    "venue": "Kings Place, London, UK",
+    "start": "2023-03-24",
+    "end": "2023-03-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40757603-rura-at-kings-place"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-40641282",
+    "venue": "Leeds Irish Centre, Leeds, UK",
+    "start": "2023-03-24",
+    "end": "2023-03-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40641282-tide-lines-at-leeds-irish-centre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40685426",
+    "venue": "Sub Rooms, Stroud, UK",
+    "start": "2023-03-24",
+    "end": "2023-03-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40685426-peatbog-faeries-at-sub-rooms"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-40987474",
+    "venue": "Cafè del Teatre de l'Escorxador, Lleida, Spain",
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40987474-baiuca-at-cafe-del-teatre-de-lescorxador"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-40650924",
+    "venue": "Castle & Falcon, Birmingham, UK",
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650924-tide-lines-at-castle-and-falcon"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40492974",
+    "venue": "Chidham & Hambrook Village Hall, Chichester, UK",
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40492974-rura-at-chidham-and-hambrook-village-hall"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-40904203",
+    "venue": "Salle des Fêtes Bordeaux Grand Parc, Bordeaux, France",
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40904203-fleuves-at-salle-des-fetes-bordeaux-grand-parc"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-40827770",
+    "venue": "Soiled Dove Underground, Denver, US",
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40827770-talisk-at-soiled-dove-underground"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40627580",
+    "venue": "The Drill, Lincoln, UK",
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40627580-peatbog-faeries-at-drill"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-40765913",
+    "venue": "The Sugarmill, Stoke On Trent, UK",
+    "start": "2023-03-25",
+    "end": "2023-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40765913-peat-and-diesel-at-sugarmill"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40650870",
+    "venue": "Foundry, Sheffield, UK",
+    "start": "2023-03-27",
+    "end": "2023-03-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650870-tide-lines-at-foundry"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40697196",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2023-03-27",
+    "end": "2023-03-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40697196-rura-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-40650865",
+    "venue": "Rescue Rooms, Nottingham, UK",
+    "start": "2023-03-28",
+    "end": "2023-03-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650865-tide-lines-at-rescue-rooms"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40650990",
+    "venue": "The Brickyard, Carlisle, UK",
+    "start": "2023-03-29",
+    "end": "2023-03-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40650990-tide-lines-at-brickyard"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40778595",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2023-03-29",
+    "end": "2023-03-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40778595-rura-at-greystones"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-40806244",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2023-03-30",
+    "end": "2023-03-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40806244-rura-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-40665026",
+    "venue": "Clwb Ifor Bach, Cardiff, UK",
+    "start": "2023-03-30",
+    "end": "2023-03-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40665026-wave-pictures-at-clwb-ifor-bach"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40975563",
+    "venue": "Momart, Cadiz, Spain",
+    "start": "2023-03-30",
+    "end": "2023-03-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40975563-mishima-at-momart"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-40874779",
+    "venue": "Dakota, Minneapolis, US",
+    "start": "2023-04-02",
+    "end": "2023-04-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40874779-skerryvore-at-dakota"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40681478",
+    "venue": "Dissection Room, Summerhall, Edinburgh, UK",
+    "start": "2023-04-02",
+    "end": "2023-04-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40681478-siobhan-miller-at-dissection-room-summerhall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      },
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-40708207",
+    "venue": "Shank Hall, Milwaukee, US",
+    "start": "2023-04-04",
+    "end": "2023-04-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40708207-skerryvore-at-shank-hall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40806273",
+    "venue": "St Luke's, Glasgow, UK",
+    "start": "2023-04-08",
+    "end": "2023-04-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40806273-rura-at-st-lukes"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-41017603",
+    "venue": "The Jam Jar, Bristol, UK",
+    "start": "2023-04-08",
+    "end": "2023-04-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41017603-an-dannsa-dub-at-jam-jar"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-40863818",
+    "venue": "Fort Collins Armory, Fort Collins, US",
+    "start": "2023-04-11",
+    "end": "2023-04-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40863818-skerryvore-at-fort-collins-armory"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40290895",
+    "venue": "Kulturzentrum Kammgarn, Kaiserslautern, Germany",
+    "start": "2023-04-11",
+    "end": "2023-04-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40290895-manran-at-kulturzentrum-kammgarn"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-40992444",
+    "venue": "Kelter Bietigheim, Bietigheim-Bissingen, Germany",
+    "start": "2023-04-12",
+    "end": "2023-04-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40992444-manran-at-kelter-bietigheim"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-40839467",
+    "venue": "Soiled Dove Underground, Denver, US",
+    "start": "2023-04-12",
+    "end": "2023-04-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40839467-skerryvore-at-soiled-dove-underground"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40744850",
+    "venue": "McMenamin's Mission Theater, Portland, US",
+    "start": "2023-04-16",
+    "end": "2023-04-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40744850-skerryvore-at-mcmenamins-mission-theater"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40771531",
+    "venue": "Cyprus Avenue, Cork, Ireland",
+    "start": "2023-04-20",
+    "end": "2023-04-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40771531-peat-and-diesel-at-cyprus-avenue"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40438823",
+    "venue": "Kühlschiff in der Lindenbrauerei, Unna, Germany",
+    "start": "2023-04-20",
+    "end": "2023-04-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40438823-manran-at-kuhlschiff-in-der-lindenbrauerei"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-40799070",
+    "venue": "Kings Place, London, UK",
+    "start": "2023-04-21",
+    "end": "2023-04-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40799070-imar-at-kings-place"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-41013431",
+    "venue": "Centre for Contemporary Arts (CCA), Glasgow, UK",
+    "start": "2023-04-22",
+    "end": "2023-04-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41013431-ceol-is-craic-at-centre-for-contemporary-arts"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-40773713",
+    "venue": "Dolans Warehouse, Limerick, Ireland",
+    "start": "2023-04-22",
+    "end": "2023-04-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40773713-peat-and-diesel-at-dolans-warehouse"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40290896",
+    "venue": "Knust, Hamburg, Germany",
+    "start": "2023-04-22",
+    "end": "2023-04-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40290896-manran-at-knust"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-40805918",
+    "venue": "Wiltshire Music Centre, Bradford-on-Avon, UK",
+    "start": "2023-04-22",
+    "end": "2023-04-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40805918-imar-at-wiltshire-music-centre"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40834505",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2023-04-23",
+    "end": "2023-04-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40834505-imar-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40909069",
+    "venue": "Miner's Foundry, Nevada City, US",
+    "start": "2023-04-23",
+    "end": "2023-04-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40909069-skerryvore-at-miners-foundry"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40918358",
+    "venue": "Night & Day, Manchester, UK",
+    "start": "2023-04-23",
+    "end": "2023-04-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40918358-talisk-at-night-and-day"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40926942",
+    "venue": "The Fleece Inn, Bretforton, UK",
+    "start": "2023-04-24",
+    "end": "2023-04-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926942-imar-at-fleece-inn"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40926943",
+    "venue": "Norden Farm Centre for the Arts, Maidenhead, UK",
+    "start": "2023-04-25",
+    "end": "2023-04-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926943-imar-at-norden-farm-centre-for-the-arts"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40926945",
+    "venue": "Otley Courthouse, Otley, UK",
+    "start": "2023-04-26",
+    "end": "2023-04-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40926945-imar-at-otley-courthouse"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40748424",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2023-04-27",
+    "end": "2023-04-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40748424-imar-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40849085",
+    "venue": "The Tolbooth, Stirling, UK",
+    "start": "2023-04-28",
+    "end": "2023-04-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40849085-imar-at-tolbooth"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40844202",
+    "venue": "Webster's Theatre, Glasgow, UK",
+    "start": "2023-04-28",
+    "end": "2023-04-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40844202-dallahan-at-websters-theatre"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40625215",
+    "venue": "Picturedrome, Holmfirth, UK",
+    "start": "2023-04-29",
+    "end": "2023-04-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40625215-shooglenifty-at-picturedrome"
+    ],
+    "sets": {
+      "393213-shooglenifty": {
+        "act": "393213-shooglenifty"
+      }
+    }
+  },
+  {
+    "id": "gig-40935137",
+    "venue": "St Margaret's, Braemar, Aberdeen, UK",
+    "start": "2023-04-29",
+    "end": "2023-04-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40935137-imar-at-st-margarets-braemar"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40842075",
+    "venue": "Temperance, Leamington Spa, UK",
+    "start": "2023-05-03",
+    "end": "2023-05-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842075-dallahan-at-temperance"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40996146",
+    "venue": "Eastgate Theatre & Arts Centre, Peebles, UK",
+    "start": "2023-05-04",
+    "end": "2023-05-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996146-breabach-at-eastgate-theatre-and-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40792371",
+    "venue": "The Crescent, York, UK",
+    "start": "2023-05-04",
+    "end": "2023-05-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40792371-elephant-sessions-at-crescent"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-40842078",
+    "venue": "The Met, Bury, UK",
+    "start": "2023-05-04",
+    "end": "2023-05-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842078-dallahan-at-met"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40858041",
+    "venue": "The Tunnels, Aberdeen, UK",
+    "start": "2023-05-04",
+    "end": "2023-05-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40858041-project-smok-at-tunnels"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-40740953",
+    "venue": "Centre des Arts et de la Culture (CAC), Concarneau, France",
+    "start": "2023-05-05",
+    "end": "2023-05-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40740953-fleuves-at-centre-des-arts-et-de-la-culture"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-40792347",
+    "venue": "Oslo, London, UK",
+    "start": "2023-05-05",
+    "end": "2023-05-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40792347-elephant-sessions-at-oslo"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-40842080",
+    "venue": "Ropetackle Arts Centre, Shoreham by sea, UK",
+    "start": "2023-05-05",
+    "end": "2023-05-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842080-dallahan-at-ropetackle-arts-centre"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40694862",
+    "venue": "The Tolbooth, Stirling, UK",
+    "start": "2023-05-05",
+    "end": "2023-05-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40694862-breabach-at-tolbooth"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41082128",
+    "venue": "Alderney Landing Theater, Dartmouth, Canada",
+    "start": "2023-05-06",
+    "end": "2023-05-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41082128-east-pointers-at-alderney-landing-theater"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40789990",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2023-05-06",
+    "end": "2023-05-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40789990-elephant-sessions-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-40842085",
+    "venue": "St Mary's Music Hall, London, UK",
+    "start": "2023-05-06",
+    "end": "2023-05-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842085-dallahan-at-st-marys-music-hall"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40694863",
+    "venue": "Strathearn Arts, Perth, UK",
+    "start": "2023-05-06",
+    "end": "2023-05-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40694863-breabach-at-strathearn-arts"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40842087",
+    "venue": "Victoria Hall, Settle, UK",
+    "start": "2023-05-07",
+    "end": "2023-05-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842087-dallahan-at-victoria-hall"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40774719",
+    "venue": "Old Fire Station, Carlisle, UK",
+    "start": "2023-05-12",
+    "end": "2023-05-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40774719-skerryvore-at-old-fire-station"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40810273",
+    "venue": "The Deaf Institute, Manchester, UK",
+    "start": "2023-05-12",
+    "end": "2023-05-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40810273-niteworks-at-deaf-institute"
+    ],
+    "sets": {
+      "3489411-niteworks": {
+        "act": "3489411-niteworks"
+      }
+    }
+  },
+  {
+    "id": "gig-40757990",
+    "venue": "The Lemon Tree, Aberdeen, UK",
+    "start": "2023-05-12",
+    "end": "2023-05-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40757990-elephant-sessions-at-lemon-tree"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-40774720",
+    "venue": "Gloucester Guildhall, Gloucester, UK",
+    "start": "2023-05-13",
+    "end": "2023-05-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40774720-skerryvore-at-gloucester-guildhall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40846195",
+    "venue": "The Garage, London, UK",
+    "start": "2023-05-13",
+    "end": "2023-05-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40846195-niteworks-at-garage"
+    ],
+    "sets": {
+      "3489411-niteworks": {
+        "act": "3489411-niteworks"
+      }
+    }
+  },
+  {
+    "id": "gig-41123912",
+    "venue": "Poole Arts Centre, Poole, UK",
+    "start": "2023-05-14",
+    "end": "2023-05-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41123912-skerryvore-at-poole-arts-centre"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41038874",
+    "venue": "1912 Center, Moscow, US",
+    "start": "2023-05-15",
+    "end": "2023-05-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41038874-daimh-at-1912-center"
+    ],
+    "sets": {
+      "daimh": {
+        "act": "daimh"
+      }
+    }
+  },
+  {
+    "id": "gig-41123904",
+    "venue": "Liverpool Philharmonic Hall, Liverpool, UK",
+    "start": "2023-05-16",
+    "end": "2023-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41123904-skerryvore-at-liverpool-philharmonic-hall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40996158",
+    "venue": "The Vyne Theatre, Berkhamsted, UK",
+    "start": "2023-05-16",
+    "end": "2023-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996158-breabach-at-vyne-theatre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40849592",
+    "venue": "Brudenell Social Club, Leeds, UK",
+    "start": "2023-05-17",
+    "end": "2023-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40849592-skerryvore-at-brudenell-social-club"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40678660",
+    "venue": "St James' Church, Emsworth, UK",
+    "start": "2023-05-17",
+    "end": "2023-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40678660-breabach-at-st-james-church"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40960984",
+    "venue": "The Mount Without, Bristol, UK",
+    "start": "2023-05-17",
+    "end": "2023-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40960984-talisk-at-mount-without"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41123919",
+    "venue": "Exeter Corn Exchange, Exeter, UK",
+    "start": "2023-05-18",
+    "end": "2023-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41123919-skerryvore-at-exeter-corn-exchange"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40792381",
+    "venue": "Lost Horizon HQ, Bristol, UK",
+    "start": "2023-05-18",
+    "end": "2023-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40792381-elephant-sessions-at-lost-horizon-hq"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-40923215",
+    "venue": "The Bar Stage, Band on the Wall, Manchester, UK",
+    "start": "2023-05-18",
+    "end": "2023-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40923215-breabach-at-bar-stage-band-on-the-wall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40944053",
+    "venue": "West End Centre, Aldershot, UK",
+    "start": "2023-05-18",
+    "end": "2023-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40944053-talisk-at-west-end-centre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40848871",
+    "venue": "Whelan's, Dublin, Ireland",
+    "start": "2023-05-18",
+    "end": "2023-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40848871-tide-lines-at-whelans"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41123923",
+    "venue": "Carnglaze Caverns, Saint Neot, Liskeard, UK",
+    "start": "2023-05-19",
+    "end": "2023-05-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41123923-skerryvore-at-carnglaze-caverns-saint-neot"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40904861",
+    "venue": "Strathearn Arts, Perth, UK",
+    "start": "2023-05-19",
+    "end": "2023-05-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40904861-shooglenifty-at-strathearn-arts"
+    ],
+    "sets": {
+      "393213-shooglenifty": {
+        "act": "393213-shooglenifty"
+      }
+    }
+  },
+  {
+    "id": "gig-40956465",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2023-05-19",
+    "end": "2023-05-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40956465-breabach-at-greystones"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40792382",
+    "venue": "University of Northumbria, Newcastle Upon Tyne, UK",
+    "start": "2023-05-19",
+    "end": "2023-05-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40792382-elephant-sessions-at-university-of-northumbria"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-41017649",
+    "venue": "Castle Douglas Town Hall, Castle Douglas, UK",
+    "start": "2023-05-20",
+    "end": "2023-05-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41017649-an-dannsa-dub-at-castle-douglas-town-hall"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-40835049",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2023-05-20",
+    "end": "2023-05-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40835049-talisk-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40792457",
+    "venue": "Manchester Academy 3, Manchester, UK",
+    "start": "2023-05-20",
+    "end": "2023-05-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40792457-elephant-sessions-at-manchester-academy-3"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-41123926",
+    "venue": "Theatre Severn, Shrewsbury, UK",
+    "start": "2023-05-20",
+    "end": "2023-05-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41123926-skerryvore-at-theatre-severn"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40996157",
+    "venue": "Theatrebarn, Bretforton, UK",
+    "start": "2023-05-20",
+    "end": "2023-05-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996157-breabach-at-theatrebarn"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40711599",
+    "venue": "Meadows Cc, Belper, UK",
+    "start": "2023-05-21",
+    "end": "2023-05-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40711599-breabach-at-meadows-cc"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40885048",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2023-05-21",
+    "end": "2023-05-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40885048-shooglenifty-at-universal-hall"
+    ],
+    "sets": {
+      "393213-shooglenifty": {
+        "act": "393213-shooglenifty"
+      }
+    }
+  },
+  {
+    "id": "gig-41123935",
+    "venue": "Victoria Hall, Settle, UK",
+    "start": "2023-05-21",
+    "end": "2023-05-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41123935-skerryvore-at-victoria-hall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41146301",
+    "venue": "Colchester Arts Centre, Colchester, UK",
+    "start": "2023-05-22",
+    "end": "2023-05-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41146301-talisk-at-colchester-arts-centre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40917914",
+    "venue": "Night & Day, Manchester, UK",
+    "start": "2023-05-23",
+    "end": "2023-05-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40917914-talisk-at-night-and-day"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40921063",
+    "venue": "Brudenell Social Club, Leeds, UK",
+    "start": "2023-05-24",
+    "end": "2023-05-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40921063-talisk-at-brudenell-social-club"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41105346",
+    "venue": "HopMonk Tavern - Sebastopol, Sebastopol, US",
+    "start": "2023-05-24",
+    "end": "2023-05-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41105346-daimh-at-hopmonk-tavern-sebastopol"
+    ],
+    "sets": {
+      "daimh": {
+        "act": "daimh"
+      }
+    }
+  },
+  {
+    "id": "gig-40928640",
+    "venue": "P J Molloys, Dunfermline, UK",
+    "start": "2023-05-25",
+    "end": "2023-05-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40928640-talisk-at-p-j-molloys"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40838110",
+    "venue": "Leeds Irish Centre, Leeds, UK",
+    "start": "2023-05-26",
+    "end": "2023-05-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40838110-niteworks-at-leeds-irish-centre"
+    ],
+    "sets": {
+      "3489411-niteworks": {
+        "act": "3489411-niteworks"
+      }
+    }
+  },
+  {
+    "id": "gig-40846196",
+    "venue": "The Cluny, Newcastle Upon Tyne, UK",
+    "start": "2023-05-27",
+    "end": "2023-05-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40846196-niteworks-at-cluny"
+    ],
+    "sets": {
+      "3489411-niteworks": {
+        "act": "3489411-niteworks"
+      }
+    }
+  },
+  {
+    "id": "gig-40866452",
+    "venue": "The Sofia, Sacramento, US",
+    "start": "2023-05-27",
+    "end": "2023-05-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40866452-daimh-at-sofia"
+    ],
+    "sets": {
+      "daimh": {
+        "act": "daimh"
+      }
+    }
+  },
+  {
+    "id": "gig-40904266",
+    "venue": "Oriel Centre, Dundalk Gaol, Dundalk, Ireland",
+    "start": "2023-05-30",
+    "end": "2023-05-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40904266-dallahan-at-oriel-centre-dundalk-gaol"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40842089",
+    "venue": "Whelan's, Dublin, Ireland",
+    "start": "2023-05-31",
+    "end": "2023-05-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842089-dallahan-at-whelans"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40842091",
+    "venue": "Dolans Warehouse, Limerick, Ireland",
+    "start": "2023-06-01",
+    "end": "2023-06-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842091-dallahan-at-dolans-warehouse"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40842092",
+    "venue": "Monroe's Live, Galway, Ireland",
+    "start": "2023-06-02",
+    "end": "2023-06-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842092-dallahan-at-monroes-live"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40758259",
+    "venue": "The Lemon Tree, Aberdeen, UK",
+    "start": "2023-06-02",
+    "end": "2023-06-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40758259-breabach-at-lemon-tree"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41069342",
+    "venue": "Barrowland Ballroom, Glasgow, UK",
+    "start": "2023-06-03",
+    "end": "2023-06-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41069342-peat-and-diesel-at-barrowland-ballroom"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40996162",
+    "venue": "Raasay Community Hall, Isle of Skye, UK",
+    "start": "2023-06-03",
+    "end": "2023-06-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996162-breabach-at-raasay-community-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40899190",
+    "venue": "The Points, Belfast, UK",
+    "start": "2023-06-03",
+    "end": "2023-06-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40899190-dallahan-at-points"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40941423",
+    "venue": "Croy Village Hall, Inverness, UK",
+    "start": "2023-06-05",
+    "end": "2023-06-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40941423-dallahan-at-croy-village-hall"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40890837",
+    "venue": "Montrose Playhouse, Montrose, UK",
+    "start": "2023-06-06",
+    "end": "2023-06-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40890837-dallahan-at-montrose-playhouse"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40996179",
+    "venue": "Wyeside Arts Centre, Builth Wells, UK",
+    "start": "2023-06-06",
+    "end": "2023-06-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996179-breabach-at-wyeside-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40890840",
+    "venue": "Glassel Hall, Banchory, UK",
+    "start": "2023-06-07",
+    "end": "2023-06-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40890840-dallahan-at-glassel-hall"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40996182",
+    "venue": "Theatr Mwldan, Cardigan, UK",
+    "start": "2023-06-07",
+    "end": "2023-06-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996182-breabach-at-theatr-mwldan"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40996185",
+    "venue": "The Welfare Ystradgynlais, Swansea, UK",
+    "start": "2023-06-08",
+    "end": "2023-06-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996185-breabach-at-welfare-ystradgynlais"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41026637",
+    "venue": "P60, Amstelveen, Netherlands",
+    "start": "2023-06-09",
+    "end": "2023-06-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41026637-skerryvore-at-p60"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40973442",
+    "venue": "Stapleford Granary, Cambridge, UK",
+    "start": "2023-06-09",
+    "end": "2023-06-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40973442-flook-at-stapleford-granary"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-40973436",
+    "venue": "Irish Cultural Centre, London, UK",
+    "start": "2023-06-10",
+    "end": "2023-06-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40973436-flook-at-irish-cultural-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-40982227",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2023-06-10",
+    "end": "2023-06-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40982227-gnoss-at-greystones"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41049101",
+    "venue": "The Live Room, Shipley, UK",
+    "start": "2023-06-11",
+    "end": "2023-06-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41049101-gnoss-at-live-room"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40969624",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2023-06-11",
+    "end": "2023-06-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40969624-duncan-chisholm-at-universal-hall"
+    ],
+    "sets": {
+      "duncan-chisholm": {
+        "act": "duncan-chisholm"
+      }
+    }
+  },
+  {
+    "id": "gig-41014904",
+    "venue": "The Fleece Inn, Evesham, UK",
+    "start": "2023-06-15",
+    "end": "2023-06-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41014904-gnoss-at-fleece-inn"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41082275",
+    "venue": "Bar Silo, Golant, Fowey, UK",
+    "start": "2023-06-16",
+    "end": "2023-06-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41082275-gnoss-at-bar-silo-golant"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40922116",
+    "venue": "Green Note, Camden, UK",
+    "start": "2023-06-17",
+    "end": "2023-06-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40922116-gnoss-at-green-note"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40744997",
+    "venue": "Leith Links, Edinburgh, UK",
+    "start": "2023-06-17",
+    "end": "2023-06-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40744997-proclaimers-at-leith-links"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-40752404",
+    "venue": "Leith Links, Edinburgh, UK",
+    "start": "2023-06-18",
+    "end": "2023-06-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40752404-proclaimers-at-leith-links"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-41014909",
+    "venue": "The Froize, Woodbridge, UK",
+    "start": "2023-06-18",
+    "end": "2023-06-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41014909-gnoss-at-froize"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40901692",
+    "venue": "Georgian Theatre, Stockton-on-tees, UK",
+    "start": "2023-06-21",
+    "end": "2023-06-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40901692-peat-and-diesel-at-georgian-theatre"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41083850",
+    "venue": "Las Portree, Portree, UK",
+    "start": "2023-06-22",
+    "end": "2023-06-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41083850-gnoss-at-las-portree"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40901936",
+    "venue": "Chinnerys, Southend, UK",
+    "start": "2023-06-23",
+    "end": "2023-06-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40901936-peat-and-diesel-at-chinnerys"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41045355",
+    "venue": "Loch Arthur Community, Dumfries, UK",
+    "start": "2023-06-23",
+    "end": "2023-06-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41045355-kinnaris-q-at-loch-arthur-community"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-40990281",
+    "venue": "Queen's Park Recreation Ground, Glasgow, UK",
+    "start": "2023-06-23",
+    "end": "2023-06-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40990281-idlewild-at-queens-park-recreation-ground"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41042239",
+    "venue": "The Blue Lamp, Aberdeen, UK",
+    "start": "2023-06-23",
+    "end": "2023-06-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41042239-gnoss-at-blue-lamp"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40777505",
+    "venue": "Bristol Amphitheatre, Bristol, UK",
+    "start": "2023-06-24",
+    "end": "2023-06-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40777505-levellers-at-bristol-amphitheatre"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41051792",
+    "venue": "Summerhall, Edinburgh, UK",
+    "start": "2023-06-24",
+    "end": "2023-06-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41051792-valtos-at-summerhall"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      },
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-41034088",
+    "venue": "White Church, Comrie, UK",
+    "start": "2023-06-24",
+    "end": "2023-06-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41034088-gnoss-at-white-church"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40881821",
+    "venue": "Cottiers Theatre, Glasgow, UK",
+    "start": "2023-06-25",
+    "end": "2023-06-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40881821-gnoss-at-cottiers-theatre"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41019681",
+    "venue": "The Playhouse, Londonderry, UK",
+    "start": "2023-06-29",
+    "end": "2023-06-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41019681-kinnaris-q-at-playhouse"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-41019688",
+    "venue": "The Portico of Ards, Newtownards, UK",
+    "start": "2023-06-30",
+    "end": "2023-06-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41019688-kinnaris-q-at-portico-of-ards"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-41217677",
+    "venue": "Webster's Theatre, Glasgow, UK",
+    "start": "2023-06-30",
+    "end": "2023-06-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41217677-claire-hastings-at-websters-theatre"
+    ],
+    "sets": {
+      "claire-hastings": {
+        "act": "claire-hastings"
+      }
+    }
+  },
+  {
+    "id": "gig-41019693",
+    "venue": "The Market Place Theatre & Arts Centre, Armagh, UK",
+    "start": "2023-07-01",
+    "end": "2023-07-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41019693-kinnaris-q-at-market-place-theatre-and-arts-centre"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-41217682",
+    "venue": "Loreburn Hall, Dumfries, UK",
+    "start": "2023-07-02",
+    "end": "2023-07-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41217682-claire-hastings-at-loreburn-hall"
+    ],
+    "sets": {
+      "claire-hastings": {
+        "act": "claire-hastings"
+      }
+    }
+  },
+  {
+    "id": "gig-41019697",
+    "venue": "Theatre at the Mill Newtownabbey, Belfast, UK",
+    "start": "2023-07-02",
+    "end": "2023-07-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41019697-kinnaris-q-at-theatre-at-the-mill-newtownabbey"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-41107032",
+    "venue": "Victoria Hall, Settle, UK",
+    "start": "2023-07-07",
+    "end": "2023-07-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41107032-flook-at-victoria-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41212393",
+    "venue": "Espa Stage, Helsinki, Finland",
+    "start": "2023-07-11",
+    "end": "2023-07-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41212393-breabach-at-espa-stage"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41035147",
+    "venue": "Crail Folk Club, Crail, UK",
+    "start": "2023-07-13",
+    "end": "2023-07-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41035147-gnoss-at-crail-folk-club"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40964154",
+    "venue": "Noches del Botánico, Madrid, Spain",
+    "start": "2023-07-20",
+    "end": "2023-07-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40964154-baiuca-at-noches-del-botanico"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-40772535",
+    "venue": "Millennium Square, Leeds, UK",
+    "start": "2023-07-22",
+    "end": "2023-07-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40772535-levellers-at-millennium-square"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40803941",
+    "venue": "Cyprus Avenue, Cork, Ireland",
+    "start": "2023-07-25",
+    "end": "2023-07-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40803941-olllam-at-cyprus-avenue"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-41060265",
+    "venue": "Dolans Warehouse, Limerick, Ireland",
+    "start": "2023-07-26",
+    "end": "2023-07-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41060265-olllam-at-dolans-warehouse"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-40803981",
+    "venue": "Mandela Hall, Belfast, UK",
+    "start": "2023-07-28",
+    "end": "2023-07-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40803981-olllam-at-mandela-hall"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-40803930",
+    "venue": "Vicar Street, Dublin, Ireland",
+    "start": "2023-07-29",
+    "end": "2023-07-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40803930-olllam-at-vicar-street"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-41252753",
+    "venue": "Irish Cultural Centre, London, UK",
+    "start": "2023-07-31",
+    "end": "2023-07-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41252753-olllam-at-irish-cultural-centre"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-41252749",
+    "venue": "Irish Cultural Centre, London, UK",
+    "start": "2023-08-01",
+    "end": "2023-08-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41252749-olllam-at-irish-cultural-centre"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-41032470",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2023-08-02",
+    "end": "2023-08-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41032470-olllam-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-40977507",
+    "venue": "Band on the Wall, Manchester, UK",
+    "start": "2023-08-03",
+    "end": "2023-08-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40977507-olllam-at-band-on-the-wall"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-40956487",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2023-08-03",
+    "end": "2023-08-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40956487-dallahan-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41319210",
+    "venue": "George Square, Glasgow, UK",
+    "start": "2023-08-04",
+    "end": "2023-08-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41319210-valtos-at-george-square"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-41115215",
+    "venue": "Folk am Neckar, Mosbach, Germany",
+    "start": "2023-08-05",
+    "end": "2023-08-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41115215-breabach-at-folk-am-neckar"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41067237",
+    "venue": "Reeth Memorial Hall, Reeth, UK",
+    "start": "2023-08-05",
+    "end": "2023-08-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41067237-duncan-chisholm-at-reeth-memorial-hall"
+    ],
+    "sets": {
+      "duncan-chisholm": {
+        "act": "duncan-chisholm"
+      }
+    }
+  },
+  {
+    "id": "gig-40899935",
+    "venue": "The Watering Hole, Perranporth, UK",
+    "start": "2023-08-10",
+    "end": "2023-08-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40899935-peat-and-diesel-at-watering-hole"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41271505",
+    "venue": "Under Canvas @ Eden Court, Inverness, UK",
+    "start": "2023-08-10",
+    "end": "2023-08-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41271505-gnoss-at-under-canvas-eden-court"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41103174",
+    "venue": "AMC @ UCC, Edinburgh, UK",
+    "start": "2023-08-12",
+    "end": "2023-08-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41103174-north-sea-gas-at-amc-ucc"
+    ],
+    "sets": {
+      "north-sea-gas": {
+        "act": "north-sea-gas"
+      }
+    }
+  },
+  {
+    "id": "gig-40799948",
+    "venue": "Peg Egan Performing Arts Center, Egg Harbor, US",
+    "start": "2023-08-13",
+    "end": "2023-08-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40799948-skerryvore-at-peg-egan-performing-arts-center"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41150841",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2023-08-13",
+    "end": "2023-08-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41150841-peatbog-faeries-at-queens-hall"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-40967229",
+    "venue": "Espa Stage, Helsinki, Finland",
+    "start": "2023-08-17",
+    "end": "2023-08-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40967229-dallahan-at-espa-stage"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41203763",
+    "venue": "Memorial Union Terrace, UW Madison, Madison, US",
+    "start": "2023-08-17",
+    "end": "2023-08-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41203763-skerryvore-at-memorial-union-terrace-uw-madison"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41319170",
+    "venue": "Kyle Village Hall, Kyle of Lochalsh, UK",
+    "start": "2023-08-19",
+    "end": "2023-08-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41319170-valtos-at-kyle-village-hall"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-41115186",
+    "venue": "Summerhall, Edinburgh, UK",
+    "start": "2023-08-22",
+    "end": "2023-08-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41115186-breabach-at-summerhall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41115187",
+    "venue": "Summerhall, Edinburgh, UK",
+    "start": "2023-08-23",
+    "end": "2023-08-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41115187-breabach-at-summerhall",
+      "https://www.songkick.com/concerts/41115192-breabach-at-summerhall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41285633",
+    "venue": "Dalian Grand Theatre, Dalian, China",
+    "start": "2023-08-25",
+    "end": "2023-08-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41285633-dallahan-at-dalian-grand-theatre"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41285638",
+    "venue": "Mudanjiang Grand Theater, Mudanjiang, China",
+    "start": "2023-08-27",
+    "end": "2023-08-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41285638-dallahan-at-mudanjiang-grand-theater"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41285640",
+    "venue": "Jilin Theater, Jilin, China",
+    "start": "2023-08-30",
+    "end": "2023-08-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41285640-dallahan-at-jilin-theater"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41251374",
+    "venue": "Culpeper Community Garden, London, UK",
+    "start": "2023-09-01",
+    "end": "2023-09-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41251374-project-smok-at-culpeper-community-garden"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-41216467",
+    "venue": "Hebei Arts Center, Shijiazhuang, China",
+    "start": "2023-09-01",
+    "end": "2023-09-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41216467-dallahan-at-hebei-arts-center"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40846503",
+    "venue": "Alhambra Theatre, Dunfermline, UK",
+    "start": "2023-09-02",
+    "end": "2023-09-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40846503-dougie-maclean-at-alhambra-theatre"
+    ],
+    "sets": {
+      "dougie-maclean": {
+        "act": "dougie-maclean"
+      }
+    }
+  },
+  {
+    "id": "gig-41285643",
+    "venue": "Hebei Arts Center, Shijiazhuang, China",
+    "start": "2023-09-03",
+    "end": "2023-09-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41285643-dallahan-at-hebei-arts-center"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40842097",
+    "venue": "Ropery Hall, Barton-upon-humber, UK",
+    "start": "2023-09-09",
+    "end": "2023-09-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842097-dallahan-at-ropery-hall"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41140073",
+    "venue": "Center Theatre at North Shore Center for the Performing Arts, Skokie, US",
+    "start": "2023-09-14",
+    "end": "2023-09-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41140073-skerryvore-at-center-theatre-at-north-shore-center-for-the-performing-arts"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40842103",
+    "venue": "Ceòl Cholasa, Colonsay, UK",
+    "start": "2023-09-14",
+    "end": "2023-09-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842103-dallahan-at-ceol-cholasa"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41225464",
+    "venue": "Midtown Brewing Company, Lansing, US",
+    "start": "2023-09-18",
+    "end": "2023-09-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41225464-skerryvore-at-midtown-brewing-company"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41354880",
+    "venue": "Aonach Mhacha, Armagh, UK",
+    "start": "2023-09-20",
+    "end": "2023-09-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41354880-flook-at-aonach-mhacha"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41151318",
+    "venue": "Cottiers Theatre, Glasgow, UK",
+    "start": "2023-09-20",
+    "end": "2023-09-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41151318-siobhan-miller-at-cottiers-theatre"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41117948",
+    "venue": "Cultúrlann Uí Chanáin, Derry, UK",
+    "start": "2023-09-21",
+    "end": "2023-09-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41117948-flook-at-culturlann-ui-chanain"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41185333",
+    "venue": "Kings Place, London, UK",
+    "start": "2023-09-21",
+    "end": "2023-09-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41185333-fara-at-kings-place"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-41257677",
+    "venue": "Las Portree, Portree, UK",
+    "start": "2023-09-21",
+    "end": "2023-09-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257677-siobhan-miller-at-las-portree"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41196403",
+    "venue": "Rochester Opera House, Rochester, US",
+    "start": "2023-09-22",
+    "end": "2023-09-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41196403-skerryvore-at-rochester-opera-house"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41319215",
+    "venue": "Sabhal Mòr Ostaig, Skye, UK",
+    "start": "2023-09-22",
+    "end": "2023-09-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41319215-valtos-at-sabhal-mor-ostaig"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-41117951",
+    "venue": "The Duncairn, Belfast, UK",
+    "start": "2023-09-22",
+    "end": "2023-09-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41117951-flook-at-duncairn"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41257673",
+    "venue": "The Tolbooth Stirling, Stirling, UK",
+    "start": "2023-09-22",
+    "end": "2023-09-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257673-siobhan-miller-at-tolbooth-stirling"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41233575",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2023-09-23",
+    "end": "2023-09-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41233575-an-dannsa-dub-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-41115329",
+    "venue": "Glems Hirsch, Metzingen, Germany",
+    "start": "2023-09-23",
+    "end": "2023-09-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41115329-breabach-at-glems-hirsch"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41196404",
+    "venue": "Opera House at Boothbay Harbor, Boothbay Harbor, US",
+    "start": "2023-09-23",
+    "end": "2023-09-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41196404-skerryvore-at-opera-house-at-boothbay-harbor"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41189428",
+    "venue": "Gaststätte Musikantebuckl, Oberotterbach, Bad Bergzabern, Germany",
+    "start": "2023-09-24",
+    "end": "2023-09-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41189428-breabach-at-gaststatte-musikantebuckl-oberotterbach"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41286701",
+    "venue": "High Dive, Seattle, US",
+    "start": "2023-09-26",
+    "end": "2023-09-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41286701-talisk-at-high-dive"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41189437",
+    "venue": "St.Barbara, Lichtenmtanne, Zwickau, Germany",
+    "start": "2023-09-26",
+    "end": "2023-09-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41189437-breabach-at-stbarbara-lichtenmtanne"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41177415",
+    "venue": "Zehntscheuer, Ravensburg, Germany",
+    "start": "2023-09-27",
+    "end": "2023-09-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41177415-breabach-at-zehntscheuer"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41155256",
+    "venue": "Brudenell Social Club, Leeds, UK",
+    "start": "2023-09-28",
+    "end": "2023-09-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41155256-skipinnish-at-brudenell-social-club"
+    ],
+    "sets": {
+      "skipinnish": {
+        "act": "skipinnish"
+      }
+    }
+  },
+  {
+    "id": "gig-41244023",
+    "venue": "BürgerBahnhof, Wuppertal, Germany",
+    "start": "2023-09-28",
+    "end": "2023-09-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41244023-breabach-at-burgerbahnhof"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41257670",
+    "venue": "Crail Folk Club, Crail, UK",
+    "start": "2023-09-28",
+    "end": "2023-09-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257670-siobhan-miller-at-crail-folk-club"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41189421",
+    "venue": "Ev.-Luth. St. Nikolaikirche, Elmshorn, Germany",
+    "start": "2023-09-29",
+    "end": "2023-09-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41189421-breabach-at-evluth-st-nikolaikirche"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41284911",
+    "venue": "Neue Schmiede, Bielefeld, Germany",
+    "start": "2023-09-29",
+    "end": "2023-09-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41284911-flook-at-neue-schmiede"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41179742",
+    "venue": "The Freight, Berkeley, US",
+    "start": "2023-09-29",
+    "end": "2023-09-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41179742-talisk-at-freight"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41257660",
+    "venue": "The Barn, Banchory, UK",
+    "start": "2023-09-30",
+    "end": "2023-09-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257660-siobhan-miller-at-barn"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41243368",
+    "venue": "Zehntstadel, Leipheim, Germany",
+    "start": "2023-10-01",
+    "end": "2023-10-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41243368-ancora-at-zehntstadel"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41260849",
+    "venue": "360° Gasometer, Pforzheim, Germany",
+    "start": "2023-10-03",
+    "end": "2023-10-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41260849-flook-at-360deg-gasometer"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41354899",
+    "venue": "Löwensaal, Hohenems, Austria",
+    "start": "2023-10-04",
+    "end": "2023-10-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41354899-flook-at-lowensaal"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41457906",
+    "venue": "Crystal, Bilbao, Spain",
+    "start": "2023-10-05",
+    "end": "2023-10-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41457906-baiuca-at-crystal"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-41185607",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2023-10-05",
+    "end": "2023-10-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41185607-siobhan-miller-at-greystones"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41268076",
+    "venue": "Port Hawkesbury Civic Centre, Port Hawkesbury, Canada",
+    "start": "2023-10-06",
+    "end": "2023-10-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41268076-heather-rankin-at-port-hawkesbury-civic-centre"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-41245725",
+    "venue": "St Margaret's, Braemar, Aberdeen, UK",
+    "start": "2023-10-06",
+    "end": "2023-10-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41245725-kinnaris-q-at-st-margarets-braemar"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-41150827",
+    "venue": "West End Centre, Aldershot, UK",
+    "start": "2023-10-06",
+    "end": "2023-10-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41150827-siobhan-miller-at-west-end-centre"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41042533",
+    "venue": "Haymarket Theatre, Basingstoke, UK",
+    "start": "2023-10-07",
+    "end": "2023-10-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41042533-skipinnish-at-haymarket-theatre"
+    ],
+    "sets": {
+      "skipinnish": {
+        "act": "skipinnish"
+      }
+    }
+  },
+  {
+    "id": "gig-41212306",
+    "venue": "Hepworth Village Hall, Holmfirth, UK",
+    "start": "2023-10-07",
+    "end": "2023-10-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41212306-siobhan-miller-at-hepworth-village-hall"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41073961",
+    "venue": "Kulturhaus Schwanen, Waiblingen, Germany",
+    "start": "2023-10-07",
+    "end": "2023-10-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41073961-gudrun-walther-and-jurgen-treyz-at-kulturhaus-schwanen"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41150401",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2023-10-08",
+    "end": "2023-10-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41150401-siobhan-miller-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41257652",
+    "venue": "Theatre Severn, Shrewsbury, UK",
+    "start": "2023-10-09",
+    "end": "2023-10-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257652-siobhan-miller-at-theatre-severn"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41257649",
+    "venue": "The Stables, Wavendon, Milton Keynes, UK",
+    "start": "2023-10-10",
+    "end": "2023-10-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257649-siobhan-miller-at-stables-wavendon"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41268897",
+    "venue": "Dolans Warehouse, Limerick, Ireland",
+    "start": "2023-10-11",
+    "end": "2023-10-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41268897-talisk-at-dolans-warehouse"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41257647",
+    "venue": "The Fleece Inn, Bretforton, UK",
+    "start": "2023-10-11",
+    "end": "2023-10-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257647-siobhan-miller-at-fleece-inn"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41257646",
+    "venue": "Otley Courthouse, Otley, UK",
+    "start": "2023-10-12",
+    "end": "2023-10-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257646-siobhan-miller-at-otley-courthouse"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41270541",
+    "venue": "Paisley Town Hall, Paisley, UK",
+    "start": "2023-10-13",
+    "end": "2023-10-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41270541-breabach-at-paisley-town-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41257641",
+    "venue": "Victoria Hall, Settle, UK",
+    "start": "2023-10-13",
+    "end": "2023-10-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257641-siobhan-miller-at-victoria-hall"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41257635",
+    "venue": "Gosforth Civic Theatre, Newcastle Upon Tyne, UK",
+    "start": "2023-10-14",
+    "end": "2023-10-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41257635-siobhan-miller-at-gosforth-civic-theatre"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-40842121",
+    "venue": "Boulevard Theater, Dresden, Germany",
+    "start": "2023-10-17",
+    "end": "2023-10-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842121-dallahan-at-boulevard-theater"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41319219",
+    "venue": "The Bungalow, Paisley, UK",
+    "start": "2023-10-18",
+    "end": "2023-10-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41319219-valtos-at-bungalow"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-40735880",
+    "venue": "Vogtlandhalle Greiz, Greiz, Germany",
+    "start": "2023-10-18",
+    "end": "2023-10-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40735880-dallahan-at-vogtlandhalle-greiz"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40842131",
+    "venue": "Stadtsaal, Mühldorf, Germany",
+    "start": "2023-10-19",
+    "end": "2023-10-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842131-dallahan-at-stadtsaal"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41474071",
+    "venue": "Fiery Bird Venue, Woking, UK",
+    "start": "2023-10-20",
+    "end": "2023-10-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41474071-imar-at-fiery-bird-venue"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40842132",
+    "venue": "Stadthalle Germering, Munich, Germany",
+    "start": "2023-10-20",
+    "end": "2023-10-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842132-dallahan-at-stadthalle-germering"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41462013",
+    "venue": "Ashcroft Arts Centre, Fareham, UK",
+    "start": "2023-10-21",
+    "end": "2023-10-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41462013-imar-at-ashcroft-arts-centre"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-41473749",
+    "venue": "Bunillidh Social Club, Helmsdale, UK",
+    "start": "2023-10-21",
+    "end": "2023-10-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41473749-gnoss-at-bunillidh-social-club"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41180757",
+    "venue": "Paisley Town Hall, Paisley, UK",
+    "start": "2023-10-21",
+    "end": "2023-10-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41180757-niteworks-at-paisley-town-hall"
+    ],
+    "sets": {
+      "3489411-niteworks": {
+        "act": "3489411-niteworks"
+      },
+      "dlu": {
+        "act": "dlu"
+      }
+    }
+  },
+  {
+    "id": "gig-40842133",
+    "venue": "Parktheater im Kurhaus Göggingen, Augsburg, Germany",
+    "start": "2023-10-21",
+    "end": "2023-10-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842133-dallahan-at-parktheater-im-kurhaus-goggingen"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40899334",
+    "venue": "Konzerthaus, Ravensburg, Germany",
+    "start": "2023-10-22",
+    "end": "2023-10-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40899334-dallahan-at-konzerthaus"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41274780",
+    "venue": "Las Portree, Portree, UK",
+    "start": "2023-10-22",
+    "end": "2023-10-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41274780-gnoss-at-las-portree"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41345711",
+    "venue": "Live Room, Caroline Social Club, Shipley, UK",
+    "start": "2023-10-22",
+    "end": "2023-10-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41345711-imar-at-live-room-caroline-social-club"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-41474074",
+    "venue": "Ropery Hall, Barton-upon-humber, UK",
+    "start": "2023-10-23",
+    "end": "2023-10-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41474074-imar-at-ropery-hall"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40842135",
+    "venue": "Stadttheater Fürth, Fürth, Germany",
+    "start": "2023-10-23",
+    "end": "2023-10-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842135-dallahan-at-stadttheater-furth"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-40710828",
+    "venue": "Theaterhaus, Stuttgart, Germany",
+    "start": "2023-10-24",
+    "end": "2023-10-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40710828-dallahan-at-theaterhaus"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41474080",
+    "venue": "Theatre Severn, Shrewsbury, UK",
+    "start": "2023-10-24",
+    "end": "2023-10-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41474080-imar-at-theatre-severn"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40842141",
+    "venue": "Bürgerhaus Unterföhring, Munich, Germany",
+    "start": "2023-10-25",
+    "end": "2023-10-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842141-dallahan-at-burgerhaus-unterfohring"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41474083",
+    "venue": "The Fleece Inn, Bretforton, UK",
+    "start": "2023-10-25",
+    "end": "2023-10-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41474083-imar-at-fleece-inn"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-41239783",
+    "venue": "Chidham & Hambrook Village Hall, Chichester, UK",
+    "start": "2023-10-26",
+    "end": "2023-10-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41239783-gnoss-at-chidham-and-hambrook-village-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41270525",
+    "venue": "Nailsea Tithe Barn, Nailsea, UK",
+    "start": "2023-10-26",
+    "end": "2023-10-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41270525-breabach-at-nailsea-tithe-barn"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40842143",
+    "venue": "Stadtsaal - Wilatrium, Wil, Switzerland",
+    "start": "2023-10-26",
+    "end": "2023-10-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842143-dallahan-at-stadtsaal-wilatrium"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41474087",
+    "venue": "Trinity Theatre, Tunbridge Wells, UK",
+    "start": "2023-10-26",
+    "end": "2023-10-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41474087-imar-at-trinity-theatre"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-40842144",
+    "venue": "Kultur- & Kongresszentrum Luzern (KKL), Luzern, Switzerland",
+    "start": "2023-10-27",
+    "end": "2023-10-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842144-dallahan-at-kultur-and-kongresszentrum-luzern"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41474089",
+    "venue": "Settle Parish Church, Settle, UK",
+    "start": "2023-10-27",
+    "end": "2023-10-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41474089-imar-at-settle-parish-church"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-41271336",
+    "venue": "The Arc, Winchester, UK",
+    "start": "2023-10-27",
+    "end": "2023-10-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41271336-gnoss-at-arc"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40946211",
+    "venue": "The Glasshouse International Centre for Music, Gateshead, UK",
+    "start": "2023-10-27",
+    "end": "2023-10-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40946211-skipinnish-at-glasshouse-international-centre-for-music"
+    ],
+    "sets": {
+      "skipinnish": {
+        "act": "skipinnish"
+      }
+    }
+  },
+  {
+    "id": "gig-41244031",
+    "venue": "Wiltshire Music Centre, Bradford-on-Avon, UK",
+    "start": "2023-10-27",
+    "end": "2023-10-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41244031-breabach-at-wiltshire-music-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41270529",
+    "venue": "Borough Theatre, Abergavenny, UK",
+    "start": "2023-10-28",
+    "end": "2023-10-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41270529-breabach-at-borough-theatre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41319222",
+    "venue": "Broadford Hall, Broadford, UK",
+    "start": "2023-10-28",
+    "end": "2023-10-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41319222-valtos-at-broadford-hall"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-40842145",
+    "venue": "Unionsaal, Volkshaus, Basel, Switzerland",
+    "start": "2023-10-28",
+    "end": "2023-10-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842145-dallahan-at-unionsaal-volkshaus"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41271341",
+    "venue": "West End Centre, Aldershot, UK",
+    "start": "2023-10-28",
+    "end": "2023-10-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41271341-gnoss-at-west-end-centre"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40842146",
+    "venue": "La Poste, Visp, Switzerland",
+    "start": "2023-10-29",
+    "end": "2023-10-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842146-dallahan-at-la-poste"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41271346",
+    "venue": "Temperance, Leamington Spa, UK",
+    "start": "2023-10-29",
+    "end": "2023-10-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41271346-gnoss-at-temperance"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41189409",
+    "venue": "Theatre Severn, Shrewsbury, UK",
+    "start": "2023-10-29",
+    "end": "2023-10-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41189409-breabach-at-theatre-severn"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41278086",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2023-10-30",
+    "end": "2023-10-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41278086-breabach-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41270527",
+    "venue": "The North Wall Arts Centre, Oxford, UK",
+    "start": "2023-10-31",
+    "end": "2023-10-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41270527-breabach-at-north-wall-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-40842147",
+    "venue": "kultBOX in der bigBOX Allgäu, Kempten, Germany",
+    "start": "2023-10-31",
+    "end": "2023-10-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842147-dallahan-at-kultbox-in-der-bigbox-allgau"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41292882",
+    "venue": "Butterworth Hall, Warwick Arts Centre, Coventry, UK",
+    "start": "2023-11-01",
+    "end": "2023-11-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41292882-breabach-at-butterworth-hall-warwick-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41304116",
+    "venue": "Gardyne Theatre, Dundee, UK",
+    "start": "2023-11-01",
+    "end": "2023-11-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41304116-tide-lines-at-gardyne-theatre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41336258",
+    "venue": "Marigold Cultural Centre, Truro, Canada",
+    "start": "2023-11-01",
+    "end": "2023-11-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336258-east-pointers-at-marigold-cultural-centre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40728773",
+    "venue": "Frankfurter Hof, Mainz, Germany",
+    "start": "2023-11-02",
+    "end": "2023-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40728773-dallahan-at-frankfurter-hof"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41185387",
+    "venue": "Kings Place, London, UK",
+    "start": "2023-11-02",
+    "end": "2023-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41185387-breabach-at-kings-place"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-41336263",
+    "venue": "Light House Arts Centre, Halifax, Canada",
+    "start": "2023-11-02",
+    "end": "2023-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336263-east-pointers-at-light-house-arts-centre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-41304112",
+    "venue": "Perth Theatre, Perth, UK",
+    "start": "2023-11-02",
+    "end": "2023-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41304112-tide-lines-at-perth-theatre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41209312",
+    "venue": "The Tolbooth Stirling, Stirling, UK",
+    "start": "2023-11-02",
+    "end": "2023-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41209312-gnoss-at-tolbooth-stirling"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-40842151",
+    "venue": "Capitol Mannheim, Mannheim, Germany",
+    "start": "2023-11-03",
+    "end": "2023-11-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842151-dallahan-at-capitol-mannheim"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41411455",
+    "venue": "Chapel Arts Centre, Bath, UK",
+    "start": "2023-11-03",
+    "end": "2023-11-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41411455-project-smok-at-chapel-arts-centre"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-41304154",
+    "venue": "The Barn, Banchory, UK",
+    "start": "2023-11-03",
+    "end": "2023-11-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41304154-tide-lines-at-barn"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41336270",
+    "venue": "Théâtre Capitol Theatre, Moncton, Canada",
+    "start": "2023-11-03",
+    "end": "2023-11-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336270-east-pointers-at-theatre-capitol-theatre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-41271530",
+    "venue": "Crathes Public Hall, Banchory, UK",
+    "start": "2023-11-04",
+    "end": "2023-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41271530-gnoss-at-crathes-public-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-41363003",
+    "venue": "Hootananny, Brixton, UK",
+    "start": "2023-11-04",
+    "end": "2023-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41363003-project-smok-at-hootananny"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-41336279",
+    "venue": "Imperial Theatre, Saint John, Canada",
+    "start": "2023-11-04",
+    "end": "2023-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336279-east-pointers-at-imperial-theatre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40735881",
+    "venue": "Konzerthaus, Karlsruhe, Germany",
+    "start": "2023-11-04",
+    "end": "2023-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40735881-dallahan-at-konzerthaus"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41304129",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2023-11-04",
+    "end": "2023-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41304129-tide-lines-at-universal-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41460820",
+    "venue": "C., Hoofddorp, Netherlands",
+    "start": "2023-11-05",
+    "end": "2023-11-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460820-skerryvore-at-c"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41336284",
+    "venue": "Fredericton Playhouse, Fredericton, Canada",
+    "start": "2023-11-05",
+    "end": "2023-11-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336284-east-pointers-at-fredericton-playhouse"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40842153",
+    "venue": "Otto-Flick-Halle, Kreuztal, Germany",
+    "start": "2023-11-05",
+    "end": "2023-11-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842153-dallahan-at-ottoflickhalle"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41322660",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2023-11-05",
+    "end": "2023-11-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41322660-duncan-chisholm-at-queens-hall"
+    ],
+    "sets": {
+      "duncan-chisholm": {
+        "act": "duncan-chisholm"
+      }
+    }
+  },
+  {
+    "id": "gig-41460824",
+    "venue": "Café de Cactus, Hengelo, Netherlands",
+    "start": "2023-11-06",
+    "end": "2023-11-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460824-skerryvore-at-cafe-de-cactus"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40761090",
+    "venue": "Savoy Theater, Düsseldorf, Germany",
+    "start": "2023-11-07",
+    "end": "2023-11-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40761090-dallahan-at-savoy-theater"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41534156",
+    "venue": "Eden Court Theatre, Inverness, UK",
+    "start": "2023-11-08",
+    "end": "2023-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41534156-tide-lines-at-eden-court-theatre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40842157",
+    "venue": "Kulturzentrum Kammgarn, Kaiserslautern, Germany",
+    "start": "2023-11-08",
+    "end": "2023-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842157-dallahan-at-kulturzentrum-kammgarn"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41460828",
+    "venue": "Sønderborghus, Sønderborg, Denmark",
+    "start": "2023-11-08",
+    "end": "2023-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460828-skerryvore-at-sonderborghus"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41336693",
+    "venue": "The Grad Club, Kingston, Canada",
+    "start": "2023-11-08",
+    "end": "2023-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336693-east-pointers-at-grad-club"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-41252737",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2023-11-09",
+    "end": "2023-11-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41252737-blazin-fiddles-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-41460830",
+    "venue": "Hotel Dalgas, Brande, Denmark",
+    "start": "2023-11-09",
+    "end": "2023-11-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460830-skerryvore-at-hotel-dalgas"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40842161",
+    "venue": "Stadthalle Delbrück, Paderborn, Germany",
+    "start": "2023-11-09",
+    "end": "2023-11-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842161-dallahan-at-stadthalle-delbruck"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41304142",
+    "venue": "Tivoli Theatre, Aberdeen, UK",
+    "start": "2023-11-09",
+    "end": "2023-11-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41304142-tide-lines-at-tivoli-theatre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40842163",
+    "venue": "Festhalle Viersen, Viersen, Germany",
+    "start": "2023-11-10",
+    "end": "2023-11-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842163-dallahan-at-festhalle-viersen"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41460833",
+    "venue": "Fuglsøcentret, Knebel, Denmark",
+    "start": "2023-11-10",
+    "end": "2023-11-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460833-skerryvore-at-fuglsocentret"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41336680",
+    "venue": "Rivoli Toronto, Toronto, Canada",
+    "start": "2023-11-10",
+    "end": "2023-11-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336680-east-pointers-at-rivoli-toronto"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-41304167",
+    "venue": "Troon Concert Hall, Troon, UK",
+    "start": "2023-11-10",
+    "end": "2023-11-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41304167-tide-lines-at-troon-concert-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-40842165",
+    "venue": "Lokschuppen, Bebra, Germany",
+    "start": "2023-11-11",
+    "end": "2023-11-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842165-dallahan-at-lokschuppen"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41304133",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2023-11-11",
+    "end": "2023-11-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41304133-tide-lines-at-queens-hall",
+      "https://www.songkick.com/concerts/41327650-tide-lines-at-queens-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41367945",
+    "venue": "Rivoli Toronto, Toronto, Canada",
+    "start": "2023-11-11",
+    "end": "2023-11-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41367945-east-pointers-at-rivoli-toronto"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-41460835",
+    "venue": "Taastrup Teater & Musikhus, Taastrup, Denmark",
+    "start": "2023-11-11",
+    "end": "2023-11-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460835-skerryvore-at-taastrup-teater-and-musikhus"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41460837",
+    "venue": "Godset, Kolding, Denmark",
+    "start": "2023-11-12",
+    "end": "2023-11-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460837-skerryvore-at-godset"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41336567",
+    "venue": "Royal City Mission, Guelph, Canada",
+    "start": "2023-11-12",
+    "end": "2023-11-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336567-east-pointers-at-royal-city-mission"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40842166",
+    "venue": "Stadttheater Herford, Herford, Germany",
+    "start": "2023-11-12",
+    "end": "2023-11-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842166-dallahan-at-stadttheater-herford"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41336698",
+    "venue": "Aeolian Hall, London, Canada",
+    "start": "2023-11-13",
+    "end": "2023-11-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41336698-east-pointers-at-aeolian-hall"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40842168",
+    "venue": "Gewandhaus Leipzig, Leipzig, Germany",
+    "start": "2023-11-14",
+    "end": "2023-11-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842168-dallahan-at-gewandhaus-leipzig"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41117957",
+    "venue": "Redgrave Theatre, Bristol, UK",
+    "start": "2023-11-15",
+    "end": "2023-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41117957-flook-at-redgrave-theatre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-40993089",
+    "venue": "Wilhelm Bendow Theater, Einbeck, Germany",
+    "start": "2023-11-15",
+    "end": "2023-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40993089-briste-at-wilhelm-bendow-theater"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41354907",
+    "venue": "Dartington Hall, Dartington, UK",
+    "start": "2023-11-16",
+    "end": "2023-11-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41354907-flook-at-dartington-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-40842170",
+    "venue": "Nikolaikirche, Rostock, Germany",
+    "start": "2023-11-16",
+    "end": "2023-11-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842170-dallahan-at-nikolaikirche"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41237206",
+    "venue": "Redgrave Theatre, Bristol, UK",
+    "start": "2023-11-16",
+    "end": "2023-11-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41237206-blazin-fiddles-at-redgrave-theatre"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-40878052",
+    "venue": "Academy 2, Manchester, UK",
+    "start": "2023-11-17",
+    "end": "2023-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40878052-skerryvore-at-academy-2"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41117960",
+    "venue": "Corfe Mullen Village Hall, Wimborne, UK",
+    "start": "2023-11-17",
+    "end": "2023-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41117960-flook-at-corfe-mullen-village-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41014317",
+    "venue": "Loch Leven Community Campus, Kinross, UK",
+    "start": "2023-11-17",
+    "end": "2023-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41014317-siobhan-miller-at-loch-leven-community-campus"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-40842177",
+    "venue": "Passionskirche Kreuzberg, Berlin, Germany",
+    "start": "2023-11-17",
+    "end": "2023-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842177-dallahan-at-passionskirche-kreuzberg"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41297660",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2023-11-17",
+    "end": "2023-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41297660-peatbog-faeries-at-universal-hall"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-40877894",
+    "venue": "Boiler Shop, Newcastle Upon Tyne, UK",
+    "start": "2023-11-18",
+    "end": "2023-11-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40877894-skerryvore-at-boiler-shop"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41111973",
+    "venue": "David Hall, South Petherton, UK",
+    "start": "2023-11-18",
+    "end": "2023-11-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41111973-flook-at-david-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-40842181",
+    "venue": "Hamburg - Fabrik, Hamburg, Germany",
+    "start": "2023-11-18",
+    "end": "2023-11-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842181-dallahan-at-hamburg-fabrik"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41160644",
+    "venue": "Foundry, Sheffield, UK",
+    "start": "2023-11-19",
+    "end": "2023-11-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41160644-skerryvore-at-foundry"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40842186",
+    "venue": "Kulturzentrum Pavillon, Hannover, Germany",
+    "start": "2023-11-19",
+    "end": "2023-11-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842186-dallahan-at-kulturzentrum-pavillon"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41354911",
+    "venue": "Royal Birmingham Conservatoire, Birmingham, UK",
+    "start": "2023-11-19",
+    "end": "2023-11-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41354911-flook-at-royal-birmingham-conservatoire"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41460847",
+    "venue": "APEX BURY, Bury Saint Edmunds, UK",
+    "start": "2023-11-20",
+    "end": "2023-11-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460847-skerryvore-at-apex-bury"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41351110",
+    "venue": "The Crescent, York, UK",
+    "start": "2023-11-20",
+    "end": "2023-11-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41351110-talisk-at-crescent"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40842197",
+    "venue": "Empore Buchholz, Buchholz in der Nordheide, Germany",
+    "start": "2023-11-21",
+    "end": "2023-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842197-dallahan-at-empore-buchholz"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41117962",
+    "venue": "St David's Hall, Cardiff, UK",
+    "start": "2023-11-21",
+    "end": "2023-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41117962-flook-at-st-davids-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-41084036",
+    "venue": "The Factory Live, Worthing, UK",
+    "start": "2023-11-21",
+    "end": "2023-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41084036-skerryvore-at-factory-live"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41117963",
+    "venue": "Djanogly Theatre, Lakeside Arts Centre, Nottingham, UK",
+    "start": "2023-11-22",
+    "end": "2023-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41117963-flook-at-djanogly-theatre-lakeside-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-40842201",
+    "venue": "Großer Saal, Theater Wolfsburg, Wolfsburg, Germany",
+    "start": "2023-11-22",
+    "end": "2023-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842201-dallahan-at-grosser-saal-theater-wolfsburg"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41460852",
+    "venue": "Gulbenkian Arts Centre, Canterbury, UK",
+    "start": "2023-11-22",
+    "end": "2023-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460852-skerryvore-at-gulbenkian-arts-centre"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41314078",
+    "venue": "The Garage, London, UK",
+    "start": "2023-11-22",
+    "end": "2023-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41314078-talisk-at-garage"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-40877893",
+    "venue": "Islington Assembly Hall, London, UK",
+    "start": "2023-11-23",
+    "end": "2023-11-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40877893-skerryvore-at-islington-assembly-hall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-40842208",
+    "venue": "Music Hall Worpswede e.V, Worpswede, Germany",
+    "start": "2023-11-23",
+    "end": "2023-11-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842208-dallahan-at-music-hall-worpswede-ev"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41309442",
+    "venue": "The Corporation, Sheffield, UK",
+    "start": "2023-11-23",
+    "end": "2023-11-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41309442-talisk-at-corporation"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41124039",
+    "venue": "The Met, Bury, UK",
+    "start": "2023-11-23",
+    "end": "2023-11-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41124039-flook-at-met"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-40842213",
+    "venue": "Konzertkirche Neubrandenburg, Neubrandenburg, Germany",
+    "start": "2023-11-24",
+    "end": "2023-11-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40842213-dallahan-at-konzertkirche-neubrandenburg"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-41083464",
+    "venue": "Malzhaus, Plauen, Germany",
+    "start": "2023-11-24",
+    "end": "2023-11-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41083464-siobhan-miller-at-malzhaus"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41460858",
+    "venue": "Sqaure Chapel, Halifax, UK",
+    "start": "2023-11-24",
+    "end": "2023-11-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460858-skerryvore-at-sqaure-chapel"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41314201",
+    "venue": "The Live Rooms, Chester, UK",
+    "start": "2023-11-24",
+    "end": "2023-11-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41314201-talisk-at-live-rooms"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41460870",
+    "venue": "Bridlington Spa, Bridlington, UK",
+    "start": "2023-11-25",
+    "end": "2023-11-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460870-skerryvore-at-bridlington-spa"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41390766",
+    "venue": "Fiery Bird Venue, Woking, UK",
+    "start": "2023-11-26",
+    "end": "2023-11-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41390766-talisk-at-fiery-bird-venue"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41467483",
+    "venue": "Gimle, Roskilde, Denmark",
+    "start": "2023-11-26",
+    "end": "2023-11-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41467483-kinnaris-q-at-gimle"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-41339170",
+    "venue": "Exeter Phoenix, Exeter, UK",
+    "start": "2023-11-27",
+    "end": "2023-11-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41339170-talisk-at-exeter-phoenix"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41314231",
+    "venue": "Wylam Brewery, Newcastle Upon Tyne, UK",
+    "start": "2023-11-28",
+    "end": "2023-11-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41314231-talisk-at-wylam-brewery"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41249757",
+    "venue": "Cassiopeia, Berlin, Germany",
+    "start": "2023-11-30",
+    "end": "2023-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41249757-tide-lines-at-cassiopeia"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41244472",
+    "venue": "King Tut's Wah Wah Hut, Glasgow, UK",
+    "start": "2023-11-30",
+    "end": "2023-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41244472-admiral-fallow-at-king-tuts-wah-wah-hut"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-41249739",
+    "venue": "Kulturspeicher, Leer, Germany",
+    "start": "2023-11-30",
+    "end": "2023-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41249739-siobhan-miller-at-kulturspeicher"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41264705",
+    "venue": "Maschinenhaus, Berlin, Germany",
+    "start": "2023-11-30",
+    "end": "2023-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41264705-talisk-at-maschinenhaus"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41483754",
+    "venue": "Oran Mor, Glasgow, UK",
+    "start": "2023-11-30",
+    "end": "2023-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41483754-shooglenifty-at-oran-mor"
+    ],
+    "sets": {
+      "393213-shooglenifty": {
+        "act": "393213-shooglenifty"
+      }
+    }
+  },
+  {
+    "id": "gig-41250423",
+    "venue": "Kampnagel, Hamburg, Germany",
+    "start": "2023-12-01",
+    "end": "2023-12-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41250423-tide-lines-at-kampnagel"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41244341",
+    "venue": "King Tut's Wah Wah Hut, Glasgow, UK",
+    "start": "2023-12-01",
+    "end": "2023-12-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41244341-admiral-fallow-at-king-tuts-wah-wah-hut"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-41168514",
+    "venue": "Mennonitenkirche Norden, Norden, Germany",
+    "start": "2023-12-01",
+    "end": "2023-12-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168514-siobhan-miller-at-mennonitenkirche-norden"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41572179",
+    "venue": "Strathpeffer Pavilion, Strathpeffer, UK",
+    "start": "2023-12-01",
+    "end": "2023-12-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41572179-trail-west-at-strathpeffer-pavilion"
+    ],
+    "sets": {
+      "8836504-trail-west": {
+        "act": "8836504-trail-west"
+      }
+    }
+  },
+  {
+    "id": "gig-41249740",
+    "venue": "Haxtumer Speicher, Aurich, Germany",
+    "start": "2023-12-02",
+    "end": "2023-12-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41249740-siobhan-miller-at-haxtumer-speicher"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-41481318",
+    "venue": "Upstairs Inverness, Inverness, UK",
+    "start": "2023-12-02",
+    "end": "2023-12-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41481318-lili-chan-at-upstairs-inverness"
+    ],
+    "sets": {
+      "ros-t": {
+        "act": "ros-t"
+      }
+    }
+  },
+  {
+    "id": "gig-41349825",
+    "venue": "Paradiso, Amsterdam, Netherlands",
+    "start": "2023-12-03",
+    "end": "2023-12-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41349825-tide-lines-at-paradiso"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41246640",
+    "venue": "Merleyn, Nijmegen, Netherlands",
+    "start": "2023-12-04",
+    "end": "2023-12-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41246640-tide-lines-at-merleyn"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41168752",
+    "venue": "Manchester Academy, Manchester, UK",
+    "start": "2023-12-06",
+    "end": "2023-12-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168752-gogol-bordello-at-manchester-academy"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41260851",
+    "venue": "MASH Cambridge, Cambridge, UK",
+    "start": "2023-12-07",
+    "end": "2023-12-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41260851-tide-lines-at-mash-cambridge"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41168754",
+    "venue": "NX Newcastle, Newcastle Upon Tyne, UK",
+    "start": "2023-12-07",
+    "end": "2023-12-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168754-gogol-bordello-at-nx-newcastle"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-40996855",
+    "venue": "Inverness Leisure Centre, Inverness, UK",
+    "start": "2023-12-08",
+    "end": "2023-12-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40996855-skerryvore-at-inverness-leisure-centre"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41014362",
+    "venue": "Loch Leven Community Campus, Kinross, UK",
+    "start": "2023-12-08",
+    "end": "2023-12-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41014362-dougie-maclean-at-loch-leven-community-campus"
+    ],
+    "sets": {
+      "dougie-maclean": {
+        "act": "dougie-maclean"
+      }
+    }
+  },
+  {
+    "id": "gig-41168753",
+    "venue": "O2 Institute Birmingham, Digbeth, UK",
+    "start": "2023-12-08",
+    "end": "2023-12-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168753-gogol-bordello-at-o2-institute-birmingham"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41260852",
+    "venue": "The Bullingdon, Oxford, UK",
+    "start": "2023-12-08",
+    "end": "2023-12-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41260852-tide-lines-at-bullingdon"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41218992",
+    "venue": "The Lemon Tree, Aberdeen, UK",
+    "start": "2023-12-08",
+    "end": "2023-12-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41218992-talisk-at-lemon-tree"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41237279",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2023-12-09",
+    "end": "2023-12-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41237279-tide-lines-at-brewery-arts-centre",
+      "https://www.songkick.com/concerts/41264878-tide-lines-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-41168748",
+    "venue": "Nottingham Rock City, Nottingham, UK",
+    "start": "2023-12-09",
+    "end": "2023-12-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168748-gogol-bordello-at-nottingham-rock-city"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41168749",
+    "venue": "O2 Academy Bristol, Bristol, UK",
+    "start": "2023-12-12",
+    "end": "2023-12-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168749-gogol-bordello-at-o2-academy-bristol"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41168750",
+    "venue": "O2 Forum Kentish Town, Kentish Town, UK",
+    "start": "2023-12-14",
+    "end": "2023-12-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168750-gogol-bordello-at-o2-forum-kentish-town"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41314230",
+    "venue": "Old Fire Station, Carlisle, UK",
+    "start": "2023-12-14",
+    "end": "2023-12-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41314230-talisk-at-old-fire-station"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41436491",
+    "venue": "The Lady Hampshire, Sydney, Australia",
+    "start": "2023-12-14",
+    "end": "2023-12-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41436491-school-night-at-lady-hampshire"
+    ],
+    "sets": {
+      "related-lau": {
+        "act": "related-lau"
+      }
+    }
+  },
+  {
+    "id": "gig-41365185",
+    "venue": "Beat Generator, Dundee, UK",
+    "start": "2023-12-15",
+    "end": "2023-12-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41365185-talisk-at-beat-generator"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41565050",
+    "venue": "Bomba, Exeter, UK",
+    "start": "2023-12-15",
+    "end": "2023-12-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41565050-an-dannsa-dub-at-bomba"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-41168751",
+    "venue": "Great Hall, Cardiff University Students' Union, Cardiff, UK",
+    "start": "2023-12-15",
+    "end": "2023-12-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168751-gogol-bordello-at-great-hall-cardiff-university-students-union"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41168782",
+    "venue": "CHALK, Brighton, UK",
+    "start": "2023-12-16",
+    "end": "2023-12-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41168782-gogol-bordello-at-chalk"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41393182",
+    "venue": "Confederation Centre of the Arts, Charlottetown, Canada",
+    "start": "2023-12-16",
+    "end": "2023-12-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41393182-east-pointers-at-confederation-centre-of-the-arts"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-40766523",
+    "venue": "O2 Academy Glasgow, Glasgow, UK",
+    "start": "2023-12-16",
+    "end": "2023-12-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40766523-elephant-sessions-at-o2-academy-glasgow"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-41365175",
+    "venue": "Strathpeffer Pavilion, Strathpeffer, UK",
+    "start": "2023-12-16",
+    "end": "2023-12-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41365175-talisk-at-strathpeffer-pavilion"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-41565077",
+    "venue": "The Tree House, Frome, UK",
+    "start": "2023-12-17",
+    "end": "2023-12-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41565077-an-dannsa-dub-at-tree-house"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-41547378",
+    "venue": "Astley Hall Arisaig, Mallaig, UK",
+    "start": "2023-12-27",
+    "end": "2023-12-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41547378-valtos-at-astley-hall-arisaig"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-40942733",
+    "venue": "O2 Academy Edinburgh, Edinburgh, UK",
+    "start": "2023-12-29",
+    "end": "2023-12-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/40942733-skerryvore-at-o2-academy-edinburgh"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-41460877",
+    "venue": "Aberdeen Music Hall, Aberdeen, UK",
+    "start": "2023-12-30",
+    "end": "2023-12-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41460877-skerryvore-at-aberdeen-music-hall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  }
+]
