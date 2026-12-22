@@ -735,6 +735,82 @@
     "Ballinluig": [
       56.65,
       -3.67
+    ],
+    "Fürstenfeldbruck": [
+      48.17074,
+      11.24689
+    ],
+    "Neustadt am Rübenberge": [
+      52.50235,
+      9.46266
+    ],
+    "Bury Saint Edmunds": [
+      52.24596,
+      0.70906
+    ],
+    "Philadelphia, PA": [
+      39.94335,
+      -75.14934
+    ],
+    "Portland, OR": [
+      45.51945,
+      -122.67629
+    ],
+    "Lindau": [
+      47.55137,
+      9.72282
+    ],
+    "Ludwigsburg": [
+      48.89548,
+      9.19367
+    ],
+    "Hohenems": [
+      47.3632,
+      9.6895
+    ],
+    "Kirkland, WA": [
+      47.68,
+      -122.2
+    ],
+    "Vashon, WA": [
+      47.43,
+      -122.46
+    ],
+    "Loveland, CO": [
+      40.4,
+      -105.07
+    ],
+    "Tabernash, CO": [
+      39.99,
+      -105.84
+    ],
+    "Colorado Springs, CO": [
+      38.89,
+      -104.8
+    ],
+    "St Paul, MN": [
+      44.96,
+      -93.18
+    ],
+    "Cobargo, NSW": [
+      -36.39,
+      149.89
+    ],
+    "Ballarat, VIC": [
+      -37.56,
+      143.85
+    ],
+    "Dornoch": [
+      57.88,
+      -4.03
+    ],
+    "Hatfield": [
+      51.76,
+      -0.21
+    ],
+    "Stornoway": [
+      58.21,
+      -6.39
     ]
   },
   "venues": {

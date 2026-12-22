@@ -26,7 +26,7 @@ export function activity(id: string) {
   const count = counts.get(id) ?? 0;
   return {
     count,
-    opacity: count >= 7 ? 1 : count >= 3 ? 0.65 : 0.35,
+    opacity: count >= 40 ? 1 : count >= 10 ? 0.65 : 0.35,
     label: count
       ? count + ' past ' + (count === 1 ? 'bill' : 'bills') + ' in the archive'
       : 'No past bills recorded',

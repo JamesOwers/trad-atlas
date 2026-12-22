@@ -1,0 +1,6270 @@
+[
+  {
+    "id": "gig-2025-01-01-face-the-west",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-01-01",
+    "end": "2025-01-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.anseomar.com/events/an-seomar-presents-face-the-west"
+    ],
+    "sets": {
+      "face-the-west": {
+        "act": "face-the-west"
+      }
+    }
+  },
+  {
+    "id": "gig-42163043",
+    "venue": "Coolangatta Hotel, Gold Coast, Australia",
+    "start": "2025-01-04",
+    "end": "2025-01-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42163043-elephant-sessions-at-coolangatta-hotel"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-42166648",
+    "venue": "The Vanguard, Newtown, Australia",
+    "start": "2025-01-09",
+    "end": "2025-01-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42166648-elephant-sessions-at-vanguard"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-42178954",
+    "venue": "Brunswick Ballroom, Brunswick, Australia",
+    "start": "2025-01-10",
+    "end": "2025-01-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42178954-elephant-sessions-at-brunswick-ballroom"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-42187496",
+    "venue": "The Jazz Cafe, Camden, UK",
+    "start": "2025-01-10",
+    "end": "2025-01-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42187496-baiuca-at-jazz-cafe"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-41734545",
+    "venue": "Reithalle, Kulturforum, Offenburg, Germany",
+    "start": "2025-01-15",
+    "end": "2025-01-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41734545-flook-at-reithalle-kulturforum"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42315984",
+    "venue": "Barakuba, Basel, Switzerland",
+    "start": "2025-01-16",
+    "end": "2025-01-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42315984-flook-at-barakuba"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42022613",
+    "venue": "Alte Kaserne, Winterthur, Switzerland",
+    "start": "2025-01-17",
+    "end": "2025-01-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42022613-flook-at-alte-kaserne"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42214468",
+    "venue": "Razzmatazz, Barcelona, Spain",
+    "start": "2025-01-17",
+    "end": "2025-01-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42214468-baiuca-at-razzmatazz"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42316006",
+    "venue": "Maison de Saint-Jean-Cour, Lausanne, Switzerland",
+    "start": "2025-01-18",
+    "end": "2025-01-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42316006-flook-at-maison-de-saintjeancour"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42316012",
+    "venue": "La Cappella, Bern, Switzerland",
+    "start": "2025-01-19",
+    "end": "2025-01-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42316012-flook-at-la-cappella"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42208212",
+    "venue": "Sala Capitol, Santiago de Compostela, Spain",
+    "start": "2025-01-23",
+    "end": "2025-01-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42208212-baiuca-at-sala-capitol"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42206054",
+    "venue": "Sala Capitol, Santiago de Compostela, Spain",
+    "start": "2025-01-24",
+    "end": "2025-01-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42206054-baiuca-at-sala-capitol"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42350202",
+    "venue": "Hootananny, Brixton, UK",
+    "start": "2025-01-25",
+    "end": "2025-01-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42350202-project-smok-at-hootananny"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42205539",
+    "venue": "Loreburn Hall, Dumfries, UK",
+    "start": "2025-01-25",
+    "end": "2025-01-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42205539-east-pointers-at-loreburn-hall"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42250225",
+    "venue": "Sala Capitol, Santiago de Compostela, Spain",
+    "start": "2025-01-25",
+    "end": "2025-01-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42250225-baiuca-at-sala-capitol"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42256585",
+    "venue": "Sala Capitol, Santiago de Compostela, Spain",
+    "start": "2025-01-26",
+    "end": "2025-01-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42256585-baiuca-at-sala-capitol"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42177669",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-01-30",
+    "end": "2025-01-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42177669-east-pointers-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42257769",
+    "venue": "The Leadmill, Sheffield, UK",
+    "start": "2025-01-30",
+    "end": "2025-01-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42257769-olllam-at-leadmill"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42207653",
+    "venue": "Hepworth Village Hall, Holmfirth, UK",
+    "start": "2025-01-31",
+    "end": "2025-01-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42207653-east-pointers-at-hepworth-village-hall"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42256243",
+    "venue": "PROJECT HOUSE, Leeds, UK",
+    "start": "2025-01-31",
+    "end": "2025-01-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42256243-olllam-at-project-house"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42192517",
+    "venue": "Storey's Field Centre, Cambridge, UK",
+    "start": "2025-02-01",
+    "end": "2025-02-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42192517-east-pointers-at-storeys-field-centre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42261509",
+    "venue": "Boiler Shop, Newcastle Upon Tyne, UK",
+    "start": "2025-02-02",
+    "end": "2025-02-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42261509-olllam-at-boiler-shop"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42356363",
+    "venue": "Hangar 34, Liverpool, UK",
+    "start": "2025-02-05",
+    "end": "2025-02-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42356363-olllam-at-hangar-34"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42399997",
+    "venue": "Nortons, Birmingham, UK",
+    "start": "2025-02-06",
+    "end": "2025-02-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42399997-olllam-at-nortons"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42276643",
+    "venue": "Gleneagle INEC Arena, County Kerry, Ireland",
+    "start": "2025-02-07",
+    "end": "2025-02-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42276643-talisk-at-gleneagle-inec-arena"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42259532",
+    "venue": "Band on the Wall, Manchester, UK",
+    "start": "2025-02-08",
+    "end": "2025-02-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42259532-olllam-at-band-on-the-wall"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42276640",
+    "venue": "Gleneagle INEC Arena, County Kerry, Ireland",
+    "start": "2025-02-08",
+    "end": "2025-02-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42276640-project-smok-at-gleneagle-inec-arena"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42375417",
+    "venue": "La Grange à Musique (GAM), Creil, France",
+    "start": "2025-02-08",
+    "end": "2025-02-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42375417-fleuves-at-la-grange-a-musique"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-42218837",
+    "venue": "EartH, London, UK",
+    "start": "2025-02-09",
+    "end": "2025-02-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42218837-olllam-at-earth"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42230976",
+    "venue": "Dolans Warehouse, Limerick, Ireland",
+    "start": "2025-02-12",
+    "end": "2025-02-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42230976-olllam-at-dolans-warehouse"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42219574",
+    "venue": "Vicar Street, Dublin, Ireland",
+    "start": "2025-02-13",
+    "end": "2025-02-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42219574-olllam-at-vicar-street"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42223983",
+    "venue": "Cyprus Avenue, Cork, Ireland",
+    "start": "2025-02-14",
+    "end": "2025-02-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42223983-olllam-at-cyprus-avenue"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-02-14-kintra",
+    "venue": "The Art School, Glasgow, UK",
+    "start": "2025-02-14",
+    "end": "2025-02-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://de.ra.co/dj/kintra/past-events"
+    ],
+    "sets": {
+      "kintra": {
+        "act": "kintra"
+      }
+    }
+  },
+  {
+    "id": "gig-42420522",
+    "venue": "Mandela Hall, Belfast, UK",
+    "start": "2025-02-16",
+    "end": "2025-02-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42420522-olllam-at-mandela-hall"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42281333",
+    "venue": "Crowbar Sydney, Leichhardt, Australia",
+    "start": "2025-02-26",
+    "end": "2025-02-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42281333-skerryvore-at-crowbar-sydney"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42213714",
+    "venue": "La Riviera, Madrid, Spain",
+    "start": "2025-02-27",
+    "end": "2025-02-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42213714-baiuca-at-la-riviera"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42433919",
+    "venue": "Inn Deep, Glasgow, UK",
+    "start": "2025-02-28",
+    "end": "2025-02-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42433919-valtos-at-inn-deep"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42036816",
+    "venue": "La Riviera, Madrid, Spain",
+    "start": "2025-02-28",
+    "end": "2025-02-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42036816-baiuca-at-la-riviera"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42151492",
+    "venue": "O2 Academy Glasgow, Glasgow, UK",
+    "start": "2025-03-01",
+    "end": "2025-03-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42151492-elephant-sessions-at-o2-academy-glasgow"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      },
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42223265",
+    "venue": "Brudenell Social Club, Leeds, UK",
+    "start": "2025-03-02",
+    "end": "2025-03-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42223265-peat-and-diesel-at-brudenell-social-club"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42223325",
+    "venue": "Exchange, Bristol, UK",
+    "start": "2025-03-04",
+    "end": "2025-03-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42223325-peat-and-diesel-at-exchange"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42272569",
+    "venue": "Wheatsheaf Hotel, Thebarton, Australia",
+    "start": "2025-03-05",
+    "end": "2025-03-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42272569-east-pointers-at-wheatsheaf-hotel"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42223324",
+    "venue": "The 100 Club, London, UK",
+    "start": "2025-03-06",
+    "end": "2025-03-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42223324-peat-and-diesel-at-100-club"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42223291",
+    "venue": "Digital, Newcastle Upon Tyne, UK",
+    "start": "2025-03-07",
+    "end": "2025-03-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42223291-peat-and-diesel-at-digital"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42223457",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-03-08",
+    "end": "2025-03-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42223457-peat-and-diesel-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42389830",
+    "venue": "Coniston Institute, Ambleside, UK",
+    "start": "2025-03-08",
+    "end": "2025-03-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42389830-kinnaris-q-at-coniston-institute"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-42467844",
+    "venue": "Sofar Sounds, Vancouver, Canada",
+    "start": "2025-03-08",
+    "end": "2025-03-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42467844-fara-at-sofar-sounds"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-42325762",
+    "venue": "Lion Art Factory, Adelaide, Australia",
+    "start": "2025-03-12",
+    "end": "2025-03-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42325762-skerryvore-at-lion-art-factory"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42301820",
+    "venue": "Northcote Social Club, Northcote, Australia",
+    "start": "2025-03-12",
+    "end": "2025-03-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42301820-talisk-at-northcote-social-club"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42290453",
+    "venue": "Smith's Alternative, Canberra, Australia",
+    "start": "2025-03-13",
+    "end": "2025-03-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42290453-east-pointers-at-smiths-alternative"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42310349",
+    "venue": "The Vanguard, Newtown, Australia",
+    "start": "2025-03-13",
+    "end": "2025-03-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42310349-talisk-at-vanguard"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42282962",
+    "venue": "Brunswick Ballroom, Brunswick, Australia",
+    "start": "2025-03-14",
+    "end": "2025-03-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42282962-skerryvore-at-brunswick-ballroom"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42281355",
+    "venue": "Theatre Royal Castlemaine, Castlemaine, Australia",
+    "start": "2025-03-16",
+    "end": "2025-03-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42281355-skerryvore-at-theatre-royal-castlemaine"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42294063",
+    "venue": "Baltoppen LIVE, Ballerup, Denmark",
+    "start": "2025-03-18",
+    "end": "2025-03-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42294063-breabach-at-baltoppen-live"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42290481",
+    "venue": "Republic Bar & Café, Hobart, Australia",
+    "start": "2025-03-19",
+    "end": "2025-03-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42290481-east-pointers-at-republic-bar-and-cafe"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42290489",
+    "venue": "The Vanguard, Newtown, Australia",
+    "start": "2025-03-20",
+    "end": "2025-03-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42290489-east-pointers-at-vanguard"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42466512",
+    "venue": "KEVA, Sofia, Bulgaria",
+    "start": "2025-03-21",
+    "end": "2025-03-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42466512-an-dannsa-dub-at-keva"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42226908",
+    "venue": "Kings Place, London, UK",
+    "start": "2025-03-21",
+    "end": "2025-03-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42226908-fara-at-kings-place"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-42290502",
+    "venue": "Northcote Social Club, Northcote, Australia",
+    "start": "2025-03-21",
+    "end": "2025-03-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42290502-east-pointers-at-northcote-social-club"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42290512",
+    "venue": "Tanks Arts Centre, Edge Hill, Australia",
+    "start": "2025-03-22",
+    "end": "2025-03-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42290512-east-pointers-at-tanks-arts-centre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42390080",
+    "venue": "The Arc, Winchester, UK",
+    "start": "2025-03-22",
+    "end": "2025-03-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42390080-peatbog-faeries-at-arc"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-42462524",
+    "venue": "The Host, Thessaloníki, Greece",
+    "start": "2025-03-22",
+    "end": "2025-03-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42462524-an-dannsa-dub-at-host"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42462540",
+    "venue": "Cafe society, Vólos, Greece",
+    "start": "2025-03-23",
+    "end": "2025-03-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42462540-an-dannsa-dub-at-cafe-society"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42290517",
+    "venue": "The Old Museum, Brisbane, Australia",
+    "start": "2025-03-23",
+    "end": "2025-03-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42290517-east-pointers-at-old-museum"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42462494",
+    "venue": "Aux Club, Athens, Greece",
+    "start": "2025-03-24",
+    "end": "2025-03-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42462494-an-dannsa-dub-at-aux-club"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42054553",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2025-03-25",
+    "end": "2025-03-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42054553-fara-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-42172198",
+    "venue": "Washington Center for the Performing Arts, Olympia, US",
+    "start": "2025-03-26",
+    "end": "2025-03-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42172198-skerryvore-at-washington-center-for-the-performing-arts"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42208228",
+    "venue": "Teatro Albéniz, Gijón, Spain",
+    "start": "2025-03-28",
+    "end": "2025-03-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42208228-baiuca-at-teatro-albeniz"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42287633",
+    "venue": "Chidham & Hambrook Village Hall, Chichester, UK",
+    "start": "2025-03-29",
+    "end": "2025-03-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42287633-fara-at-chidham-and-hambrook-village-hall"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-42305303",
+    "venue": "Gorilla, Manchester, UK",
+    "start": "2025-03-30",
+    "end": "2025-03-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42305303-peat-and-diesel-at-gorilla"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42358755",
+    "venue": "Tower Theatre, Bend, US",
+    "start": "2025-03-30",
+    "end": "2025-03-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42358755-skerryvore-at-tower-theatre"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42305305",
+    "venue": "Hare & Hounds, Kings Heath, UK",
+    "start": "2025-03-31",
+    "end": "2025-03-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42305305-peat-and-diesel-at-hare-and-hounds"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42305307",
+    "venue": "The Bullingdon, Oxford, UK",
+    "start": "2025-04-01",
+    "end": "2025-04-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42305307-peat-and-diesel-at-bullingdon"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42315009",
+    "venue": "Kleine Bühne Saalfeld, Saalfeld, Germany",
+    "start": "2025-04-02",
+    "end": "2025-04-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42315009-north-sea-gas-at-kleine-buhne-saalfeld"
+    ],
+    "sets": {
+      "north-sea-gas": {
+        "act": "north-sea-gas"
+      }
+    }
+  },
+  {
+    "id": "gig-42238291",
+    "venue": "Hepworth Village Hall, Holmfirth, UK",
+    "start": "2025-04-04",
+    "end": "2025-04-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42238291-fara-at-hepworth-village-hall"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-42305222",
+    "venue": "Rescue Rooms, Nottingham, UK",
+    "start": "2025-04-04",
+    "end": "2025-04-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42305222-peat-and-diesel-at-rescue-rooms"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42316596",
+    "venue": "The Arc, Winchester, UK",
+    "start": "2025-04-04",
+    "end": "2025-04-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42316596-peatbog-faeries-at-arc"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-42305302",
+    "venue": "Arts Club - Loft, Liverpool, UK",
+    "start": "2025-04-05",
+    "end": "2025-04-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42305302-peat-and-diesel-at-arts-club-loft"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42400540",
+    "venue": "Dakota, Minneapolis, US",
+    "start": "2025-04-06",
+    "end": "2025-04-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42400540-skerryvore-at-dakota"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42188111",
+    "venue": "The Bur Oak, Madison, US",
+    "start": "2025-04-08",
+    "end": "2025-04-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42188111-skerryvore-at-bur-oak"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42257259",
+    "venue": "Orpheum Theatre, Galesburg, US",
+    "start": "2025-04-09",
+    "end": "2025-04-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42257259-skerryvore-at-orpheum-theatre"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42224156",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2025-04-17",
+    "end": "2025-04-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42224156-imar-at-greystones"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-04-19-ho-ro",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-04-19",
+    "end": "2025-04-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.setlist.fm/setlists/ho-ro-43dd97af.html"
+    ],
+    "sets": {
+      "ho-ro": {
+        "act": "ho-ro"
+      }
+    }
+  },
+  {
+    "id": "gig-42528642",
+    "venue": "Parc de la Cerisaie, Lyon, France",
+    "start": "2025-04-19",
+    "end": "2025-04-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42528642-ark-at-parc-de-la-cerisaie"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-42370867",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2025-04-20",
+    "end": "2025-04-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42370867-session-a9-at-queens-hall"
+    ],
+    "sets": {
+      "session-a9": {
+        "act": "session-a9"
+      }
+    }
+  },
+  {
+    "id": "gig-42440988",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2025-04-22",
+    "end": "2025-04-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42440988-imar-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-42388067",
+    "venue": "Tokyo Minami Aoyama MANDALA, Tokyo, Japan",
+    "start": "2025-04-22",
+    "end": "2025-04-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388067-flook-at-tokyo-minami-aoyama-mandala"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42388070",
+    "venue": "WWW, Shibuya, Japan",
+    "start": "2025-04-23",
+    "end": "2025-04-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388070-flook-at-www"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42305169",
+    "venue": "Empire Music Hall, Belfast, UK",
+    "start": "2025-04-24",
+    "end": "2025-04-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42305169-peat-and-diesel-at-empire-music-hall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42424421",
+    "venue": "WWW, Shibuya, Japan",
+    "start": "2025-04-24",
+    "end": "2025-04-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42424421-flook-at-www"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42308664",
+    "venue": "Roisin Dubh, Galway, Ireland",
+    "start": "2025-04-25",
+    "end": "2025-04-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42308664-peat-and-diesel-at-roisin-dubh"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42319243",
+    "venue": "The Button Factory, Dublin, Ireland",
+    "start": "2025-04-26",
+    "end": "2025-04-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42319243-peat-and-diesel-at-button-factory"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42339885",
+    "venue": "The Tunnels, Aberdeen, UK",
+    "start": "2025-04-26",
+    "end": "2025-04-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42339885-imar-at-tunnels"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-42388071",
+    "venue": "Toyosu Civic Center Hall, Tokyo, Japan",
+    "start": "2025-04-26",
+    "end": "2025-04-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388071-flook-at-toyosu-civic-center-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42388073",
+    "venue": "Thumbs Up, Yokohama, Japan",
+    "start": "2025-04-27",
+    "end": "2025-04-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388073-flook-at-thumbs-up"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42388075",
+    "venue": "Tokuzo / 得三, Nagoya, Japan",
+    "start": "2025-04-28",
+    "end": "2025-04-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388075-flook-at-tokuzo-de-san"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42328555",
+    "venue": "Lakeside Arts, Nottingham, UK",
+    "start": "2025-04-30",
+    "end": "2025-04-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328555-gnoss-at-lakeside-arts"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42388078",
+    "venue": "Taku Taku, Kyoto, Japan",
+    "start": "2025-04-30",
+    "end": "2025-04-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388078-flook-at-taku-taku"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42328069",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2025-05-01",
+    "end": "2025-05-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328069-siobhan-miller-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-42328563",
+    "venue": "Marine Theatre, Lyme Regis, UK",
+    "start": "2025-05-01",
+    "end": "2025-05-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328563-gnoss-at-marine-theatre"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42414157",
+    "venue": "The Venue, Dumfries, Dumfries, UK",
+    "start": "2025-05-01",
+    "end": "2025-05-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42414157-an-dannsa-dub-at-venue-dumfries"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42321817",
+    "venue": "Southbourne Village Hall, Southbourne, UK",
+    "start": "2025-05-02",
+    "end": "2025-05-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42321817-gnoss-at-southbourne-village-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42469223",
+    "venue": "The Bongo Club, Edinburgh, UK",
+    "start": "2025-05-02",
+    "end": "2025-05-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42469223-an-dannsa-dub-at-bongo-club"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42543585",
+    "venue": "Dryad Works, Sheffield, UK",
+    "start": "2025-05-03",
+    "end": "2025-05-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42543585-an-dannsa-dub-at-dryad-works"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42315987",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2025-05-03",
+    "end": "2025-05-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42315987-gnoss-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42421846",
+    "venue": "Northern Quarter, Huddersfield, UK",
+    "start": "2025-05-04",
+    "end": "2025-05-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42421846-an-dannsa-dub-at-northern-quarter"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42362812",
+    "venue": "Widcombe Social Club, Bath, UK",
+    "start": "2025-05-04",
+    "end": "2025-05-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42362812-gnoss-at-widcombe-social-club"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42331388",
+    "venue": "Cottiers Theatre, Glasgow, UK",
+    "start": "2025-05-07",
+    "end": "2025-05-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42331388-siobhan-miller-at-cottiers-theatre"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-42328571",
+    "venue": "The Tolbooth Stirling, Stirling, UK",
+    "start": "2025-05-07",
+    "end": "2025-05-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328571-gnoss-at-tolbooth-stirling"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42418589",
+    "venue": "Fox & Firkin, Lewisham, UK",
+    "start": "2025-05-08",
+    "end": "2025-05-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42418589-an-dannsa-dub-at-fox-and-firkin"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42302183",
+    "venue": "Chapel Arts Centre, Bath, UK",
+    "start": "2025-05-09",
+    "end": "2025-05-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42302183-an-dannsa-dub-at-chapel-arts-centre"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42242245",
+    "venue": "Civic Hall, Holmfirth, UK",
+    "start": "2025-05-09",
+    "end": "2025-05-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42242245-shooglenifty-at-civic-hall"
+    ],
+    "sets": {
+      "393213-shooglenifty": {
+        "act": "393213-shooglenifty"
+      }
+    }
+  },
+  {
+    "id": "gig-41970845",
+    "venue": "Rebecca Cohn Auditorium, Halifax, Canada",
+    "start": "2025-05-09",
+    "end": "2025-05-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41970845-east-pointers-at-rebecca-cohn-auditorium"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-41970846",
+    "venue": "Rebecca Cohn Auditorium, Halifax, Canada",
+    "start": "2025-05-10",
+    "end": "2025-05-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41970846-east-pointers-at-rebecca-cohn-auditorium"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42552684",
+    "venue": "Traverse Theatre, Edinburgh, UK",
+    "start": "2025-05-10",
+    "end": "2025-05-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42552684-claire-hastings-at-traverse-theatre"
+    ],
+    "sets": {
+      "claire-hastings": {
+        "act": "claire-hastings"
+      }
+    }
+  },
+  {
+    "id": "gig-42414176",
+    "venue": "The Welfare, Pontardawe, UK",
+    "start": "2025-05-11",
+    "end": "2025-05-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42414176-an-dannsa-dub-at-welfare"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42567564",
+    "venue": "Traverse Theatre, Edinburgh, UK",
+    "start": "2025-05-12",
+    "end": "2025-05-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42567564-siobhan-miller-at-traverse-theatre"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-42325943",
+    "venue": "Norwich Arts Centre, Norwich, UK",
+    "start": "2025-05-13",
+    "end": "2025-05-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42325943-siobhan-miller-at-norwich-arts-centre"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-42421977",
+    "venue": "Strange Brew, Bristol, UK",
+    "start": "2025-05-13",
+    "end": "2025-05-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42421977-an-dannsa-dub-at-strange-brew"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42299753",
+    "venue": "Acapela Studio, Cardiff, UK",
+    "start": "2025-05-14",
+    "end": "2025-05-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42299753-an-dannsa-dub-at-acapela-studio"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42328612",
+    "venue": "Kings Place Hall 2, London, UK",
+    "start": "2025-05-14",
+    "end": "2025-05-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328612-gnoss-at-kings-place-hall-2"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42424429",
+    "venue": "Centre Culturel Irlandais, Paris, France",
+    "start": "2025-05-15",
+    "end": "2025-05-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42424429-flook-at-centre-culturel-irlandais"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42460223",
+    "venue": "Common Ground, Oxford, UK",
+    "start": "2025-05-15",
+    "end": "2025-05-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42460223-an-dannsa-dub-at-common-ground"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42249153",
+    "venue": "Perth Concert Hall, Perth, UK",
+    "start": "2025-05-15",
+    "end": "2025-05-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42249153-capercaillie-at-perth-concert-hall"
+    ],
+    "sets": {
+      "capercaillie": {
+        "act": "capercaillie"
+      }
+    }
+  },
+  {
+    "id": "gig-42313591",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2025-05-15",
+    "end": "2025-05-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42313591-gnoss-at-greystones"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42249278",
+    "venue": "Aberdeen Music Hall, Aberdeen, UK",
+    "start": "2025-05-16",
+    "end": "2025-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42249278-capercaillie-at-aberdeen-music-hall"
+    ],
+    "sets": {
+      "capercaillie": {
+        "act": "capercaillie"
+      }
+    }
+  },
+  {
+    "id": "gig-42271970",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-05-16",
+    "end": "2025-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42271970-elephant-sessions-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-42143846",
+    "venue": "Espace Culturel Du Champ De Foire, Plabennec, France",
+    "start": "2025-05-16",
+    "end": "2025-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42143846-fleuves-at-espace-culturel-du-champ-de-foire"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-42388086",
+    "venue": "Muziekcentrum Dranouter, Heuvelland, Belgium",
+    "start": "2025-05-16",
+    "end": "2025-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388086-flook-at-muziekcentrum-dranouter"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42328621",
+    "venue": "North Shropshire Folk, Whitchurch, UK",
+    "start": "2025-05-16",
+    "end": "2025-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328621-gnoss-at-north-shropshire-folk"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42421792",
+    "venue": "The Lost ARC, Rhayader, UK",
+    "start": "2025-05-16",
+    "end": "2025-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42421792-an-dannsa-dub-at-lost-arc"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42513137",
+    "venue": "West End Centre, Aldershot, UK",
+    "start": "2025-05-16",
+    "end": "2025-05-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42513137-talisk-at-west-end-centre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42282166",
+    "venue": "Cambridge Junction, Cambridge, UK",
+    "start": "2025-05-17",
+    "end": "2025-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42282166-elephant-sessions-at-cambridge-junction"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-42436657",
+    "venue": "Clwb Ifor Bach, Cardiff, UK",
+    "start": "2025-05-17",
+    "end": "2025-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42436657-talisk-at-clwb-ifor-bach"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42328623",
+    "venue": "Ferndown Village Hall, Ferndown, UK",
+    "start": "2025-05-17",
+    "end": "2025-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328623-gnoss-at-ferndown-village-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42249181",
+    "venue": "Usher Hall, Edinburgh, UK",
+    "start": "2025-05-17",
+    "end": "2025-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42249181-capercaillie-at-usher-hall"
+    ],
+    "sets": {
+      "capercaillie": {
+        "act": "capercaillie"
+      }
+    }
+  },
+  {
+    "id": "gig-42448073",
+    "venue": "Victoriateatern, Malmö, Sweden",
+    "start": "2025-05-17",
+    "end": "2025-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448073-breabach-at-victoriateatern"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42310839",
+    "venue": "West End Centre, Aldershot, UK",
+    "start": "2025-05-17",
+    "end": "2025-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42310839-siobhan-miller-at-west-end-centre"
+    ],
+    "sets": {
+      "siobhan-miller": {
+        "act": "siobhan-miller"
+      }
+    }
+  },
+  {
+    "id": "gig-42388090",
+    "venue": "Wormerveerse Vermaning, Wormerveer, Netherlands",
+    "start": "2025-05-17",
+    "end": "2025-05-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388090-flook-at-wormerveerse-vermaning"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42328627",
+    "venue": "Liverpool Philharmonic Hall, Liverpool, UK",
+    "start": "2025-05-18",
+    "end": "2025-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328627-gnoss-at-liverpool-philharmonic-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42388094",
+    "venue": "Muziekclub 't Ey, Belsele, Belgium",
+    "start": "2025-05-18",
+    "end": "2025-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388094-flook-at-muziekclub-t-ey"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42418960",
+    "venue": "The Barrel House Ballroom, Totnes, UK",
+    "start": "2025-05-18",
+    "end": "2025-05-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42418960-an-dannsa-dub-at-barrel-house-ballroom"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42496510",
+    "venue": "Brudenell Social Club, Leeds, UK",
+    "start": "2025-05-19",
+    "end": "2025-05-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42496510-talisk-at-brudenell-social-club",
+      "https://www.brudenellsocialclub.co.uk/archive/2025-05-19-talisk/"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42265999",
+    "venue": "Colchester Arts Centre, Colchester, UK",
+    "start": "2025-05-19",
+    "end": "2025-05-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42265999-flook-at-colchester-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42388096",
+    "venue": "CornerHOUSE Community Arts Centre, Surbiton, UK",
+    "start": "2025-05-20",
+    "end": "2025-05-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388096-flook-at-cornerhouse-community-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42266000",
+    "venue": "The Fleece Inn, Bretforton, UK",
+    "start": "2025-05-21",
+    "end": "2025-05-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42266000-flook-at-fleece-inn"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42266001",
+    "venue": "Bristol Beacon, Bristol, UK",
+    "start": "2025-05-22",
+    "end": "2025-05-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42266001-flook-at-bristol-beacon"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42411469",
+    "venue": "The Cluny, Newcastle Upon Tyne, UK",
+    "start": "2025-05-22",
+    "end": "2025-05-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42411469-an-dannsa-dub-at-cluny"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42310837",
+    "venue": "The Tunnels, Aberdeen, UK",
+    "start": "2025-05-22",
+    "end": "2025-05-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42310837-east-pointers-at-tunnels"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42414185",
+    "venue": "Golden Lion, Todmorden, UK",
+    "start": "2025-05-23",
+    "end": "2025-05-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42414185-an-dannsa-dub-at-golden-lion"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42439071",
+    "venue": "J2, Cambridge Junction, Cambridge, UK",
+    "start": "2025-05-23",
+    "end": "2025-05-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42439071-talisk-at-j2-cambridge-junction"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42268808",
+    "venue": "The Cluny, Newcastle Upon Tyne, UK",
+    "start": "2025-05-23",
+    "end": "2025-05-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42268808-elephant-sessions-at-cluny"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      }
+    }
+  },
+  {
+    "id": "gig-42265833",
+    "venue": "The Gate Arts & Community Centre, Cardiff, UK",
+    "start": "2025-05-23",
+    "end": "2025-05-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42265833-flook-at-gate-arts-and-community-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42439400",
+    "venue": "Kanteena, Lancaster, UK",
+    "start": "2025-05-24",
+    "end": "2025-05-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42439400-an-dannsa-dub-at-kanteena"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42403184",
+    "venue": "St Luke's, Glasgow, UK",
+    "start": "2025-05-24",
+    "end": "2025-05-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42403184-east-pointers-at-st-lukes"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42266003",
+    "venue": "Stamford Arts Centre, Stamford, UK",
+    "start": "2025-05-24",
+    "end": "2025-05-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42266003-flook-at-stamford-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42265996",
+    "venue": "National Centre For Early Music (NCEM), York, UK",
+    "start": "2025-05-25",
+    "end": "2025-05-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42265996-flook-at-national-centre-for-early-music"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42421861",
+    "venue": "The Crescent, York, UK",
+    "start": "2025-05-25",
+    "end": "2025-05-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42421861-an-dannsa-dub-at-crescent"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42574218",
+    "venue": "Innis & Gunn Tap Room, Glasgow, UK",
+    "start": "2025-05-28",
+    "end": "2025-05-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42574218-valtos-at-innis-and-gunn-tap-room"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42313191",
+    "venue": "The Crescent, York, UK",
+    "start": "2025-05-28",
+    "end": "2025-05-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42313191-east-pointers-at-crescent"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42268807",
+    "venue": "Band on the Wall, Manchester, UK",
+    "start": "2025-05-29",
+    "end": "2025-05-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42268807-elephant-sessions-at-band-on-the-wall"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      },
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42328633",
+    "venue": "The Met, Bury, UK",
+    "start": "2025-05-29",
+    "end": "2025-05-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328633-gnoss-at-met"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42299754",
+    "venue": "Tunnels Aberdeen, Aberdeen, UK",
+    "start": "2025-05-29",
+    "end": "2025-05-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42299754-an-dannsa-dub-at-tunnels-aberdeen"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42493453",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2025-05-30",
+    "end": "2025-05-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42493453-lizabett-russo-at-queens-hall"
+    ],
+    "sets": {
+      "related-lau": {
+        "act": "related-lau"
+      }
+    }
+  },
+  {
+    "id": "gig-42268805",
+    "venue": "The Garage, London, UK",
+    "start": "2025-05-30",
+    "end": "2025-05-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42268805-elephant-sessions-at-garage"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      },
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42310838",
+    "venue": "The Tunnels, Aberdeen, UK",
+    "start": "2025-05-30",
+    "end": "2025-05-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42310838-gnoss-at-tunnels"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42262604",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2025-05-30",
+    "end": "2025-05-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42262604-an-dannsa-dub-at-universal-hall"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42328525",
+    "venue": "Behind the wall, Falkirk, UK",
+    "start": "2025-05-31",
+    "end": "2025-05-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42328525-gnoss-at-behind-the-wall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-05-31-beth-malcolm",
+    "venue": "Kings Place, London, UK",
+    "start": "2025-05-31",
+    "end": "2025-05-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.kingsplace.co.uk/whats-on/folk/the-canny-band/"
+    ],
+    "sets": {
+      "beth-malcolm": {
+        "act": "beth-malcolm"
+      }
+    }
+  },
+  {
+    "id": "gig-42449704",
+    "venue": "The Art School, Glasgow, UK",
+    "start": "2025-05-31",
+    "end": "2025-05-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42449704-an-dannsa-dub-at-art-school"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42268806",
+    "venue": "Thekla, Bristol, UK",
+    "start": "2025-05-31",
+    "end": "2025-05-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42268806-elephant-sessions-at-thekla"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      },
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42313453",
+    "venue": "Chidham & Hambrook Village Hall, Chichester, UK",
+    "start": "2025-06-01",
+    "end": "2025-06-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42313453-east-pointers-at-chidham-and-hambrook-village-hall"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42294970",
+    "venue": "Kelvingrove Bandstand and Amphitheatre, Glasgow, UK",
+    "start": "2025-06-01",
+    "end": "2025-06-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42294970-beluga-lagoon-at-kelvingrove-bandstand-and-amphitheatre",
+      "https://www.concertarchives.org/concerts/big-nights-out"
+    ],
+    "sets": {
+      "beluga-lagoon": {
+        "act": "beluga-lagoon"
+      }
+    }
+  },
+  {
+    "id": "gig-42266005",
+    "venue": "Liverpool Philharmonic Hall, Liverpool, UK",
+    "start": "2025-06-04",
+    "end": "2025-06-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42266005-flook-at-liverpool-philharmonic-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42448078",
+    "venue": "Crail Community Hall, Crail, UK",
+    "start": "2025-06-05",
+    "end": "2025-06-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448078-breabach-at-crail-community-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42266006",
+    "venue": "The Met, Bury, UK",
+    "start": "2025-06-05",
+    "end": "2025-06-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42266006-flook-at-met"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42497842",
+    "venue": "The Tunnels, Aberdeen, UK",
+    "start": "2025-06-05",
+    "end": "2025-06-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42497842-mec-lir-at-tunnels"
+    ],
+    "sets": {
+      "10174995-mec-lir": {
+        "act": "10174995-mec-lir"
+      }
+    }
+  },
+  {
+    "id": "gig-42520832",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-06-06",
+    "end": "2025-06-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42520832-mec-lir-at-an-seomar"
+    ],
+    "sets": {
+      "10174995-mec-lir": {
+        "act": "10174995-mec-lir"
+      }
+    }
+  },
+  {
+    "id": "gig-42265982",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-06-06",
+    "end": "2025-06-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42265982-flook-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42448074",
+    "venue": "McKillop Institute, Lochwinnoch, Johnstone, UK",
+    "start": "2025-06-06",
+    "end": "2025-06-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448074-breabach-at-mckillop-institute-lochwinnoch"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42266008",
+    "venue": "The Glasshouse International Centre for Music, Gateshead, UK",
+    "start": "2025-06-08",
+    "end": "2025-06-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42266008-flook-at-glasshouse-international-centre-for-music"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42448084",
+    "venue": "Glassel Hall, Banchory, UK",
+    "start": "2025-06-10",
+    "end": "2025-06-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448084-breabach-at-glassel-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42448085",
+    "venue": "Glassel Hall, Banchory, UK",
+    "start": "2025-06-11",
+    "end": "2025-06-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448085-breabach-at-glassel-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-06-11-related-sian",
+    "venue": "Traverse Theatre, Edinburgh, UK",
+    "start": "2025-06-11",
+    "end": "2025-06-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.soundhouse.org.uk/events/sian"
+    ],
+    "sets": {
+      "related-sian": {
+        "act": "related-sian"
+      }
+    }
+  },
+  {
+    "id": "gig-42540031",
+    "venue": "Forparis Centre (paris Presbyterian Church), Paris, Canada",
+    "start": "2025-06-12",
+    "end": "2025-06-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42540031-skydiggers-at-forparis-centre"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42588488",
+    "venue": "Old Town School of Folk Music, Chicago, US",
+    "start": "2025-06-12",
+    "end": "2025-06-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42588488-skerryvore-at-old-town-school-of-folk-music"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42448081",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2025-06-12",
+    "end": "2025-06-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448081-breabach-at-universal-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42300548",
+    "venue": "Werra-Wiese, Witzenhausen, Germany",
+    "start": "2025-06-12",
+    "end": "2025-06-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42300548-manran-at-werrawiese"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42448083",
+    "venue": "Ardgour Memorial Hall, Fort William, UK",
+    "start": "2025-06-13",
+    "end": "2025-06-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448083-breabach-at-ardgour-memorial-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42635743",
+    "venue": "La Quatrième Pomme De Frank Scurti, Paris, France",
+    "start": "2025-06-14",
+    "end": "2025-06-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42635743-lau-at-la-quatrieme-pomme-de-frank-scurti"
+    ],
+    "sets": {
+      "related-lau": {
+        "act": "related-lau"
+      }
+    }
+  },
+  {
+    "id": "gig-42252265",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2025-06-15",
+    "end": "2025-06-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42252265-duncan-chisholm-at-universal-hall"
+    ],
+    "sets": {
+      "duncan-chisholm": {
+        "act": "duncan-chisholm"
+      }
+    }
+  },
+  {
+    "id": "gig-42448087",
+    "venue": "Stapleford Granary, Cambridge, UK",
+    "start": "2025-06-21",
+    "end": "2025-06-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448087-breabach-at-stapleford-granary"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42448105",
+    "venue": "The Live Room at Saltaire, Shipley, UK",
+    "start": "2025-06-22",
+    "end": "2025-06-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448105-breabach-at-live-room-at-saltaire"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42448106",
+    "venue": "Nettlebed Village Club, Oxfordshire, UK",
+    "start": "2025-06-23",
+    "end": "2025-06-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448106-breabach-at-nettlebed-village-club"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42448108",
+    "venue": "The Fleece Inn, Bretforton, UK",
+    "start": "2025-06-24",
+    "end": "2025-06-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448108-breabach-at-fleece-inn"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42372523",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2025-06-25",
+    "end": "2025-06-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42372523-breabach-at-greystones"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42448110",
+    "venue": "Folk In The Barn, Kingston Upon Thames, UK",
+    "start": "2025-06-26",
+    "end": "2025-06-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42448110-breabach-at-folk-in-the-barn"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42530677",
+    "venue": "Beam, Hertford, UK",
+    "start": "2025-07-02",
+    "end": "2025-07-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42530677-kinnaris-q-at-beam"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-42657361",
+    "venue": "The Singleton Distillery, Inverness, UK",
+    "start": "2025-07-05",
+    "end": "2025-07-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42657361-valtos-at-singleton-distillery"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42441119",
+    "venue": "Band on the Wall, Manchester, UK",
+    "start": "2025-07-17",
+    "end": "2025-07-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42441119-peatbog-faeries-at-band-on-the-wall"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-42674431",
+    "venue": "Assembly George Square, Edinburgh, UK",
+    "start": "2025-07-18",
+    "end": "2025-07-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42674431-duncan-chisholm-at-assembly-george-square"
+    ],
+    "sets": {
+      "duncan-chisholm": {
+        "act": "duncan-chisholm"
+      }
+    }
+  },
+  {
+    "id": "gig-42592324",
+    "venue": "Pickaquoy Centre (Picky), Kirkwall, UK",
+    "start": "2025-07-19",
+    "end": "2025-07-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42592324-peat-and-diesel-at-pickaquoy-centre",
+      "https://www.songkick.com/concerts/42592326-peat-and-diesel-at-pickaquoy-centre"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42714528",
+    "venue": "Radisson Red, Glasgow, UK",
+    "start": "2025-07-25",
+    "end": "2025-07-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42714528-ros-t-at-radisson-red"
+    ],
+    "sets": {
+      "ros-t": {
+        "act": "ros-t"
+      }
+    }
+  },
+  {
+    "id": "gig-42619075",
+    "venue": "The Freight, Berkeley, US",
+    "start": "2025-07-30",
+    "end": "2025-07-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42619075-skerryvore-at-freight"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42484332",
+    "venue": "The Hub Edinburgh, Edinburgh, UK",
+    "start": "2025-07-30",
+    "end": "2025-07-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42484332-kinnaris-q-at-hub-edinburgh"
+    ],
+    "sets": {
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-42588027",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-07-31",
+    "end": "2025-07-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42588027-peatbog-faeries-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-42660221",
+    "venue": "Pittenweem Church Hall, Pittenweem, UK",
+    "start": "2025-08-02",
+    "end": "2025-08-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660221-admiral-fallow-at-pittenweem-church-hall"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42522063",
+    "venue": "La Belle Angèle, Edinburgh, UK",
+    "start": "2025-08-09",
+    "end": "2025-08-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42522063-project-smok-at-la-belle-angele"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-08-09-related-de-danann",
+    "venue": "National Opera House, Wexford, Ireland",
+    "start": "2025-08-09",
+    "end": "2025-08-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.nationaloperahouse.ie/whats-on/frankie-gavin-de-dannan"
+    ],
+    "sets": {
+      "related-de-danann": {
+        "act": "related-de-danann"
+      }
+    }
+  },
+  {
+    "id": "gig-42579907",
+    "venue": "Ucc@venue_138, Edinburgh, UK",
+    "start": "2025-08-20",
+    "end": "2025-08-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42579907-north-sea-gas-at-uccvenue138"
+    ],
+    "sets": {
+      "north-sea-gas": {
+        "act": "north-sea-gas"
+      }
+    }
+  },
+  {
+    "id": "gig-42656475",
+    "venue": "Ayr Town Hall, Ayr, UK",
+    "start": "2025-08-21",
+    "end": "2025-08-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42656475-peat-and-diesel-at-ayr-town-hall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42539109",
+    "venue": "Victoria Hall, Campbeltown, Argyll, UK",
+    "start": "2025-08-23",
+    "end": "2025-08-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42539109-skerryvore-at-victoria-hall-campbeltown"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42672694",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-09-05",
+    "end": "2025-09-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42672694-rura-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-42717103",
+    "venue": "Busby Parish Church, Glasgow, UK",
+    "start": "2025-09-05",
+    "end": "2025-09-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42717103-claire-hastings-at-busby-parish-church"
+    ],
+    "sets": {
+      "claire-hastings": {
+        "act": "claire-hastings"
+      }
+    }
+  },
+  {
+    "id": "gig-42768175",
+    "venue": "Gare Porto, Porto, Portugal",
+    "start": "2025-09-06",
+    "end": "2025-09-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42768175-imar-at-gare-porto"
+    ],
+    "sets": {
+      "9115129-imar": {
+        "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-42604512",
+    "venue": "Perth Concert Hall, Perth, UK",
+    "start": "2025-09-06",
+    "end": "2025-09-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42604512-walt-disco-at-perth-concert-hall"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42545918",
+    "venue": "The Flying Monkey, Plymouth, US",
+    "start": "2025-09-06",
+    "end": "2025-09-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42545918-skerryvore-at-flying-monkey"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42604513",
+    "venue": "Perth Concert Hall, Perth, UK",
+    "start": "2025-09-07",
+    "end": "2025-09-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42604513-walt-disco-at-perth-concert-hall"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42569051",
+    "venue": "Rams Head On Stage, Annapolis, US",
+    "start": "2025-09-08",
+    "end": "2025-09-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42569051-skerryvore-at-rams-head-on-stage"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42494084",
+    "venue": "Ludlow Garage, Cincinnati, US",
+    "start": "2025-09-10",
+    "end": "2025-09-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42494084-skerryvore-at-ludlow-garage"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-09-11-related-rant",
+    "venue": "Cottiers Theatre, Glasgow, UK",
+    "start": "2025-09-11",
+    "end": "2025-09-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.glasgowwestend.co.uk/rant-live-album-recording-at-cottiers/"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
+    "id": "gig-42717008",
+    "venue": "Resolis Memorial Hall, Dingwall, UK",
+    "start": "2025-09-11",
+    "end": "2025-09-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42717008-flook-at-resolis-memorial-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42708795",
+    "venue": "The Kent Stage, Kent, US",
+    "start": "2025-09-11",
+    "end": "2025-09-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42708795-skerryvore-at-kent-stage"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-09-12-lusa",
+    "venue": "Black Isle Brewing Co, Munlochy, UK",
+    "start": "2025-09-12",
+    "end": "2025-09-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.bandsintown.com/a/15596880-lusa"
+    ],
+    "sets": {
+      "lusa": {
+        "act": "lusa"
+      }
+    }
+  },
+  {
+    "id": "gig-42717011",
+    "venue": "Fountain Road Hall, Golspie, UK",
+    "start": "2025-09-12",
+    "end": "2025-09-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42717011-flook-at-fountain-road-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42574201",
+    "venue": "La Belle Angèle, Edinburgh, UK",
+    "start": "2025-09-12",
+    "end": "2025-09-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42574201-valtos-at-la-belle-angele"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42563890",
+    "venue": "La Belle Angèle, Edinburgh, UK",
+    "start": "2025-09-13",
+    "end": "2025-09-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42563890-valtos-at-la-belle-angele"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42724821",
+    "venue": "Le SEW - Manufacture des Tabacs, Morlaix, France",
+    "start": "2025-09-13",
+    "end": "2025-09-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42724821-fleuves-at-le-sew-manufacture-des-tabacs"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-42699548",
+    "venue": "Stadthalle Hofheim am Taunus, Hofheim, Germany",
+    "start": "2025-09-13",
+    "end": "2025-09-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42699548-daimh-at-stadthalle-hofheim-am-taunus"
+    ],
+    "sets": {
+      "daimh": {
+        "act": "daimh"
+      }
+    }
+  },
+  {
+    "id": "gig-42664452",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-09-19",
+    "end": "2025-09-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42664452-rura-at-an-seomar"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-42451699",
+    "venue": "Behind the wall, Falkirk, UK",
+    "start": "2025-09-19",
+    "end": "2025-09-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42451699-kim-carnie-at-behind-the-wall"
+    ],
+    "sets": {
+      "kim-carnie": {
+        "act": "kim-carnie"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-09-24-kim-carnie",
+    "venue": "Cottiers Theatre, Glasgow, UK",
+    "start": "2025-09-24",
+    "end": "2025-09-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.tickettailor.com/events/kimcarnie/1748620"
+    ],
+    "sets": {
+      "kim-carnie": {
+        "act": "kim-carnie"
+      }
+    }
+  },
+  {
+    "id": "gig-42609523",
+    "venue": "Old Bridge Inn, Aviemore, UK",
+    "start": "2025-09-24",
+    "end": "2025-09-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42609523-poozies-at-old-bridge-inn"
+    ],
+    "sets": {
+      "related-the-poozies": {
+        "act": "related-the-poozies"
+      }
+    }
+  },
+  {
+    "id": "gig-42352445",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-09-26",
+    "end": "2025-09-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42352445-kim-carnie-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "kim-carnie": {
+        "act": "kim-carnie"
+      }
+    }
+  },
+  {
+    "id": "gig-42574208",
+    "venue": "Tunnels Aberdeen, Aberdeen, UK",
+    "start": "2025-09-26",
+    "end": "2025-09-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42574208-valtos-at-tunnels-aberdeen"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42672552",
+    "venue": "Kings Place, London, UK",
+    "start": "2025-09-27",
+    "end": "2025-09-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42672552-rura-at-kings-place"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-42574215",
+    "venue": "Nevis Centre, Fort William, UK",
+    "start": "2025-09-27",
+    "end": "2025-09-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42574215-valtos-at-nevis-centre"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42156052",
+    "venue": "OVO Hydro, Glasgow, UK",
+    "start": "2025-09-27",
+    "end": "2025-09-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42156052-skipinnish-at-ovo-hydro"
+    ],
+    "sets": {
+      "skipinnish": {
+        "act": "skipinnish"
+      }
+    }
+  },
+  {
+    "id": "gig-42746496",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2025-09-27",
+    "end": "2025-09-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42746496-fara-at-queens-hall"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-42614454",
+    "venue": "Glee Club - Glasgow, Glasgow, UK",
+    "start": "2025-09-28",
+    "end": "2025-09-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42614454-fara-at-glee-club-glasgow"
+    ],
+    "sets": {
+      "fara": {
+        "act": "fara"
+      }
+    }
+  },
+  {
+    "id": "gig-42663874",
+    "venue": "Ncem, York, UK",
+    "start": "2025-09-28",
+    "end": "2025-09-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42663874-rura-at-ncem"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-42504356",
+    "venue": "Gramercy Theatre, New York (NYC), US",
+    "start": "2025-09-29",
+    "end": "2025-09-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42504356-talisk-at-gramercy-theatre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42494896",
+    "venue": "Keswick Theatre, Glenside, US",
+    "start": "2025-09-30",
+    "end": "2025-09-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42494896-talisk-at-keswick-theatre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42427198",
+    "venue": "Dolans Warehouse, Limerick, Ireland",
+    "start": "2025-10-01",
+    "end": "2025-10-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42427198-flook-at-dolans-warehouse"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42308001",
+    "venue": "The Hamilton Live, Washington, US",
+    "start": "2025-10-01",
+    "end": "2025-10-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42308001-talisk-at-hamilton-live"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42789765",
+    "venue": "The Glasshouse International Centre for Music, Gateshead, UK",
+    "start": "2025-10-02",
+    "end": "2025-10-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789765-breabach-at-glasshouse-international-centre-for-music"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42561580",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-10-03",
+    "end": "2025-10-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42561580-breabach-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42713695",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-10-04",
+    "end": "2025-10-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42713695-project-smok-at-an-seomar"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42789766",
+    "venue": "Liverpool Philharmonic Hall, Liverpool, UK",
+    "start": "2025-10-04",
+    "end": "2025-10-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789766-breabach-at-liverpool-philharmonic-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42789767",
+    "venue": "Waterside Arts Centre, Sale, UK",
+    "start": "2025-10-05",
+    "end": "2025-10-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789767-breabach-at-waterside-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42307931",
+    "venue": "Pabst Theatre, Milwaukee, US",
+    "start": "2025-10-07",
+    "end": "2025-10-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42307931-talisk-at-pabst-theatre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42593952",
+    "venue": "Vic Theatre, Chicago, US",
+    "start": "2025-10-08",
+    "end": "2025-10-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42593952-talisk-at-vic-theatre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42306814",
+    "venue": "Pantages Theatre, Minneapolis, US",
+    "start": "2025-10-09",
+    "end": "2025-10-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42306814-talisk-at-pantages-theatre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42406038",
+    "venue": "Sub Rooms, Stroud, UK",
+    "start": "2025-10-09",
+    "end": "2025-10-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42406038-project-smok-at-sub-rooms"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42789768",
+    "venue": "The North Wall Arts Centre, Oxford, UK",
+    "start": "2025-10-09",
+    "end": "2025-10-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789768-breabach-at-north-wall-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-10-10-lusa",
+    "venue": "Astley Hall, Arisaig, UK",
+    "start": "2025-10-10",
+    "end": "2025-10-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.bandsintown.com/a/15596880-lusa"
+    ],
+    "sets": {
+      "lusa": {
+        "act": "lusa"
+      }
+    }
+  },
+  {
+    "id": "gig-42389773",
+    "venue": "The Globe, Cardiff, UK",
+    "start": "2025-10-10",
+    "end": "2025-10-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42389773-project-smok-at-globe"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42532861",
+    "venue": "Union Chapel, London, UK",
+    "start": "2025-10-10",
+    "end": "2025-10-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42532861-breabach-at-union-chapel"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42389839",
+    "venue": "Bush Hall, London, UK",
+    "start": "2025-10-11",
+    "end": "2025-10-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42389839-project-smok-at-bush-hall"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42789769",
+    "venue": "Theatre Severn, Shrewsbury, UK",
+    "start": "2025-10-11",
+    "end": "2025-10-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789769-breabach-at-theatre-severn"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42534142",
+    "venue": "Bristol Beacon, Bristol, UK",
+    "start": "2025-10-12",
+    "end": "2025-10-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42534142-breabach-at-bristol-beacon"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42655800",
+    "venue": "The Greystones, Sheffield, UK",
+    "start": "2025-10-12",
+    "end": "2025-10-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42655800-rura-at-greystones"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-42503975",
+    "venue": "53 Degrees, University of Central Lancashire Student Union, Preston, UK",
+    "start": "2025-10-16",
+    "end": "2025-10-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42503975-peat-and-diesel-at-53-degrees-university-of-central-lancashire-student-union"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42649256",
+    "venue": "La Belle Angèle, Edinburgh, UK",
+    "start": "2025-10-16",
+    "end": "2025-10-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42649256-gnoss-at-la-belle-angele"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42404282",
+    "venue": "Norwich Arts Centre, Norwich, UK",
+    "start": "2025-10-16",
+    "end": "2025-10-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42404282-project-smok-at-norwich-arts-centre"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-10-17-lusa",
+    "venue": "King Tut’s Wah Wah Hut, Glasgow, UK",
+    "start": "2025-10-17",
+    "end": "2025-10-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.bandsintown.com/a/15596880-lusa"
+    ],
+    "sets": {
+      "lusa": {
+        "act": "lusa"
+      }
+    }
+  },
+  {
+    "id": "gig-42517181",
+    "venue": "Limelight 2, Belfast, UK",
+    "start": "2025-10-17",
+    "end": "2025-10-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42517181-talisk-at-limelight-2"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42389838",
+    "venue": "Pink Room, YES, Manchester, UK",
+    "start": "2025-10-17",
+    "end": "2025-10-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42389838-project-smok-at-pink-room-yes"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42657689",
+    "venue": "Tunnels Aberdeen, Aberdeen, UK",
+    "start": "2025-10-17",
+    "end": "2025-10-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42657689-rura-at-tunnels-aberdeen"
+    ],
+    "sets": {
+      "3921031-rura": {
+        "act": "3921031-rura"
+      }
+    }
+  },
+  {
+    "id": "gig-42504647",
+    "venue": "Victoria Hall, Settle, UK",
+    "start": "2025-10-17",
+    "end": "2025-10-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42504647-peat-and-diesel-at-victoria-hall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42389842",
+    "venue": "Belgrave Music Hall & Canteen, Leeds, UK",
+    "start": "2025-10-18",
+    "end": "2025-10-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42389842-project-smok-at-belgrave-music-hall-and-canteen"
+    ],
+    "sets": {
+      "10199692-project-smok": {
+        "act": "10199692-project-smok"
+      }
+    }
+  },
+  {
+    "id": "gig-42795150",
+    "venue": "Crocketford Village Hall, Dumfries, UK",
+    "start": "2025-10-18",
+    "end": "2025-10-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42795150-gnoss-at-crocketford-village-hall"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42789770",
+    "venue": "Pavilion Arts Centre, Buxton, UK",
+    "start": "2025-10-18",
+    "end": "2025-10-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789770-breabach-at-pavilion-arts-centre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42504648",
+    "venue": "Sub Rooms, Stroud, UK",
+    "start": "2025-10-18",
+    "end": "2025-10-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42504648-peat-and-diesel-at-sub-rooms"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42504645",
+    "venue": "Ropetackle Arts Centre, Shoreham by sea, UK",
+    "start": "2025-10-20",
+    "end": "2025-10-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42504645-peat-and-diesel-at-ropetackle-arts-centre"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42518748",
+    "venue": "Cyprus Avenue, Cork, Ireland",
+    "start": "2025-10-21",
+    "end": "2025-10-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42518748-talisk-at-cyprus-avenue"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42503974",
+    "venue": "Old Fire Station, Boscombe, UK",
+    "start": "2025-10-21",
+    "end": "2025-10-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42503974-peat-and-diesel-at-old-fire-station"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42783953",
+    "venue": "Dolans Warehouse, Limerick, Ireland",
+    "start": "2025-10-22",
+    "end": "2025-10-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42783953-talisk-at-dolans-warehouse"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42707718",
+    "venue": "Monroe's Live, Galway, Ireland",
+    "start": "2025-10-23",
+    "end": "2025-10-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42707718-talisk-at-monroes-live"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42504649",
+    "venue": "Roadmender, Northampton, UK",
+    "start": "2025-10-23",
+    "end": "2025-10-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42504649-peat-and-diesel-at-roadmender"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42789771",
+    "venue": "The Tolbooth Stirling, Stirling, UK",
+    "start": "2025-10-23",
+    "end": "2025-10-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789771-breabach-at-tolbooth-stirling"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42756676",
+    "venue": "Meadows Cc, Belper, UK",
+    "start": "2025-10-24",
+    "end": "2025-10-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42756676-gnoss-at-meadows-cc"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42300848",
+    "venue": "The Lemon Tree, Aberdeen, UK",
+    "start": "2025-10-24",
+    "end": "2025-10-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42300848-breabach-at-lemon-tree"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42503976",
+    "venue": "The Rockin' Chair, Wrexham, UK",
+    "start": "2025-10-24",
+    "end": "2025-10-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42503976-peat-and-diesel-at-rockin-chair"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42608209",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-10-25",
+    "end": "2025-10-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42608209-dallahan-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-42503973",
+    "venue": "Picturedrome, Holmfirth, UK",
+    "start": "2025-10-25",
+    "end": "2025-10-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42503973-peat-and-diesel-at-picturedrome"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-41612791",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2025-10-25",
+    "end": "2025-10-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/41612791-breabach-at-queens-hall"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42649254",
+    "venue": "The Art School, Glasgow, UK",
+    "start": "2025-10-25",
+    "end": "2025-10-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42649254-gnoss-at-art-school"
+    ],
+    "sets": {
+      "8658699-gnoss": {
+        "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42789772",
+    "venue": "Eden Court Theatre, Inverness, UK",
+    "start": "2025-10-26",
+    "end": "2025-10-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789772-breabach-at-eden-court-theatre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42499615",
+    "venue": "Fire Station, Sunderland, UK",
+    "start": "2025-10-29",
+    "end": "2025-10-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42499615-tide-lines-at-fire-station"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42656538",
+    "venue": "Aberfeldy Town hall, Aberfeldy, UK",
+    "start": "2025-10-30",
+    "end": "2025-10-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42656538-peat-and-diesel-at-aberfeldy-town-hall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42499696",
+    "venue": "New Century Hall, Manchester, UK",
+    "start": "2025-10-30",
+    "end": "2025-10-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42499696-tide-lines-at-new-century-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42789773",
+    "venue": "Alberta Rose Theatre, Portland, US",
+    "start": "2025-10-31",
+    "end": "2025-10-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789773-breabach-at-alberta-rose-theatre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42709524",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-10-31",
+    "end": "2025-10-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42709524-trail-west-at-an-seomar"
+    ],
+    "sets": {
+      "8836504-trail-west": {
+        "act": "8836504-trail-west"
+      }
+    }
+  },
+  {
+    "id": "gig-42500155",
+    "venue": "Bristol Beacon, Lantern Hall, Bristol, UK",
+    "start": "2025-10-31",
+    "end": "2025-10-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42500155-tide-lines-at-bristol-beacon-lantern-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42698585",
+    "venue": "Cornerstone Arts Centre, Didcot, UK",
+    "start": "2025-10-31",
+    "end": "2025-10-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42698585-peatbog-faeries-at-cornerstone-arts-centre"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-42656611",
+    "venue": "Greenock Town Hall, Greenock, UK",
+    "start": "2025-10-31",
+    "end": "2025-10-31",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42656611-peat-and-diesel-at-greenock-town-hall"
+    ],
+    "sets": {
+      "9687144-peat-and-diesel": {
+        "act": "9687144-peat-and-diesel"
+      }
+    }
+  },
+  {
+    "id": "gig-42812075",
+    "venue": "Irish Cultural Centre, London, UK",
+    "start": "2025-11-01",
+    "end": "2025-11-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42812075-dallahan-at-irish-cultural-centre"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-42789774",
+    "venue": "Lincoln Theatre, Mt. Vernon, US",
+    "start": "2025-11-01",
+    "end": "2025-11-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789774-breabach-at-lincoln-theatre"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42499633",
+    "venue": "O2 Shepherd's Bush Empire, London, UK",
+    "start": "2025-11-01",
+    "end": "2025-11-01",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42499633-tide-lines-at-o2-shepherds-bush-empire"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42741466",
+    "venue": "Johnny Brenda's, Philadelphia, US",
+    "start": "2025-11-02",
+    "end": "2025-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42741466-olllam-at-johnny-brendas"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42789775",
+    "venue": "New Traditions Cafe, Olympia, US",
+    "start": "2025-11-02",
+    "end": "2025-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789775-breabach-at-new-traditions-cafe"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42638238",
+    "venue": "The Crescent, York, UK",
+    "start": "2025-11-02",
+    "end": "2025-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42638238-peatbog-faeries-at-crescent"
+    ],
+    "sets": {
+      "42898-peatbog-faeries": {
+        "act": "42898-peatbog-faeries"
+      }
+    }
+  },
+  {
+    "id": "gig-42657573",
+    "venue": "The Met, Bury, UK",
+    "start": "2025-11-02",
+    "end": "2025-11-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42657573-dallahan-at-met"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-42742268",
+    "venue": "The Sinclair, Cambridge, US",
+    "start": "2025-11-03",
+    "end": "2025-11-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42742268-olllam-at-sinclair"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42207169",
+    "venue": "Knust, Hamburg, Germany",
+    "start": "2025-11-04",
+    "end": "2025-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42207169-manran-at-knust"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42742484",
+    "venue": "Sultan Room, Brooklyn, US",
+    "start": "2025-11-04",
+    "end": "2025-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42742484-olllam-at-sultan-room"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42789776",
+    "venue": "The Triple Door, Seattle, US",
+    "start": "2025-11-04",
+    "end": "2025-11-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789776-breabach-at-triple-door"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42207170",
+    "venue": "Kesselhaus in der Kulturbrauerei, Berlin, Germany",
+    "start": "2025-11-06",
+    "end": "2025-11-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42207170-manran-at-kesselhaus-in-der-kulturbrauerei"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42201719",
+    "venue": "Mückenschlösschen, Leipzig, Germany",
+    "start": "2025-11-06",
+    "end": "2025-11-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42201719-north-sea-gas-at-muckenschlosschen"
+    ],
+    "sets": {
+      "north-sea-gas": {
+        "act": "north-sea-gas"
+      }
+    }
+  },
+  {
+    "id": "gig-42796783",
+    "venue": "Patricia Valian Reser Center for the Creative Arts, Corvallis, US",
+    "start": "2025-11-06",
+    "end": "2025-11-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42796783-breabach-at-patricia-valian-reser-center-for-the-creative-arts"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42779157",
+    "venue": "Pyramid Scheme, Grand Rapids, US",
+    "start": "2025-11-06",
+    "end": "2025-11-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42779157-olllam-at-pyramid-scheme"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42792101",
+    "venue": "Salzburg Rockhouse, Salzburg, Austria",
+    "start": "2025-11-06",
+    "end": "2025-11-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42792101-an-dannsa-dub-at-salzburg-rockhouse"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42461822",
+    "venue": "Kings Place, London, UK",
+    "start": "2025-11-07",
+    "end": "2025-11-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42461822-blazin-fiddles-at-kings-place"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-42742273",
+    "venue": "Magic Stick, Detroit, US",
+    "start": "2025-11-07",
+    "end": "2025-11-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42742273-olllam-at-magic-stick"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42863720",
+    "venue": "Perth Theatre and Concert Hall, Perth, UK",
+    "start": "2025-11-07",
+    "end": "2025-11-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42863720-skerryvore-at-perth-theatre-and-concert-hall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42287145",
+    "venue": "Stadthalle Meschede, Meschede, Germany",
+    "start": "2025-11-07",
+    "end": "2025-11-07",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42287145-manran-at-stadthalle-meschede"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42723845",
+    "venue": "Coliseu Club, Lisbon, Portugal",
+    "start": "2025-11-08",
+    "end": "2025-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42723845-baiuca-at-coliseu-club"
+    ],
+    "sets": {
+      "baiuca": {
+        "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42869701",
+    "venue": "Corran Halls, Oban, UK",
+    "start": "2025-11-08",
+    "end": "2025-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42869701-skerryvore-at-corran-halls"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42708626",
+    "venue": "Junction 2, Cambridge, UK",
+    "start": "2025-11-08",
+    "end": "2025-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42708626-blazin-fiddles-at-junction-2"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-42241693",
+    "venue": "Kulturscheune Herborn, Herborn, Germany",
+    "start": "2025-11-08",
+    "end": "2025-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42241693-manran-at-kulturscheune-herborn"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42841896",
+    "venue": "SPACE, Evanston, US",
+    "start": "2025-11-08",
+    "end": "2025-11-08",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42841896-olllam-at-space"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42204839",
+    "venue": "Kühlschiff in der Lindenbrauerei, Unna, Germany",
+    "start": "2025-11-09",
+    "end": "2025-11-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42204839-manran-at-kuhlschiff-in-der-lindenbrauerei"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42789777",
+    "venue": "Pistol River Concert Association, Gold Beach, US",
+    "start": "2025-11-09",
+    "end": "2025-11-09",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789777-breabach-at-pistol-river-concert-association"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42660262",
+    "venue": "Bodega, Nottingham, UK",
+    "start": "2025-11-11",
+    "end": "2025-11-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660262-admiral-fallow-at-bodega"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42740152",
+    "venue": "Cervantes' Masterpiece Ballroom, Denver, US",
+    "start": "2025-11-11",
+    "end": "2025-11-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42740152-olllam-at-cervantes-masterpiece-ballroom"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42289322",
+    "venue": "Colos-Saal, Aschaffenburg, Germany",
+    "start": "2025-11-11",
+    "end": "2025-11-11",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42289322-manran-at-colossaal"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42717013",
+    "venue": "Borough Theatre, Abergavenny, UK",
+    "start": "2025-11-12",
+    "end": "2025-11-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42717013-flook-at-borough-theatre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42181785",
+    "venue": "Kulturzentrum Kammgarn, Kaiserslautern, Germany",
+    "start": "2025-11-12",
+    "end": "2025-11-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42181785-manran-at-kulturzentrum-kammgarn"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42660263",
+    "venue": "Night and Day Cafe, Manchester, UK",
+    "start": "2025-11-12",
+    "end": "2025-11-12",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660263-admiral-fallow-at-night-and-day-cafe"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42660265",
+    "venue": "Brudenell Social Club, Leeds, UK",
+    "start": "2025-11-13",
+    "end": "2025-11-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660265-admiral-fallow-at-brudenell-social-club"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42388363",
+    "venue": "Flavel Arts Centre, Dartmouth, UK",
+    "start": "2025-11-13",
+    "end": "2025-11-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388363-flook-at-flavel-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42768266",
+    "venue": "Kelter Bietigheim, Bietigheim-Bissingen, Germany",
+    "start": "2025-11-13",
+    "end": "2025-11-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42768266-manran-at-kelter-bietigheim"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42530188",
+    "venue": "Old Fire Station, Carlisle, UK",
+    "start": "2025-11-13",
+    "end": "2025-11-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42530188-skerryvore-at-old-fire-station"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42789778",
+    "venue": "San Miguel Chapel, Santa Fe, US",
+    "start": "2025-11-13",
+    "end": "2025-11-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789778-breabach-at-san-miguel-chapel"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42657625",
+    "venue": "The Met, Bury, UK",
+    "start": "2025-11-13",
+    "end": "2025-11-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42657625-blazin-fiddles-at-met"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-42530192",
+    "venue": "Boiler Shop, Newcastle Upon Tyne, UK",
+    "start": "2025-11-14",
+    "end": "2025-11-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42530192-skerryvore-at-boiler-shop"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42836764",
+    "venue": "Cornerstone, Berkeley, US",
+    "start": "2025-11-14",
+    "end": "2025-11-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42836764-olllam-at-cornerstone"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42388372",
+    "venue": "David Hall, South Petherton, UK",
+    "start": "2025-11-14",
+    "end": "2025-11-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388372-flook-at-david-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42789779",
+    "venue": "The Macey Center, Socorro, US",
+    "start": "2025-11-14",
+    "end": "2025-11-14",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789779-breabach-at-macey-center"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42388373",
+    "venue": "Corfe Mullen Village Hall, Wimborne, UK",
+    "start": "2025-11-15",
+    "end": "2025-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388373-flook-at-corfe-mullen-village-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42660268",
+    "venue": "Rough Trade Bristol, Bristol, UK",
+    "start": "2025-11-15",
+    "end": "2025-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660268-admiral-fallow-at-rough-trade-bristol"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42789780",
+    "venue": "South Broadway Cultural Center, Albuquerque, US",
+    "start": "2025-11-15",
+    "end": "2025-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789780-breabach-at-south-broadway-cultural-center"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42806009",
+    "venue": "St James Concert & Assembly Hall, St. Peter Port, UK",
+    "start": "2025-11-15",
+    "end": "2025-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42806009-an-dannsa-dub-at-st-james-concert-and-assembly-hall"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42574711",
+    "venue": "Sub Rooms, Stroud, UK",
+    "start": "2025-11-15",
+    "end": "2025-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42574711-skerryvore-at-sub-rooms"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42742115",
+    "venue": "Troubadour, West Hollywood, US",
+    "start": "2025-11-15",
+    "end": "2025-11-15",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42742115-olllam-at-troubadour"
+    ],
+    "sets": {
+      "6919329-olllam": {
+        "act": "6919329-olllam"
+      }
+    }
+  },
+  {
+    "id": "gig-42537969",
+    "venue": "Islington Assembly Hall, London, UK",
+    "start": "2025-11-16",
+    "end": "2025-11-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42537969-skerryvore-at-islington-assembly-hall"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42660270",
+    "venue": "One Ninetyfour, London, UK",
+    "start": "2025-11-16",
+    "end": "2025-11-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660270-admiral-fallow-at-one-ninetyfour"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42412718",
+    "venue": "Ropetackle Arts Centre, Shoreham by sea, UK",
+    "start": "2025-11-16",
+    "end": "2025-11-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42412718-flook-at-ropetackle-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42660271",
+    "venue": "Gosforth Civic Theatre, Newcastle Upon Tyne, UK",
+    "start": "2025-11-17",
+    "end": "2025-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660271-admiral-fallow-at-gosforth-civic-theatre"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42376708",
+    "venue": "Junction 2, Cambridge, UK",
+    "start": "2025-11-17",
+    "end": "2025-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42376708-flook-at-junction-2"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42789781",
+    "venue": "Musical Instrument Museum (MIM), Phoenix, US",
+    "start": "2025-11-17",
+    "end": "2025-11-17",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789781-breabach-at-musical-instrument-museum"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42766606",
+    "venue": "The Sofia, Sacramento, US",
+    "start": "2025-11-18",
+    "end": "2025-11-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42766606-breabach-at-sofia"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42356330",
+    "venue": "Wingfield Barns, Diss, UK",
+    "start": "2025-11-18",
+    "end": "2025-11-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42356330-flook-at-wingfield-barns"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42416124",
+    "venue": "Firth Hall, University of Sheffield, Sheffield, UK",
+    "start": "2025-11-19",
+    "end": "2025-11-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42416124-flook-at-firth-hall-university-of-sheffield"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42497674",
+    "venue": "Kulturladen, Konstanz, Germany",
+    "start": "2025-11-19",
+    "end": "2025-11-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42497674-manran-at-kulturladen"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42789782",
+    "venue": "Kuumbwa Jazz Center, Santa Cruz, US",
+    "start": "2025-11-19",
+    "end": "2025-11-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789782-breabach-at-kuumbwa-jazz-center"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42631057",
+    "venue": "The Brook, Southampton, UK",
+    "start": "2025-11-19",
+    "end": "2025-11-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42631057-skerryvore-at-brook"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42660273",
+    "venue": "Music Hall Dundee, Dundee, UK",
+    "start": "2025-11-20",
+    "end": "2025-11-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660273-admiral-fallow-at-music-hall-dundee"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42388375",
+    "venue": "The Live Room, Shipley, UK",
+    "start": "2025-11-20",
+    "end": "2025-11-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388375-flook-at-live-room"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42607669",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2025-11-20",
+    "end": "2025-11-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42607669-dallahan-at-universal-hall"
+    ],
+    "sets": {
+      "8489988-dallahan": {
+        "act": "8489988-dallahan"
+      }
+    }
+  },
+  {
+    "id": "gig-42499687",
+    "venue": "Usher Hall, Edinburgh, UK",
+    "start": "2025-11-20",
+    "end": "2025-11-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42499687-tide-lines-at-usher-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42499698",
+    "venue": "Albert Halls, Stirling, UK",
+    "start": "2025-11-21",
+    "end": "2025-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42499698-tide-lines-at-albert-halls"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42521909",
+    "venue": "Picturedrome, Holmfirth, UK",
+    "start": "2025-11-21",
+    "end": "2025-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42521909-skerryvore-at-picturedrome"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42660274",
+    "venue": "Queen Margaret Union (QMU), Glasgow, UK",
+    "start": "2025-11-21",
+    "end": "2025-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42660274-admiral-fallow-at-queen-margaret-union"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42388377",
+    "venue": "Queen's Hall Arts Centre, Hexham, UK",
+    "start": "2025-11-21",
+    "end": "2025-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388377-flook-at-queens-hall-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42789783",
+    "venue": "Sebastopol Community Cultural Center, Sebastopol, US",
+    "start": "2025-11-21",
+    "end": "2025-11-21",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42789783-breabach-at-sebastopol-community-cultural-center"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42362281",
+    "venue": "Badnerlandhalle Karlsruhe-Neureut, Karlsruhe, Germany",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42362281-manran-at-badnerlandhalle-karlsruheneureut"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      }
+    }
+  },
+  {
+    "id": "gig-42854370",
+    "venue": "Bridlington Spa, Bridlington, UK",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42854370-skerryvore-at-bridlington-spa"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42499351",
+    "venue": "Dundee Caird Hall, Dundee, UK",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42499351-tide-lines-at-dundee-caird-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42643192",
+    "venue": "O2 Academy Glasgow, Glasgow, UK",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42643192-talisk-at-o2-academy-glasgow"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      },
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42681748",
+    "venue": "The Freight, Berkeley, US",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42681748-breabach-at-freight"
+    ],
+    "sets": {
+      "583842-breabach": {
+        "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-42412719",
+    "venue": "Warwick Arts Centre, Coventry, UK",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42412719-flook-at-warwick-arts-centre"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42345581",
+    "venue": "Meadows Cc, Belper, UK",
+    "start": "2025-11-23",
+    "end": "2025-11-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42345581-flook-at-meadows-cc"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42666852",
+    "venue": "The Crescent, York, UK",
+    "start": "2025-11-24",
+    "end": "2025-11-24",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42666852-talisk-at-crescent"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42618270",
+    "venue": "Cpunt, Hoofddorp, Netherlands",
+    "start": "2025-11-25",
+    "end": "2025-11-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42618270-skerryvore-at-cpunt"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42388380",
+    "venue": "Hellen's Manor, Ledbury, UK",
+    "start": "2025-11-25",
+    "end": "2025-11-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42388380-flook-at-hellens-manor"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-11-25-shunya",
+    "venue": "The Carlton Club, Manchester, UK",
+    "start": "2025-11-25",
+    "end": "2025-11-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://ra.co/events/2310034"
+    ],
+    "sets": {
+      "shunya": {
+        "act": "shunya"
+      }
+    }
+  },
+  {
+    "id": "gig-42667087",
+    "venue": "The Cluny, Newcastle Upon Tyne, UK",
+    "start": "2025-11-25",
+    "end": "2025-11-25",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42667087-talisk-at-cluny"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42667596",
+    "venue": "Old Fire Station, Carlisle, UK",
+    "start": "2025-11-26",
+    "end": "2025-11-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42667596-talisk-at-old-fire-station"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42427995",
+    "venue": "St James' Church, Emsworth, UK",
+    "start": "2025-11-26",
+    "end": "2025-11-26",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42427995-flook-at-st-james-church"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42667286",
+    "venue": "Metronome, Nottingham, UK",
+    "start": "2025-11-27",
+    "end": "2025-11-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42667286-talisk-at-metronome"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42265838",
+    "venue": "Union Chapel, London, UK",
+    "start": "2025-11-27",
+    "end": "2025-11-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42265838-flook-at-union-chapel"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42674764",
+    "venue": "Band on the Wall, Manchester, UK",
+    "start": "2025-11-28",
+    "end": "2025-11-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42674764-talisk-at-band-on-the-wall"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42640692",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-11-28",
+    "end": "2025-11-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42640692-blazin-fiddles-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      }
+    }
+  },
+  {
+    "id": "gig-42262221",
+    "venue": "Empire Music Hall, Belfast, UK",
+    "start": "2025-11-28",
+    "end": "2025-11-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42262221-flook-at-empire-music-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42659946",
+    "venue": "Neue Schmiede, Bielefeld, Germany",
+    "start": "2025-11-28",
+    "end": "2025-11-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42659946-kim-carnie-at-neue-schmiede"
+    ],
+    "sets": {
+      "kim-carnie": {
+        "act": "kim-carnie"
+      }
+    }
+  },
+  {
+    "id": "gig-42746236",
+    "venue": "Victoria Hall, Settle, UK",
+    "start": "2025-11-28",
+    "end": "2025-11-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42746236-an-dannsa-dub-at-victoria-hall"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42729064",
+    "venue": "Malzhaus, Plauen, Germany",
+    "start": "2025-11-29",
+    "end": "2025-11-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42729064-kim-carnie-at-malzhaus"
+    ],
+    "sets": {
+      "kim-carnie": {
+        "act": "kim-carnie"
+      }
+    }
+  },
+  {
+    "id": "gig-42266009",
+    "venue": "Opium Live, Dublin, Ireland",
+    "start": "2025-11-29",
+    "end": "2025-11-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42266009-flook-at-opium-live"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42746239",
+    "venue": "The Treehouse, Frome, UK",
+    "start": "2025-11-29",
+    "end": "2025-11-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42746239-an-dannsa-dub-at-treehouse"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42607671",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2025-11-29",
+    "end": "2025-11-29",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42607671-dougie-maclean-at-universal-hall"
+    ],
+    "sets": {
+      "dougie-maclean": {
+        "act": "dougie-maclean"
+      }
+    }
+  },
+  {
+    "id": "gig-42461542",
+    "venue": "Knust, Hamburg, Germany",
+    "start": "2025-11-30",
+    "end": "2025-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42461542-skerryvore-at-knust"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42667287",
+    "venue": "O2 Academy Islington, Islington, UK",
+    "start": "2025-11-30",
+    "end": "2025-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42667287-talisk-at-o2-academy-islington"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42746242",
+    "venue": "The Prince Albert, Brighton, UK",
+    "start": "2025-11-30",
+    "end": "2025-11-30",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42746242-an-dannsa-dub-at-prince-albert"
+    ],
+    "sets": {
+      "10207875-an-dannsa-dub": {
+        "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-42674809",
+    "venue": "Norwich Arts Centre, Norwich, UK",
+    "start": "2025-12-02",
+    "end": "2025-12-02",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42674809-talisk-at-norwich-arts-centre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42823655",
+    "venue": "Zehntscheuer, Ravensburg, Germany",
+    "start": "2025-12-03",
+    "end": "2025-12-03",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42823655-kim-carnie-at-zehntscheuer"
+    ],
+    "sets": {
+      "kim-carnie": {
+        "act": "kim-carnie"
+      }
+    }
+  },
+  {
+    "id": "gig-42691261",
+    "venue": "Brewery Arts Centre, Kendal, UK",
+    "start": "2025-12-04",
+    "end": "2025-12-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42691261-talisk-at-brewery-arts-centre",
+      "https://www.songkick.com/concerts/42801868-talisk-at-brewery-arts-centre"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42516886",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2025-12-04",
+    "end": "2025-12-04",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42516886-flook-at-queens-hall"
+    ],
+    "sets": {
+      "39528-flook": {
+        "act": "39528-flook"
+      }
+    }
+  },
+  {
+    "id": "gig-42630103",
+    "venue": "Inverness Leisure Centre, Inverness, UK",
+    "start": "2025-12-05",
+    "end": "2025-12-05",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42630103-skerryvore-at-inverness-leisure-centre"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42750594",
+    "venue": "Gottesackerkirche St. Trinitatis, Bad Langensalza, Germany",
+    "start": "2025-12-06",
+    "end": "2025-12-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42750594-kim-carnie-at-gottesackerkirche-st-trinitatis"
+    ],
+    "sets": {
+      "kim-carnie": {
+        "act": "kim-carnie"
+      }
+    }
+  },
+  {
+    "id": "gig-42714305",
+    "venue": "Tunnels Aberdeen, Aberdeen, UK",
+    "start": "2025-12-06",
+    "end": "2025-12-06",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42714305-admiral-fallow-at-tunnels-aberdeen"
+    ],
+    "sets": {
+      "related-admiral-fallow": {
+        "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-42667177",
+    "venue": "The Lemon Tree, Aberdeen, UK",
+    "start": "2025-12-10",
+    "end": "2025-12-10",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42667177-talisk-at-lemon-tree"
+    ],
+    "sets": {
+      "8564714-talisk": {
+        "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-42678113",
+    "venue": "Salle Louis Jouvet, Vitré, France",
+    "start": "2025-12-13",
+    "end": "2025-12-13",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42678113-fleuves-at-salle-louis-jouvet"
+    ],
+    "sets": {
+      "fleuves": {
+        "act": "fleuves"
+      }
+    }
+  },
+  {
+    "id": "gig-42856361",
+    "venue": "Bellfield Brewery, Edinburgh, UK",
+    "start": "2025-12-16",
+    "end": "2025-12-16",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42856361-shooglenifty-at-bellfield-brewery"
+    ],
+    "sets": {
+      "393213-shooglenifty": {
+        "act": "393213-shooglenifty"
+      }
+    }
+  },
+  {
+    "id": "gig-42723553",
+    "venue": "Aberdeen Music Hall, Aberdeen, UK",
+    "start": "2025-12-18",
+    "end": "2025-12-18",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42723553-tide-lines-at-aberdeen-music-hall"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42902694",
+    "venue": "Hanifl Performing Arts Center, White Bear Lake, US",
+    "start": "2025-12-19",
+    "end": "2025-12-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42902694-east-pointers-at-hanifl-performing-arts-center"
+    ],
+    "sets": {
+      "8373383-east-pointers": {
+        "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-42723626",
+    "venue": "Inverness Leisure Centre, Inverness, UK",
+    "start": "2025-12-19",
+    "end": "2025-12-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42723626-tide-lines-at-inverness-leisure-centre"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42822721",
+    "venue": "Three Villages Hall, Arrochar, UK",
+    "start": "2025-12-19",
+    "end": "2025-12-19",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42822721-valtos-at-three-villages-hall"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42821594",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-12-20",
+    "end": "2025-12-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42821594-valtos-at-an-seomar"
+    ],
+    "sets": {
+      "10180239-valtos": {
+        "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-42723704",
+    "venue": "Corran Halls, Oban, UK",
+    "start": "2025-12-20",
+    "end": "2025-12-20",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42723704-tide-lines-at-corran-halls"
+    ],
+    "sets": {
+      "9217859-tide-lines": {
+        "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42463023",
+    "venue": "Aberdeen Music Hall, Aberdeen, UK",
+    "start": "2025-12-22",
+    "end": "2025-12-22",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42463023-elephant-sessions-at-aberdeen-music-hall"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      },
+      "beluga-lagoon": {
+        "act": "beluga-lagoon"
+      }
+    }
+  },
+  {
+    "id": "gig-42463024",
+    "venue": "Usher Hall, Edinburgh, UK",
+    "start": "2025-12-23",
+    "end": "2025-12-23",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42463024-elephant-sessions-at-usher-hall"
+    ],
+    "sets": {
+      "5502348-elephant-sessions": {
+        "act": "5502348-elephant-sessions"
+      },
+      "beluga-lagoon": {
+        "act": "beluga-lagoon"
+      }
+    }
+  },
+  {
+    "id": "gig-42629186",
+    "venue": "Edinburgh Corn Exchange, Edinburgh, UK",
+    "start": "2025-12-27",
+    "end": "2025-12-27",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42629186-skerryvore-at-edinburgh-corn-exchange"
+    ],
+    "sets": {
+      "2322092-skerryvore": {
+        "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-42649599",
+    "venue": "Albert Halls, Stirling, UK",
+    "start": "2025-12-28",
+    "end": "2025-12-28",
+    "checked": "2026-12-21",
+    "sources": [
+      "https://www.songkick.com/concerts/42649599-kinnaris-q-at-albert-halls"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      },
+      "10377732-kinnaris-q": {
+        "act": "10377732-kinnaris-q"
+      }
+    }
+  }
+]

@@ -127,6 +127,7 @@ export function networkProfiles(select: (id: string) => void) {
         ' · ',
         link('Geographic map', 'map.html?acts=' + id + '&fit=1'),
       );
+      if (!excluded.includes(id)) parent.append(' · ', link('Shared stages', profileUrl(id)));
       if (b.music) parent.append(' · ', link('Recording & notes ↗', b.music));
     }
     const dated = rows.filter(date).sort((a, b) => date(a)!.localeCompare(date(b)!));

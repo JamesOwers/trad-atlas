@@ -78,3 +78,19 @@ def test_verified_history() -> None:
     weights = {(a, b): w for a, b, w in connections(bills["hebcelt-2023"])}
     assert weights["10377732-kinnaris-q", "8564714-talisk"] == 1.25
     assert weights["8564714-talisk", "kim-carnie"] == 0.25
+
+
+def test_gig_country_suffix() -> None:
+    """A saved UK calendar date can corroborate an archive bill."""
+    c = load()
+    bill = next(b for b in c.live.bills if b.venue == "Kings Place, London, UK")
+    row = next(e for e in c.events if e.venue == "Kings Place" and not e.festival)
+    c.events = [
+        row.model_copy(
+            update={"start": bill.start, "end": None, "acts": [p.act for p in bill.sets.values()]}
+        )
+    ]
+    c.live.bills = [bill]
+    merged = resolve(c)
+    assert len(merged) == 1
+    assert row.source in merged[0].sources
