@@ -717,7 +717,12 @@ function setup() {
         data = d;
         const sources = [...(d.events ? ['MusicBrainz'] : []), ...Object.keys(d.tours || {})];
         element('fresh').textContent =
-          'Checked ' + shortDate(d.date) + ' · ' + sources.join(' and ') + ' · Supplemental coverage varies.';
+          'Feed from ' +
+          shortDate(d.date) +
+          ' · ' +
+          sources.join(' and ') +
+          (d.stale?.length ? ' · Cached after a failed check: ' + d.stale.join(', ') : '') +
+          ' · Supplemental coverage varies.';
         const previous = chosen?.id;
         build();
         chosen = events.find((g) => g.id === previous) || null;

@@ -29,7 +29,23 @@ Test a shared link such as #8564714-talisk, the Scotland and festival filters, a
 
 Discovery runs from the UTC run date through its twelve-month anniversary, inclusive. Clamp 29 February to 28 February in a common year. Fetch subsequent MusicBrainz pages and keep provider IDs for deduplication. Browser fallback uses the visitor’s local calendar. A saved listing remains visible until its final local calendar day ends, including a festival in progress. All upcoming includes verified saved shows beyond the discovery horizon. Never prune canonical records during refresh.
 
-The refresh workflow runs on the schedule in .github/workflows/refresh.yml and can also be started manually. It batches MusicBrainz queries in src/trad_atlas/refresh.py, parses the Skipinnish tour diary with src/trad_atlas/tours.py, then writes events.json to the event-data branch. The site fetches the public JSON from raw.githubusercontent.com and falls back to direct MusicBrainz checks and saved listings. Each tour parser depends on the corresponding website markup. Check the Actions log for row counts when a site changes. The workflow avoids replacing the cache when all sources fail.
+The scheduled workflow runs at 06:23 UTC and also supports manual dispatch. It restores watch.json from the event-data branch, checks MusicBrainz and the daily sources in data/research.json, then commits events.json and watch.json together. The website reads only events.json. A total feed failure leaves both files intact.
+
+### Source audit on 22 December 2026
+
+| Register | Tour parser | Monitor | Manual |
+|---|---:|---:|---:|
+| Acts | 11 | 35 | 25 |
+| Festivals | 0 | 17 | 2 |
+| Venues | 0 | 16 | 4 |
+
+The baseline covers the registered page of each host. Some list only featured shows. Review the [source register](coverage.md) for individual classifications. The audit found 202 challenge pages, HTTP errors, a parked domain, third-party widgets and unrelated background profiles. We keep unsuitable pages manual. Leave third-party aggregators out of automated polling. Do not fetch links or scripts supplied by downloaded pages.
+
+Every new source needs an explicit daily setting. Use manual for restricted or unsuitable sources. Use monitor for public pages with dates or line-ups. It compares visible dates and cancellation terms and checks known act names on host pages. A mention alone cannot establish a booking. The first run records a baseline. Check the Actions summary after each run for changes, failures and listings requiring review. Compare the branch history of [watch.json](https://github.com/JamesOwers/trad-atlas/blob/event-data/watch.json) to recover older changes. Only the latest check is summarised.
+
+For a first-party tour diary, test the structured parser or add a narrowly scoped layout and a regression fixture. Recheck availability from GitHub Actions. Run `uv run --locked trad-atlas refresh gigs --dry-run` for a read-only check. Use `--output /tmp/events.json --state /tmp/watch.json --summary /tmp/review.md` instead to simulate successive runs with the same state. Inspect the resulting dates, name, venue and country. Monitor-only pages never contribute calendar rows. Check the source before resolving possible moves, cancellations, same-day conflicts and festival windows in the saved catalogue. A missing date is a review signal. Diary dates held for review stay out of the feed. A failed source can reuse prior dates for up to three days with a cache label.
+
+Elapsed diary additions move to the history section of watch.json as evidence for the next archive pass. Check for cancellations, festival overlap and duplicate aliases before promoting them into the scored catalogue. Saved dates already become past bills automatically.
 
 ## Geography and calendars
 
@@ -169,7 +185,7 @@ Start with festival programmes and cross-check retrospective accounts, artist di
 
 Run `uv run --locked trad-atlas report live-coverage` before a research pass. Start with zeroes, thin years and reviews due after 30 days. Use data/research.json to check each active act’s diary and history against the next 12 months and the last five calendar years. Follow recurring venues, festival archives, promoter announcements, ticket offices, support acts and post-show reports. Open a profile by stable ID and verify individual performers. Match accents, town, room, date and showtime. Hold conflicting locations or cancellations for review. Record a source on every bill, even when the act has a diary in the register. Use the register’s reviewed date for the last search, including a search that found no dates. Keep background pages for namesakes. Add aliases for recurring venues only after checking they refer to the same room. The host list is a research aid and never creates edges.
 
-Store new historical standalone bills in data/gigs by start year. Keep existing calendar entries in data/events even after the show. Check both before adding a record. Refresh docs/coverage.md with `uv run --locked trad-atlas report live-coverage > docs/coverage.md` and review changes in totals. The daily feed covers MusicBrainz and Skipinnish. Other diaries need individual review.
+Store new historical standalone bills in data/gigs by start year. Keep existing calendar entries in data/events even after the show. Check both before adding a record. Refresh docs/coverage.md with `uv run --locked trad-atlas report live-coverage > docs/coverage.md` and review changes in totals. See Automatic listings for the daily sources and review process.
 
 Use data/live.json for editions and existing shared bills. Its festival keys persist across years. Each bill ID represents one edition or standalone gig. Merge duplicate sources into its sources array. Set keys within a bill are stable performance IDs. Use a suffix for repeat sets. Store an exact day only when known. A stage name is local to one edition. Keep venues as text. Matching festival names and dates automatically absorb saved listings. Set calendar to true to require a match. For gigs, use the same venue and date plus the full act list. Timed shows with separate tickets stay separate in the diary. Allowlist only verified stage names in stages. A multi-venue catch-all or generic festival site cannot establish a shared stage.
 

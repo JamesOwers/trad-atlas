@@ -21,8 +21,15 @@ jobs:
       - uses: ./.github/actions/setup-python
       - name: List saved dates and sources due for review
         run: uv run --locked --no-dev trad-atlas report live-coverage >> "$GITHUB_STEP_SUMMARY"
-      - name: Refresh MusicBrainz and official tour diaries
-        run: uv run --locked --no-dev trad-atlas refresh gigs --output "$RUNNER_TEMP/events.json"
+      - name: Restore source history and refresh gigs and programmes
+        run: |
+          if git ls-remote --exit-code origin refs/heads/event-data; then
+            git fetch --depth=1 origin refs/heads/event-data
+            if git cat-file -e FETCH_HEAD:watch.json; then
+              git show FETCH_HEAD:watch.json > "$RUNNER_TEMP/watch.json"
+            fi
+          fi
+          uv run --locked --no-dev trad-atlas refresh gigs --output "$RUNNER_TEMP/events.json" --state "$RUNNER_TEMP/watch.json" --summary "$GITHUB_STEP_SUMMARY"
       - name: Publish JSON to a separate data branch
         run: |
           git config user.name "github-actions[bot]"
@@ -38,7 +45,8 @@ jobs:
           fi
           cd "$publish"
           cp "$RUNNER_TEMP/events.json" events.json
-          git add events.json
+          cp "$RUNNER_TEMP/watch.json" watch.json
+          git add events.json watch.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Update public event cache"
           git push origin HEAD:refs/heads/event-data

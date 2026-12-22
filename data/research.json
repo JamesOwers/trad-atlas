@@ -4,454 +4,544 @@
       "reviewed": "2026-12-21",
       "source": "https://www.elephantsessions.com/tour-dates",
       "archive": "https://www.songkick.com/artists/5502348-elephant-sessions/gigography",
-      "calendar": "https://www.songkick.com/artists/5502348-elephant-sessions/calendar"
+      "calendar": "https://www.songkick.com/artists/5502348-elephant-sessions/calendar",
+      "daily": "monitor"
     },
     "related-chronicles": {
       "reviewed": "2026-12-21",
-      "source": "https://russellgilmour.co.uk/projects/chronicles/index.php?categories=Concert"
+      "source": "https://russellgilmour.co.uk/projects/chronicles/index.php?categories=Concert",
+      "daily": "manual"
     },
     "related-de-danann": {
       "reviewed": "2026-12-21",
-      "source": "https://www.ticketmaster.ie/de-dannan-tickets/artist/1309"
+      "source": "https://www.ticketmaster.ie/de-dannan-tickets/artist/1309",
+      "daily": "manual"
     },
     "related-admiral-fallow": {
       "reviewed": "2026-12-21",
       "source": "https://www.admiralfallow.com/shows",
       "archive": "https://www.songkick.com/artists/3065666-admiral-fallow/gigography",
-      "calendar": "https://www.songkick.com/artists/3065666-admiral-fallow/calendar"
+      "calendar": "https://www.songkick.com/artists/3065666-admiral-fallow/calendar",
+      "daily": "admiral"
     },
     "related-lau": {
       "reviewed": "2026-12-21",
       "source": "https://www.lau-music.co.uk/gigs",
       "archive": "https://www.songkick.com/artists/546365-lau/gigography",
-      "calendar": "https://www.songkick.com/artists/546365-lau/calendar"
+      "calendar": "https://www.songkick.com/artists/546365-lau/calendar",
+      "daily": "monitor"
     },
     "8564714-talisk": {
       "reviewed": "2026-12-21",
       "source": "https://www.talisk.co.uk/homeofficial-1",
       "archive": "https://www.songkick.com/artists/8564714-talisk/gigography",
-      "calendar": "https://www.songkick.com/artists/8564714-talisk/calendar"
+      "calendar": "https://www.songkick.com/artists/8564714-talisk/calendar",
+      "daily": "monitor"
     },
     "3489411-niteworks": {
       "reviewed": "2026-12-21",
       "source": "https://www.niteworksband.com/",
-      "archive": "https://www.songkick.com/artists/3489411-niteworks/gigography"
+      "archive": "https://www.songkick.com/artists/3489411-niteworks/gigography",
+      "daily": "manual"
     },
     "10180239-valtos": {
       "reviewed": "2026-12-21",
       "source": "https://www.valtosband.co.uk/",
       "archive": "https://www.songkick.com/artists/10180239-valtos/gigography",
-      "calendar": "https://www.songkick.com/artists/10180239-valtos/calendar"
+      "calendar": "https://www.songkick.com/artists/10180239-valtos/calendar",
+      "daily": "monitor"
     },
     "42898-peatbog-faeries": {
       "reviewed": "2026-12-21",
       "source": "https://peatbogfaeries.com/",
       "archive": "https://www.songkick.com/artists/42898-peatbog-faeries/gigography",
-      "calendar": "https://www.songkick.com/artists/42898-peatbog-faeries/calendar"
+      "calendar": "https://www.songkick.com/artists/42898-peatbog-faeries/calendar",
+      "daily": "peatbog"
     },
     "3921031-rura": {
       "reviewed": "2026-12-21",
       "source": "https://www.rura.co.uk/",
       "archive": "https://www.songkick.com/artists/3921031-rura/gigography",
-      "calendar": "https://www.songkick.com/artists/3921031-rura/calendar"
+      "calendar": "https://www.songkick.com/artists/3921031-rura/calendar",
+      "daily": "monitor"
     },
     "9115129-imar": {
       "reviewed": "2026-12-21",
       "source": "https://imarband.com/gigs/",
       "archive": "https://www.songkick.com/artists/9115129-imar/gigography",
-      "calendar": "https://www.songkick.com/artists/9115129-imar/calendar"
+      "calendar": "https://www.songkick.com/artists/9115129-imar/calendar",
+      "daily": "structured"
     },
     "10199692-project-smok": {
       "reviewed": "2026-12-21",
       "source": "https://projectsmok.com/live/",
       "archive": "https://www.songkick.com/artists/10199692-project-smok/gigography",
-      "calendar": "https://www.songkick.com/artists/10199692-project-smok/calendar"
+      "calendar": "https://www.songkick.com/artists/10199692-project-smok/calendar",
+      "daily": "monitor"
     },
     "3705826-manran": {
       "reviewed": "2026-12-21",
       "source": "https://manran.co.uk/",
       "archive": "https://www.songkick.com/artists/3705826-manran/gigography",
-      "calendar": "https://www.songkick.com/artists/3705826-manran/calendar"
+      "calendar": "https://www.songkick.com/artists/3705826-manran/calendar",
+      "daily": "manual"
     },
     "393213-shooglenifty": {
       "reviewed": "2026-12-21",
       "source": "https://www.shooglenifty.com/home#live",
       "archive": "https://www.songkick.com/artists/393213-shooglenifty/gigography",
-      "calendar": "https://www.songkick.com/artists/393213-shooglenifty/calendar"
+      "calendar": "https://www.songkick.com/artists/393213-shooglenifty/calendar",
+      "daily": "monitor"
     },
     "583842-breabach": {
       "reviewed": "2026-12-21",
       "source": "https://www.breabach.com/live-dates",
       "archive": "https://www.songkick.com/artists/583842-breabach/gigography",
-      "calendar": "https://www.songkick.com/artists/583842-breabach/calendar"
+      "calendar": "https://www.songkick.com/artists/583842-breabach/calendar",
+      "daily": "monitor"
     },
     "2322092-skerryvore": {
       "reviewed": "2026-12-21",
       "source": "https://skerryvore.com/tour/",
       "archive": "https://www.songkick.com/artists/2322092-skerryvore/gigography",
-      "calendar": "https://www.songkick.com/artists/2322092-skerryvore/calendar"
+      "calendar": "https://www.songkick.com/artists/2322092-skerryvore/calendar",
+      "daily": "monitor"
     },
     "8373383-east-pointers": {
       "reviewed": "2026-12-21",
       "source": "https://www.theeastpointers.com/home#tour-dates",
       "archive": "https://www.songkick.com/artists/8373383-east-pointers/gigography",
-      "calendar": "https://www.songkick.com/artists/8373383-east-pointers/calendar"
+      "calendar": "https://www.songkick.com/artists/8373383-east-pointers/calendar",
+      "daily": "monitor"
     },
     "6919329-olllam": {
       "reviewed": "2026-12-21",
       "source": "https://www.theolllam.com/",
       "archive": "https://www.songkick.com/artists/6919329-olllam/gigography",
-      "calendar": "https://www.songkick.com/artists/6919329-olllam/calendar"
+      "calendar": "https://www.songkick.com/artists/6919329-olllam/calendar",
+      "daily": "monitor"
     },
     "8489988-dallahan": {
       "reviewed": "2026-12-21",
       "source": "https://www.dallahanmusic.com/tour-dates",
       "archive": "https://www.songkick.com/artists/8489988-dallahan/gigography",
-      "calendar": "https://www.songkick.com/artists/8489988-dallahan/calendar"
+      "calendar": "https://www.songkick.com/artists/8489988-dallahan/calendar",
+      "daily": "monitor"
     },
     "8836504-trail-west": {
       "reviewed": "2026-12-21",
       "source": "https://tickets.trail-west.com/",
       "archive": "https://www.songkick.com/artists/8836504-trail-west/gigography",
-      "calendar": "https://www.songkick.com/artists/8836504-trail-west/calendar"
+      "calendar": "https://www.songkick.com/artists/8836504-trail-west/calendar",
+      "daily": "trail"
     },
     "9217859-tide-lines": {
       "reviewed": "2026-12-21",
       "source": "https://www.tidelinesband.com/pages/shows",
       "archive": "https://www.songkick.com/artists/9217859-tide-lines/gigography",
-      "calendar": "https://www.songkick.com/artists/9217859-tide-lines/calendar"
+      "calendar": "https://www.songkick.com/artists/9217859-tide-lines/calendar",
+      "daily": "monitor"
     },
     "8658699-gnoss": {
       "reviewed": "2026-12-21",
       "source": "https://www.gnossmusic.com/",
       "archive": "https://www.songkick.com/artists/8658699-gnoss/gigography",
-      "calendar": "https://www.songkick.com/artists/8658699-gnoss/calendar"
+      "calendar": "https://www.songkick.com/artists/8658699-gnoss/calendar",
+      "daily": "manual"
     },
     "10174995-mec-lir": {
       "reviewed": "2026-12-21",
       "source": "https://meclir.com/gigs/",
       "archive": "https://www.songkick.com/artists/10174995-mec-lir/gigography",
-      "calendar": "https://www.songkick.com/artists/10174995-mec-lir/calendar"
+      "calendar": "https://www.songkick.com/artists/10174995-mec-lir/calendar",
+      "daily": "structured"
     },
     "39528-flook": {
       "reviewed": "2026-12-21",
       "source": "https://flook.co.uk/tour/",
       "archive": "https://www.songkick.com/artists/39528-flook/gigography",
-      "calendar": "https://www.songkick.com/artists/39528-flook/calendar"
+      "calendar": "https://www.songkick.com/artists/39528-flook/calendar",
+      "daily": "flook"
     },
     "10207875-an-dannsa-dub": {
       "reviewed": "2026-12-21",
       "source": "https://www.andannsadub.com/",
       "archive": "https://www.songkick.com/artists/10207875-an-dannsa-dub/gigography",
-      "calendar": "https://www.songkick.com/artists/10207875-an-dannsa-dub/calendar"
+      "calendar": "https://www.songkick.com/artists/10207875-an-dannsa-dub/calendar",
+      "daily": "monitor"
     },
     "10377732-kinnaris-q": {
       "reviewed": "2026-12-21",
       "source": "https://www.kinnarisq.com/shows",
       "archive": "https://www.songkick.com/artists/10377732-kinnaris-q/gigography",
-      "calendar": "https://www.songkick.com/artists/10377732-kinnaris-q/calendar"
+      "calendar": "https://www.songkick.com/artists/10377732-kinnaris-q/calendar",
+      "daily": "monitor"
     },
     "mal-harp": {
       "reviewed": "2026-12-21",
-      "source": "https://www.celticconnections.com/event/1/mal-special-guests/"
+      "source": "https://www.celticconnections.com/event/1/mal-special-guests/",
+      "daily": "manual"
     },
     "face-the-west": {
       "reviewed": "2026-12-21",
-      "source": "https://www.facethewest.co.uk/"
+      "source": "https://www.facethewest.co.uk/",
+      "daily": "monitor"
     },
     "kintra": {
       "reviewed": "2026-12-21",
-      "source": "https://de.ra.co/dj/kintra/past-events"
+      "source": "https://de.ra.co/dj/kintra/past-events",
+      "daily": "manual"
     },
     "fleuves": {
       "reviewed": "2026-12-21",
       "source": "https://arfolk.bzh/artistes/fleuves/",
       "archive": "https://www.songkick.com/artists/10243197-fleuves/gigography",
-      "calendar": "https://www.songkick.com/artists/10243197-fleuves/calendar"
+      "calendar": "https://www.songkick.com/artists/10243197-fleuves/calendar",
+      "daily": "monitor"
     },
     "4368-plantec": {
       "reviewed": "2026-12-21",
       "source": "https://www.plantec.fr/",
       "archive": "https://www.songkick.com/artists/4368-plantec/gigography",
-      "calendar": "https://www.songkick.com/artists/4368-plantec/calendar"
+      "calendar": "https://www.songkick.com/artists/4368-plantec/calendar",
+      "daily": "monitor"
     },
     "521649-afro-celt-sound-system": {
       "reviewed": "2026-12-21",
       "source": "https://www.songkick.com/artists/521649-afro-celt-sound-system",
       "archive": "https://www.songkick.com/artists/521649-afro-celt-sound-system/gigography",
-      "calendar": "https://www.songkick.com/artists/521649-afro-celt-sound-system/calendar"
+      "calendar": "https://www.songkick.com/artists/521649-afro-celt-sound-system/calendar",
+      "daily": "manual"
     },
     "baiuca": {
       "reviewed": "2026-12-21",
       "source": "https://www.baiucamusic.com/tour",
       "archive": "https://www.songkick.com/artists/9375069-baiuca/gigography",
-      "calendar": "https://www.songkick.com/artists/9375069-baiuca/calendar"
+      "calendar": "https://www.songkick.com/artists/9375069-baiuca/calendar",
+      "daily": "monitor"
     },
     "martyn-bennett": {
       "reviewed": "2026-12-21",
-      "source": "https://realworldrecords.com/artists/martyn-bennett/"
+      "source": "https://realworldrecords.com/artists/martyn-bennett/",
+      "daily": "manual"
     },
     "planxty": {
       "reviewed": "2026-12-21",
-      "source": "https://songkick.com/artists/334875-planxty"
+      "source": "https://songkick.com/artists/334875-planxty",
+      "daily": "manual"
     },
     "9687144-peat-and-diesel": {
       "reviewed": "2026-12-21",
       "source": "https://www.peatanddiesel.band/",
       "archive": "https://www.songkick.com/artists/9687144-peat-and-diesel/gigography",
-      "calendar": "https://www.songkick.com/artists/9687144-peat-and-diesel/calendar"
+      "calendar": "https://www.songkick.com/artists/9687144-peat-and-diesel/calendar",
+      "daily": "manual"
     },
     "skipinnish": {
       "reviewed": "2026-12-21",
       "source": "https://skipinnish.com/live",
       "archive": "https://www.songkick.com/artists/51402-skipinnish/gigography",
-      "calendar": "https://www.songkick.com/artists/51402-skipinnish/calendar"
+      "calendar": "https://www.songkick.com/artists/51402-skipinnish/calendar",
+      "daily": "skipinnish"
     },
     "north-sea-gas": {
       "reviewed": "2026-12-21",
       "source": "https://www.northseagas.co.uk/?page_id=54",
       "archive": "https://www.songkick.com/artists/341392-north-sea-gas/gigography",
-      "calendar": "https://www.songkick.com/artists/341392-north-sea-gas/calendar"
+      "calendar": "https://www.songkick.com/artists/341392-north-sea-gas/calendar",
+      "daily": "monitor"
     },
     "ho-ro": {
       "reviewed": "2026-12-21",
-      "source": "https://www.musichoro.com/"
+      "source": "https://www.musichoro.com/",
+      "daily": "monitor"
     },
     "beinn-lee": {
       "reviewed": "2026-12-21",
-      "source": "https://tickets.trail-west.com/events/trailwest/1535350"
+      "source": "https://tickets.trail-west.com/events/trailwest/1535350",
+      "daily": "manual"
     },
     "blazin-fiddles": {
       "reviewed": "2026-12-21",
       "source": "https://blazinfiddles.com/gigs/",
       "archive": "https://www.songkick.com/artists/143606-blazin-fiddles/gigography",
-      "calendar": "https://www.songkick.com/artists/143606-blazin-fiddles/calendar"
+      "calendar": "https://www.songkick.com/artists/143606-blazin-fiddles/calendar",
+      "daily": "monitor"
     },
     "daimh": {
       "reviewed": "2026-12-21",
       "source": "https://www.daimh.net/live",
       "archive": "https://www.songkick.com/artists/192917-daimh/gigography",
-      "calendar": "https://www.songkick.com/artists/192917-daimh/calendar"
+      "calendar": "https://www.songkick.com/artists/192917-daimh/calendar",
+      "daily": "monitor"
     },
     "shunya": {
       "reviewed": "2026-12-21",
-      "source": "https://www.shunyamusic.com/live-1"
+      "source": "https://www.shunyamusic.com/live-1",
+      "daily": "monitor"
     },
     "lusa": {
       "reviewed": "2026-12-21",
-      "source": "https://www.bandsintown.com/a/15596880-lusa"
+      "source": "https://www.bandsintown.com/a/15596880-lusa",
+      "daily": "manual"
     },
     "beth-malcolm": {
       "reviewed": "2026-12-21",
-      "source": "https://www.bethmalcolm.com/live-dates/"
+      "source": "https://www.bethmalcolm.com/live-dates/",
+      "daily": "monitor"
     },
     "ros-t": {
       "reviewed": "2026-12-21",
       "source": "https://www.djrost.com/",
       "archive": "https://www.songkick.com/artists/8701508-ros-t/gigography",
-      "calendar": "https://www.songkick.com/artists/8701508-ros-t/calendar"
+      "calendar": "https://www.songkick.com/artists/8701508-ros-t/calendar",
+      "daily": "monitor"
     },
     "dlu": {
       "reviewed": "2026-12-21",
       "source": "https://www.dluband.com/tour",
       "archive": "https://www.songkick.com/artists/9861014-dlu/gigography",
-      "calendar": "https://www.songkick.com/artists/9861014-dlu/calendar"
+      "calendar": "https://www.songkick.com/artists/9861014-dlu/calendar",
+      "daily": "dlu"
     },
     "claire-hastings": {
       "reviewed": "2026-12-21",
       "source": "https://www.clairehastings.com/tour",
       "archive": "https://www.songkick.com/artists/8364218-claire-hastings/gigography",
-      "calendar": "https://www.songkick.com/artists/8364218-claire-hastings/calendar"
+      "calendar": "https://www.songkick.com/artists/8364218-claire-hastings/calendar",
+      "daily": "monitor"
     },
     "siobhan-miller": {
       "reviewed": "2026-12-21",
       "source": "https://www.siobhanmiller.com/tour-dates",
       "archive": "https://www.songkick.com/artists/8252123-siobhan-miller/gigography",
-      "calendar": "https://www.songkick.com/artists/8252123-siobhan-miller/calendar"
+      "calendar": "https://www.songkick.com/artists/8252123-siobhan-miller/calendar",
+      "daily": "miller"
     },
     "fara": {
       "reviewed": "2026-12-21",
       "source": "https://faramusic.co.uk/gigs/",
       "archive": "https://www.songkick.com/artists/8532769-fara/gigography",
-      "calendar": "https://www.songkick.com/artists/8532769-fara/calendar"
+      "calendar": "https://www.songkick.com/artists/8532769-fara/calendar",
+      "daily": "monitor"
     },
     "session-a9": {
       "reviewed": "2026-12-21",
       "source": "https://sessiona9.scot/gigs",
       "archive": "https://www.songkick.com/artists/331796-session-a9/gigography",
-      "calendar": "https://www.songkick.com/artists/331796-session-a9/calendar"
+      "calendar": "https://www.songkick.com/artists/331796-session-a9/calendar",
+      "daily": "structured"
     },
     "related-sian": {
       "reviewed": "2026-12-21",
-      "source": "https://sianmusic.com/tour"
+      "source": "https://sianmusic.com/tour",
+      "daily": "monitor"
     },
     "related-barrule": {
       "reviewed": "2026-12-21",
-      "source": "https://barruletrio.com/gigs/"
+      "source": "https://barruletrio.com/gigs/",
+      "daily": "manual"
     },
     "related-king-chiaullee": {
       "reviewed": "2026-12-21",
-      "source": "https://www.manxmusic.com/performers/manx-bands/king-chiaullee/"
+      "source": "https://www.manxmusic.com/performers/manx-bands/king-chiaullee/",
+      "daily": "manual"
     },
     "related-mabon": {
       "reviewed": "2026-12-21",
-      "source": "https://www.worldmusic.co.uk/jamie_smiths_mabon"
+      "source": "https://www.worldmusic.co.uk/jamie_smiths_mabon",
+      "daily": "manual"
     },
     "related-treacherous-orchestra": {
       "reviewed": "2026-12-21",
       "source": "https://treacherousorchestra.co.uk/tour/",
       "archive": "https://www.songkick.com/artists/2357832-treacherous-orchestra/gigography",
-      "calendar": "https://www.songkick.com/artists/2357832-treacherous-orchestra/calendar"
+      "calendar": "https://www.songkick.com/artists/2357832-treacherous-orchestra/calendar",
+      "daily": "monitor"
     },
     "related-croft-no-five": {
       "reviewed": "2026-12-21",
-      "source": "https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/"
+      "source": "https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/",
+      "daily": "manual"
     },
     "related-rant": {
       "reviewed": "2026-12-21",
-      "source": "https://www.rantfiddles.com/live-dates"
+      "source": "https://www.rantfiddles.com/live-dates",
+      "daily": "monitor"
     },
     "related-the-poozies": {
       "reviewed": "2026-12-21",
       "source": "https://poozies.co.uk/",
       "archive": "https://www.songkick.com/artists/356113-poozies/gigography",
-      "calendar": "https://www.songkick.com/artists/356113-poozies/calendar"
+      "calendar": "https://www.songkick.com/artists/356113-poozies/calendar",
+      "daily": "manual"
     },
     "related-ciaran-ryan-band": {
       "reviewed": "2026-12-21",
-      "source": "https://www.shetlandfolkfestival.com/archive/2024/visiting/ciaran-ryan-band"
+      "source": "https://www.shetlandfolkfestival.com/archive/2024/visiting/ciaran-ryan-band",
+      "daily": "manual"
     },
     "capercaillie": {
       "reviewed": "2026-12-21",
       "source": "https://capercaillie.co.uk/live/",
       "archive": "https://www.songkick.com/artists/473555-capercaillie/gigography",
-      "calendar": "https://www.songkick.com/artists/473555-capercaillie/calendar"
+      "calendar": "https://www.songkick.com/artists/473555-capercaillie/calendar",
+      "daily": "manual"
     },
     "runrig": {
       "reviewed": "2026-12-21",
-      "source": "https://www.runrig.co.uk/blog/2017/9/25/runrig-the-last-dance"
+      "source": "https://www.runrig.co.uk/blog/2017/9/25/runrig-the-last-dance",
+      "daily": "manual"
     },
     "dougie-maclean": {
       "reviewed": "2026-12-21",
       "source": "https://dougiemaclean.com/index.php/tour-dates",
       "archive": "https://www.songkick.com/artists/69118-dougie-maclean/gigography",
-      "calendar": "https://www.songkick.com/artists/69118-dougie-maclean/calendar"
+      "calendar": "https://www.songkick.com/artists/69118-dougie-maclean/calendar",
+      "daily": "manual"
     },
     "duncan-chisholm": {
       "reviewed": "2026-12-21",
       "source": "https://duncanchisholm.com/events/",
       "archive": "https://www.songkick.com/artists/417958-duncan-chisholm/gigography",
-      "calendar": "https://www.songkick.com/artists/417958-duncan-chisholm/calendar"
+      "calendar": "https://www.songkick.com/artists/417958-duncan-chisholm/calendar",
+      "daily": "structured"
     },
     "copper-dogs": {
       "reviewed": "2026-12-21",
-      "source": "https://linktr.ee/CopperDogs"
+      "source": "https://linktr.ee/CopperDogs",
+      "daily": "monitor"
     },
     "tom-campbell-trio": {
       "reviewed": "2026-12-21",
-      "source": "https://www.tomcampbelltrio.com/live"
+      "source": "https://www.tomcampbelltrio.com/live",
+      "daily": "manual"
     },
     "heisk": {
       "reviewed": "2026-12-21",
-      "source": "https://www.heisk.co.uk/"
+      "source": "https://www.heisk.co.uk/",
+      "daily": "monitor"
     },
     "beluga-lagoon": {
       "reviewed": "2026-12-21",
       "source": "https://www.belugalagoon.com/",
       "archive": "https://www.songkick.com/artists/10245096-beluga-lagoon/gigography",
-      "calendar": "https://www.songkick.com/artists/10245096-beluga-lagoon/calendar"
+      "calendar": "https://www.songkick.com/artists/10245096-beluga-lagoon/calendar",
+      "daily": "monitor"
     },
     "kim-carnie": {
       "reviewed": "2026-12-21",
       "source": "https://www.kimcarnie.com/tour",
       "archive": "https://www.songkick.com/artists/10311007-kim-carnie/gigography",
-      "calendar": "https://www.songkick.com/artists/10311007-kim-carnie/calendar"
+      "calendar": "https://www.songkick.com/artists/10311007-kim-carnie/calendar",
+      "daily": "monitor"
     },
     "related-causeway-trio": {
       "reviewed": "2026-12-21",
-      "source": "https://newmusicscotland.co.uk/profile/padruig-Morrison/"
+      "source": "https://newmusicscotland.co.uk/profile/padruig-Morrison/",
+      "daily": "manual"
     },
     "related-babelfish": {
       "reviewed": "2026-12-21",
-      "source": "https://www.adamsutherland.co.uk/biography/"
+      "source": "https://www.adamsutherland.co.uk/biography/",
+      "daily": "manual"
     }
   },
   "festivals": {
     "skye-live": {
       "reviewed": "2026-12-21",
-      "source": "https://www.skyelive.co.uk/lineup"
+      "source": "https://www.skyelive.co.uk/lineup",
+      "daily": "monitor"
     },
     "hebcelt": {
       "reviewed": "2026-12-21",
-      "source": "https://www.hebceltfest.com/"
+      "source": "https://www.hebceltfest.com/",
+      "daily": "monitor"
     },
     "tiree": {
       "reviewed": "2026-12-21",
-      "source": "https://tireemusicfestival.co.uk/lineup/"
+      "source": "https://tireemusicfestival.co.uk/lineup/",
+      "daily": "monitor"
     },
     "gathering": {
       "reviewed": "2026-12-21",
-      "source": "https://thegatheringscotland.com/"
+      "source": "https://thegatheringscotland.com/",
+      "daily": "monitor"
     },
     "orkney": {
       "reviewed": "2026-12-21",
-      "source": "https://orkneyfolkfestival.com/"
+      "source": "https://orkneyfolkfestival.com/",
+      "daily": "manual"
     },
     "celtic": {
       "reviewed": "2026-12-21",
-      "source": "https://www.celticconnections.com/"
+      "source": "https://www.celticconnections.com/",
+      "daily": "monitor"
     },
     "fynefest": {
       "reviewed": "2026-12-21",
-      "source": "https://fynefest.com/"
+      "source": "https://fynefest.com/",
+      "daily": "monitor"
     },
     "stonehaven": {
       "reviewed": "2026-12-21",
-      "source": "https://stonehavenfolkfestival.co.uk/"
+      "source": "https://stonehavenfolkfestival.co.uk/",
+      "daily": "monitor"
     },
     "belladrum": {
       "reviewed": "2026-12-21",
-      "source": "https://tartanheartfestival.com/"
+      "source": "https://tartanheartfestival.com/",
+      "daily": "monitor"
     },
     "winterlight": {
       "reviewed": "2026-12-21",
-      "source": "https://www.yourstirling.com/whats-on/all-events/11843/"
+      "source": "https://www.yourstirling.com/whats-on/all-events/11843/",
+      "daily": "monitor"
     },
     "shetland": {
       "reviewed": "2026-12-21",
-      "source": "https://www.shetlandfolkfestival.com/"
+      "source": "https://www.shetlandfolkfestival.com/",
+      "daily": "monitor"
     },
     "reeling": {
       "reviewed": "2026-12-21",
-      "source": "https://www.whatsoneastrenfrewshire.co.uk/event/115994-the-reeling/"
+      "source": "https://www.whatsoneastrenfrewshire.co.uk/event/115994-the-reeling/",
+      "daily": "manual"
     },
     "heartland": {
       "reviewed": "2026-12-21",
-      "source": "https://heartlandfestival.co.uk/"
+      "source": "https://heartlandfestival.co.uk/",
+      "daily": "monitor"
     },
     "heather": {
       "reviewed": "2026-12-21",
-      "source": "https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill"
+      "source": "https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill",
+      "daily": "monitor"
     },
     "oak": {
       "reviewed": "2026-12-21",
-      "source": "https://www.folkbytheoak.com/artists/"
+      "source": "https://www.folkbytheoak.com/artists/",
+      "daily": "monitor"
     },
     "cobargo": {
       "reviewed": "2026-12-21",
-      "source": "https://cobargofolkfestival.com/"
+      "source": "https://cobargofolkfestival.com/",
+      "daily": "monitor"
     },
     "blue-mountains": {
       "reviewed": "2026-12-21",
-      "source": "https://www.bmff.org.au/"
+      "source": "https://www.bmff.org.au/",
+      "daily": "monitor"
     },
     "port-fairy": {
       "reviewed": "2026-12-21",
-      "source": "https://portfairyfolkfestival.com/"
+      "source": "https://portfairyfolkfestival.com/",
+      "daily": "monitor"
     },
     "trail-west-fest": {
       "reviewed": "2026-12-21",
-      "source": "https://tickets.trail-west.com/"
+      "source": "https://tickets.trail-west.com/",
+      "daily": "monitor"
     }
   },
   "venues": {
@@ -460,85 +550,100 @@
       "source": "https://www.breweryarts.co.uk/",
       "aliases": [
         "Brewery Arts, Kendal"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Kings Place, London": {
       "reviewed": "2026-12-21",
       "source": "https://www.kingsplace.co.uk/",
-      "aliases": []
+      "aliases": [],
+      "daily": "manual"
     },
     "The Greystones, Sheffield": {
       "reviewed": "2026-12-21",
       "source": "https://www.mygreystones.co.uk/events/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     },
     "Universal Hall, Findhorn": {
       "reviewed": "2026-12-21",
       "source": "https://universalhall.co.uk/",
-      "aliases": []
+      "aliases": [],
+      "daily": "manual"
     },
     "J2, Cambridge Junction, Cambridge": {
       "reviewed": "2026-12-21",
       "source": "https://www.junction.co.uk/",
       "aliases": [
         "Cambridge Junction, Cambridge"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Band on the Wall, Manchester": {
       "reviewed": "2026-12-21",
       "source": "https://bandonthewall.org/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     },
     "The Crescent, York": {
       "reviewed": "2026-12-21",
       "source": "https://thecrescentyork.com/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     },
     "Queen's Hall, Edinburgh": {
       "reviewed": "2026-12-21",
       "source": "https://www.thequeenshall.net/",
       "aliases": [
         "The Queen’s Hall, Edinburgh"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Brudenell Social Club, Leeds": {
       "reviewed": "2026-12-21",
       "source": "https://www.brudenellsocialclub.co.uk/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     },
     "The Lemon Tree, Aberdeen": {
       "reviewed": "2026-12-21",
       "source": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
       "aliases": [
         "Lemon Tree, Aberdeen"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Victoria Hall, Settle": {
       "reviewed": "2026-12-21",
       "source": "https://www.settlevictoriahall.org.uk/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     },
     "The Met, Bury": {
       "reviewed": "2026-12-21",
       "source": "https://themet.org.uk/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     },
     "Dolans Warehouse, Limerick": {
       "reviewed": "2026-12-21",
       "source": "https://www.skiddle.com/whats-on/Ireland/Dolans-Warehouse/",
-      "aliases": []
+      "aliases": [],
+      "daily": "manual"
     },
     "Barrowland Ballroom, Glasgow": {
       "reviewed": "2026-12-21",
       "source": "https://www.ticketmaster.co.uk/barrowland-tickets-glasgow/venue/443518",
-      "aliases": []
+      "aliases": [],
+      "daily": "manual"
     },
     "St Luke's, Glasgow": {
       "reviewed": "2026-12-21",
       "source": "https://www.stlukesglasgow.com/",
       "aliases": [
         "Saint Luke’s, Glasgow"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Eden Court Theatre, Inverness": {
       "reviewed": "2026-12-21",
@@ -546,14 +651,16 @@
       "aliases": [
         "Eden Court, Inverness",
         "Eden Court Empire Theatre, Inverness"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Usher Hall, Edinburgh": {
       "reviewed": "2026-12-21",
       "source": "https://cultureedinburgh.com/our-venues/usher-hall",
       "aliases": [
         "Usher Hall Stage, Edinburgh"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Birnam Arts Centre, Dunkeld": {
       "reviewed": "2026-12-21",
@@ -561,17 +668,20 @@
       "aliases": [
         "Birnam Arts",
         "Birnam Arts, Birnam"
-      ]
+      ],
+      "daily": "monitor"
     },
     "Albert Halls, Stirling": {
       "reviewed": "2026-12-21",
       "source": "https://stirlingevents.org/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     },
     "An Seòmar, Inverness": {
       "reviewed": "2026-12-21",
       "source": "https://www.anseomar.com/",
-      "aliases": []
+      "aliases": [],
+      "daily": "monitor"
     }
   }
 }

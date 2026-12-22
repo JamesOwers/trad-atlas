@@ -19,6 +19,8 @@ interface LiveEvent {
 export interface Feed {
   date: string;
   events: LiveEvent[] | null;
+  sources?: Record<string, string>;
+  stale?: string[];
   tours?: Record<string, [string, string, string][]>;
 }
 
@@ -210,8 +212,8 @@ export function latestData() {
   return daily;
 }
 export function diaryRows(data: Feed, b: Band) {
-  const url = diaries.get(b.name);
-  if (!url) return [];
+  const url = data.sources?.[b.name] ?? diaries.get(b.name);
+  if (!url || !/^https:\/\/[^/\s]+\//i.test(url)) return [];
   return (data?.tours?.[b.name] || []).map(([date, title, country]): Row => [
     date,
     '',
@@ -234,13 +236,13 @@ async function checkLive(b: Band) {
   if (current !== b) return;
   if (data && Math.abs(Date.now() - Date.parse(data.date)) < 4 * 86400000) {
     extra = diaryRows(data, b);
-    const sources = extra.length ? ['Tour diary'] : [];
+    const sources = extra.length ? [data.stale?.includes(b.name) ? 'Cached diary' : 'Tour diary'] : [];
     if (Array.isArray(data.events)) {
       extra.push(...fromMusicBrainz(data.events, b));
-      sources.push('MusicBrainz');
+      sources.push(data.stale?.includes('MusicBrainz') ? 'Cached MusicBrainz' : 'MusicBrainz');
     }
     if (sources.length) {
-      notice = sources.join(' + ') + ' checked ' + shortDate(data.date);
+      notice = sources.join(' + ') + ' · Feed from ' + shortDate(data.date);
       cache.set(b, { time: Date.now(), results: extra, notice });
       renderDates();
       return;
