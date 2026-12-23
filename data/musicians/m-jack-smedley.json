@@ -2,5 +2,12 @@
   "id": "m-jack-smedley",
   "name": "Jack Smedley",
   "order": 47,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/FaN_2013_1312.jpg/500px-FaN_2013_1312.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FaN_2013_1312.jpg",
+    "creator": "Rs-foto",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

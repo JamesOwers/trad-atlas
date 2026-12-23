@@ -2,5 +2,12 @@
   "id": "m-ewan-robertson",
   "name": "Ewan Robertson",
   "order": 73,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Photo_-_Festival_de_Cornouaille_2012_-_Breabach_en_concert_le_26_juillet_-_009.jpg/500px-Photo_-_Festival_de_Cornouaille_2012_-_Breabach_en_concert_le_26_juillet_-_009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Photo_-_Festival_de_Cornouaille_2012_-_Breabach_en_concert_le_26_juillet_-_009.jpg",
+    "creator": "Thesupermat",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

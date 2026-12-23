@@ -2,5 +2,12 @@
   "id": "m-megan-henderson",
   "name": "Megan Henderson",
   "order": 69,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Smiling_Fiddler_%2813319698034%29.jpg/500px-Smiling_Fiddler_%2813319698034%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Smiling_Fiddler_(13319698034).jpg",
+    "creator": "Michael Coghlan",
+    "licence": "CC BY-SA 2.0",
+    "checked": "2026-12-23"
+  }
 }

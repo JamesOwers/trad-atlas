@@ -31,5 +31,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 14,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Talisk_at_Club_Passim.jpg/500px-Talisk_at_Club_Passim.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Talisk_at_Club_Passim.jpg",
+    "creator": "Sdkb",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

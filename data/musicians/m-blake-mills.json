@@ -2,5 +2,12 @@
   "id": "m-blake-mills",
   "name": "Blake Mills",
   "order": 3,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Blake_Mills.jpg/500px-Blake_Mills.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blake_Mills.jpg",
+    "creator": "Gzjc505",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

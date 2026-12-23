@@ -2,5 +2,12 @@
   "id": "m-sarah-allen",
   "name": "Sarah Allen",
   "order": 109,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_08_%28cropped%29.jpg/500px-Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_08_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_08_(cropped).jpg",
+    "creator": "Aniol",
+    "licence": "CC0",
+    "checked": "2026-12-23"
+  }
 }

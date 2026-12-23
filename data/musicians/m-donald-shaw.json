@@ -2,5 +2,12 @@
   "id": "m-donald-shaw",
   "name": "Donald Shaw",
   "order": 244,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Donald_Shaw_%28m%C3%BAsico%29%2C_Madrid%2C_Espa%C3%B1a%2C_2017_01.jpg/500px-Donald_Shaw_%28m%C3%BAsico%29%2C_Madrid%2C_Espa%C3%B1a%2C_2017_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Donald_Shaw_(m%C3%BAsico),_Madrid,_Espa%C3%B1a,_2017_01.jpg",
+    "creator": "Benjamín Núñez González",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

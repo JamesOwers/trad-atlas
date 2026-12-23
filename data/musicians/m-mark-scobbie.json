@@ -2,5 +2,12 @@
   "id": "m-mark-scobbie",
   "name": "Mark Scobbie",
   "order": 61,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/20220707-Rudolstadt-Festival-2022-Manran-4732.jpg/500px-20220707-Rudolstadt-Festival-2022-Manran-4732.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20220707-Rudolstadt-Festival-2022-Manran-4732.jpg",
+    "creator": "Carsten Stiller",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

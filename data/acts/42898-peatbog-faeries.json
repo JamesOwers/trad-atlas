@@ -34,5 +34,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 10,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Peatbog_Faeries_on_the_stage_at_Baltasound_Hall_-_geograph.org.uk_-_5464388.jpg/500px-Peatbog_Faeries_on_the_stage_at_Baltasound_Hall_-_geograph.org.uk_-_5464388.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Peatbog_Faeries_on_the_stage_at_Baltasound_Hall_-_geograph.org.uk_-_5464388.jpg",
+    "creator": "Mike Pennington",
+    "licence": "CC BY-SA 2.0",
+    "checked": "2026-12-23"
+  }
 }
