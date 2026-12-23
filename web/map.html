@@ -16,6 +16,11 @@
 <summary>Artist origin <span id="regionStatus">All regions</span></summary>
 <div class="originRow" id="origins"></div>
 </details>
+<div id="lookupArea" role="search" aria-label="Map listings">
+<input type="search" id="lookup" placeholder="Find an act, festival or venue" aria-label="Find an act, festival or venue" autocomplete="off" aria-controls="lookupResults">
+<small id="lookupStatus" role="status"></small>
+<div id="lookupResults"></div>
+</div>
 <div id="tools">
 <form id="search"><input id="town" list="towns" type="search" aria-label="Town or city" placeholder="Town or city" required><datalist id="towns"></datalist><button>Find</button></form>
 <button id="locate">Near me</button>
