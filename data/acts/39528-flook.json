@@ -36,5 +36,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 18,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_01.jpg/500px-Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_01.jpg",
+    "creator": "Aniol",
+    "licence": "CC0",
+    "checked": "2026-12-23"
+  }
 }

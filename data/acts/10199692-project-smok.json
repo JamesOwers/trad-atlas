@@ -31,5 +31,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Project_Smok.jpg/500px-Project_Smok.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Project_Smok.jpg",
+    "creator": "Smurgy99",
+    "licence": "CC BY 3.0",
+    "checked": "2026-12-23"
+  }
 }

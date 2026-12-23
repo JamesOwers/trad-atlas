@@ -34,5 +34,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 53,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/The_East_Pointers_%2833704525026%29.jpg/500px-The_East_Pointers_%2833704525026%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_East_Pointers_%2833704525026%29.jpg",
+    "creator": "Michael Coghlan",
+    "licence": "CC BY-SA 2.0",
+    "checked": "2026-12-23"
+  }
 }

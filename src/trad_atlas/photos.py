@@ -29,10 +29,13 @@ def probe(url: str) -> str:
 
 def report(catalogue: Catalogue, check: Callable[[str], str] = probe) -> str:
     """Summarise coverage and retry missing files after the first pass."""
-    records = catalogue.musicians
+    records = [*catalogue.musicians, *catalogue.acts]
     lines = [
         "## Portrait review",
-        f"{sum(bool(r.portrait) for r in records)} of {len(records)} musicians have photos.",
+        *[
+            f"{sum(bool(r.portrait) for r in entries)} of {len(entries)} {label} have photos."
+            for label, entries in [("musicians", catalogue.musicians), ("acts", catalogue.acts)]
+        ],
     ]
     failures = []
     results: dict[str, str] = {}

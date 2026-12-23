@@ -34,5 +34,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Afro_Celt_Soundsystem_TFF.JPG/500px-Afro_Celt_Soundsystem_TFF.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Afro_Celt_Soundsystem_TFF.JPG",
+    "creator": "Schorle",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

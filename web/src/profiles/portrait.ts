@@ -4,13 +4,14 @@ import type { Portrait } from '../generated/catalogue';
 const terms = {
   CC0: 'https://creativecommons.org/publicdomain/zero/1.0/',
   'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/',
+  'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/',
   'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
   'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/',
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
   'Public domain': 'https://creativecommons.org/publicdomain/mark/1.0/',
 };
 
-export function addPortrait(parent: HTMLElement, name: string, photo: Portrait) {
+export function addPortrait(parent: HTMLElement, name: string, photo: Portrait, landscape: boolean) {
   const image = node('img');
   image.referrerPolicy = 'no-referrer';
   image.alt = name;
@@ -18,7 +19,7 @@ export function addPortrait(parent: HTMLElement, name: string, photo: Portrait) 
   image.onload = () => {
     image.onload = null;
     const figure = node('figure');
-    figure.className = 'portrait';
+    figure.className = landscape ? 'portrait act-photo' : 'portrait';
     const enlarge = node('button');
     enlarge.setAttribute('aria-label', 'Enlarge photo of ' + name);
     enlarge.append(image);

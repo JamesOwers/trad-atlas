@@ -27,6 +27,7 @@ export interface Act {
   bandsintown: Bandsintown | null;
   gigs2026: number | null;
   inactive: string | null;
+  portrait?: Portrait | null;
 }
 /**
  * Keep subjective sound coordinates separate from measured data.
@@ -77,6 +78,16 @@ export interface Bandsintown {
   checked: string;
 }
 /**
+ * Identify a reviewed external photograph and its reuse terms.
+ */
+export interface Portrait {
+  image: string;
+  source: string;
+  creator: string;
+  licence: 'CC0' | 'CC BY-SA 2.0' | 'CC BY 2.0' | 'CC BY 3.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'Public domain';
+  checked: string;
+}
+/**
  * Identify a person independently of their acts and aliases.
  */
 export interface Musician {
@@ -97,16 +108,6 @@ export interface Fact {
    * @minItems 1
    */
   sources: [string, ...string[]];
-}
-/**
- * Identify a reviewed external photograph and its reuse terms.
- */
-export interface Portrait {
-  image: string;
-  source: string;
-  creator: string;
-  licence: 'CC0' | 'CC BY-SA 2.0' | 'CC BY 2.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'Public domain';
-  checked: string;
 }
 /**
  * Preserve a sourced gig or festival in its starting year.

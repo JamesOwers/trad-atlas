@@ -34,5 +34,12 @@
     "checked": "2026-12-21"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Vulfpeck-at-crystal-ballroom-may-26-2017.jpg/500px-Vulfpeck-at-crystal-ballroom-may-26-2017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vulfpeck-at-crystal-ballroom-may-26-2017.jpg",
+    "creator": "Chris Hahn",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

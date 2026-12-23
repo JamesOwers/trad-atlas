@@ -38,5 +38,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Peat_and_Diesel.png/500px-Peat_and_Diesel.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Peat_and_Diesel.png",
+    "creator": "Peat and Diesel",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }
