@@ -2,5 +2,12 @@
   "id": "m-calum-maccrimmon",
   "name": "Calum MacCrimmon",
   "order": 71,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Calum_MacCrimmon%2C_Breabach_%284853979363%29.jpg/500px-Calum_MacCrimmon%2C_Breabach_%284853979363%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Calum_MacCrimmon%2C_Breabach_%284853979363%29.jpg",
+    "creator": "Bryan Ledgard",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

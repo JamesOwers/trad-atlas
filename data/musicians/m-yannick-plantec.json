@@ -2,5 +2,12 @@
   "id": "m-yannick-plantec",
   "name": "Yannick Plantec",
   "order": 129,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Plantec_-_Festival_Yaouank_2015_-_12.jpg/500px-Plantec_-_Festival_Yaouank_2015_-_12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Plantec_-_Festival_Yaouank_2015_-_12.jpg",
+    "creator": "Jérémy Kergourlay",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

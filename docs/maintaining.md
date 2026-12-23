@@ -210,3 +210,14 @@ Keep photos external. Review host privacy and attribution before extending the
 allowlist or adding licences. If an image disappears, revisit the source and related
 credits before replacing or removing the portrait. A broken URL alone says nothing
 about membership.
+
+Run `uv run --locked trad-atlas report portrait-gaps` to find missing musicians,
+their acts and candidate searches. Also check the band’s Commons category for
+identified solo photographs. Confirm the instrument and act against the credits.
+Search results alone are insufficient evidence.
+
+Run `uv run --locked trad-atlas report portraits` to check thumbnail responses.
+The Monday **Review portrait links** workflow publishes the same report in its
+run summary. It retries missing files and invalid content once. Review repeated
+failures alongside the original file and the musician’s sources. Retry outages or
+rate limits later. The check never edits the catalogue or gates deployment.

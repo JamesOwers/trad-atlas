@@ -2,5 +2,12 @@
   "id": "m-alec-finn",
   "name": "Alec Finn",
   "order": 12,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Alec_Finn_with_De_Dannan%2C_Trowbridge_Folk_Festival_1985.jpg/500px-Alec_Finn_with_De_Dannan%2C_Trowbridge_Folk_Festival_1985.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alec_Finn_with_De_Dannan%2C_Trowbridge_Folk_Festival_1985.jpg",
+    "creator": "Tony Rees (Tony 1212)",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

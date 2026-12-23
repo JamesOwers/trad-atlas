@@ -2,5 +2,12 @@
   "id": "m-jack-stratton",
   "name": "Jack Stratton",
   "order": 4,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Jack_Stratton_looks_away_from_a_keyboard_%28cropped%29.jpg/500px-Jack_Stratton_looks_away_from_a_keyboard_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jack_Stratton_looks_away_from_a_keyboard_%28cropped%29.jpg",
+    "creator": "Robstenson",
+    "licence": "CC0",
+    "checked": "2026-12-23"
+  }
 }

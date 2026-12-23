@@ -2,5 +2,12 @@
   "id": "m-jenn-butterworth",
   "name": "Jenn Butterworth",
   "order": 113,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Jenn_Butterworth_Playing_Guitar_on_Stage.jpg/500px-Jenn_Butterworth_Playing_Guitar_on_Stage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jenn_Butterworth_Playing_Guitar_on_Stage.jpg",
+    "creator": "Alan Campbell",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

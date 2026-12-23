@@ -105,7 +105,7 @@ export interface Portrait {
   image: string;
   source: string;
   creator: string;
-  licence: 'CC BY 2.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'Public domain';
+  licence: 'CC0' | 'CC BY-SA 2.0' | 'CC BY 2.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'Public domain';
   checked: string;
 }
 /**
