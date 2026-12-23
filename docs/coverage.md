@@ -1,6 +1,6 @@
-# Live coverage on 2026-12-22
+# Live coverage on 2026-12-23
 
-Completed bills by start year and saved bookings in progress or due through 2027-12-22. Each act counts once per bill. Host totals count bills with at least one matched act. A zero means no record here. The live feed is separate.
+Completed bills by start year and saved bookings in progress or due through 2027-12-23. Each act counts once per bill. Host totals count bills with at least one matched act. A zero means no record here. The live feed is separate.
 
 Source links show the daily check. Manual sources need individual research. Monitor checks flag changes for review. Other labels identify tour parsers. The review date records a research pass. Some sites only provide background or individual listings. Venue totals cover standalone bills under known names. Festival totals use reviewed editions. Neither implies a complete programme.
 
@@ -17,10 +17,10 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Baiuca | 5 | 8 | 3 | 10 | 9 | 0 | — | 2026-12-21 | [monitor](https://www.baiucamusic.com/tour) · [History](https://www.songkick.com/artists/9375069-baiuca/gigography) · [Diary](https://www.songkick.com/artists/9375069-baiuca/calendar) |
 | Barrule | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://barruletrio.com/gigs/) |
 | Beinn Lee | 0 | 1 | 2 | 1 | 1 | 0 | — | 2026-12-21 | [manual](https://tickets.trail-west.com/events/trailwest/1535350) |
-| Beluga Lagoon | 0 | 0 | 1 | 5 | 6 | 0 | — | 2026-12-21 | [monitor](https://www.belugalagoon.com/) · [History](https://www.songkick.com/artists/10245096-beluga-lagoon/gigography) · [Diary](https://www.songkick.com/artists/10245096-beluga-lagoon/calendar) |
-| Beth Malcolm | 0 | 0 | 2 | 2 | 1 | 4 | 2027-04-08 | 2026-12-21 | [monitor](https://www.bethmalcolm.com/live-dates/) |
+| Beluga Lagoon | 0 | 0 | 1 | 5 | 6 | 3 | 2026-12-27 | 2026-12-21 | [monitor](https://www.belugalagoon.com/) · [History](https://www.songkick.com/artists/10245096-beluga-lagoon/gigography) · [Diary](https://www.songkick.com/artists/10245096-beluga-lagoon/calendar) |
+| Beth Malcolm | 0 | 0 | 2 | 2 | 1 | 5 | 2027-04-08 | 2026-12-21 | [monitor](https://www.bethmalcolm.com/live-dates/) |
 | Blazin’ Fiddles | 6 | 5 | 4 | 4 | 7 | 3 | 2027-03-11 | 2026-12-21 | [monitor](https://blazinfiddles.com/gigs/) · [History](https://www.songkick.com/artists/143606-blazin-fiddles/gigography) · [Diary](https://www.songkick.com/artists/143606-blazin-fiddles/calendar) |
-| Breabach | 39 | 51 | 47 | 42 | 36 | 17 | 2027-01-14 | 2026-12-21 | [monitor](https://www.breabach.com/live-dates) · [History](https://www.songkick.com/artists/583842-breabach/gigography) · [Diary](https://www.songkick.com/artists/583842-breabach/calendar) |
+| Breabach | 39 | 51 | 47 | 42 | 36 | 18 | 2027-01-14 | 2026-12-21 | [monitor](https://www.breabach.com/live-dates) · [History](https://www.songkick.com/artists/583842-breabach/gigography) · [Diary](https://www.songkick.com/artists/583842-breabach/calendar) |
 | Capercaillie | 2 | 1 | 5 | 3 | 1 | 0 | — | 2026-12-21 | [manual](https://capercaillie.co.uk/live/) · [History](https://www.songkick.com/artists/473555-capercaillie/gigography) · [Diary](https://www.songkick.com/artists/473555-capercaillie/calendar) |
 | Causeway Trio | 0 | 0 | 0 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://newmusicscotland.co.uk/profile/padruig-Morrison/) |
 | Chronicles | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://russellgilmour.co.uk/projects/chronicles/index.php?categories=Concert) |
@@ -35,7 +35,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Duncan Chisholm | 0 | 3 | 1 | 2 | 2 | 10 | 2026-12-30 | 2026-12-21 | [structured](https://duncanchisholm.com/events/) · [History](https://www.songkick.com/artists/417958-duncan-chisholm/gigography) · [Diary](https://www.songkick.com/artists/417958-duncan-chisholm/calendar) |
 | Dàimh | 2 | 3 | 17 | 1 | 0 | 4 | 2027-02-26 | 2026-12-21 | [monitor](https://www.daimh.net/live) · [History](https://www.songkick.com/artists/192917-daimh/gigography) · [Diary](https://www.songkick.com/artists/192917-daimh/calendar) |
 | Elephant Sessions | 18 | 10 | 18 | 14 | 19 | 3 | 2027-01-14 | 2026-12-21 | [monitor](https://www.elephantsessions.com/tour-dates) · [History](https://www.songkick.com/artists/5502348-elephant-sessions/gigography) · [Diary](https://www.songkick.com/artists/5502348-elephant-sessions/calendar) |
-| Face the West | 0 | 0 | 2 | 1 | 0 | 1 | 2027-01-14 | 2026-12-21 | [monitor](https://www.facethewest.co.uk/) |
+| Face the West | 0 | 0 | 2 | 1 | 0 | 2 | 2027-01-14 | 2026-12-21 | [monitor](https://www.facethewest.co.uk/) |
 | FARA | 1 | 7 | 7 | 7 | 5 | 3 | 2027-01-14 | 2026-12-21 | [monitor](https://faramusic.co.uk/gigs/) · [History](https://www.songkick.com/artists/8532769-fara/gigography) · [Diary](https://www.songkick.com/artists/8532769-fara/calendar) |
 | Fleuves | 1 | 4 | 4 | 4 | 0 | 2 | 2027-04-09 | 2026-12-21 | [monitor](https://arfolk.bzh/artistes/fleuves/) · [History](https://www.songkick.com/artists/10243197-fleuves/gigography) · [Diary](https://www.songkick.com/artists/10243197-fleuves/calendar) |
 | Flook | 31 | 19 | 19 | 49 | 7 | 19 | 2026-12-29 | 2026-12-21 | [flook](https://flook.co.uk/tour/) · [History](https://www.songkick.com/artists/39528-flook/gigography) · [Diary](https://www.songkick.com/artists/39528-flook/calendar) |
@@ -64,10 +64,10 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Ros T | 0 | 1 | 2 | 1 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.djrost.com/) · [History](https://www.songkick.com/artists/8701508-ros-t/gigography) · [Diary](https://www.songkick.com/artists/8701508-ros-t/calendar) |
 | Runrig | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://www.runrig.co.uk/blog/2017/9/25/runrig-the-last-dance) |
 | RURA | 5 | 7 | 3 | 6 | 4 | 2 | 2026-12-27 | 2026-12-21 | [monitor](https://www.rura.co.uk/) · [History](https://www.songkick.com/artists/3921031-rura/gigography) · [Diary](https://www.songkick.com/artists/3921031-rura/calendar) |
-| Session A9 | 0 | 0 | 2 | 1 | 3 | 1 | 2027-01-14 | 2026-12-21 | [structured](https://sessiona9.scot/gigs) · [History](https://www.songkick.com/artists/331796-session-a9/gigography) · [Diary](https://www.songkick.com/artists/331796-session-a9/calendar) |
+| Session A9 | 0 | 0 | 2 | 1 | 3 | 2 | 2027-01-14 | 2026-12-21 | [structured](https://sessiona9.scot/gigs) · [History](https://www.songkick.com/artists/331796-session-a9/gigography) · [Diary](https://www.songkick.com/artists/331796-session-a9/calendar) |
 | Shooglenifty | 5 | 6 | 7 | 3 | 13 | 0 | — | 2026-12-21 | [monitor](https://www.shooglenifty.com/home#live) · [History](https://www.songkick.com/artists/393213-shooglenifty/gigography) · [Diary](https://www.songkick.com/artists/393213-shooglenifty/calendar) |
 | Shunya | 0 | 0 | 0 | 1 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.shunyamusic.com/live-1) |
-| Sian | 0 | 0 | 2 | 1 | 2 | 2 | 2027-01-14 | 2026-12-21 | [monitor](https://sianmusic.com/tour) |
+| Sian | 0 | 0 | 2 | 1 | 2 | 3 | 2027-01-14 | 2026-12-21 | [monitor](https://sianmusic.com/tour) |
 | Siobhan Miller | 22 | 22 | 16 | 6 | 7 | 5 | 2026-12-27 | 2026-12-21 | [miller](https://www.siobhanmiller.com/tour-dates) · [History](https://www.songkick.com/artists/8252123-siobhan-miller/gigography) · [Diary](https://www.songkick.com/artists/8252123-siobhan-miller/calendar) |
 | Skerryvore | 25 | 47 | 45 | 31 | 45 | 59 | 2027-01-14 | 2026-12-21 | [monitor](https://skerryvore.com/tour/) · [History](https://www.songkick.com/artists/2322092-skerryvore/gigography) · [Diary](https://www.songkick.com/artists/2322092-skerryvore/calendar) |
 | Skipinnish | 4 | 3 | 4 | 5 | 1 | 15 | 2027-05-28 | 2026-12-21 | [skipinnish](https://skipinnish.com/live) · [History](https://www.songkick.com/artists/51402-skipinnish/gigography) · [Diary](https://www.songkick.com/artists/51402-skipinnish/calendar) |
@@ -79,36 +79,36 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Tide Lines | 23 | 34 | 29 | 13 | 27 | 3 | 2027-05-02 | 2026-12-21 | [monitor](https://www.tidelinesband.com/pages/shows) · [History](https://www.songkick.com/artists/9217859-tide-lines/gigography) · [Diary](https://www.songkick.com/artists/9217859-tide-lines/calendar) |
 | Trail West | 7 | 1 | 10 | 5 | 4 | 6 | 2027-01-14 | 2026-12-21 | [trail](https://tickets.trail-west.com/) · [History](https://www.songkick.com/artists/8836504-trail-west/gigography) · [Diary](https://www.songkick.com/artists/8836504-trail-west/calendar) |
 | Treacherous Orchestra | 0 | 1 | 0 | 0 | 0 | 0 | — | 2026-12-21 | [monitor](https://treacherousorchestra.co.uk/tour/) · [History](https://www.songkick.com/artists/2357832-treacherous-orchestra/gigography) · [Diary](https://www.songkick.com/artists/2357832-treacherous-orchestra/calendar) |
-| Valtos | 4 | 10 | 12 | 14 | 14 | 5 | 2026-12-27 | 2026-12-21 | [monitor](https://www.valtosband.co.uk/) · [History](https://www.songkick.com/artists/10180239-valtos/gigography) · [Diary](https://www.songkick.com/artists/10180239-valtos/calendar) |
-| Ímar | 5 | 23 | 24 | 5 | 8 | 15 | 2027-01-14 | 2026-12-21 | [structured](https://imarband.com/gigs/) · [History](https://www.songkick.com/artists/9115129-imar/gigography) · [Diary](https://www.songkick.com/artists/9115129-imar/calendar) |
+| Valtos | 4 | 10 | 12 | 14 | 14 | 6 | 2026-12-27 | 2026-12-21 | [monitor](https://www.valtosband.co.uk/) · [History](https://www.songkick.com/artists/10180239-valtos/gigography) · [Diary](https://www.songkick.com/artists/10180239-valtos/calendar) |
+| Ímar | 5 | 23 | 24 | 5 | 8 | 15 | 2027-01-14 | 2026-12-23 | [structured](https://imarband.com/gigs/) · [History](https://www.songkick.com/artists/9115129-imar/gigography) · [Diary](https://www.songkick.com/artists/9115129-imar/calendar) |
 ## Festivals
 
 | Name | 2022 | 2023 | 2024 | 2025 | 2026 | Upcoming | Next start | Reviewed | Sources |
 |---|---:|---:|---:|---:|---:|---:|---|---|---|
-| Belladrum Tartan Heart Festival | 1 | 1 | 1 | 1 | 1 | 0 | — | 2026-12-21 | [monitor](https://tartanheartfestival.com/) |
-| Blue Mountains Music Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-03-12 | 2026-12-21 | [monitor](https://www.bmff.org.au/) |
-| Celtic Connections | 1 | 1 | 1 | 1 | 1 | 1 | 2027-01-14 | 2026-12-21 | [monitor](https://www.celticconnections.com/) |
+| Belladrum Tartan Heart Festival | 1 | 1 | 1 | 1 | 1 | 1 | 2027-07-29 | 2026-12-23 | [monitor](https://tartanheartfestival.com/) |
+| Blue Mountains Music Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-03-12 | 2026-12-23 | [monitor](https://www.bmff.org.au/) |
+| Celtic Connections | 1 | 1 | 1 | 1 | 1 | 1 | 2027-01-14 | 2026-12-23 | [monitor](https://www.celticconnections.com/) |
 | Cobargo Folk Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-02-26 | 2026-12-21 | [monitor](https://cobargofolkfestival.com/) |
 | Folk by the Oak | 0 | 0 | 0 | 0 | 0 | 1 | 2027-07-18 | 2026-12-21 | [monitor](https://www.folkbytheoak.com/artists/) |
 | FyneFest | 0 | 0 | 1 | 1 | 1 | 0 | — | 2026-12-21 | [monitor](https://fynefest.com/) |
 | Heartland Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-06-25 | 2026-12-21 | [monitor](https://heartlandfestival.co.uk/) |
-| Heather on the Hill | 0 | 0 | 0 | 0 | 0 | 1 | 2027-08-28 | 2026-12-21 | [monitor](https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill) |
-| HebCelt | 1 | 1 | 1 | 1 | 1 | 1 | 2027-07-14 | 2026-12-21 | [monitor](https://www.hebceltfest.com/) |
+| Heather on the Hill | 0 | 0 | 0 | 0 | 0 | 1 | 2027-08-28 | 2026-12-23 | [monitor](https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill) |
+| HebCelt | 1 | 1 | 1 | 1 | 1 | 1 | 2027-07-14 | 2026-12-23 | [monitor](https://www.hebceltfest.com/) |
 | Orkney Folk Festival | 1 | 1 | 1 | 1 | 1 | 1 | 2027-05-27 | 2026-12-21 | [manual](https://orkneyfolkfestival.com/) |
-| Port Fairy Folk Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-03-05 | 2026-12-21 | [monitor](https://portfairyfolkfestival.com/) |
+| Port Fairy Folk Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-03-05 | 2026-12-23 | [monitor](https://portfairyfolkfestival.com/) |
 | Shetland Folk Festival | 0 | 0 | 1 | 0 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.shetlandfolkfestival.com/) |
-| Skye Live | 1 | 1 | 1 | 1 | 1 | 1 | 2027-05-06 | 2026-12-21 | [monitor](https://www.skyelive.co.uk/lineup) |
-| Stonehaven Folk Festival | 1 | 1 | 0 | 1 | 1 | 0 | — | 2026-12-21 | [monitor](https://stonehavenfolkfestival.co.uk/) |
+| Skye Live | 1 | 1 | 1 | 1 | 1 | 1 | 2027-05-06 | 2026-12-23 | [monitor](https://www.skyelive.co.uk/lineup) |
+| Stonehaven Folk Festival | 1 | 1 | 0 | 1 | 1 | 1 | 2027-07-09 | 2026-12-23 | [monitor](https://stonehavenfolkfestival.co.uk/) |
 | The Gathering | 1 | 1 | 1 | 1 | 1 | 1 | 2027-05-29 | 2026-12-21 | [monitor](https://thegatheringscotland.com/) |
 | The Reeling | 0 | 0 | 0 | 1 | 0 | 0 | — | 2026-12-21 | [manual](https://www.whatsoneastrenfrewshire.co.uk/event/115994-the-reeling/) |
-| Tiree Music Festival | 1 | 0 | 1 | 1 | 1 | 0 | — | 2026-12-21 | [monitor](https://tireemusicfestival.co.uk/lineup/) |
-| Trail West Fest | 0 | 0 | 0 | 1 | 0 | 0 | — | 2026-12-21 | [monitor](https://tickets.trail-west.com/) |
-| Winterlight | 0 | 0 | 0 | 0 | 0 | 1 | 2026-12-27 | 2026-12-21 | [monitor](https://www.yourstirling.com/whats-on/all-events/11843/) |
+| Tiree Music Festival | 1 | 0 | 1 | 1 | 1 | 0 | — | 2026-12-23 | [monitor](https://tireemusicfestival.co.uk/lineup/) |
+| Trail West Fest | 0 | 0 | 0 | 1 | 0 | 0 | — | 2026-12-23 | [monitor](https://tickets.trail-west.com/) |
+| Winterlight | 0 | 0 | 0 | 0 | 0 | 1 | 2026-12-27 | 2026-12-23 | [monitor](https://www.yourstirling.com/whats-on/all-events/11843/) |
 ## Venues
 
 | Name | 2022 | 2023 | 2024 | 2025 | 2026 | Upcoming | Next start | Reviewed | Sources |
 |---|---:|---:|---:|---:|---:|---:|---|---|---|
-| Albert Halls, Stirling | 0 | 0 | 1 | 2 | 2 | 2 | 2027-02-27 | 2026-12-21 | [monitor](https://stirlingevents.org/) |
+| Albert Halls, Stirling | 0 | 0 | 1 | 2 | 2 | 2 | 2027-02-27 | 2026-12-23 | [monitor](https://stirlingevents.org/) |
 | An Seòmar, Inverness | 0 | 0 | 1 | 7 | 5 | 0 | — | 2026-12-21 | [monitor](https://www.anseomar.com/) |
 | Band on the Wall, Manchester | 2 | 2 | 5 | 4 | 3 | 2 | 2027-04-04 | 2026-12-21 | [monitor](https://bandonthewall.org/) |
 | Barrowland Ballroom, Glasgow | 1 | 1 | 3 | 0 | 2 | 1 | 2027-05-29 | 2026-12-21 | [manual](https://www.ticketmaster.co.uk/barrowland-tickets-glasgow/venue/443518) |
@@ -123,7 +123,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | St Luke's, Glasgow | 0 | 1 | 1 | 1 | 2 | 0 | — | 2026-12-21 | [monitor](https://www.stlukesglasgow.com/) |
 | The Crescent, York | 4 | 2 | 4 | 4 | 2 | 0 | — | 2026-12-21 | [monitor](https://thecrescentyork.com/) |
 | The Greystones, Sheffield | 4 | 5 | 3 | 4 | 6 | 0 | — | 2026-12-21 | [monitor](https://www.mygreystones.co.uk/events/) |
-| The Lemon Tree, Aberdeen | 4 | 3 | 4 | 2 | 1 | 1 | 2027-02-11 | 2026-12-21 | [monitor](https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true) |
+| The Lemon Tree, Aberdeen | 4 | 3 | 4 | 2 | 1 | 1 | 2027-02-11 | 2026-12-23 | [monitor](https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true) |
 | The Met, Bury | 3 | 2 | 3 | 4 | 1 | 0 | — | 2026-12-21 | [monitor](https://themet.org.uk/) |
 | Universal Hall, Findhorn | 4 | 5 | 3 | 5 | 3 | 3 | 2027-03-17 | 2026-12-21 | [manual](https://universalhall.co.uk/) |
 | Usher Hall, Edinburgh | 0 | 1 | 2 | 3 | 1 | 1 | 2027-05-02 | 2026-12-21 | [monitor](https://cultureedinburgh.com/our-venues/usher-hall) |

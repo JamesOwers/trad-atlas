@@ -162,7 +162,7 @@ def scan(
             approved = []
             result["held"] = []
             for item in old.get("held", []):
-                if item in rows:
+                if item in rows and _reason(item, saved, prior) != "saved":
                     result["held"].append(item)
             for row in rows:
                 reason = _reason(row, saved, prior)

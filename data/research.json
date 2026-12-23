@@ -66,7 +66,7 @@
       "daily": "monitor"
     },
     "9115129-imar": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://imarband.com/gigs/",
       "archive": "https://www.songkick.com/artists/9115129-imar/gigography",
       "calendar": "https://www.songkick.com/artists/9115129-imar/calendar",
@@ -449,17 +449,17 @@
   },
   "festivals": {
     "skye-live": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://www.skyelive.co.uk/lineup",
       "daily": "monitor"
     },
     "hebcelt": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://www.hebceltfest.com/",
       "daily": "monitor"
     },
     "tiree": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://tireemusicfestival.co.uk/lineup/",
       "daily": "monitor"
     },
@@ -474,7 +474,7 @@
       "daily": "manual"
     },
     "celtic": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://www.celticconnections.com/",
       "daily": "monitor"
     },
@@ -484,17 +484,17 @@
       "daily": "monitor"
     },
     "stonehaven": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://stonehavenfolkfestival.co.uk/",
       "daily": "monitor"
     },
     "belladrum": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://tartanheartfestival.com/",
       "daily": "monitor"
     },
     "winterlight": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://www.yourstirling.com/whats-on/all-events/11843/",
       "daily": "monitor"
     },
@@ -514,7 +514,7 @@
       "daily": "monitor"
     },
     "heather": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill",
       "daily": "monitor"
     },
@@ -529,17 +529,17 @@
       "daily": "monitor"
     },
     "blue-mountains": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://www.bmff.org.au/",
       "daily": "monitor"
     },
     "port-fairy": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://portfairyfolkfestival.com/",
       "daily": "monitor"
     },
     "trail-west-fest": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://tickets.trail-west.com/",
       "daily": "monitor"
     }
@@ -606,7 +606,7 @@
       "daily": "monitor"
     },
     "The Lemon Tree, Aberdeen": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
       "aliases": [
         "Lemon Tree, Aberdeen"
@@ -672,7 +672,7 @@
       "daily": "monitor"
     },
     "Albert Halls, Stirling": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-23",
       "source": "https://stirlingevents.org/",
       "aliases": [],
       "daily": "monitor"

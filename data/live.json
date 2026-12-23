@@ -1823,6 +1823,33 @@
       "sets": {},
       "festival": "heather",
       "calendar": true
+    },
+    {
+      "id": "stonehaven-2027",
+      "venue": "Stonehaven",
+      "start": "2027-07-09",
+      "end": "2027-07-11",
+      "checked": "2026-12-23",
+      "sources": [
+        "https://stonehavenfolkfestival.co.uk/sff/"
+      ],
+      "sets": {},
+      "festival": "stonehaven",
+      "calendar": true
+    },
+    {
+      "id": "belladrum-2027",
+      "venue": "Beauly",
+      "start": "2027-07-29",
+      "end": "2027-07-31",
+      "checked": "2026-12-23",
+      "sources": [
+        "https://tartanheartfestival.com/news/big-band-announcement-the-vaccines-tinie-tempah-amp-beluga-lagoon-join-bella-2027",
+        "https://tartanheartfestival.com/"
+      ],
+      "sets": {},
+      "festival": "belladrum",
+      "calendar": true
     }
   ]
 }
