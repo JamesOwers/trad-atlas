@@ -61,7 +61,11 @@ def test_changes() -> None:
     ]
     feed, state = _run("2026-12-22", rows, {})
     assert [r[1] for r in feed["tours"]["Ímar"]] == ["Example Hall", "Last Day"]
-    assert "2027-04-21 possible reschedule" in state["sources"]["9115129-imar"]["review"]
+    assert "2027-04-23 possible reschedule" in state["sources"]["9115129-imar"]["review"]
+    source = state["sources"]["9115129-imar"]
+    source["held"].append(next(r for r in source["rows"] if r[0] == "2027-04-21"))
+    _, reviewed = _run("2026-12-23", rows, state)
+    assert [r[0] for r in reviewed["sources"]["9115129-imar"]["held"]] == ["2027-04-23"]
     assert "8564714-talisk" in state["sources"]["skye-live"]["mentions"]
     stale, failed = _run("2026-12-23", [], state)
     assert stale["stale"] == ["Ímar"] and stale["tours"] == feed["tours"]

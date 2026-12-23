@@ -45,15 +45,16 @@
     "start": "2026-12-28",
     "end": null,
     "acts": [
-      "3705826-manran"
+      "3705826-manran",
+      "beluga-lagoon"
     ],
     "town": "Stirling",
     "country": "Scotland",
     "venue": "Albert Halls",
     "festival": "Winterlight",
-    "notes": "18:30 doors · £32",
+    "notes": "18:30 doors · £32 · Beluga Lagoon (solo)",
     "source": "https://stirlingevents.org/event/manran-529010/",
-    "secondary": null
+    "secondary": "https://stirlingevents.org/"
   },
   {
     "start": "2026-12-29",

@@ -3,13 +3,14 @@
     "start": "2027-01-01",
     "end": null,
     "acts": [
-      "3705826-manran"
+      "3705826-manran",
+      "beluga-lagoon"
     ],
     "town": "Portree",
     "country": "Scotland",
     "venue": "Community Centre",
     "festival": "",
-    "notes": "19:30 · With Beluga Lagoon",
+    "notes": "19:00 event start",
     "source": "https://events.humanitix.com/manran-at-portree-community-centre",
     "secondary": null
   },
@@ -2773,6 +2774,20 @@
     "secondary": null
   },
   {
+    "start": "2027-04-21",
+    "end": null,
+    "acts": [
+      "9115129-imar"
+    ],
+    "town": "Westport",
+    "country": "Ireland",
+    "venue": "Matt Molloy’s",
+    "festival": "",
+    "notes": "Ticket listing from 19:00 · Band diary 20:00 · Check before travelling",
+    "source": "https://www.tickettailor.com/events/artistslive/2587799",
+    "secondary": "https://imarband.com/gigs/"
+  },
+  {
     "start": "2027-04-22",
     "end": null,
     "acts": [
@@ -2855,20 +2870,6 @@
     "notes": "20:00",
     "source": "https://www.magnetic-music.com/en/artists/skerryvore/events/live-in-dubendorf/",
     "secondary": null
-  },
-  {
-    "start": "2027-04-23",
-    "end": null,
-    "acts": [
-      "9115129-imar"
-    ],
-    "town": "Westport",
-    "country": "Ireland",
-    "venue": "Matt Molloy’s",
-    "festival": "",
-    "notes": "Date disputed · Ticket seller lists 21 April, diary lists 23 April. Confirm before booking.",
-    "source": "https://www.tickettailor.com/events/artistslive/2587799",
-    "secondary": "https://imarband.com/gigs/"
   },
   {
     "start": "2027-04-24",
@@ -3270,6 +3271,20 @@
     "secondary": null
   },
   {
+    "start": "2027-05-23",
+    "end": null,
+    "acts": [
+      "session-a9"
+    ],
+    "town": "Aberdeen",
+    "country": "Scotland",
+    "venue": "",
+    "festival": "",
+    "notes": "Check venue with Aberdeen Performing Arts",
+    "source": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventDetails.aspx?EventId=1002602",
+    "secondary": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?MonthSelect=20275&SortBy=Date"
+  },
+  {
     "start": "2027-05-24",
     "end": null,
     "acts": [
@@ -3566,6 +3581,22 @@
     "secondary": "https://www.kelburngardenparty.com/tickets/"
   },
   {
+    "start": "2027-07-09",
+    "end": "2027-07-11",
+    "acts": [
+      "583842-breabach",
+      "related-sian",
+      "beth-malcolm"
+    ],
+    "town": "Stonehaven",
+    "country": "Scotland",
+    "venue": "Various venues",
+    "festival": "Stonehaven Folk Festival",
+    "notes": "Festival dates · Set days unconfirmed",
+    "source": "https://stonehavenfolkfestival.co.uk/sff/",
+    "secondary": null
+  },
+  {
     "start": "2027-07-14",
     "end": "2027-07-17",
     "acts": [
@@ -3606,6 +3637,20 @@
     "notes": "",
     "source": "https://www.folkbytheoak.com/kim-carnie/",
     "secondary": null
+  },
+  {
+    "start": "2027-07-29",
+    "end": "2027-07-31",
+    "acts": [
+      "beluga-lagoon"
+    ],
+    "town": "Beauly",
+    "country": "Scotland",
+    "venue": "Belladrum Estate",
+    "festival": "Belladrum Tartan Heart Festival",
+    "notes": "Festival dates · Set days unconfirmed",
+    "source": "https://tartanheartfestival.com/news/big-band-announcement-the-vaccines-tinie-tempah-amp-beluga-lagoon-join-bella-2027",
+    "secondary": "https://tartanheartfestival.com/"
   },
   {
     "start": "2027-08-07",
@@ -3859,5 +3904,20 @@
     "notes": "",
     "source": "https://www.songkick.com/concerts/43502976-imar-at-lowensaal",
     "secondary": null
+  },
+  {
+    "start": "2027-11-20",
+    "end": null,
+    "acts": [
+      "10180239-valtos",
+      "face-the-west"
+    ],
+    "town": "Aberdeen",
+    "country": "Scotland",
+    "venue": "",
+    "festival": "",
+    "notes": "Check venue with Aberdeen Performing Arts",
+    "source": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventDetails.aspx?EventId=1003402",
+    "secondary": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?MonthSelect=202711&SortBy=Date"
   }
 ]
