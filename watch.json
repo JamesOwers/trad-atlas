@@ -966,12 +966,9 @@
       "mentions": [],
       "digest": "4db71f899b2f9e66ac350a59a1529822a5e88bb211960efa4279bec129df4ff7",
       "dates": 13,
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "url": "https://cobargofolkfestival.com/",
-      "review": [
-        "URLError"
-      ],
-      "error": "URLError"
+      "review": []
     },
     "blue-mountains": {
       "mentions": [
@@ -1011,9 +1008,7 @@
       "dates": 9,
       "checked": "2026-12-23",
       "url": "https://www.breweryarts.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "The Greystones, Sheffield": {
       "mentions": [],
@@ -1029,9 +1024,7 @@
       "dates": 7,
       "checked": "2026-12-23",
       "url": "https://www.junction.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1077,9 +1070,7 @@
       "dates": 4881,
       "checked": "2026-12-23",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Victoria Hall, Settle": {
       "mentions": [],
@@ -1123,7 +1114,7 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "2045dd55416edb32edda31e0709e1a4f8a94797246369f8ee0d999919bf52b1e",
+      "digest": "3449eb692af711dae63ee565dbb310dc0b9b3f09a816e17dfae260ecc47b42a7",
       "dates": 23,
       "checked": "2026-12-23",
       "url": "https://birnamarts.com/",
