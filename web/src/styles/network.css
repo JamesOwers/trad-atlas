@@ -12,6 +12,13 @@
   gap: 8px;
   flex-wrap: wrap;
 }
+.selectors {
+  align-items: flex-start;
+}
+.selectors #lookupArea {
+  margin: 0;
+}
+.selectors #lookupArea,
 .selectors label {
   flex: 1;
   min-width: 0;
