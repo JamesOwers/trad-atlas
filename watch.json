@@ -1118,7 +1118,7 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "b849c363b6e0603c99aeca970ff46ffc74ea92e5811896cbd18a54d9ce6cadca",
+      "digest": "0b852dad5816245a48f551b1c92db1ecf4b98d283fd6cc297dcfc9c5918cca13",
       "dates": 22,
       "checked": "2026-12-23",
       "url": "https://birnamarts.com/",
@@ -1136,11 +1136,13 @@
         "siobhan-miller",
         "beluga-lagoon"
       ],
-      "digest": "cd72b0b1d464da2005abd6b871c418df8caf168d8029e6946afef75004d96cae",
-      "dates": 37,
+      "digest": "cf0c1e022be00a2008e3c8f21cca159c70ca4ab04d83feac03966af9a8ac3ac1",
+      "dates": 35,
       "checked": "2026-12-23",
       "url": "https://stirlingevents.org/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "An Seòmar, Inverness": {
       "mentions": [],
@@ -1156,5 +1158,5 @@
     "checked": "2026-12-23",
     "events": []
   },
-  "musicbrainz_available": false
+  "musicbrainz_available": true
 }
