@@ -1,5 +1,6 @@
+import { addPortrait } from './portrait';
 import { excluded, profileUrl } from '../stages';
-import { bands, roots, musicianArchive, Entry } from '../data';
+import { bands, roots, portraits, musicianArchive, Entry } from '../data';
 import { node, get, element } from '../dom';
 import { buildArchive, creditTypes, creditLabel } from './archive';
 
@@ -79,6 +80,8 @@ export function networkProfiles(select: (id: string) => void) {
   }
   function fill(parent: HTMLElement, id: string) {
     const person = byPerson.has(id);
+    const photo = portraits.get(id);
+    if (photo) addPortrait(parent, people[id], photo);
     function group(title: string) {
       const section = document.createElement('section');
       section.append(node('h4', title));

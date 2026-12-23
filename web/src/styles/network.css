@@ -329,3 +329,52 @@ body.expanded {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+#cards .timeline {
+  display: flow-root;
+  overflow-wrap: anywhere;
+}
+.portrait {
+  float: right;
+  width: 96px;
+  margin: 20px 0 8px 12px;
+  position: relative;
+  z-index: 1;
+}
+#cards .portrait > button {
+  display: block;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  cursor: zoom-in;
+}
+.portrait > button img {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  object-position: center 28%;
+  border-radius: 9px;
+}
+.portrait figcaption {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.portrait-view {
+  max-width: 92vw;
+  text-align: right;
+  background: var(--paper);
+  color: var(--ink);
+  border: 0;
+  border-radius: 12px;
+  padding: 12px;
+}
+.portrait-view img {
+  display: block;
+  max-width: 80vw;
+  max-height: 70dvh;
+}
+.portrait-view::backdrop {
+  background: rgb(0 0 0 / 65%);
+}

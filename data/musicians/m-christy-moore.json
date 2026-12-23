@@ -2,5 +2,12 @@
   "id": "m-christy-moore",
   "name": "Christy Moore",
   "order": 141,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Christy-liverpool-philh-oct-08-crop.jpg/500px-Christy-liverpool-philh-oct-08-crop.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Christy-liverpool-philh-oct-08-crop.jpg",
+    "creator": "Richiecoss, cropped by Simonxag",
+    "licence": "Public domain",
+    "checked": "2026-12-23"
+  }
 }

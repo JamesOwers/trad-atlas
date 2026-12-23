@@ -198,3 +198,15 @@ Keep incidental names in research notes. Admit a verified identity to live.relat
 Use the coverage section in web/about.html for the selective 2022–26 audit. Keep it in sync as programmes are added. Include a known edition with empty sets if no catalogue acts could be matched. Omit cancelled festivals.
 
 Generation normalises saved calendar entries and live history into bills. A calendar-only record has a null check date, and listing_festival marks incomplete festival date evidence. Do not enter these fields in the archive. Review the complete festival span before scoring. Shading counts distinct elapsed bills per act, even for a solo listing. The old gigs2026 field is a historical snapshot only. Never sum it with documented shows. Live feed results need review before entering history. Absence of a shared bill is not evidence that two acts have never appeared together.
+
+### Musician portraits
+
+Use the optional portrait in data/musicians/m-mohsen-amini.json as an example.
+Check the Commons file description and the musician’s identity against the linked biography.
+Reject namesakes, ambiguous groups and unverified reuse terms. Record the file page,
+creator, exact licence and date checked. Use a stable 500 px Wikimedia thumbnail
+without tracking parameters. Check the square crop and enlarged view on a phone.
+Keep photos external. Review host privacy and attribution before extending the
+allowlist or adding licences. If an image disappears, revisit the source and related
+credits before replacing or removing the portrait. A broken URL alone says nothing
+about membership.

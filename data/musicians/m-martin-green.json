@@ -2,5 +2,12 @@
   "id": "m-martin-green",
   "name": "Martin Green",
   "order": 234,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Martin_Green_2010.jpg/500px-Martin_Green_2010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Green_2010.jpg",
+    "creator": "Candy Schwartz",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

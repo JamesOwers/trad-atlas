@@ -63,6 +63,7 @@ export function position(r: Row) {
   const city = r[3] || (r[10] === 'diary' ? Object.keys(towns).find((t) => r[5].endsWith(' ' + t)) : '');
   return { point: venue || towns[city || ''], precision: venue ? 'Venue vicinity' : 'Approximate area' };
 }
+export const portraits = new Map(data.musicians.map((p) => [p.id, p.portrait]));
 export const musicianArchive = {
   people: Object.fromEntries(data.musicians.map((p) => [p.id, p.name])),
   relatedActs: data.reference.relatedActs,
