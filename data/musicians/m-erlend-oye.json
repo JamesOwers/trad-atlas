@@ -2,5 +2,12 @@
   "id": "m-erlend-oye",
   "name": "Erlend Øye",
   "order": 191,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Erlend_%C3%98ye_3.jpg/500px-Erlend_%C3%98ye_3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Erlend_%C3%98ye_3.jpg",
+    "creator": "Løken",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

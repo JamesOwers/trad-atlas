@@ -132,7 +132,9 @@ class Portrait(Record):
     ]
     source: Annotated[str, Field(pattern=r"^https://commons\.wikimedia\.org/wiki/File:[^?#\s]+$")]
     creator: Text
-    licence: Literal["CC BY 2.0", "CC BY-SA 3.0", "CC BY-SA 4.0", "Public domain"]
+    licence: Literal[
+        "CC0", "CC BY-SA 2.0", "CC BY 2.0", "CC BY-SA 3.0", "CC BY-SA 4.0", "Public domain"
+    ]
     checked: date
 
 

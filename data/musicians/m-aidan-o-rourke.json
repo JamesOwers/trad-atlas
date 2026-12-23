@@ -2,5 +2,12 @@
   "id": "m-aidan-o-rourke",
   "name": "Aidan O’Rourke",
   "order": 235,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Aidan-ORourke-scottish-folk-musician.jpeg/500px-Aidan-ORourke-scottish-folk-musician.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aidan-ORourke-scottish-folk-musician.jpeg",
+    "creator": "Genevieve Stevenson",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

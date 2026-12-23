@@ -2,5 +2,12 @@
   "id": "m-ewen-vernal",
   "name": "Ewen Vernal",
   "order": 247,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/FIL_2013_-_Capercaillie_-_8690.JPG/500px-FIL_2013_-_Capercaillie_-_8690.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:FIL_2013_-_Capercaillie_-_8690.JPG",
+    "creator": "XIIIfromTOKYO",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

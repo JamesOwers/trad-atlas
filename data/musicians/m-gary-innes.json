@@ -2,5 +2,12 @@
   "id": "m-gary-innes",
   "name": "Gary Innes",
   "order": 57,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Photo_-_Festival_de_Cornouaille_2013_-_M%C3%A0nran_en_concert_le_27_juillet_-_031.jpg/500px-Photo_-_Festival_de_Cornouaille_2013_-_M%C3%A0nran_en_concert_le_27_juillet_-_031.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Photo_-_Festival_de_Cornouaille_2013_-_M%C3%A0nran_en_concert_le_27_juillet_-_031.jpg",
+    "creator": "Thesupermat",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

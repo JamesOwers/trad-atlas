@@ -12,5 +12,12 @@
         "s055"
       ]
     }
-  ]
+  ],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Liam_O%27Flinn.jpg/500px-Liam_O%27Flinn.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Liam_O%27Flinn.jpg",
+    "creator": "Ganainm",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

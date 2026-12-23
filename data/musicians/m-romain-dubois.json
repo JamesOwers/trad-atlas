@@ -2,5 +2,12 @@
   "id": "m-romain-dubois",
   "name": "Romain Dubois",
   "order": 127,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Romain_Dubois_2020.jpg/500px-Romain_Dubois_2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Romain_Dubois_2020.jpg",
+    "creator": "Jérémy Kergourlay",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }
