@@ -389,7 +389,12 @@ const assert = require('node:assert/strict');
       await p.keyboard.press('Enter');
       const choose = p.locator('#credit-picker');
       assert.equal(await choose.locator('optgroup').first().locator('option').count(), 67);
-      assert.equal(await choose.locator('optgroup').last().locator('option').count(), 2);
+      assert.equal(await choose.locator('optgroup').last().locator('option').count(), 4);
+      await choose.selectOption('related-paul-godfray-and-ciaran-ryan');
+      const duoCredits = await p.locator('#credit-evidence').innerText();
+      assert.match(duoCredits, /Paul Godfray/);
+      assert.match(duoCredits, /Ciarán Ryan/);
+      assert.match(duoCredits, /Chris Waite/);
       await choose.selectOption('planxty');
       const ledger = p.locator('#credit-evidence');
       assert.equal(await ledger.getByText('Bill Whelan', { exact: true }).count(), 2);
@@ -744,7 +749,7 @@ const assert = require('node:assert/strict');
       await p.locator('#whole').click();
       assert((await p.locator('#rows li').count()) > 240);
       await fits();
-      assert.equal(await p.locator('#cards details').count(), 319); // Copper Dogs have no verified personnel yet.
+      assert.equal(await p.locator('#cards details').count(), 324); // 66 mapped acts, 4 related acts and 254 people.
       await p.locator('#grow').click();
       await p.locator('#mode').selectOption('shared');
       await dot('9115129-imar').click();

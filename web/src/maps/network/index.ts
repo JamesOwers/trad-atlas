@@ -26,8 +26,8 @@ const live = document.body.hasAttribute('data-stages');
 (() => {
   const { acts, people, byAct, sources } = buildArchive(musicianArchive, bands);
   const mapped = new Map(bands.map((b) => [b.id, b]));
-  const names = live ? new Map(stageNames) : new Map([...mapped.keys()].map((id) => [id, acts.get(id)!]));
-  const credits = [...byAct.values()].flat().filter((r) => mapped.has(r.act));
+  const names = live ? new Map(stageNames) : new Map(acts);
+  const credits = [...byAct.values()].flat();
   if (!live) for (const r of credits) names.set(r.person, people[r.person]);
   const filters = ['mode', 'family', 'origin', 'role', 'status', ...(live ? ['limit'] : [])];
   const start = live ? 'session-a9' : 'related-barrule';
@@ -84,8 +84,8 @@ const live = document.body.hasAttribute('data-stages');
     const name = acts.get(r.act)!;
     return (
       (!role || (role === 'membership' ? roster.includes(r.type) : role === r.type)) &&
-      (!origin || roots[name][0].includes(regions.indexOf(origin))) &&
-      (!status || inactiveActs.has(name) === (status === 'inactive')) &&
+      (!origin || roots[name]?.[0].includes(regions.indexOf(origin))) &&
+      (!status || (mapped.has(r.act) && inactiveActs.has(name) === (status === 'inactive'))) &&
       (!family || (r.instruments.length ? r.instruments : ['']).some((i) => familyOf(i) === family))
     );
   }
@@ -364,7 +364,7 @@ const live = document.body.hasAttribute('data-stages');
           [r.start && 'From ' + r.start, r.end && 'Until ' + r.end].filter(Boolean).join(' · ') ||
           'Undated';
         entry.append(
-          link(acts.get(r.act)!, './#' + r.act),
+          link(acts.get(r.act)!, 'network.html#' + r.act),
           ' · ' + creditTypes[r.type],
           tag('p', [...r.instruments, ...r.roles].map(creditLabel).join(', ') || 'Role unspecified'),
           tag('small', when + ' · ' + r.scope),
@@ -722,7 +722,7 @@ const live = document.body.hasAttribute('data-stages');
       if (view === 'grow' ? opened.has(id) : id === selected || id === to)
         svg('circle', g, { r: r + 6, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1.5 });
       const b = mapped.get(id);
-      if (b || (live && !isSecondary(id))) {
+      if (!isSecondary(id)) {
         const inactive = b && inactiveActs.has(b.name);
         const { count, opacity, label } = activity(id);
         svg('title', g, {}).textContent = names.get(id) + ' · ' + label;

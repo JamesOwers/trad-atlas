@@ -4244,5 +4244,101 @@
         "roles": []
       }
     ]
+  },
+  {
+    "act": "related-paul-godfray-and-ciaran-ryan",
+    "type": "snapshot",
+    "scope": "Duo described in Paul Godfray’s biography",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s134",
+      "s133"
+    ],
+    "players": [
+      {
+        "person": "m-paul-godfray",
+        "instruments": [
+          "fiddle"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-ciaran-ryan",
+        "instruments": [
+          "banjo"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "related-paul-godfray-and-ciaran-ryan",
+    "type": "recording",
+    "scope": "Accent · co-producers",
+    "start": null,
+    "end": null,
+    "at": "2026-03-18",
+    "sources": [
+      "s133"
+    ],
+    "players": [
+      {
+        "person": "m-paul-godfray",
+        "instruments": [],
+        "roles": [
+          "production"
+        ]
+      },
+      {
+        "person": "m-ciaran-ryan",
+        "instruments": [],
+        "roles": [
+          "production"
+        ]
+      }
+    ]
+  },
+  {
+    "act": "related-paul-godfray-and-ciaran-ryan",
+    "type": "recording",
+    "scope": "Accent · recording, mixing and mastering at Gran’s House Studios",
+    "start": null,
+    "end": null,
+    "at": "2026-03-18",
+    "sources": [
+      "s133"
+    ],
+    "players": [
+      {
+        "person": "m-chris-waite",
+        "instruments": [],
+        "roles": [
+          "mixing",
+          "mastering"
+        ]
+      }
+    ]
+  },
+  {
+    "act": "related-the-ceilidh-experience",
+    "type": "member",
+    "scope": "Electric fiddle and effects pedals",
+    "start": "2010",
+    "end": null,
+    "at": null,
+    "sources": [
+      "s134"
+    ],
+    "players": [
+      {
+        "person": "m-paul-godfray",
+        "instruments": [
+          "fiddle"
+        ],
+        "roles": []
+      }
+    ]
   }
 ]
