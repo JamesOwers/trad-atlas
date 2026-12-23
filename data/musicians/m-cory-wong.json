@@ -2,5 +2,12 @@
   "id": "m-cory-wong",
   "name": "Cory Wong",
   "order": 0,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Cory_Wong%2C_Fredrikstad_%28Norway%29%2C_2_April_2022_%28cropped%29.jpg/500px-Cory_Wong%2C_Fredrikstad_%28Norway%29%2C_2_April_2022_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cory_Wong%2C_Fredrikstad_%28Norway%29%2C_2_April_2022_%28cropped%29.jpg",
+    "creator": "Jazzman",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

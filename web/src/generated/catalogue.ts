@@ -84,6 +84,7 @@ export interface Musician {
   name: string;
   order: number;
   facts: Fact[];
+  portrait?: Portrait | null;
 }
 /**
  * Associate an individual biographical claim with its evidence.
@@ -96,6 +97,16 @@ export interface Fact {
    * @minItems 1
    */
   sources: [string, ...string[]];
+}
+/**
+ * Identify a reviewed external photograph and its reuse terms.
+ */
+export interface Portrait {
+  image: string;
+  source: string;
+  creator: string;
+  licence: 'CC BY 2.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'Public domain';
+  checked: string;
 }
 /**
  * Preserve a sourced gig or festival in its starting year.

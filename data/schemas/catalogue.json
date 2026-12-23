@@ -601,6 +601,17 @@
           },
           "title": "Facts",
           "type": "array"
+        },
+        "portrait": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Portrait"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "required": [
@@ -794,6 +805,51 @@
         "roles"
       ],
       "title": "Player",
+      "type": "object"
+    },
+    "Portrait": {
+      "additionalProperties": false,
+      "description": "Identify a reviewed external photograph and its reuse terms.",
+      "properties": {
+        "image": {
+          "pattern": "^https://upload\\.wikimedia\\.org/wikipedia/commons/thumb/[^?#\\s]+$",
+          "title": "Image",
+          "type": "string"
+        },
+        "source": {
+          "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:[^?#\\s]+$",
+          "title": "Source",
+          "type": "string"
+        },
+        "creator": {
+          "pattern": "\\S",
+          "title": "Creator",
+          "type": "string"
+        },
+        "licence": {
+          "enum": [
+            "CC BY 2.0",
+            "CC BY-SA 3.0",
+            "CC BY-SA 4.0",
+            "Public domain"
+          ],
+          "title": "Licence",
+          "type": "string"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        }
+      },
+      "required": [
+        "image",
+        "source",
+        "creator",
+        "licence",
+        "checked"
+      ],
+      "title": "Portrait",
       "type": "object"
     },
     "Reference": {

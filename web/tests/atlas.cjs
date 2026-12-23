@@ -6,6 +6,16 @@ const assert = require('node:assert/strict');
     for (const width of [355, 390, 1280]) {
       const p = await browser.newPage({ viewport: { width, height: 850 } });
       p.setDefaultTimeout(7000);
+      let requests = 0;
+      let broken = false;
+      await p.route('https://upload.wikimedia.org/**', (route) => {
+        requests++;
+        assert.equal(route.request().headers().referer, undefined);
+        return route.fulfill({
+          contentType: 'image/svg+xml',
+          body: broken ? 'invalid' : '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300"/>',
+        });
+      });
       const errors = [];
       p.on('pageerror', (err) => {
         console.log(err.message);
@@ -875,6 +885,27 @@ const assert = require('node:assert/strict');
       await p.goto(base + '#related-vulfpeck');
       await p.waitForURL('**/stages.html#related-vulfpeck');
       await p.waitForSelector('#cards [href="network.html#related-vulfpeck"]');
+      requests = 0;
+      await p.goto(base + 'network.html#m-adam-rhodes');
+      await p.waitForSelector('#cards details[open] .timeline');
+      assert.equal(requests, 0);
+      await p.goto(base + 'network.html#m-mohsen-amini');
+      const portrait = p.getByRole('button', { name: 'Enlarge photo of Mohsen Amini' });
+      await portrait.waitFor();
+      await fits();
+      await portrait.press('Enter');
+      await p.waitForSelector('dialog[open] img');
+      await fits();
+      await p.keyboard.press('Escape');
+      await portrait.waitFor();
+      assert(await portrait.evaluate((el) => el === document.activeElement));
+      assert.equal(requests, 1);
+      broken = true;
+      const failed = p.waitForResponse('https://upload.wikimedia.org/**');
+      await p.goto(base + 'network.html#m-dougie-maclean');
+      await failed;
+      await p.waitForSelector('[data-id="m-dougie-maclean"] .timeline li');
+      assert.equal(await p.locator('#cards .portrait').count(), 0);
       assert.equal(errors.length, 0);
       console.log('Passed at width', width);
       await p.close();

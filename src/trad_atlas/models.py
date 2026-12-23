@@ -124,6 +124,18 @@ class Fact(Record):
     sources: Refs
 
 
+class Portrait(Record):
+    """Identify a reviewed external photograph and its reuse terms."""
+
+    image: Annotated[
+        str, Field(pattern=r"^https://upload\.wikimedia\.org/wikipedia/commons/thumb/[^?#\s]+$")
+    ]
+    source: Annotated[str, Field(pattern=r"^https://commons\.wikimedia\.org/wiki/File:[^?#\s]+$")]
+    creator: Text
+    licence: Literal["CC BY 2.0", "CC BY-SA 3.0", "CC BY-SA 4.0", "Public domain"]
+    checked: date
+
+
 class Musician(Record):
     """Identify a person independently of their acts and aliases."""
 
@@ -131,6 +143,7 @@ class Musician(Record):
     name: Text
     order: Count
     facts: list[Fact]
+    portrait: Portrait | None = None
 
 
 class Player(Record):
