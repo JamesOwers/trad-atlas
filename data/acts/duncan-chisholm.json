@@ -35,5 +35,12 @@
     "checked": "2026-12-21"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Duncan_Chisholm_%2828505187696%29.jpg/500px-Duncan_Chisholm_%2828505187696%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Duncan_Chisholm_(28505187696).jpg",
+    "creator": "Bryan Ledgard",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

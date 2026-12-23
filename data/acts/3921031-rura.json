@@ -31,5 +31,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 1,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/FaN_2013_1212.jpg/500px-FaN_2013_1212.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FaN_2013_1212.jpg",
+    "creator": "Rs-foto",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

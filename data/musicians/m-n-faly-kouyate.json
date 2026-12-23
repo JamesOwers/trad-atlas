@@ -2,5 +2,12 @@
   "id": "m-n-faly-kouyate",
   "name": "N’Faly Kouyaté",
   "order": 137,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Afro_Celt_Sound_System%2C_Barbican%2C_London%2C_October_2016_%2821%29.jpg/500px-Afro_Celt_Sound_System%2C_Barbican%2C_London%2C_October_2016_%2821%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Afro_Celt_Sound_System,_Barbican,_London,_October_2016_(21).jpg",
+    "creator": "Ardfern",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

@@ -2,5 +2,12 @@
   "id": "m-theo-katzman",
   "name": "Theo Katzman",
   "order": 87,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Theo_Katzman-at-crystal-ballroom-may-26-2017_%28cropped%29.jpg/500px-Theo_Katzman-at-crystal-ballroom-may-26-2017_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Theo_Katzman-at-crystal-ballroom-may-26-2017_(cropped).jpg",
+    "creator": "Chris Hahn",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

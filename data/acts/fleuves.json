@@ -34,5 +34,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Fleuves_-_Parquet_de_Bal_Rennes_2020.jpg/500px-Fleuves_-_Parquet_de_Bal_Rennes_2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fleuves_-_Parquet_de_Bal_Rennes_2020.jpg",
+    "creator": "Jérémy Kergourlay",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

@@ -2,5 +2,12 @@
   "id": "m-emilien-robic",
   "name": "Émilien Robic",
   "order": 126,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Festival_de_Cornouaille_2017_-_Fleuves_-_01.jpg/500px-Festival_de_Cornouaille_2017_-_Fleuves_-_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Festival_de_Cornouaille_2017_-_Fleuves_-_01.jpg",
+    "creator": "Jérémy Kergourlay",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

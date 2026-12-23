@@ -11,5 +11,12 @@
         "s017"
       ]
     }
-  ]
+  ],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/20220707-Rudolstadt-Festival-2022-Manran-4714.jpg/500px-20220707-Rudolstadt-Festival-2022-Manran-4714.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20220707-Rudolstadt-Festival-2022-Manran-4714.jpg",
+    "creator": "Carsten Stiller",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }
