@@ -1118,8 +1118,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "e89b49601e6a2af18ae7d6b14b19e6bc6fdd1a59a61d0aa65f3fa23c533437be",
-      "dates": 23,
+      "digest": "b849c363b6e0603c99aeca970ff46ffc74ea92e5811896cbd18a54d9ce6cadca",
+      "dates": 22,
       "checked": "2026-12-23",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1156,5 +1156,5 @@
     "checked": "2026-12-23",
     "events": []
   },
-  "musicbrainz_available": true
+  "musicbrainz_available": false
 }
