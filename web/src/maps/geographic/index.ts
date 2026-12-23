@@ -1,3 +1,5 @@
+import { picker } from '../../festival-picker';
+import { destination, favourites, isFestival, label, recommend } from '../../recommend';
 import { festivalId, profileUrl, related } from '../../stages';
 import { bands, roots, listings, inactiveActs, towns, position, Row, Point } from '../../data';
 import { node, get, element } from '../../dom';
@@ -38,6 +40,12 @@ const bandByName = new Map(calendarActs.map((b) => [b.name, b]));
 const acts = new Set(
   (params.get('acts') || '').split(',').filter((id) => calendarActs.some((b) => b.id === id)),
 );
+const picks = favourites(params);
+const mode = get('festivalMode', 'details');
+const requested = params.get('festival') || '';
+const onlyMatches = get('onlyMatches', 'input');
+let matchNames = new Set<string>();
+let previousSite = '';
 const layerIds = ['gigs', 'festivals', 'homes'];
 const soundLink = (name: string) => './' + address(new URLSearchParams()) + '#' + bandByName.get(name)!.id;
 const keyFor = (r: Row) => [r[0], r[2], r[5]].join('|');
@@ -208,6 +216,10 @@ function build() {
   events = [...groups.values()].filter((g) =>
     g.rows.some((r) => (r[2] ? allNames(r).some(matches) : !acts.size && allRegions())),
   );
+  if (onlyMatches.checked) {
+    events = events.filter((g) => g.type === 'festival' && matchNames.has(g.title));
+    unmapped = [];
+  }
   // Index the full filtered area before narrowing multi-venue festival programmes.
   const roomRows = indexListings(events);
   if (roomRows) {
@@ -222,7 +234,7 @@ function build() {
   }
   for (const g of events) g.names = [...new Set(g.rows.flatMap(allNames))];
   pins.push(...events);
-  if (!venue && get('homes', 'input').checked)
+  if (!onlyMatches.checked && !venue && get('homes', 'input').checked)
     for (const { name } of bands.filter((b) => matches(b.name))) {
       for (const point of originPoints(name))
         if (within(point)) pins.push({ point, type: 'origin', title: name, names: [name] });
@@ -237,6 +249,9 @@ function build() {
 }
 function sync() {
   const q = new URLSearchParams();
+  if (onlyMatches.checked) q.set('matches', '1');
+  if (picks.size) q.set('favourites', [...picks].join(','));
+  if (previousSite) q.set('festival', previousSite);
   if (acts.size) q.set('acts', [...acts].join(','));
   for (const id of layerIds)
     if (get(id, 'input').checked !== (id !== 'homes')) q.set(id, get(id, 'input').checked ? '1' : '0');
@@ -326,7 +341,9 @@ function card(g: Pin) {
     if (id) {
       const a = node('a', 'Festival history and previous performers →');
       a.href = profileUrl(id);
-      wrap.append(a);
+      const more = node('a', 'Find festivals →');
+      more.href = destination('festivals.html', picks, id);
+      wrap.append(a, node('br'), more);
     }
     wrap.append(
       node('small', g.names.length ? g.precision + ' · Choose an artist to see their dates' : g.precision),
@@ -361,6 +378,7 @@ function relatedEvents() {
     .sort((a, b) => artistRows(a)[0][0].localeCompare(artistRows(b)[0][0]));
 }
 function clearSelection() {
+  previousSite = '';
   chosen = null;
   artist = null;
   map?.closePopup();
@@ -564,9 +582,17 @@ function render() {
     element('summary').textContent =
       venueLabel(venue) + ' · ' + events.length + (events.length === 1 ? ' event' : ' events');
   get('lines', 'button').hidden = !(chosen || artist);
-  get('close', 'button').hidden = !(chosen || artist || venue);
+  if (previousSite)
+    element('summary').textContent =
+      label(previousSite) + ' · Previous location only · No upcoming edition listed';
+  get('close', 'button').hidden = !(chosen || artist || venue || previousSite);
   const focus = artist ? bandByName.get(artist)!.id : acts.size === 1 ? [...acts][0] : '';
-  const festival = chosen?.type === 'festival' && festivalId(chosen.title);
+  const festival = previousSite || (chosen?.type === 'festival' ? festivalId(chosen.title) : undefined);
+  get('festivalLink', 'a').href = destination(
+    'festivals.html',
+    picks.size ? picks : new Set(focus ? [focus] : []),
+    festival,
+  );
   get('stagesLink', 'a').href = focus ? profileUrl(focus) : festival ? profileUrl(festival) : 'stages.html';
   if (related[focus]) {
     get('sound', 'a').href = './' + address(new URLSearchParams());
@@ -642,6 +668,57 @@ async function search(e: Event) {
   } catch {
     out.textContent = 'Online search unavailable. Choose a place from the suggestions.';
   }
+}
+function mapRecommendations() {
+  const panel = element('festivalMatches');
+  const { ranked, announced } = recommend(picks);
+  matchNames = new Set([...ranked, ...announced].map((m) => label(m.id)));
+  element('onlyLabel').hidden = !picks.size;
+  if (!picks.size) onlyMatches.checked = false;
+  panel.replaceChildren();
+  const compare = node('a', 'Compare festivals →');
+  compare.href = destination('festivals.html', picks);
+  panel.append(compare);
+  if (!picks.size) return;
+  if (!ranked.length) panel.append(node('span', 'No historical matches.'));
+  for (const entry of [...ranked, ...announced]) {
+    const a = node(
+      'a',
+      label(entry.id) +
+        (entry.hits.size ? ' · ' + entry.hits.size + ' matched' : ' · upcoming only') +
+        (entry.upcoming.length ? '' : ' · past location'),
+    );
+    a.href = destination('map.html', picks, entry.id);
+    panel.append(a);
+  }
+}
+function showMatches() {
+  mapRecommendations();
+  reset();
+  if (picks.size)
+    fitPoints(events.filter((g) => g.type === 'festival' && matchNames.has(g.title)).map((g) => g.point));
+  render();
+}
+function revealFestival(id: string) {
+  const next = events.find((g) => g.type === 'festival' && g.title === label(id));
+  if (next) {
+    chosen = next;
+    if (!params.has('view')) fitPoints([next.point], 11);
+    return;
+  }
+  // Only an archived location, never a calendar entry or a current event pin.
+  const entry = recommend(picks).editions.get(id);
+  if (!entry || entry.upcoming.length) return;
+  const site = entry.past.at(-1)?.venue;
+  if (!site) return;
+  const point = towns[site] || towns[site.split(', ').at(-1)!];
+  if (!point) return;
+  previousSite = id;
+  if (!params.has('view')) fitPoints([point], 8);
+  L.popup({ autoPan: false })
+    .setLatLng(point)
+    .setContent(node('strong', label(id) + ' · Previous location only · ' + site))
+    .openOn(map);
 }
 function setup() {
   if (map) {
@@ -760,9 +837,17 @@ function setup() {
       11,
     );
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && (artist || chosen || venue)) reset();
+    if (e.key === 'Escape' && (artist || chosen || venue || previousSite)) reset();
   });
   originControls(reset);
+  onlyMatches.checked = params.get('matches') === '1' && !!picks.size;
+  onlyMatches.onchange = showMatches;
+  picker(element('mapPicks'), picks, () => {
+    onlyMatches.checked = !!picks.size;
+    showMatches();
+  });
+  mode.open = onlyMatches.checked || (!!picks.size && !requested && !params.has('event'));
+  mapRecommendations();
   element('fresh').textContent = 'Checking daily feeds…';
   build();
   const wanted = params.get('event');
@@ -776,8 +861,12 @@ function setup() {
       chosen = target;
       if (!params.has('view')) fitPoints([target.point, ...target.names.flatMap(originPoints)], 11);
       else if (map && !map.getBounds().contains(target.point)) map.panTo(target.point, { animate: false });
+    } else if (isFestival(requested)) {
+      revealFestival(requested);
     } else if (venue && !params.has('view')) {
       fit();
+    } else if (picks.size && !params.has('view')) {
+      showMatches();
     } else if (params.has('fit')) {
       get('homes', 'input').checked = true;
       build();
@@ -787,6 +876,7 @@ function setup() {
   }
   reveal();
   onDayChange(() => {
+    mapRecommendations();
     const previous = chosen?.id;
     build();
     chosen = events.find((g) => g.id === previous) || null;

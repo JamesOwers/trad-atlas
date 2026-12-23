@@ -8,10 +8,15 @@ type Match = {
   choose: () => void;
 };
 
-export function setupSuggestions(input: HTMLInputElement, afterChoice: () => void, current?: () => string) {
-  const results = element('lookupResults');
-  const status = element('lookupStatus');
-  const area = element('lookupArea');
+export function setupSuggestions(
+  input: HTMLInputElement,
+  afterChoice: () => void,
+  current?: () => string,
+  view?: { results: HTMLElement; status: HTMLElement; area: HTMLElement },
+) {
+  const results = view?.results ?? element('lookupResults');
+  const status = view?.status ?? element('lookupStatus');
+  const area = view?.area ?? element('lookupArea');
   let items: Match[] = [];
   function dismiss() {
     results.replaceChildren();

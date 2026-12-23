@@ -257,9 +257,9 @@ nav.row,
 }
 .switch {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 8px;
-  max-width: 870px;
+  max-width: 1060px;
   margin: 18px 0 10px;
 }
 .switch > * {
@@ -1093,4 +1093,67 @@ input[type='date'],
   color: var(--ink);
   outline: 2px solid var(--band);
   outline-offset: -2px;
+}
+
+@media (max-width: 760px) {
+  .switch > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+#festivalMode,
+.chooser {
+  background: var(--wash);
+  border-radius: 12px;
+  margin: 12px 0;
+  padding: 12px;
+}
+#festivalMode summary {
+  cursor: pointer;
+  font-weight: 650;
+  padding: 3px;
+}
+#festivalMode[open] summary {
+  margin-bottom: 10px;
+}
+#mapPicks input,
+#picks input {
+  width: 100%;
+}
+.festival-picks,
+.festival-options,
+#festivalMatches {
+  gap: 6px;
+  margin: 8px 0;
+}
+.festival-options {
+  max-height: 35svh;
+  overflow: auto;
+}
+.festival-options button {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+.festival-picks button:not(:last-child) {
+  background: var(--ink);
+  color: var(--paper);
+}
+#festivalMatches {
+  max-height: 32svh;
+  overflow: auto;
+}
+#festivalMatches a {
+  padding: 8px;
+  display: inline-block;
+}
+
+.festival-options button small {
+  display: inline-block;
+  min-width: 5em;
+  color: inherit;
+}
+.festival-options button:hover,
+.festival-options button:focus-visible {
+  background: var(--ink);
+  color: var(--paper);
 }
