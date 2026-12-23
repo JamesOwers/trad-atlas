@@ -278,11 +278,18 @@
           "2027-01-16",
           "Celtic Connections SWG3, Glasgow",
           ""
+        ],
+        [
+          "2027-06-26",
+          "Dungarvan Tune Fest Minnies & Club Creation, Dungarvan",
+          "Ireland"
         ]
       ],
       "checked": "2026-12-23",
       "url": "https://meclir.com/gigs/",
-      "review": [],
+      "review": [
+        "2027-06-26 festival"
+      ],
       "held": [],
       "added": [],
       "published": []
@@ -1005,9 +1012,7 @@
       "dates": 8,
       "checked": "2026-12-23",
       "url": "https://www.breweryarts.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "The Greystones, Sheffield": {
       "mentions": [],
@@ -1019,11 +1024,13 @@
     },
     "J2, Cambridge Junction, Cambridge": {
       "mentions": [],
-      "digest": "ee20ddd3678dc142b52ae05f0b14f0b2aef403a4f695406892d0ac1f5c7a22c0",
-      "dates": 7,
+      "digest": "63d600308d09adaaf22be2cfcd14f3f9142563e20fa4ec4afbe07f4fd6c1e4f3",
+      "dates": 6,
       "checked": "2026-12-23",
       "url": "https://www.junction.co.uk/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1039,9 +1046,7 @@
       "dates": 32,
       "checked": "2026-12-23",
       "url": "https://thecrescentyork.com/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Queen's Hall, Edinburgh": {
       "mentions": [],
@@ -1071,9 +1076,7 @@
       "dates": 4885,
       "checked": "2026-12-23",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Victoria Hall, Settle": {
       "mentions": [],
@@ -1117,8 +1120,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "587507757bebb70561a7c837a5b456db3c85f509b0a6a59756b92acd7bf173ee",
-      "dates": 20,
+      "digest": "126ca97aa2fe0431018ad92bcc60dd8ef319dc1072ace99ae4f8090ead39e722",
+      "dates": 22,
       "checked": "2026-12-23",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1155,5 +1158,5 @@
     "checked": "2026-12-23",
     "events": []
   },
-  "musicbrainz_available": true
+  "musicbrainz_available": false
 }
