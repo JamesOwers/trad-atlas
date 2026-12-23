@@ -102,7 +102,7 @@ export function networkProfiles(select: (id: string) => void) {
         if (!person) h.append(link(people[r.person], 'network.html#' + r.person));
         else
           h.append(link(acts.get(r.act)!, onMap ? './#' + r.act : 'about.html?act=' + r.act + '#musicians'));
-        if (!onMap) h.append(node('small', ' · Archive only'));
+        if (!onMap) h.append(node('small', ' · Network only'));
         const parts = [...r.instruments, ...r.roles].map(creditLabel);
         li.append(
           h,
@@ -114,7 +114,9 @@ export function networkProfiles(select: (id: string) => void) {
       }
     }
     const rows = (person ? byPerson : byAct).get(id)!;
-    if (!person) {
+    if (!person && !mapped.has(id)) {
+      parent.append(link('Credit sources', 'about.html?act=' + id + '#musicians'));
+    } else if (!person) {
       const b = bands.find((b) => b.id === id)!;
       const home = roots[b.name];
       parent.append(
