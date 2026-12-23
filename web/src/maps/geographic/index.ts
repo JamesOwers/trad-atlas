@@ -14,6 +14,7 @@ import {
 import { addMonths, onDayChange, today, upcoming } from '../../dates';
 import { diaryRows, fromMusicBrainz, shortDate, fold, merged, latestData, Feed } from '../../shows';
 import { analytics } from '../../analytics';
+import { setupSearch, venueKey, venueLabel } from './search';
 import * as L from 'leaflet';
 type Show = {
   id: string;
@@ -110,6 +111,69 @@ function within(p: Point) {
     map.distance(centre, p) <= 1000 * Number(get('radius', 'select').value)
   );
 }
+const updateSearch = setupSearch();
+let venue = params.get('venue') || '';
+function indexListings(shows: Show[]) {
+  const rooms = new Map<string, Row[]>();
+  for (const show of shows) {
+    for (const row of show.rows) {
+      if (
+        !row[5] ||
+        row[5] === row[6] ||
+        /^(various venues|festival site|opening concert|tbc)$/i.test(row[5])
+      )
+        continue;
+      if (row[2] && !allNames(row).some(matches)) continue;
+      const key = venueKey(row);
+      if (!rooms.has(key)) rooms.set(key, []);
+      rooms.get(key)!.push(row);
+    }
+  }
+  if (!rooms.has(venue)) venue = '';
+  function chooseRoom(key: string) {
+    clearSelection();
+    venue = key;
+    build();
+    fit();
+    showSelection();
+  }
+  updateSearch([
+    ...calendarActs
+      .filter(({ name }) => matches(name))
+      .map(({ name }) => ({
+        kind: 'Act' as const,
+        name,
+        detail: '',
+        choose: () => {
+          reset();
+          selectArtist(name);
+          get('lines', 'button').click();
+        },
+      })),
+    ...shows
+      .filter((g) => g.type === 'festival')
+      .map((g) => ({
+        kind: 'Festival' as const,
+        name: g.title,
+        detail: g.rows[0][3] + ' · ' + shortDate(g.rows[0][0]),
+        choose: () => {
+          reset();
+          const target = events.find((item) => item.id === g.id);
+          if (target) {
+            fitPoints([target.point]);
+            selectEvent(target);
+          }
+        },
+      })),
+    ...[...rooms].map(([key, rows]) => ({
+      kind: 'Venue' as const,
+      name: rows[0][5],
+      detail: [rows[0][3], rows[0][4]].filter(Boolean).join(' · '),
+      choose: () => chooseRoom(key),
+    })),
+  ]);
+  return rooms.get(venue);
+}
 function build() {
   const [from, to] = dates(),
     groups = new Map<string, Show>();
@@ -144,9 +208,21 @@ function build() {
   events = [...groups.values()].filter((g) =>
     g.rows.some((r) => (r[2] ? allNames(r).some(matches) : !acts.size && allRegions())),
   );
+  // Index the full filtered area before narrowing multi-venue festival programmes.
+  const roomRows = indexListings(events);
+  if (roomRows) {
+    const selectedRows = new Set(roomRows);
+    events = events.flatMap((g) => {
+      const rows = g.rows.filter((row) => selectedRows.has(row));
+      if (!rows.length) return [];
+      const { point, precision } = position(rows[0]);
+      return [{ ...g, rows, point, precision }];
+    });
+    unmapped = [];
+  }
   for (const g of events) g.names = [...new Set(g.rows.flatMap(allNames))];
   pins.push(...events);
-  if (get('homes', 'input').checked)
+  if (!venue && get('homes', 'input').checked)
     for (const { name } of bands.filter((b) => matches(b.name))) {
       for (const point of originPoints(name))
         if (within(point)) pins.push({ point, type: 'origin', title: name, names: [name] });
@@ -175,6 +251,7 @@ function sync() {
     const c = map.getCenter();
     q.set('view', coord([c.lat, c.lng]) + ',' + map.getZoom());
   }
+  if (venue) q.set('venue', venue);
   if (artist) q.set('artist', bandByName.get(artist)!.id);
   if (chosen) q.set('event', keyFor(chosen.rows[0]));
   history.replaceState(null, '', location.pathname + address(q));
@@ -483,7 +560,11 @@ function render() {
         : chosen.title + ' · ' + chosen.names.length + ' artist' + (chosen.names.length > 1 ? 's' : '')
       : pins.length + ' markers match your filters';
   get('lines', 'button').textContent = artist ? 'Show all dates' : 'Show all origins';
-  get('lines', 'button').hidden = get('close', 'button').hidden = !(chosen || artist);
+  if (venue)
+    element('summary').textContent =
+      venueLabel(venue) + ' · ' + events.length + (events.length === 1 ? ' event' : ' events');
+  get('lines', 'button').hidden = !(chosen || artist);
+  get('close', 'button').hidden = !(chosen || artist || venue);
   const focus = artist ? bandByName.get(artist)!.id : acts.size === 1 ? [...acts][0] : '';
   const festival = chosen?.type === 'festival' && festivalId(chosen.title);
   get('stagesLink', 'a').href = focus ? profileUrl(focus) : festival ? profileUrl(festival) : 'stages.html';
@@ -499,6 +580,7 @@ function render() {
   sync();
 }
 function reset() {
+  venue = '';
   clearSelection();
   build();
   render();
@@ -678,7 +760,7 @@ function setup() {
       11,
     );
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && (artist || chosen)) reset();
+    if (e.key === 'Escape' && (artist || chosen || venue)) reset();
   });
   originControls(reset);
   element('fresh').textContent = 'Checking daily feeds…';
@@ -694,6 +776,8 @@ function setup() {
       chosen = target;
       if (!params.has('view')) fitPoints([target.point, ...target.names.flatMap(originPoints)], 11);
       else if (map && !map.getBounds().contains(target.point)) map.panTo(target.point, { animate: false });
+    } else if (venue && !params.has('view')) {
+      fit();
     } else if (params.has('fit')) {
       get('homes', 'input').checked = true;
       build();
