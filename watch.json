@@ -1028,9 +1028,7 @@
       "dates": 6,
       "checked": "2026-12-23",
       "url": "https://www.junction.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1120,8 +1118,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "126ca97aa2fe0431018ad92bcc60dd8ef319dc1072ace99ae4f8090ead39e722",
-      "dates": 22,
+      "digest": "e89b49601e6a2af18ae7d6b14b19e6bc6fdd1a59a61d0aa65f3fa23c533437be",
+      "dates": 23,
       "checked": "2026-12-23",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1158,5 +1156,5 @@
     "checked": "2026-12-23",
     "events": []
   },
-  "musicbrainz_available": false
+  "musicbrainz_available": true
 }
