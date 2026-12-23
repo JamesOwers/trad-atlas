@@ -221,3 +221,8 @@ The Monday **Review portrait links** workflow publishes the same report in its
 run summary. It retries missing files and invalid content once. Review repeated
 failures alongside the original file and the musician’s sources. Retry outages or
 rate limits later. The check never edits the catalogue or gates deployment.
+
+Act records support the same optional portrait. Choose a landscape photo
+that identifies the act and check the whole frame at phone width. Historical
+photos illustrate the act and do not establish a current line-up. Both reports
+include mapped acts. The act thumbnail preserves the original aspect ratio.

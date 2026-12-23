@@ -35,5 +35,12 @@
     "checked": "2026-12-21"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Nuernberg_2005_017.jpg/500px-Nuernberg_2005_017.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nuernberg_2005_017.jpg",
+    "creator": "Ralf Schulze",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

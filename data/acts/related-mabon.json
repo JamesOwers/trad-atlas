@@ -30,5 +30,12 @@
   "songkick": null,
   "bandsintown": null,
   "gigs2026": null,
-  "inactive": "Farewell tour in 2021"
+  "inactive": "Farewell tour in 2021",
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Jamie_Smith%27s_Mabon_2016.jpg/500px-Jamie_Smith%27s_Mabon_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamie_Smith%27s_Mabon_2016.jpg",
+    "creator": "Manx James",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

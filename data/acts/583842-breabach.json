@@ -31,5 +31,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 38,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Breabach_%2813319024543%29.jpg/500px-Breabach_%2813319024543%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Breabach_%2813319024543%29.jpg",
+    "creator": "Michael Coghlan",
+    "licence": "CC BY-SA 2.0",
+    "checked": "2026-12-23"
+  }
 }

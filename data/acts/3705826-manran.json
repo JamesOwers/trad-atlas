@@ -31,5 +31,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 7,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/20220707-Rudolstadt-Festival-2022-Manran-05415.jpg/500px-20220707-Rudolstadt-Festival-2022-Manran-05415.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20220707-Rudolstadt-Festival-2022-Manran-05415.jpg",
+    "creator": "Carsten Stiller",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

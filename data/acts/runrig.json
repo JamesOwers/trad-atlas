@@ -38,5 +38,12 @@
     "checked": "2026-12-21"
   },
   "gigs2026": null,
-  "inactive": "Final concerts in Stirling in August 2018"
+  "inactive": "Final concerts in Stirling in August 2018",
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Runrig%2C_farewell_at_Stirling%2C_18-08-2018_%28cropped%29.jpg/500px-Runrig%2C_farewell_at_Stirling%2C_18-08-2018_%28cropped%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Runrig%2C_farewell_at_Stirling%2C_18-08-2018_%28cropped%29.jpg",
+    "creator": "Hic et nunc",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

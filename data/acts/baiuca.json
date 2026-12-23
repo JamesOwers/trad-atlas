@@ -34,5 +34,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Baiuca_Womex_2023_by_Yannis_Psathas.jpg/500px-Baiuca_Womex_2023_by_Yannis_Psathas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baiuca_Womex_2023_by_Yannis_Psathas.jpg",
+    "creator": "Yannis Psathas / WOMEX",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

@@ -31,5 +31,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 40,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Womex24_gnoss_by_yannis_psathas.jpg/500px-Womex24_gnoss_by_yannis_psathas.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Womex24_gnoss_by_yannis_psathas.jpg",
+    "creator": "Yannis Psathas / WOMEX",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

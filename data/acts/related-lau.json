@@ -34,5 +34,12 @@
     "checked": "2026-12-21"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Lau_at_Cropredy_2011.jpg/500px-Lau_at_Cropredy_2011.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lau_at_Cropredy_2011.jpg",
+    "creator": "Shaggy359",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
 }

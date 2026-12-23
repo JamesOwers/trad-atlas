@@ -81,7 +81,7 @@ export function networkProfiles(select: (id: string) => void) {
   function fill(parent: HTMLElement, id: string) {
     const person = byPerson.has(id);
     const photo = portraits.get(id);
-    if (photo) addPortrait(parent, people[id], photo);
+    if (photo) addPortrait(parent, person ? people[id] : acts.get(id)!, photo, !person);
     function group(title: string) {
       const section = document.createElement('section');
       section.append(node('h4', title));

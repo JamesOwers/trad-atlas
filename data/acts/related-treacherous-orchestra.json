@@ -35,5 +35,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/FiS_2011_Fr_951_%285906446672%29.jpg/500px-FiS_2011_Fr_951_%285906446672%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:FiS_2011_Fr_951_%285906446672%29.jpg",
+    "creator": "Ralf Schulze",
+    "licence": "CC BY 2.0",
+    "checked": "2026-12-23"
+  }
 }

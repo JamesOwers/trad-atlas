@@ -157,19 +157,22 @@ def portraits() -> str:
 
 @report.command(result_action=print)
 def portrait_gaps() -> str:
-    """List musicians missing photos with their acts and Commons search links."""
+    """List musicians and acts missing photos with Commons search links."""
     from urllib.parse import quote
 
     data = load()
     acts = {a.id: a.name for a in data.acts} | data.reference.relatedActs
     rows = ["id\tname\tacts\tsearch"]
+    search = "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search="
+    for act in data.acts:
+        if not act.portrait:
+            rows.append(f"{act.id}\t{act.name}\t-\t{search}{quote(act.name)}")
     for person in data.musicians:
         if person.portrait:
             continue
         groups = {
             acts[c.act] for c in data.credits if any(p.person == person.id for p in c.players)
         }
-        search = "https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search="
         rows.append(
             f"{person.id}\t{person.name}\t{', '.join(sorted(groups))}\t{search}{quote(person.name)}"
         )

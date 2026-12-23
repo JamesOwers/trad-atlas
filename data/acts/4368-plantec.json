@@ -34,5 +34,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": null,
-  "inactive": null
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Plantec_-_Festival_Yaouank_2015_-_41.jpg/500px-Plantec_-_Festival_Yaouank_2015_-_41.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Plantec_-_Festival_Yaouank_2015_-_41.jpg",
+    "creator": "Jérémy Kergourlay",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }

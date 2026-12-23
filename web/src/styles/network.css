@@ -378,3 +378,16 @@ body.expanded {
 .portrait-view::backdrop {
   background: rgb(0 0 0 / 65%);
 }
+
+.portrait.act-photo {
+  width: clamp(110px, 32%, 180px);
+  margin-top: 0;
+}
+#cards .act-photo > button {
+  width: 100%;
+  background: transparent;
+}
+.act-photo > button img {
+  width: 100%;
+  height: auto;
+}

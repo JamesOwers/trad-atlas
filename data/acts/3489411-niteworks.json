@@ -34,5 +34,12 @@
     "checked": "2026-12-20"
   },
   "gigs2026": 0,
-  "inactive": "Farewell in 2024"
+  "inactive": "Farewell in 2024",
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Niteworks-1300986.jpg/500px-Niteworks-1300986.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Niteworks-1300986.jpg",
+    "creator": "Harald Krichel",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-23"
+  }
 }
