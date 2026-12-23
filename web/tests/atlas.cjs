@@ -850,6 +850,8 @@ const assert = require('node:assert/strict');
       await p.locator('#summary').filter({ hasText: 'Previous location only' }).waitFor();
       assert.equal(await p.locator('.chosen').count(), 0);
       await enter(p.locator('#festivalLink'));
+      await p.waitForSelector('#spotlight #result-tiree');
+      assert.match(await p.locator('#mapped').getAttribute('href'), /favourites=.*matches=1/);
       await enter(p.locator('#mapped'));
       await p.waitForSelector('#festivalMatches a');
       assert(await p.locator('#onlyMatches').isChecked());
