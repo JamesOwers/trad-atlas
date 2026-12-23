@@ -19,7 +19,12 @@
 <button id="grow">Explore</button><button id="route">Shortest path</button><button id="whole">Whole network</button>
 </div>
 <div class="selectors">
-<label>Explore from<input type="search" id="from" list="names" autocomplete="off"></label>
+<div id="lookupArea">
+<label for="from">Explore from</label>
+<input type="search" id="from" autocomplete="off" aria-controls="lookupResults">
+<small id="lookupStatus" role="status"></small>
+<div id="lookupResults"></div>
+</div>
 <label id="target">Destination<input type="search" id="to" list="names" placeholder="Choose a name" autocomplete="off"></label>
 <datalist id="names"></datalist>
 </div>

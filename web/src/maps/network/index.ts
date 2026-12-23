@@ -1,3 +1,4 @@
+import { setupSuggestions } from '../../suggestions';
 import { activity } from '../../activity';
 import { bands, roots, musicianArchive, inactiveActs, regions, Entry } from '../../data';
 import { get, element, vector } from '../../dom';
@@ -243,7 +244,19 @@ const live = document.body.hasAttribute('data-stages');
   function normalize(s: string) {
     return s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim();
   }
-  for (const k of ['from', 'to']) {
+  const from = get('from', 'input');
+  from.onfocus = () => from.select();
+  const suggest = live
+    ? null
+    : setupSuggestions(
+        from,
+        () => {
+          from.focus({ preventScroll: true });
+          from.select();
+        },
+        () => labels.get(focus)!,
+      );
+  for (const k of live ? ['from', 'to'] : ['to']) {
     const field = get(k, 'input');
     field.onfocus = () => field.select();
     field.onblur = () => {
@@ -447,7 +460,7 @@ const live = document.body.hasAttribute('data-stages');
     if (!ids.includes(selected)) selected = focus;
     for (const k of ['grow', 'route', 'whole']) element(k).setAttribute('aria-pressed', String(view === k));
     element('target').hidden = view !== 'route';
-    get('from', 'input').parentElement!.hidden = whole;
+    from.parentElement!.hidden = whole;
     get('improve', 'button').hidden = view !== 'grow';
     get('undo', 'button').hidden = view !== 'grow';
     get('undo', 'button').disabled = !undo.length;
@@ -456,14 +469,23 @@ const live = document.body.hasAttribute('data-stages');
       : view === 'route'
         ? 'Choose two names to trace the shortest documented connection.'
         : 'Tap + to grow a branch, tap an open ring to fold it. Drag names to move them.';
-    get('names', 'datalist').replaceChildren();
-    for (const [id, name] of labels) {
-      if (shared && isSecondary(id)) continue;
-      const opt = new Option(name, name);
-      opt.dataset.id = id;
-      get('names', 'datalist').append(opt);
-    }
-    get('from', 'input').value = labels.get(focus)!;
+    const choices = [...labels].filter(([id]) => !shared || !isSecondary(id));
+    get('names', 'datalist').replaceChildren(
+      ...choices.map(([id, name]) => {
+        const opt = new Option(name, name);
+        opt.dataset.id = id;
+        return opt;
+      }),
+    );
+    if (suggest) {
+      suggest(
+        choices.map(([id, name]) => ({
+          kind: isSecondary(id) ? 'Musician' : 'Act',
+          name,
+          choose: () => explore(id),
+        })),
+      );
+    } else from.value = labels.get(focus)!;
     get('to', 'input').value = labels.get(to)! || '';
     if (live) get('networkLink', 'a').href = mapped.has(focus) ? 'network.html#' + focus : 'network.html';
     else get('stagesLink', 'a').href = stageNames.has(focus) ? profileUrl(focus) : 'stages.html';
