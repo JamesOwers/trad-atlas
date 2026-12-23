@@ -749,7 +749,7 @@ const assert = require('node:assert/strict');
       await p.locator('#whole').click();
       assert((await p.locator('#rows li').count()) > 240);
       await fits();
-      assert.equal(await p.locator('#cards details').count(), 319); // Copper Dogs have no verified personnel yet.
+      assert.equal(await p.locator('#cards details').count(), 324); // 66 mapped acts, 4 related acts and 254 people.
       await p.locator('#grow').click();
       await p.locator('#mode').selectOption('shared');
       await dot('9115129-imar').click();
