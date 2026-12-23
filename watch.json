@@ -28,12 +28,9 @@
       "mentions": [],
       "digest": "234caf0b1d57516b8820fa6870d9c976d701b656ee1231187ec94794ab6256f1",
       "dates": 1,
-      "checked": "2026-12-22",
+      "checked": "2026-12-23",
       "url": "https://www.lau-music.co.uk/gigs",
-      "review": [
-        "URLError"
-      ],
-      "error": "URLError"
+      "review": []
     },
     "8564714-talisk": {
       "mentions": [],
@@ -435,7 +432,10 @@
       "dates": 1,
       "checked": "2026-12-23",
       "url": "https://arfolk.bzh/artistes/fleuves/",
-      "review": []
+      "review": [
+        "HTTPError"
+      ],
+      "error": "HTTPError"
     },
     "4368-plantec": {
       "mentions": [],
@@ -1114,7 +1114,7 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "3449eb692af711dae63ee565dbb310dc0b9b3f09a816e17dfae260ecc47b42a7",
+      "digest": "ebe250def40c4f65d3e3265f17f7a961633f60d979efb6fd0141008c6bfa59a3",
       "dates": 23,
       "checked": "2026-12-23",
       "url": "https://birnamarts.com/",
