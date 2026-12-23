@@ -1,0 +1,116 @@
+#count {
+  flex: 1 1 200px;
+  font-weight: 650;
+}
+#examples button {
+  margin-bottom: 10px;
+}
+#ranked,
+#announced {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+}
+#announced h2,
+#ranked h2 {
+  grid-column: 1/-1;
+  margin: 1rem 0 0;
+}
+.festival {
+  display: block;
+  padding: 18px;
+  border: 1px solid var(--grid);
+  border-top: 4px solid var(--band);
+  border-radius: 12px;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.festival h3 {
+  font:
+    normal 25px/1.2 Georgia,
+    serif;
+  margin: 6px 0;
+}
+.festival summary {
+  cursor: pointer;
+  padding: 10px 0;
+}
+.festival .row {
+  margin-top: 12px;
+  gap: 8px 14px;
+}
+.festival .row a:first-child {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 8px;
+  padding: 10px 12px;
+  text-decoration: none;
+}
+.festival ul {
+  padding-left: 20px;
+}
+.festival li {
+  margin-bottom: 8px;
+}
+.festival:target,
+#spotlight .festival {
+  background: var(--wash);
+}
+#comparison {
+  margin: 18px 0;
+}
+#comparison summary {
+  font-weight: 700;
+  cursor: pointer;
+  padding: 10px 0;
+}
+.matrix {
+  max-height: 55svh;
+  overflow: auto;
+  border-radius: 9px;
+  border: 1px solid var(--grid);
+}
+.matrix table {
+  border-spacing: 0;
+  width: 100%;
+  font-size: 14px;
+}
+.matrix th,
+.matrix td {
+  text-align: center;
+  border-bottom: 1px solid var(--grid);
+  padding: 6px;
+  min-width: 110px;
+}
+.matrix th {
+  position: sticky;
+  background: var(--wash);
+  z-index: 1;
+}
+.matrix thead th {
+  top: 0;
+}
+.matrix tr th:first-child {
+  left: 0;
+  text-align: left;
+  max-width: 150px;
+}
+.matrix thead th:first-child {
+  z-index: 2;
+}
+.matrix button {
+  width: 100%;
+  min-width: 100px;
+  padding: 6px;
+  white-space: normal;
+}
+.matrix button[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+}
+#evidence:not(:empty) {
+  border-left: 4px solid var(--band);
+  padding: 10px 14px;
+  background: var(--wash);
+}

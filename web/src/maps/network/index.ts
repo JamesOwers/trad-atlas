@@ -490,7 +490,19 @@ const live = document.body.hasAttribute('data-stages');
     if (live) get('networkLink', 'a').href = mapped.has(focus) ? 'network.html#' + focus : 'network.html';
     else get('stagesLink', 'a').href = stageNames.has(focus) ? profileUrl(focus) : 'stages.html';
     get('sound', 'a').href = mapped.has(focus) && !excluded.includes(focus) ? './#' + focus : './';
-    get('geo', 'a').href = mapped.has(focus) ? 'map.html?acts=' + focus + '&fit=1' : 'map.html';
+    const festivalFocus = live && Object.hasOwn(festivals, focus);
+    get('geo', 'a').href = festivalFocus
+      ? 'map.html?festival=' + focus
+      : mapped.has(focus)
+        ? 'map.html?acts=' + focus + '&fit=1'
+        : 'map.html';
+    get('festivalLink', 'a').href =
+      'festivals.html' +
+      (festivalFocus
+        ? '?festival=' + focus
+        : mapped.has(focus) && !excluded.includes(focus)
+          ? '?favourites=' + focus
+          : '');
     element('heading').textContent = whole
       ? 'Whole network'
       : labels.get(focus)! + (to ? ' → ' + labels.get(to)! : '');
