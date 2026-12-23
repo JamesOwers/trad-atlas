@@ -432,10 +432,7 @@
       "dates": 1,
       "checked": "2026-12-23",
       "url": "https://arfolk.bzh/artistes/fleuves/",
-      "review": [
-        "HTTPError"
-      ],
-      "error": "HTTPError"
+      "review": []
     },
     "4368-plantec": {
       "mentions": [],
@@ -1004,11 +1001,13 @@
     },
     "Brewery Arts Centre, Kendal": {
       "mentions": [],
-      "digest": "e89d846148f67de5829327710c7ed9fd578ca13be7ef4437ba47d1f6ab749c2f",
-      "dates": 9,
+      "digest": "0959d65c1f8e8180bcf42e0a93bbee08488b4c9de0a375fde71aebcd40e40ce8",
+      "dates": 8,
       "checked": "2026-12-23",
       "url": "https://www.breweryarts.co.uk/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "The Greystones, Sheffield": {
       "mentions": [],
@@ -1036,11 +1035,13 @@
     },
     "The Crescent, York": {
       "mentions": [],
-      "digest": "d31cdfeefbf891cbbd6908668cc79990b599dd460a871e1e7298f589cea78562",
-      "dates": 30,
+      "digest": "7c015016d4c2e77fd57c89d4b4d068f84973b0068fffb33031be54496366a8dd",
+      "dates": 32,
       "checked": "2026-12-23",
       "url": "https://thecrescentyork.com/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Queen's Hall, Edinburgh": {
       "mentions": [],
@@ -1066,11 +1067,13 @@
         "siobhan-miller",
         "session-a9"
       ],
-      "digest": "de0108b49e984088dbadaf9caa684cb729e616e3657b486d5b34a3e70e0d9233",
-      "dates": 4881,
+      "digest": "6fce78f3e9218ef9de21d2e75d4b40c2729cdac92e16a9e8777338539f5c1aaa",
+      "dates": 4885,
       "checked": "2026-12-23",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Victoria Hall, Settle": {
       "mentions": [],
@@ -1114,8 +1117,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "ebe250def40c4f65d3e3265f17f7a961633f60d979efb6fd0141008c6bfa59a3",
-      "dates": 23,
+      "digest": "587507757bebb70561a7c837a5b456db3c85f509b0a6a59756b92acd7bf173ee",
+      "dates": 20,
       "checked": "2026-12-23",
       "url": "https://birnamarts.com/",
       "review": [
