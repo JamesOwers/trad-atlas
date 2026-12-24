@@ -2,5 +2,18 @@
   "id": "m-ewan-baird",
   "name": "Ewan Baird",
   "order": 55,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Project_Smok.jpg/500px-Project_Smok.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Project_Smok.jpg",
+    "creator": "Smurgy99",
+    "licence": "CC BY 3.0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 25,
+      "top": 47,
+      "size": 108,
+      "subject": "left, bodhrán"
+    }
+  }
 }

@@ -1,3 +1,4 @@
+import { addActPhoto, addMemberPhoto } from './portrait';
 import { bands, musicianArchive } from '../data';
 import { get, element } from '../dom';
 import { buildArchive, creditTypes, creditLabel } from './archive';
@@ -40,6 +41,7 @@ import { buildArchive, creditTypes, creditLabel } from './archive';
     const id = picker.value,
       seen = new Set();
     output.replaceChildren();
+    addActPhoto(output, id, acts.get(id)!);
     note.textContent = coverage(id);
     for (const group of musicianArchive.credits.filter((g) => g.act === id)) {
       const block = node('section', '');
@@ -55,6 +57,7 @@ import { buildArchive, creditTypes, creditLabel } from './archive';
         const row = node('li', '');
         const person = node('a', people[p.person]);
         person.href = 'network.html#' + p.person;
+        addMemberPhoto(row, p.person, people[p.person]);
         row.append(person);
         const parts = [...p.instruments, ...p.roles].map(display);
         if (parts.length) row.append(' · ' + parts.join(', '));
@@ -80,7 +83,11 @@ import { buildArchive, creditTypes, creditLabel } from './archive';
     Object.keys(people).length + ' musicians · ' + Object.keys(sources).length + ' sources';
   const requested = new URLSearchParams(location.search).get('act') || '';
   picker.value = acts.has(requested) ? requested : bands[0].id;
-  if (acts.has(requested)) get('credit-index', 'details').open = true;
+  const index = get('credit-index', 'details');
+  if (acts.has(requested)) index.open = true;
   picker.onchange = show;
-  show();
+  index.ontoggle = () => {
+    if (index.open && !output.childElementCount) show();
+  };
+  if (index.open) show();
 })();

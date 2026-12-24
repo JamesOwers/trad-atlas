@@ -2,5 +2,18 @@
   "id": "m-john-joe-kelly",
   "name": "John Joe Kelly",
   "order": 111,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_12.jpg/500px-Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flook_al_Centre_Artes%C3%A0_Tradicionarius_2023-11-10_12.jpg",
+    "creator": "Aniol",
+    "licence": "CC0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 229,
+      "top": 92,
+      "size": 94,
+      "subject": "seated right, bodhrán"
+    }
+  }
 }

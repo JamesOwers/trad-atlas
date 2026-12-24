@@ -1,4 +1,4 @@
-import { addPortrait } from './portrait';
+import { addMemberPhoto, addPortrait } from './portrait';
 import { excluded, profileUrl } from '../stages';
 import { bands, roots, portraits, musicianArchive, Entry } from '../data';
 import { node, get, element } from '../dom';
@@ -102,8 +102,10 @@ export function networkProfiles(select: (id: string) => void) {
         if (date(r)) li.append(when);
         const h = node('h3', ''),
           onMap = mapped.has(r.act);
-        if (!person) h.append(link(people[r.person], 'network.html#' + r.person));
-        else
+        if (!person) {
+          addMemberPhoto(h, r.person, people[r.person]);
+          h.append(link(people[r.person], 'network.html#' + r.person));
+        } else
           h.append(link(acts.get(r.act)!, onMap ? './#' + r.act : 'about.html?act=' + r.act + '#musicians'));
         if (!onMap) h.append(node('small', ' · Network only'));
         const parts = [...r.instruments, ...r.roles].map(creditLabel);

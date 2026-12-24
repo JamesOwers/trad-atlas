@@ -90,6 +90,22 @@ class Bandsintown(Record):
     checked: date
 
 
+class PhotoCrop(Record):
+    """Frame one musician in a 500 px Commons thumbnail."""
+
+    left: Count
+    top: Count
+    size: Annotated[int, Field(gt=0, le=500)]
+    subject: Text
+
+    @model_validator(mode="after")
+    def check_width(self) -> Self:
+        """Ensure the square fits the requested thumbnail width."""
+        if self.left + self.size > 500:
+            raise ValueError("Crop extends beyond the thumbnail")
+        return self
+
+
 class Portrait(Record):
     """Identify a reviewed external photograph and its reuse terms."""
 
@@ -108,6 +124,7 @@ class Portrait(Record):
         "Public domain",
     ]
     checked: date
+    crop: PhotoCrop | None = None
 
 
 class Act(Record):

@@ -2,5 +2,18 @@
   "id": "m-koady-chaisson",
   "name": "Koady Chaisson",
   "order": 83,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/The_East_Pointers_%2833704525026%29.jpg/500px-The_East_Pointers_%2833704525026%29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_East_Pointers_(33704525026).jpg",
+    "creator": "Michael Coghlan from Adelaide, Australia",
+    "licence": "CC BY-SA 2.0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 160,
+      "top": 62,
+      "size": 151,
+      "subject": "centre, banjo"
+    }
+  }
 }
