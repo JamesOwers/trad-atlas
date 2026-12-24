@@ -122,6 +122,25 @@ def missing_sources() -> dict[str, list[str]]:
 
 
 @report.command
+def listening() -> str:
+    """Summarise verified listening picks and list gaps by mapped act."""
+    catalogue = load()
+    tracks = catalogue.listening.tracks
+    mapped = {act.id for act in catalogue.acts} - set(catalogue.live.off_map)
+    slots = ("start", "favourite", "deeper")
+    filled = {(p.act, p.slot) for track in tracks for p in track.picks if p.act in mapped}
+    lines = [
+        f"{len(tracks)} recordings, {sum(bool(t.spotify) for t in tracks)} on Spotify, "
+        f"{len(filled)}/{len(mapped) * len(slots)} picks"
+    ]
+    for act in sorted(mapped):
+        missing = [slot for slot in slots if (act, slot) not in filled]
+        if missing:
+            lines.append(act + "  " + ", ".join(missing))
+    return "\n".join(lines)
+
+
+@report.command
 def stages() -> str:
     """List covered bills and counts before date and profile filtering."""
     from .stages import connections, resolve

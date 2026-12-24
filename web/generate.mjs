@@ -13,7 +13,7 @@ function adapt(node) {
     node.items = node.prefixItems;
     delete node.prefixItems;
   }
-  if (node.title && !node.properties && !node.additionalProperties) delete node.title;
+  if (typeof node.title === 'string' && !node.properties && !node.additionalProperties) delete node.title;
   Object.values(node).forEach(adapt);
 }
 adapt(schema);
