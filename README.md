@@ -22,6 +22,8 @@ uv run --locked pre-commit run --all-files
 
 Use `uv run --locked trad-atlas --help` for maintenance commands. Public records live in data/. Commit schema and generated type changes with the Python models. Only web/dist goes to Pages. Use a separate PR for each change and wait for review.
 
+[Publish a reviewed mix from your own Spotify account](docs/spotify.md) using a local command.
+
 ## Licence and reuse
 
 Trad Atlas is source-available. The [software licence](LICENSES/PolyForm-Noncommercial-1.0.0.txt) is PolyForm Noncommercial 1.0.0. [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) covers original writing, documentation and protected catalogue material. Credit [Trad Atlas by James Owers-Bardsley](https://jamesowers.github.io/trad-atlas/).
