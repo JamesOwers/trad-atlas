@@ -233,3 +233,26 @@ Act records support the same optional portrait. Choose a landscape photo
 that identifies the act and check the whole frame at phone width. Historical
 photos illustrate the act and do not establish a current line-up. Both reports
 include mapped acts. The act thumbnail preserves the original aspect ratio.
+
+## Checking listening picks
+
+Run `uv run --locked trad-atlas report listening` for remaining slots. Use
+`data/listening.json` for verified recordings and keep existing act links intact.
+
+1. Match the stable act ID to an official release, credits or collaborator. Record
+   an independent identity source in profiles. Check the Spotify artist ID, especially
+   for namesakes such as MAL. Never use the first search result alone.
+2. Give each distinct recording a stable ID. Check the exact title, release, duration
+   in milliseconds, track ID and every billed credit against the provider listing.
+   Store the check date and supporting URL. Keep guests by name if outside the catalogue.
+   A joint recording has one record with multiple credits and may have different picks
+   for each act. Reuse the same ID across reissues of the same recording.
+3. Prefer studio versions. Include a live version or remix when it offers a distinct
+   introduction. Write an original note for each pick. For favourite, link a published
+   top tracks list showing that recording on the date checked. Do not infer popularity
+   from search order. Keep empty slots when evidence is missing.
+4. With no verified Spotify match, set spotify to null and give the direct official
+   Bandcamp or Apple Music song URL in alternative. Exclude such tracks from Spotify
+   export. Do not store audio, previews, artwork, tracking parameters or listener data.
+5. Run validation and the browser checks. Verify profile changes, source links,
+   track destinations and namesake cases. Recheck selections when releases change.

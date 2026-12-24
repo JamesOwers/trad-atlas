@@ -1,0 +1,20 @@
+import { expect, test } from 'vitest';
+import { destinationFor, recommendations, recordingsFor, tracks } from '../src/listening';
+
+test('a joint recording appears once even when both acts are selected', () => {
+  const chosen = recordingsFor(new Set(['5502348-elephant-sessions', '10180239-valtos']));
+  expect(chosen.filter((t) => t.id === 'elephant-sessions-bloom')).toHaveLength(1);
+  expect(recommendations('5502348-elephant-sessions').map((r) => r.pick.slot)).toEqual([
+    'start',
+    'favourite',
+    'deeper',
+  ]);
+  expect(recommendations('missing')).toEqual([]);
+});
+test('an official alternative never becomes a Spotify search', () => {
+  const href = 'https://example.bandcamp.com/track/example';
+  expect(destinationFor({ ...tracks[0], spotify: null, alternative: href })).toEqual({
+    service: 'Bandcamp',
+    href,
+  });
+});

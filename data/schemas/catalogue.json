@@ -538,6 +538,63 @@
       "title": "Fact",
       "type": "object"
     },
+    "Listening": {
+      "additionalProperties": false,
+      "description": "Keep identity, recording and profile selection checks together.",
+      "properties": {
+        "profiles": {
+          "patternProperties": {
+            "^[a-z0-9]+(-[a-z0-9]+)*$": {
+              "$ref": "#/$defs/ListeningProfile"
+            }
+          },
+          "title": "Profiles",
+          "type": "object"
+        },
+        "tracks": {
+          "items": {
+            "$ref": "#/$defs/Track"
+          },
+          "title": "Tracks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "profiles",
+        "tracks"
+      ],
+      "title": "Listening",
+      "type": "object"
+    },
+    "ListeningProfile": {
+      "additionalProperties": false,
+      "description": "Pin the provider identity separately from individual track credits.",
+      "properties": {
+        "spotify": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9]{22}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Spotify"
+        },
+        "evidence": {
+          "pattern": "^https://[^/\\s]+[^\\s]*$",
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "spotify",
+        "evidence"
+      ],
+      "title": "ListeningProfile",
+      "type": "object"
+    },
     "LiveArchive": {
       "additionalProperties": false,
       "description": "Stable identities are independent of sound-map placement.",
@@ -808,6 +865,51 @@
       "title": "PhotoCrop",
       "type": "object"
     },
+    "Pick": {
+      "additionalProperties": false,
+      "description": "Explain one recommendation on one of the credited profiles.",
+      "properties": {
+        "act": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Act",
+          "type": "string"
+        },
+        "slot": {
+          "enum": [
+            "start",
+            "favourite",
+            "deeper"
+          ],
+          "title": "Slot",
+          "type": "string"
+        },
+        "note": {
+          "pattern": "\\S",
+          "title": "Note",
+          "type": "string"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "pattern": "^https://[^/\\s]+[^\\s]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence"
+        }
+      },
+      "required": [
+        "act",
+        "slot",
+        "note"
+      ],
+      "title": "Pick",
+      "type": "object"
+    },
     "Player": {
       "additionalProperties": false,
       "description": "Record the instruments and roles credited for one observation.",
@@ -1049,6 +1151,142 @@
       ],
       "title": "Source",
       "type": "object"
+    },
+    "Track": {
+      "additionalProperties": false,
+      "description": "Store one version of a recording independently of its recommendations.",
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "title": {
+          "pattern": "\\S",
+          "title": "Title",
+          "type": "string"
+        },
+        "album": {
+          "pattern": "\\S",
+          "title": "Album",
+          "type": "string"
+        },
+        "duration_ms": {
+          "exclusiveMinimum": 0,
+          "title": "Duration Ms",
+          "type": "integer"
+        },
+        "spotify": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9]{22}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Spotify"
+        },
+        "alternative": {
+          "anyOf": [
+            {
+              "pattern": "^https://([a-z0-9-]+\\.bandcamp\\.com/track/|music\\.apple\\.com/[a-z]{2}/song/)\\S+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Alternative"
+        },
+        "credits": {
+          "items": {
+            "$ref": "#/$defs/TrackCredit"
+          },
+          "minItems": 1,
+          "title": "Credits",
+          "type": "array"
+        },
+        "checked": {
+          "format": "date",
+          "title": "Checked",
+          "type": "string"
+        },
+        "source": {
+          "pattern": "^https://[^/\\s]+[^\\s]*$",
+          "title": "Source",
+          "type": "string"
+        },
+        "picks": {
+          "items": {
+            "$ref": "#/$defs/Pick"
+          },
+          "title": "Picks",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "album",
+        "duration_ms",
+        "spotify",
+        "credits",
+        "checked",
+        "source",
+        "picks"
+      ],
+      "title": "Track",
+      "type": "object"
+    },
+    "TrackCredit": {
+      "additionalProperties": false,
+      "description": "Credit either a catalogue act or a named guest.",
+      "properties": {
+        "act": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Act"
+        },
+        "guest": {
+          "anyOf": [
+            {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Guest"
+        },
+        "spotify": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9]{22}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spotify"
+        }
+      },
+      "title": "TrackCredit",
+      "type": "object"
     }
   },
   "additionalProperties": false,
@@ -1096,6 +1334,9 @@
     },
     "live": {
       "$ref": "#/$defs/LiveArchive"
+    },
+    "listening": {
+      "$ref": "#/$defs/Listening"
     }
   },
   "required": [
@@ -1105,7 +1346,8 @@
     "credits",
     "sources",
     "reference",
-    "live"
+    "live",
+    "listening"
   ],
   "title": "Catalogue",
   "type": "object"

@@ -70,6 +70,7 @@ def load(root: Path = DATA) -> Catalogue:
         live["bills"].extend(gigs)
     raw = dict(
         acts=records("acts"),
+        listening=read(root / "listening.json"),
         musicians=records("musicians"),
         events=events,
         credits=read(root / "credits.json"),

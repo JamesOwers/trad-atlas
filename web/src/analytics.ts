@@ -140,7 +140,7 @@ export function analytics(
     ['#artistMap', 'map/act'],
     ['#dates a.sources-map', 'map/listing'],
     ['.card a.sound-link', 'map/sound'],
-    ['#listen', 'listen/spotify'],
+    ['#listen, .track-link[href^="https://open.spotify.com/track/"]', 'listen/spotify'],
     ['#recording', 'listen/bandcamp'],
     ['.cal a[download]', 'calendar/ics'],
     ['.cal a', 'calendar/google'],

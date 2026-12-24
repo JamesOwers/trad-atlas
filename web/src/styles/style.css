@@ -1275,3 +1275,80 @@ button.framed > img {
   height: auto;
   border-radius: 0;
 }
+
+#listening {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+.listening-heading,
+.track-pick > div,
+.track-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.listening-heading h3 {
+  font:
+    normal 25px/1.15 Georgia,
+    serif;
+  margin: 0;
+}
+.listening-heading a,
+#listening details {
+  font-size: 14px;
+}
+.listening-heading a,
+.track-link small {
+  flex: none;
+}
+.track-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 10px;
+  margin: 12px 0 0;
+}
+.track-pick {
+  background: var(--paper);
+  border-radius: 9px;
+  padding: 14px;
+}
+.track-pick > div {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--quiet);
+  font-variant-numeric: tabular-nums;
+}
+.track-pick strong {
+  color: #006c65;
+}
+.track-link {
+  min-height: 44px;
+  font:
+    bold 20px/1.2 Georgia,
+    serif;
+  text-decoration: none;
+}
+.track-link:hover,
+.track-link:focus-visible {
+  text-decoration: underline;
+}
+.track-link small {
+  font:
+    600 13px system-ui,
+    sans-serif;
+  color: #006c65;
+}
+.track-pick > small {
+  display: block;
+  color: var(--quiet);
+}
+.track-pick p {
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+#listening summary {
+  cursor: pointer;
+  padding: 10px 0;
+}

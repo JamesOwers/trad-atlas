@@ -14,6 +14,7 @@ from trad_atlas.cli import coverage, validate
         ("validate", ["Stable ID"]),
         ("refresh gigs", ["Destination JSON", "Fetch and check feeds"]),
         ("analytics export", ["First UTC day", "Last UTC day"]),
+        ("report listening", ["listening picks"]),
         ("report coverage", ["TSV"]),
         ("report missing-sources", ["research gaps"]),
     ],
@@ -54,3 +55,11 @@ def test_validation() -> None:
         ["trad-atlas", "validate", "--act", "8564714-talisk"], text=True
     )
     assert " ".join(result.split()) == summary
+
+
+def test_listening_report() -> None:
+    """Show incomplete profiles without treating off-map acts as missing."""
+    output = subprocess.check_output(["trad-atlas", "report", "listening"], text=True)
+    assert "recordings" in output and "on Spotify" in output
+    assert "related-vulfpeck" not in output
+    assert "8564714-talisk" not in output

@@ -11,6 +11,7 @@ export interface Catalogue {
   sources: Sources;
   reference: Reference;
   live: LiveArchive;
+  listening: Listening;
 }
 /**
  * Represent one mapped project under its permanent ID.
@@ -256,4 +257,56 @@ export interface Performance {
   stage?: string | null;
   role?: 'headline' | 'support' | 'bill';
   status?: 'billed' | 'performed' | 'cancelled' | 'unconfirmed';
+}
+/**
+ * Keep identity, recording and profile selection checks together.
+ */
+export interface Listening {
+  profiles: Profiles;
+  tracks: Track[];
+}
+export interface Profiles {
+  [k: string]: ListeningProfile;
+}
+/**
+ * Pin the provider identity separately from individual track credits.
+ */
+export interface ListeningProfile {
+  spotify: string | null;
+  evidence: string;
+}
+/**
+ * Store one version of a recording independently of its recommendations.
+ */
+export interface Track {
+  id: string;
+  title: string;
+  album: string;
+  duration_ms: number;
+  spotify: string | null;
+  alternative?: string | null;
+  /**
+   * @minItems 1
+   */
+  credits: [TrackCredit, ...TrackCredit[]];
+  checked: string;
+  source: string;
+  picks: Pick[];
+}
+/**
+ * Credit either a catalogue act or a named guest.
+ */
+export interface TrackCredit {
+  act?: string | null;
+  guest?: string | null;
+  spotify?: string | null;
+}
+/**
+ * Explain one recommendation on one of the credited profiles.
+ */
+export interface Pick {
+  act: string;
+  slot: 'start' | 'favourite' | 'deeper';
+  note: string;
+  evidence?: string | null;
 }

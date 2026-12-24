@@ -1,3 +1,5 @@
+import { profiles } from '../../listening';
+import { showListening } from '../../profiles/listening';
 import { destination } from '../../recommend';
 import { setupSuggestions } from '../../suggestions';
 import { addActPhoto } from '../../profiles/portrait';
@@ -79,6 +81,7 @@ function selectBand(b: Band) {
   festivalAct.href = destination('festivals.html', new Set([b.id]));
   festivalLabel.textContent = 'Find festivals for ' + b.name + ' →';
   selected = b;
+  showListening(b.id);
   menu.value = b.id;
   get('profile-sources', 'details').open = false;
   get('networkLink', 'a').href = get('networkAct', 'a').href = 'network.html#' + b.id;
@@ -113,8 +116,10 @@ function selectBand(b: Band) {
   const searchName = b.name === 'Ciarán Ryan Band' ? 'Ciarán Ryan' : b.name;
   const query = note && note[0] !== searchName ? searchName + ' ' + note[0] : searchName;
   get('recording', 'a').href = b.music || '';
-  get('listen', 'a').href =
-    b.id === 'shunya'
+  const artistId = profiles[b.id]?.spotify;
+  get('listen', 'a').href = artistId
+    ? 'https://open.spotify.com/artist/' + artistId
+    : b.id === 'shunya'
       ? 'https://open.spotify.com/artist/5MZshcD6Lsw7qjVsDyi0c5'
       : 'https://open.spotify.com/search/' + encodeURIComponent(query);
   get('live', 'a').href = b.sk ? 'https://www.songkick.com/artists/' + b.sk : songkick(b);

@@ -331,6 +331,98 @@ class LiveArchive(Record):
                     )
 
 
+SpotifyID = Annotated[str, Field(pattern=r"^[a-zA-Z0-9]{22}$")]
+Alternative = Annotated[
+    str,
+    Field(
+        pattern=r"^https://([a-z0-9-]+\.bandcamp\.com/track/|music\.apple\.com/[a-z]{2}/song/)\S+$"
+    ),
+]
+
+
+class ListeningProfile(Record):
+    """Pin the provider identity separately from individual track credits."""
+
+    spotify: SpotifyID | None
+    evidence: URL
+
+
+class TrackCredit(Record):
+    """Credit either a catalogue act or a named guest."""
+
+    act: ID | None = None
+    guest: Text | None = None
+    spotify: SpotifyID | None = None
+
+
+class Pick(Record):
+    """Explain one recommendation on one of the credited profiles."""
+
+    act: ID
+    slot: Literal["start", "favourite", "deeper"]
+    note: Text
+    evidence: URL | None = None
+
+
+class Track(Record):
+    """Store one version of a recording independently of its recommendations."""
+
+    id: ID
+    title: Text
+    album: Text
+    duration_ms: Annotated[int, Field(gt=0)]
+    spotify: SpotifyID | None
+    alternative: Alternative | None = None
+    credits: Annotated[list[TrackCredit], Field(min_length=1)]
+    checked: date
+    source: URL
+    picks: list[Pick]
+
+
+class Listening(Record):
+    """Keep identity, recording and profile selection checks together."""
+
+    profiles: dict[ID, ListeningProfile]
+    tracks: list[Track]
+
+    def validate_tracks(self, acts: set[str]) -> None:
+        """Check stable IDs, provider identities, evidence and editorial slots."""
+        require(set(self.profiles) <= acts, "unknown listening profile")
+        artists = [p.spotify for p in self.profiles.values() if p.spotify]
+        require(len(artists) == len(set(artists)), "duplicate Spotify act")
+        seen: set[str] = set()
+        slots: set[tuple[str, str]] = set()
+        for track in self.tracks:
+            require(bool(track.spotify or track.alternative), "missing listening link")
+            for key in (track.id, track.spotify, track.alternative):
+                if key:
+                    require(key not in seen, "duplicate recording " + key)
+                    seen.add(key)
+            credited: set[str] = set()
+            for credit in track.credits:
+                require(bool(credit.act) != bool(credit.guest), "ambiguous credit")
+                if credit.act:
+                    require(credit.act in self.profiles, "unknown recording act")
+                    require(credit.act not in credited, "duplicate recording credit")
+                    credited.add(credit.act)
+                    if track.spotify or credit.spotify:
+                        require(
+                            bool(credit.spotify)
+                            and credit.spotify == self.profiles[credit.act].spotify,
+                            "Spotify act mismatch " + track.id,
+                        )
+            require(bool(credited), "missing recording act")
+            require(len({p.act for p in track.picks}) == len(track.picks), "repeated profile pick")
+            for pick in track.picks:
+                require(pick.act in credited, "uncredited recommendation")
+                key_slot = (pick.act, pick.slot)
+                require(key_slot not in slots, "duplicate listening slot")
+                slots.add(key_slot)
+                require(
+                    pick.slot != "favourite" or bool(pick.evidence), "missing popularity evidence"
+                )
+
+
 class Catalogue(Record):
     """Validate relationships across the assembled public records."""
 
@@ -341,6 +433,7 @@ class Catalogue(Record):
     sources: dict[ID, Source]
     reference: Reference
     live: LiveArchive
+    listening: Listening
 
     @model_validator(mode="after")
     def validate_links(self) -> Self:
@@ -362,6 +455,7 @@ class Catalogue(Record):
                 all(not isinstance(p, str) or p in ref.towns for p in a.origin.points),
                 a.id + " unknown town",
             )
+        self.listening.validate_tracks(set(acts))
         self.live.validate_bills(all_acts, all_acts | people)
         for event in self.events:
             require(

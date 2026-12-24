@@ -76,6 +76,44 @@ const assert = require('node:assert/strict');
       assert.equal(await p.locator('.home a svg[aria-hidden=true]').count(), 5);
       assert.match(await p.locator('#birth').innerText(), /Newcastle upon Tyne/);
       await fits();
+      const listening = p.locator('#listening');
+      const actMenu = p.locator('#artist');
+      for (const id of [
+        '5502348-elephant-sessions',
+        '8564714-talisk',
+        '3489411-niteworks',
+        '10180239-valtos',
+        '9115129-imar',
+        'related-sian',
+        '9687144-peat-and-diesel',
+        'skipinnish',
+        '393213-shooglenifty',
+        'mal-harp',
+      ]) {
+        await actMenu.selectOption(id);
+        assert.equal(await listening.locator('.track-link').count(), 3);
+        assert.deepEqual(await listening.locator('.track-pick strong').allTextContents(), [
+          'Start here',
+          'Crowd favourite',
+          'Dig deeper',
+        ]);
+        for (const link of await listening.locator('.track-link').all()) {
+          assert.match(
+            await link.getAttribute('href'),
+            /^https:\/\/open\.spotify\.com\/track\/[a-zA-Z0-9]{22}$/,
+          );
+        }
+        assert.match(await p.locator('#listen').getAttribute('href'), /spotify.com\/artist\//);
+        await listening.locator('summary').press('Enter');
+        assert.equal(await listening.getByText('Popularity source', { exact: false }).count(), 1);
+        await fits();
+      }
+      assert.match(await listening.innerText(), /Connadh/);
+      await actMenu.selectOption('planxty');
+      if (!(await listening.locator('.track-link').count()))
+        assert.match(await listening.innerText(), /No verified track picks/);
+      await p.goto(base);
+      await p.waitForSelector('#listening .track-link');
       const field = p.locator('#field'),
         scale = p.locator('#soundScale');
       await field.evaluate((el) => el.scrollIntoView({ block: 'center' }));
