@@ -372,6 +372,7 @@ class Track(Record):
     album: Text
     duration_ms: Annotated[int, Field(gt=0)]
     spotify: SpotifyID | None
+    youtube: Annotated[str, Field(pattern=r"^[a-zA-Z0-9_-]{11}$")] | None = None
     alternative: Alternative | None = None
     credits: Annotated[list[TrackCredit], Field(min_length=1)]
     checked: date
@@ -394,7 +395,7 @@ class Listening(Record):
         slots: set[tuple[str, str]] = set()
         for track in self.tracks:
             require(bool(track.spotify or track.alternative), "missing listening link")
-            for key in (track.id, track.spotify, track.alternative):
+            for key in (track.id, track.spotify, track.alternative, track.youtube):
                 if key:
                     require(key not in seen, "duplicate recording " + key)
                     seen.add(key)

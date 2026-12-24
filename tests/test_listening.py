@@ -64,3 +64,13 @@ def test_verified_alternative() -> None:
     track.update(alternative="https://example.bandcamp.com/search?q=one")
     with pytest.raises(ValueError):
         Catalogue.model_validate_json(json.dumps(data))
+
+
+def test_video_ids() -> None:
+    """Keep arbitrary URLs and duplicate videos out of generated queues."""
+    data = load().model_dump(mode="json")
+    a, b = data["listening"]["tracks"][:2]
+    for invalid in ("bad&url=test", b["youtube"]):
+        a["youtube"] = invalid
+        with pytest.raises(ValueError):
+            Catalogue.model_validate_json(json.dumps(data))

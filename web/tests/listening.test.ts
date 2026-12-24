@@ -34,3 +34,17 @@ test('every mix uses only the displayed profile picks, including for guest artis
   }
   expect(recordingsFor(new Set(['related-chronicles']))).toEqual([]);
 });
+
+test('YouTube queues omit missing videos and split in order', async () => {
+  const { videoQueues } = await import('../src/maps/sound/mix');
+  const input = Array.from({ length: 51 }, (_, i) => ({
+    ...tracks[0],
+    youtube: String(i).padStart(11, '0'),
+  }));
+  const { count, links } = videoQueues([...input, { ...tracks[0], youtube: null }]);
+  expect(count).toBe(51);
+  expect(links).toHaveLength(2);
+  expect(links.flatMap((link) => new URL(link).searchParams.get('video_ids')?.split(','))).toEqual(
+    input.map((t) => t.youtube),
+  );
+});

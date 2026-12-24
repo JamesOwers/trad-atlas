@@ -1188,6 +1188,19 @@
           ],
           "title": "Spotify"
         },
+        "youtube": {
+          "anyOf": [
+            {
+              "pattern": "^[a-zA-Z0-9_-]{11}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Youtube"
+        },
         "alternative": {
           "anyOf": [
             {

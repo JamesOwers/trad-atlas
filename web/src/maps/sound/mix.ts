@@ -12,6 +12,36 @@ export function shuffled(input: Track[]) {
   return result;
 }
 
+// YouTube's temporary queue accepts at most 50 videos per link.
+export function videoQueues(order: Track[]) {
+  const videos = order.flatMap((t) => (t.youtube ? [t.youtube] : []));
+  const links: string[] = [];
+  for (let i = 0; i < videos.length; i += 50)
+    links.push('https://www.youtube.com/watch_videos?video_ids=' + videos.slice(i, i + 50).join(','));
+  return { links, count: videos.length };
+}
+
+function videoLinks(order: Track[]) {
+  const panel = element('videoLinks');
+  panel.replaceChildren();
+  const { links, count } = videoQueues(order);
+  links.forEach((href, i) => {
+    const link = node('a', links.length === 1 ? 'Open in YouTube ↗' : 'YouTube · Part ' + (i + 1) + ' ↗');
+    link.href = href;
+    link.rel = 'noopener noreferrer';
+    link.target = '_blank';
+    panel.append(link);
+  });
+  panel.append(
+    node(
+      'small',
+      count === 0
+        ? 'No YouTube matches yet.'
+        : count + ' of ' + order.length + ' tracks in mix order. Video versions may differ.',
+    ),
+  );
+}
+
 export function mixPanel(bands: Band[]) {
   const names = new Map(bands.map((b) => [b.id, b.name]));
   const status = element('mixStatus'),
@@ -48,6 +78,7 @@ export function mixPanel(bands: Band[]) {
     status.textContent = '';
     fallback.hidden = true;
     element('mix').hidden = jump.hidden = !order.length;
+    videoLinks(order);
     list.replaceChildren();
     for (const t of order) {
       const row = node('li'),
@@ -57,6 +88,13 @@ export function mixPanel(bands: Band[]) {
       link.rel = 'noopener noreferrer';
       const artists = t.credits.map((c) => (c.act ? names.get(c.act) : c.guest)).join(' · ');
       row.append(link, node('small', artists));
+      if (t.youtube) {
+        const video = node('a', 'YouTube ↗');
+        video.href = 'https://www.youtube.com/watch?v=' + t.youtube;
+        video.rel = 'noopener noreferrer';
+        video.target = '_blank';
+        row.append(video);
+      }
       list.append(row);
     }
     list.scrollTop = 0;
