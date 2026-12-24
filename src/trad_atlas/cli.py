@@ -9,10 +9,12 @@ from cyclopts import App
 
 from . import analytics, refresh, research
 from .catalogue import load, publish, schemas
+from .spotify import spotify
 
 app = App(name="trad-atlas", help=__doc__, result_action="print_non_none_return_zero")
 app.command(refresh.app)
 app.command(analytics.app)
+app.command(spotify)
 report = App(name="report", help="Inspect catalogue coverage and research gaps.")
 app.command(report)
 
