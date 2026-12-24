@@ -31,9 +31,5 @@
     "Peatbog Faeries": "https://peatbogfaeries.com/",
     "Ímar": "https://imarband.com/gigs/"
   },
-  "stale": [
-    "Peatbog Faeries",
-    "Ímar",
-    "MusicBrainz"
-  ]
+  "stale": []
 }
