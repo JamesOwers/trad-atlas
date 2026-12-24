@@ -1,3 +1,4 @@
+import { destination } from '../../recommend';
 import { setupSuggestions } from '../../suggestions';
 import { addActPhoto } from '../../profiles/portrait';
 import { activity } from '../../activity';
@@ -67,10 +68,16 @@ for (const [target, source] of [
   ['artistMap', 'toMap'],
   ['networkAct', 'networkLink'],
   ['stagesAct', 'stagesLink'],
+  ['festivalAct', 'festivalLink'],
 ]) {
   element(target).prepend(element(source).querySelector('svg')!.cloneNode(true));
 }
+const festivalLabel = node('span');
+const festivalAct = get('festivalAct', 'a');
+festivalAct.append(festivalLabel);
 function selectBand(b: Band) {
+  festivalAct.href = destination('festivals.html', new Set([b.id]));
+  festivalLabel.textContent = 'Find festivals for ' + b.name + ' →';
   selected = b;
   menu.value = b.id;
   get('profile-sources', 'details').open = false;
