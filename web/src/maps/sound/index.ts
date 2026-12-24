@@ -1,3 +1,4 @@
+import { setupSuggestions } from '../../suggestions';
 import { addActPhoto } from '../../profiles/portrait';
 import { activity } from '../../activity';
 import { excluded, soundStages, profileUrl } from '../../stages';
@@ -319,7 +320,26 @@ function draw() {
     if (b === selected) plot.append(g);
   }
 }
+const suggest = setupSuggestions(get('lookup', 'input'), () => {
+  menu.focus({ preventScroll: true });
+  menu.closest('section')?.scrollIntoView({ block: 'start' });
+});
+function refreshSearch() {
+  suggest(
+    bands.map((b) => ({
+      kind: 'Act',
+      name: b.name,
+      note: included(b.name) ? undefined : 'Outside the current origin filter',
+      choose: () => {
+        openBand(b);
+        camera.reveal(b.cx, b.cy);
+      },
+    })),
+  );
+}
+refreshSearch();
 originControls(() => {
+  refreshSearch();
   const q = address(new URLSearchParams());
   get('toMap', 'a').href = 'map.html' + q;
   audienceChanged();

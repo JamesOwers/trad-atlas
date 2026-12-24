@@ -241,9 +241,7 @@ function build() {
         if (within(point)) pins.push({ point, type: 'origin', title: name, names: [name] });
     }
   const count = acts.size;
-  get('picker', 'details').querySelector('summary')!.textContent = count
-    ? count + ' selected'
-    : 'All artists';
+  get('picker', 'details').querySelector('summary')!.textContent = count ? count + ' selected' : 'All acts';
   element('range').hidden = get('period', 'select').value !== 'custom';
   get('sound', 'a').href =
     './' + address(new URLSearchParams()) + (acts.size === 1 ? '#' + [...acts][0] : '');
@@ -349,7 +347,7 @@ function card(g: Pin) {
       wrap.append(a, node('br'), more);
     }
     wrap.append(
-      node('small', g.names.length ? g.precision + ' · Choose an artist to see their dates' : g.precision),
+      node('small', g.names.length ? g.precision + ' · Choose an act to see their dates' : g.precision),
     );
     for (const r of g.rows) {
       const perf = node('div');
@@ -564,7 +562,7 @@ function render() {
     );
   const others = origins.filter((name) => name !== artist);
   if (others.length) {
-    list.append(node('h3', 'Artist origins'));
+    list.append(node('h3', 'Act origins'));
     for (const name of others) list.append(artistCard(name));
   }
   if (unmapped.length) {
