@@ -1,3 +1,4 @@
+import { addActPhoto } from './profiles/portrait';
 import { activity, performers } from './activity';
 import { data, pairs } from './generated/data';
 import type { Bill } from './generated/catalogue';
@@ -170,6 +171,7 @@ export function liveProfile(parent: HTMLElement, id: string, graph: ReturnType<t
   const b = bands.find((b) => b.id === id);
   const festival = festivals[id];
   if (b) {
+    addActPhoto(parent, id, b.name);
     if (!excluded.includes(id)) parent.append(link('Sound map', './#' + id), ' · ');
     parent.append(
       link('Musician network', 'network.html#' + id),

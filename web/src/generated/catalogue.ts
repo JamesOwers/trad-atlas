@@ -86,6 +86,16 @@ export interface Portrait {
   creator: string;
   licence: 'CC0' | 'CC BY-SA 2.0' | 'CC BY 2.0' | 'CC BY 3.0' | 'CC BY-SA 3.0' | 'CC BY-SA 4.0' | 'Public domain';
   checked: string;
+  crop?: PhotoCrop | null;
+}
+/**
+ * Frame one musician in a 500 px Commons thumbnail.
+ */
+export interface PhotoCrop {
+  left: number;
+  top: number;
+  size: number;
+  subject: string;
 }
 /**
  * Identify a person independently of their acts and aliases.

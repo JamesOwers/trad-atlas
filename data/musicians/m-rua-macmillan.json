@@ -2,5 +2,18 @@
   "id": "m-rua-macmillan",
   "name": "Rua Macmillan",
   "order": 171,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Kirstan_Harvey_%26_Rua_Macmillan.jpg/500px-Kirstan_Harvey_%26_Rua_Macmillan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kirstan_Harvey_%26_Rua_Macmillan.jpg",
+    "creator": "SylviaStanley",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 240,
+      "top": 84,
+      "size": 160,
+      "subject": "right"
+    }
+  }
 }

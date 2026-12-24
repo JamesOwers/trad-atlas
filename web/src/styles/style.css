@@ -1157,3 +1157,121 @@ input[type='date'],
   background: var(--ink);
   color: var(--paper);
 }
+
+.sound-description,
+.card:has(.act-photo),
+#credit-evidence,
+#evidence:has(.act-photo) {
+  display: flow-root;
+  overflow-wrap: anywhere;
+}
+.pending-photo {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.portrait {
+  float: right;
+  width: 96px;
+  margin: 20px 0 8px 12px;
+  position: relative;
+  z-index: 1;
+}
+:is(#cards, body) :is(.portrait, .member-photo) > button {
+  background: transparent;
+  display: block;
+  padding: 0;
+  border: 0;
+  margin: 0;
+  cursor: zoom-in;
+}
+.portrait > button img {
+  display: block;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  object-position: center 28%;
+  border-radius: 9px;
+}
+.portrait figcaption {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.portrait-view {
+  max-width: 92vw;
+  text-align: right;
+  background: var(--paper);
+  color: var(--ink);
+  border: 0;
+  border-radius: 12px;
+  padding: 12px;
+}
+.portrait-view img {
+  display: block;
+  max-width: 80vw;
+  max-height: 70dvh;
+}
+.portrait-view::backdrop {
+  background: rgb(0 0 0 / 65%);
+}
+
+.portrait.act-photo {
+  width: clamp(110px, 32%, 180px);
+  margin-top: 0;
+}
+.portrait.act-photo > button {
+  width: 100%;
+  background: transparent;
+}
+.act-photo > button img {
+  width: 100%;
+  height: auto;
+}
+
+.portrait,
+.portrait-view {
+  overflow-wrap: anywhere;
+}
+.portrait-view figure {
+  margin: 8px 0 0;
+}
+.act-photo > button img {
+  max-height: 145px;
+  object-fit: contain;
+}
+.member-photo {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 3px 9px 3px 0;
+}
+.member-photo > button img {
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
+.framed {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  width: 96px;
+  aspect-ratio: 1;
+}
+.member-photo .framed {
+  width: 44px;
+}
+button.framed > img {
+  position: absolute;
+  left: var(--left);
+  top: var(--top);
+  width: var(--width);
+  max-width: none;
+  height: auto;
+  border-radius: 0;
+}

@@ -2,5 +2,18 @@
   "id": "m-pablo-lafuente",
   "name": "Pablo Lafuente",
   "order": 56,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Project_Smok.jpg/500px-Project_Smok.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Project_Smok.jpg",
+    "creator": "Smurgy99",
+    "licence": "CC BY 3.0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 329,
+      "top": 128,
+      "size": 105,
+      "subject": "right, guitar"
+    }
+  }
 }

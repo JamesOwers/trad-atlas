@@ -2,5 +2,18 @@
   "id": "m-charlie-galloway",
   "name": "Charlie Galloway",
   "order": 19,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Talisk_at_The_Hamilton_Live_04.jpg/500px-Talisk_at_The_Hamilton_Live_04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Talisk_at_The_Hamilton_Live_04.jpg",
+    "creator": "Sdkb",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 383,
+      "top": 140,
+      "size": 100,
+      "subject": "right, guitar"
+    }
+  }
 }

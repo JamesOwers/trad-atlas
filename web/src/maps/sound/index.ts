@@ -1,3 +1,4 @@
+import { addActPhoto } from '../../profiles/portrait';
 import { activity } from '../../activity';
 import { excluded, soundStages, profileUrl } from '../../stages';
 import { onDayChange } from '../../dates';
@@ -84,6 +85,9 @@ function selectBand(b: Band) {
     .filter((a) => a !== b)
     .sort((a, c) => distance(a) - distance(c))
     .slice(0, 3);
+  const slot = element('sound-photo');
+  slot.replaceChildren();
+  addActPhoto(slot, b.id, b.name);
   element('info').textContent = b.s + ' · ' + describe(b);
   const note = listeningNotes[b.name];
   get('credits', 'a').href = 'about.html?act=' + b.id + '#musicians';

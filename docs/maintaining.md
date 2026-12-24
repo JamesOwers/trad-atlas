@@ -216,6 +216,13 @@ their acts and candidate searches. Also check the band’s Commons category for
 identified solo photographs. Confirm the instrument and act against the credits.
 Search results alone are insufficient evidence.
 
+For a group photo, verify the individual by caption or by instrument and the
+documented line-up at that performance. Skip ambiguous cases. See
+`data/musicians/m-angus-lyon.json` for the optional square crop. Measure
+`left`, `top` and `size` in pixels on the 500 px image. Check both edges
+and describe the subject’s position for the uncropped view. The browser
+frames the external image. No separate image file is needed.
+
 Run `uv run --locked trad-atlas report portraits` to check thumbnail responses.
 The Monday **Review portrait links** workflow publishes the same report in its
 run summary. It retries missing files and invalid content once. Review repeated

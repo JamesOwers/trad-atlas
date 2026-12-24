@@ -2,5 +2,18 @@
   "id": "m-angus-lyon",
   "name": "Angus Lyon",
   "order": 172,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Angus_Lyon%2C_Kirstan_Harvey_%26_Anna_Massie_of_the_Blazin%27_Fiddles_band_at_the_2016_Edinburgh_International_Fringe_Festival.jpg/500px-Angus_Lyon%2C_Kirstan_Harvey_%26_Anna_Massie_of_the_Blazin%27_Fiddles_band_at_the_2016_Edinburgh_International_Fringe_Festival.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Angus_Lyon,_Kirstan_Harvey_%26_Anna_Massie_of_the_Blazin%27_Fiddles_band_at_the_2016_Edinburgh_International_Fringe_Festival.jpg",
+    "creator": "SylviaStanley",
+    "licence": "CC BY-SA 4.0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 97,
+      "top": 8,
+      "size": 128,
+      "subject": "left"
+    }
+  }
 }

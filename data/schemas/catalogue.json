@@ -773,6 +773,41 @@
       "title": "Performance",
       "type": "object"
     },
+    "PhotoCrop": {
+      "additionalProperties": false,
+      "description": "Frame one musician in a 500 px Commons thumbnail.",
+      "properties": {
+        "left": {
+          "minimum": 0,
+          "title": "Left",
+          "type": "integer"
+        },
+        "top": {
+          "minimum": 0,
+          "title": "Top",
+          "type": "integer"
+        },
+        "size": {
+          "exclusiveMinimum": 0,
+          "maximum": 500,
+          "title": "Size",
+          "type": "integer"
+        },
+        "subject": {
+          "pattern": "\\S",
+          "title": "Subject",
+          "type": "string"
+        }
+      },
+      "required": [
+        "left",
+        "top",
+        "size",
+        "subject"
+      ],
+      "title": "PhotoCrop",
+      "type": "object"
+    },
     "Player": {
       "additionalProperties": false,
       "description": "Record the instruments and roles credited for one observation.",
@@ -854,6 +889,17 @@
           "format": "date",
           "title": "Checked",
           "type": "string"
+        },
+        "crop": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PhotoCrop"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         }
       },
       "required": [

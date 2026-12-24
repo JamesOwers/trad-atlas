@@ -1,3 +1,4 @@
+import { addActPhoto } from '../../profiles/portrait';
 import { picker } from '../../festival-picker';
 import { destination, favourites, isFestival, label, recommend } from '../../recommend';
 import { festivalId, profileUrl, related } from '../../stages';
@@ -298,6 +299,8 @@ function artistCard(name: string) {
   sound.href = roots[name] ? soundLink(name) : profileUrl(bandByName.get(name)!.id);
   wrap.className = 'card' + (artist === name ? ' chosen' : '');
   if ((chosen && !chosen.names.includes(name)) || (artist && artist !== name)) wrap.classList.add('muted');
+  const id = bandByName.get(name)!.id;
+  if (artist === name || (!artist && acts.size === 1 && acts.has(id))) addActPhoto(wrap, id, name);
   wrap.append(artistLinks([name]), node('p', roots[name]?.[2] ?? 'Related act'), sound);
   if (roots[name]) {
     const stages = node('a', 'Shared stages →');

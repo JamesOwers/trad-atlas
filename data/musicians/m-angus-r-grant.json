@@ -2,5 +2,18 @@
   "id": "m-angus-r-grant",
   "name": "Angus R. Grant",
   "order": 182,
-  "facts": []
+  "facts": [],
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Shooglenifty-CelticConnections07.jpg/500px-Shooglenifty-CelticConnections07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shooglenifty-CelticConnections07.jpg",
+    "creator": "User:GlamdringCookies",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-24",
+    "crop": {
+      "left": 0,
+      "top": 134,
+      "size": 98,
+      "subject": "left, fiddle"
+    }
+  }
 }

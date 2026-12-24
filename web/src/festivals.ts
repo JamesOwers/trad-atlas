@@ -1,3 +1,4 @@
+import { addActPhoto } from './profiles/portrait';
 import { analytics } from './analytics';
 import { performers } from './activity';
 import { bands } from './data';
@@ -117,6 +118,7 @@ function matrix(ranked: Match[], acts: string[]) {
           return;
         }
         active = button;
+        addActPhoto(detail, id, label(id));
         get('geo', 'a').href = mapUrl(item.id);
         button.setAttribute('aria-pressed', 'true');
         detail.append(
