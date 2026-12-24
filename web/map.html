@@ -13,7 +13,7 @@
 <h1>Gigs, festivals &amp; roots</h1>
 <nav class="switch" aria-label="Map views"><a id="sound" href="./"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>Sound map</a><span aria-current="page"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Geographic map</span><a id="networkLink" href="network.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7l6 11 6-11"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="12" cy="19" r="3"/></svg>Musician network</a><a id="stagesLink" href="stages.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 21h20M4 19V7l8-4 8 4v12M4 9h16M9 18v-4m6 4v-4"/></svg>Shared stages</a><a id="festivalLink" href="festivals.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M12 8 2 21h20L12 8V2l7 2-7 2M9 21l3-7 3 7"/></svg>Find festivals</a></nav>
 <details class="originFilter">
-<summary>Artist origin <span id="regionStatus">All regions</span></summary>
+<summary>Act origin <span id="regionStatus">All regions</span></summary>
 <div class="originRow" id="origins"></div>
 </details>
 <details id="festivalMode"><summary>Find festivals by favourite acts and line-ups</summary>
@@ -28,21 +28,21 @@
 <button id="locate">Near me</button>
 <select id="radius" aria-label="Distance"><option value="">Map area</option><option value="10">10 km</option><option value="25">25 km</option><option value="50">50 km</option><option value="100">100 km</option><option value="200">200 km</option></select>
 <select id="period" aria-label="Dates"><option value="">All upcoming</option><option value="7">Next 7 days</option><option value="1m">Next month</option><option value="3m">Next 3 months</option><option value="6m">Next 6 months</option><option value="12m">Next 12 months</option><option value="custom">Custom dates</option></select>
-<details id="picker"><summary>All artists</summary><div><button id="clearActs">All artists</button><div id="choices"></div></div></details>
+<details id="picker"><summary>All acts</summary><div><button id="clearActs">All acts</button><div id="choices"></div></div></details>
 </div>
 <div id="range" hidden><label>From <input type="date" id="first"></label> <label>To <input type="date" id="last"></label></div>
 <div id="places" role="status"></div>
 <div class="row layers">
 <label><input type="checkbox" id="gigs" checked> Gigs</label>
 <label><input type="checkbox" id="festivals" checked> Festivals</label>
-<label><input type="checkbox" id="homes"> Artist origins</label>
+<label><input type="checkbox" id="homes"> Act origins</label>
 <button id="local">Edinburgh &amp; Glasgow</button><button id="world">Worldwide</button><button id="share">Copy link</button>
 </div>
 <div id="layout">
 <div>
-<div id="map" aria-label="Geographic map of gigs, festivals and artist origins"></div>
+<div id="map" aria-label="Geographic map of gigs, festivals and act origins"></div>
 <div class="row" id="caption"><span id="summary"></span><button id="lines" hidden>Show all origins</button><button id="close" hidden>Clear selection</button></div>
-<small>Choose an artist or event to see connections. Tap again to clear. Distances are straight-line estimates.</small>
+<small>Choose an act or event to see connections. Tap again to clear. Distances are straight-line estimates.</small>
 </div>
 <section id="side"><div class="row"><h2 id="total">Upcoming</h2><button id="fit">Fit results</button></div><div id="results"></div></section>
 </div>

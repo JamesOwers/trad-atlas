@@ -96,10 +96,14 @@ export function soundView(field: SVGSVGElement, redraw: () => void) {
     },
     true,
   );
-  return (left: number, top: number, right: number, bottom: number) => {
+  function view(left: number, top: number, right: number, bottom: number) {
     const w = right - left,
       h = bottom - top;
     box = { left, top, w, h };
     return { x: (t: number) => left + u * w + (t - left) * z, y: (t: number) => top + v * h + (t - top) * z };
-  };
+  }
+  function reveal(x: number, y: number) {
+    if (z > 1) change(1, 0, 0, 0.5 - (x - box.left) / box.w, 0.5 - (y - box.top) / box.h);
+  }
+  return Object.assign(view, { reveal });
 }

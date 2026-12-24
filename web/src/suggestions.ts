@@ -5,6 +5,7 @@ type Match = {
   kind: 'Act' | 'Festival' | 'Venue' | 'Musician';
   name: string;
   detail?: string;
+  note?: string;
   choose: () => void;
 };
 
@@ -47,6 +48,7 @@ export function setupSuggestions(
       button.type = 'button';
       button.append(node('small', item.kind), node('strong', item.name));
       if (item.detail) button.append(node('span', item.detail));
+      if (item.note) button.append(node('span', item.note));
       button.onclick = () => {
         dismiss();
         item.choose();
