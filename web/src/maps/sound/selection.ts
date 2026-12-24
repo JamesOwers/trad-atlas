@@ -71,6 +71,11 @@ export function selection<T extends Act>(acts: T[], eligible: (act: T) => boolea
         if (state.manual.get(a.id) === false) state.manual.delete(a.id);
       }
     },
+    load(ids: Set<string>) {
+      state = empty();
+      history.length = 0;
+      for (const id of ids) state.manual.set(id, true);
+    },
     clear() {
       save();
       state = empty();

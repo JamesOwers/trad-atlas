@@ -139,6 +139,11 @@ function openBand(b: Band, source = 'sound') {
   if (location.hash !== '#' + b.id) location.hash = b.id;
 }
 function restore() {
+  if (location.hash.startsWith('#mix=')) {
+    if (!selected) selectBand(bands[0]);
+    builder.openShared();
+    return;
+  }
   const id = location.hash.slice(1);
   if (excluded.includes(id)) {
     location.replace(profileUrl(id));
