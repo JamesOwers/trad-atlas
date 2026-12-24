@@ -189,7 +189,10 @@
       "dates": 1,
       "checked": "2026-12-24",
       "url": "https://projectsmok.com/live/",
-      "review": []
+      "review": [
+        "TimeoutError"
+      ],
+      "error": "TimeoutError"
     },
     "393213-shooglenifty": {
       "mentions": [],
@@ -213,7 +216,10 @@
       "dates": 0,
       "checked": "2026-12-24",
       "url": "https://skerryvore.com/tour/",
-      "review": []
+      "review": [
+        "URLError"
+      ],
+      "error": "URLError"
     },
     "8373383-east-pointers": {
       "mentions": [],
@@ -863,7 +869,10 @@
       "dates": 1,
       "checked": "2026-12-24",
       "url": "https://tireemusicfestival.co.uk/lineup/",
-      "review": []
+      "review": [
+        "URLError"
+      ],
+      "error": "URLError"
     },
     "gathering": {
       "mentions": [],
@@ -1028,9 +1037,7 @@
       "dates": 6,
       "checked": "2026-12-24",
       "url": "https://www.junction.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1046,9 +1053,7 @@
       "dates": 32,
       "checked": "2026-12-24",
       "url": "https://thecrescentyork.com/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Queen's Hall, Edinburgh": {
       "mentions": [],
@@ -1078,9 +1083,7 @@
       "dates": 4870,
       "checked": "2026-12-24",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Victoria Hall, Settle": {
       "mentions": [],
@@ -1112,9 +1115,7 @@
       "dates": 8,
       "checked": "2026-12-24",
       "url": "https://eden-court.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Usher Hall, Edinburgh": {
       "mentions": [],
@@ -1126,8 +1127,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "60defb163aed6077451f9d30ce5fd993205f3ae2c9ab86362ed08ba57d30552e",
-      "dates": 20,
+      "digest": "88881cfef5d8ae6634747873843f2c174e423773bf0c7430b10e6bcf30e5ae7a",
+      "dates": 21,
       "checked": "2026-12-24",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1148,9 +1149,7 @@
       "dates": 33,
       "checked": "2026-12-24",
       "url": "https://stirlingevents.org/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "An Seòmar, Inverness": {
       "mentions": [],
