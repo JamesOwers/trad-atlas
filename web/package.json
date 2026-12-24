@@ -13,7 +13,7 @@
     "test": "vitest run",
     "lint": "eslint src tests/*.ts",
     "format": "prettier --check src tests *.ts *.js *.mjs package.json tsconfig.json",
-    "browser": "vite build --mode test --outDir test-dist && node tests/run.mjs analytics atlas",
+    "browser": "vite build --mode test --outDir test-dist && node tests/run.mjs analytics atlas playlist",
     "generate": "node generate.mjs",
     "visual": "vite build && node tests/run.mjs compare"
   },
