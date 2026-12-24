@@ -1352,3 +1352,62 @@ button.framed > img {
   cursor: pointer;
   padding: 10px 0;
 }
+
+#buildPlaylist,
+#lasso[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+}
+#pickTools,
+#reviewPicks {
+  padding: 12px 0;
+  border-block: 1px solid var(--grid);
+  margin: 10px 0;
+}
+#pickCount,
+#reviewPicks summary {
+  font-weight: 650;
+}
+#reviewPicks summary {
+  cursor: pointer;
+  padding: 10px 0;
+}
+#pickTools button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+#pickSearch {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+}
+#pickList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  max-height: 16rem;
+  overflow: auto;
+}
+#pickList label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  cursor: pointer;
+}
+#pickList input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--band);
+}
+#field.drawing,
+#field.drawing [data-act] {
+  cursor: crosshair;
+  touch-action: none;
+}
+.selectionLoop {
+  fill: var(--band);
+  fill-opacity: 0.1;
+  stroke: var(--ink);
+  stroke-dasharray: 6 3;
+  stroke-width: 2;
+}

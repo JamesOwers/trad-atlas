@@ -1,3 +1,5 @@
+import { closest } from './selection';
+import { playlist } from './playlist';
 import { profiles } from '../../listening';
 import { showListening } from '../../profiles/listening';
 import { destination } from '../../recommend';
@@ -91,11 +93,7 @@ function selectBand(b: Band) {
   get('birth', 'a').target = '_blank';
   get('artistMap', 'a').href = 'map.html?acts=' + b.id + '&fit=1';
   get('toMap', 'a').href = 'map.html' + address(new URLSearchParams());
-  const distance = (a: Band) => Math.hypot(a.x - b.x, a.y - b.y);
-  near = bands
-    .filter((a) => a !== b)
-    .sort((a, c) => distance(a) - distance(c))
-    .slice(0, 3);
+  near = closest(b, bands);
   const slot = element('sound-photo');
   slot.replaceChildren();
   addActPhoto(slot, b.id, b.name);
@@ -154,6 +152,7 @@ function restore() {
 }
 menu.onchange = () => openBand(bands.find((a) => a.id === menu.value)!);
 window.addEventListener('hashchange', restore);
+const builder = playlist(svg, bands, draw);
 const camera = soundView(svg, draw);
 const labelWidths = new Map<string, number>();
 function draw() {
@@ -230,31 +229,46 @@ function draw() {
     const count = fans(b);
     b.r = count === null ? (small ? 6 : 9) : low + ((high - low) * Math.log1p(count / 1000)) / logMax;
   }
-  for (const a of near)
-    add(
-      'line',
-      {
-        x1: selected.cx,
-        y1: selected.cy,
-        x2: a.cx,
-        y2: a.cy,
-        stroke: ink,
-        opacity: included(a.name) && included(selected.name) ? 0.35 : 0.05,
-      },
-      plot,
+  const picks = builder.refresh(selected);
+  if (picks)
+    builder.render(
+      add('polygon', { class: 'selectionLoop', 'fill-rule': 'evenodd', 'pointer-events': 'none' }, plot),
+      (v) => view.x(X(v)),
+      (v) => view.y(Y(v)),
+      builder.path,
     );
+  else
+    for (const a of near)
+      add(
+        'line',
+        {
+          x1: selected.cx,
+          y1: selected.cy,
+          x2: a.cx,
+          y2: a.cy,
+          stroke: ink,
+          opacity: included(a.name) && included(selected.name) ? 0.35 : 0.05,
+        },
+        plot,
+      );
+  // On crowded phone layouts, a neighbouring hit area must never cover a visible dot.
+  const targets = picks ? add('g', {}, plot) : undefined;
   const boxes = bands.map((b) => {
     const r = b.r + (b === selected ? 5 : 0);
     return [b.cx - r, b.cy - r, b.cx + r, b.cy + r];
   });
   const order = [selected, ...near, ...bands.filter((a) => a !== selected && !near.includes(a))];
+  if (picks) order.sort((a, b) => Number(picks.has(b.id)) - Number(picks.has(a.id)));
   for (const b of order) {
     const x = b.cx,
       y = b.cy,
       r = b.r;
     if (x < left - r || x > right + r || y < top - r || y > bot + r) continue;
-    const g = add('g', { 'data-act': b.id, opacity: included(b.name) ? 1 : 0.1 }, plot);
+    const picked = picks?.has(b.id);
+    const opacityLevel = picked ? 1 : !included(b.name) ? 0.1 : picks?.size ? 0.4 : 1;
+    const g = add('g', { 'data-act': b.id, opacity: opacityLevel }, plot);
     g.onclick = () => {
+      if (builder.active) return builder.change(b.id);
       openBand(b);
       if (element('showtitle').getBoundingClientRect().bottom > innerHeight)
         menu.closest('section')?.scrollIntoView({ block: 'start' });
@@ -272,9 +286,14 @@ function draw() {
         ' · ' +
         describe(b),
     );
-    add('circle', { cx: x, cy: y, r: Math.max(16, r), fill: 'transparent' }, g);
-    if (b === selected)
-      add('circle', { cx: x, cy: y, r: r + 4, fill: 'none', stroke: ink, 'stroke-width': 1.6 }, g);
+    const target = add('circle', { cx: x, cy: y, r: Math.max(16, r), fill: 'transparent' }, targets ?? g);
+    if (targets) target.onclick = () => builder.change(b.id);
+    if (picked ?? b === selected)
+      add(
+        'circle',
+        { cx: x, cy: y, r: r + 4, fill: 'none', stroke: ink, 'stroke-width': picked ? 2.5 : 1.6 },
+        g,
+      );
     const inactive = inactiveActs.has(b.name);
     const { count, opacity } = activity(b.id);
     add(
@@ -330,6 +349,10 @@ function draw() {
   }
 }
 const suggest = setupSuggestions(get('lookup', 'input'), () => {
+  if (builder.active) {
+    get('lasso', 'button').focus();
+    return;
+  }
   menu.focus({ preventScroll: true });
   menu.closest('section')?.scrollIntoView({ block: 'start' });
 });

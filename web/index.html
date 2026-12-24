@@ -24,12 +24,26 @@
 </div>
 <div class="measure"><label for="measure">Size by followers</label><select id="measure"><option value="bandsintown">Bandsintown</option><option value="songkick">Songkick</option></select><span>Logarithmic scale</span></div>
 <div class="key"><b>Past bills in the archive</b><span><i style="opacity:.35"></i>1–9</span><span><i style="opacity:.65"></i>10–39</span><span><i></i>40+</span><span><i style="background:var(--gray)"></i>Inactive</span><span><i style="background:none;border:2px solid var(--band)"></i>No past bills recorded</span><span><i style="background:none;border:2px dashed var(--gray)"></i>Followers unknown</span></div>
-<div class="soundTools" role="group" aria-label="Sound map zoom">
+<div class="soundTools" role="group" aria-label="Sound map controls">
 <button id="zoomOut" aria-label="Zoom out">−</button><output id="soundScale">100%</output>
 <button id="zoomIn" aria-label="Zoom in">+</button><button id="fitSound">Fit</button>
+<button id="buildPlaylist" aria-expanded="false" aria-controls="pickTools reviewPicks">Build playlist</button>
 <small id="soundHelp">Pinch or use + and − to zoom. Drag to pan. Fit resets the view.</small>
 </div>
+<div id="pickTools" hidden>
+<output id="pickCount"></output>
+<div class="soundTools"><button id="lasso" aria-pressed="false">Draw lasso</button><button id="undoPicks">Undo</button><button id="clearPicks">Clear</button><button id="similar"></button></div>
+<small id="pickHelp"></small>
+</div>
 <svg id="field" tabindex="0" aria-describedby="soundHelp" role="img" aria-label="Musical similarity map. Acoustic to electronic from left to right, tune-led to song-led from top to bottom. All bands are also in the menu below."></svg>
+<div id="reviewPicks" hidden>
+<details><summary>Choose from all acts</summary>
+<input type="search" placeholder="Search all acts…" aria-label="Search all acts" id="pickSearch">
+<div id="pickList"></div><p id="noPicksFound" hidden>No matching acts</p>
+</details>
+<div id="chosenActs" class="soundTools"></div>
+<small>Selection only. Your picks stay until you clear them, reload or leave this page.</small>
+</div>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an act"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="permalink">Link to this band</a></div>
 <div class="row home"><a id="birth"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span id="birthLabel"></span></a><a id="artistMap">View on geographic map →</a><a id="networkAct">Musician network →</a><a id="stagesAct">Shared stages →</a><a id="festivalAct"></a><button id="jump-gigs" type="button">Upcoming gigs ↓</button></div>
