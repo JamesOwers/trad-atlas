@@ -78,19 +78,18 @@ const assert = require('node:assert/strict');
       await fits();
       const listening = p.locator('#listening');
       const actMenu = p.locator('#artist');
-      for (const id of [
-        '5502348-elephant-sessions',
-        '8564714-talisk',
-        '3489411-niteworks',
-        '10180239-valtos',
-        '9115129-imar',
-        'related-sian',
-        '9687144-peat-and-diesel',
-        'skipinnish',
-        '393213-shooglenifty',
-        'mal-harp',
-      ]) {
+      const mapped = await actMenu.locator('option').evaluateAll((options) => options.map((o) => o.value));
+      const urls = new Set();
+      for (const id of mapped) {
         await actMenu.selectOption(id);
+        if (id === 'related-chronicles') {
+          assert.equal(await listening.locator('.track-link').count(), 0);
+          assert.match(await listening.innerText(), /No verified track picks/);
+          assert(await p.locator('#listen').isHidden());
+          assert.match(await p.locator('#recording').getAttribute('href'), /russellgilmour/);
+          continue;
+        }
+        assert(await p.locator('#listen').isVisible());
         assert.equal(await listening.locator('.track-link').count(), 3);
         assert.deepEqual(await listening.locator('.track-pick strong').allTextContents(), [
           'Start here',
@@ -98,6 +97,7 @@ const assert = require('node:assert/strict');
           'Dig deeper',
         ]);
         for (const link of await listening.locator('.track-link').all()) {
+          urls.add(await link.getAttribute('href'));
           assert.match(
             await link.getAttribute('href'),
             /^https:\/\/open\.spotify\.com\/track\/[a-zA-Z0-9]{22}$/,
@@ -108,10 +108,9 @@ const assert = require('node:assert/strict');
         assert.equal(await listening.getByText('Popularity source', { exact: false }).count(), 1);
         await fits();
       }
+      assert.equal(urls.size, 192);
+      await actMenu.selectOption('mal-harp');
       assert.match(await listening.innerText(), /Connadh/);
-      await actMenu.selectOption('planxty');
-      if (!(await listening.locator('.track-link').count()))
-        assert.match(await listening.innerText(), /No verified track picks/);
       await p.goto(base);
       await p.waitForSelector('#listening .track-link');
       const field = p.locator('#field'),

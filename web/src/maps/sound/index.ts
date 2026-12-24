@@ -113,15 +113,12 @@ function selectBand(b: Band) {
         ? 'YouTube ↗'
         : 'Bandcamp ↗';
   get('recording', 'a').hidden = !b.music;
-  const searchName = b.name === 'Ciarán Ryan Band' ? 'Ciarán Ryan' : b.name;
-  const query = note && note[0] !== searchName ? searchName + ' ' + note[0] : searchName;
   get('recording', 'a').href = b.music || '';
   const artistId = profiles[b.id]?.spotify;
-  get('listen', 'a').href = artistId
-    ? 'https://open.spotify.com/artist/' + artistId
-    : b.id === 'shunya'
-      ? 'https://open.spotify.com/artist/5MZshcD6Lsw7qjVsDyi0c5'
-      : 'https://open.spotify.com/search/' + encodeURIComponent(query);
+  const listen = get('listen', 'a');
+  listen.hidden = !artistId;
+  if (artistId) listen.href = 'https://open.spotify.com/artist/' + artistId;
+  else listen.removeAttribute('href');
   get('live', 'a').href = b.sk ? 'https://www.songkick.com/artists/' + b.sk : songkick(b);
   profileCounts(b);
   showArtist(b);
