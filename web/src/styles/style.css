@@ -1411,3 +1411,44 @@ button.framed > img {
   stroke-dasharray: 6 3;
   stroke-width: 2;
 }
+#mix {
+  margin: 1em 0;
+  padding: 16px;
+  border: 1px solid var(--grid);
+  border-radius: 12px;
+}
+#mix h2,
+#mix p {
+  margin: 0 0 0.5em;
+}
+#copyTracks {
+  background: var(--ink);
+  color: var(--paper);
+}
+#jumpMix {
+  display: inline-block;
+  margin-left: 0.5em;
+}
+#mixList {
+  padding-left: 2.5em;
+  max-height: 22rem;
+  overflow: auto;
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+}
+#mixList li {
+  padding: 8px 0;
+  border-top: 1px solid var(--grid);
+}
+#mixList small {
+  display: block;
+  color: var(--quiet);
+}
+#manualCopy {
+  width: 100%;
+  min-height: 6rem;
+  font: inherit;
+}
+#mixStatus {
+  font-weight: 600;
+}

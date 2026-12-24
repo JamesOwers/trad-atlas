@@ -18,3 +18,19 @@ test('an official alternative never becomes a Spotify search', () => {
     href,
   });
 });
+
+test('every mix uses only the displayed profile picks, including for guest artists', () => {
+  for (const id of new Set(tracks.flatMap((track) => track.credits.map((c) => c.act).filter(Boolean)))) {
+    if (!id) continue;
+    expect(
+      recordingsFor(new Set([id]))
+        .map((t) => t.id)
+        .sort(),
+    ).toEqual(
+      recommendations(id)
+        .map((r) => r.track.id)
+        .sort(),
+    );
+  }
+  expect(recordingsFor(new Set(['related-chronicles']))).toEqual([]);
+});

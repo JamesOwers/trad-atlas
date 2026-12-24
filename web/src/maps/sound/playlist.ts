@@ -1,6 +1,7 @@
 import type { Band } from '../../data';
 import { included } from '../../common';
 import { element, get, node } from '../../dom';
+import { mixPanel } from './mix';
 import { recordingsFor } from '../../listening';
 import { fold } from '../../shows';
 import { closest, selection } from './selection';
@@ -9,6 +10,7 @@ import { freehand } from './lasso';
 export function playlist(svg: SVGSVGElement, bands: Band[], redraw: () => void) {
   const eligible = (b: Band) => included(b.name);
   const picks = selection(bands, eligible);
+  const mix = mixPanel(bands);
   const toggle = get('buildPlaylist', 'button'),
     draw = get('lasso', 'button'),
     similar = get('similar', 'button'),
@@ -106,6 +108,7 @@ export function playlist(svg: SVGSVGElement, bands: Band[], redraw: () => void) 
     if (previous?.size === ids.size && [...ids].every((id) => previous?.has(id))) return ids;
     previous = ids;
     const tracks = recordingsFor(ids);
+    mix.show(tracks);
     const count =
       ids.size +
       ' act' +
@@ -122,7 +125,7 @@ export function playlist(svg: SVGSVGElement, bands: Band[], redraw: () => void) 
       if (!box.checked) continue;
       const chip = node(
         'button',
-        b.name + (tracks.some((t) => t.credits.some((c) => c.act === b.id)) ? '' : ' (no recordings)') + ' ×',
+        b.name + (tracks.some((t) => t.picks.some((c) => c.act === b.id)) ? '' : ' (no recordings)') + ' ×',
       );
       chip.setAttribute('aria-label', 'Remove ' + b.name);
       chip.onclick = () => {
@@ -134,6 +137,14 @@ export function playlist(svg: SVGSVGElement, bands: Band[], redraw: () => void) 
     return ids;
   }
   return {
+    openShared() {
+      const ids = mix.readLink();
+      picks.load(ids);
+      previous = undefined;
+      if (!active) toggle.click();
+      else redraw();
+      mix.focus();
+    },
     refresh,
     change,
     render: lasso.render,

@@ -31,7 +31,7 @@
 <small id="soundHelp">Pinch or use + and − to zoom. Drag to pan. Fit resets the view.</small>
 </div>
 <div id="pickTools" hidden>
-<output id="pickCount"></output>
+<output id="pickCount"></output> <a id="jumpMix" href="#mix" hidden>View mix ↓</a>
 <div class="soundTools"><button id="lasso" aria-pressed="false">Draw lasso</button><button id="undoPicks">Undo</button><button id="clearPicks">Clear</button><button id="similar"></button></div>
 <small id="pickHelp"></small>
 </div>
@@ -42,7 +42,16 @@
 <div id="pickList"></div><p id="noPicksFound" hidden>No matching acts</p>
 </details>
 <div id="chosenActs" class="soundTools"></div>
-<small>Selection only. Your picks stay until you clear them, reload or leave this page.</small>
+<section id="mix" hidden aria-labelledby="mixTitle">
+<h2 id="mixTitle" tabindex="-1">Your mix</h2>
+<p id="mixSummary"></p>
+<div class="soundTools"><button id="copyTracks">Copy Spotify links</button><button id="shuffleMix">Reshuffle</button><button id="shareMix">Copy mix link</button></div>
+<div id="mixStatus" role="status"></div>
+<textarea id="manualCopy" aria-label="Select and copy" readonly hidden></textarea>
+<p>To make a playlist, copy the Spotify links. Sign in to <a href="https://soundiiz.com/webapp/" target="_blank" rel="noopener noreferrer">Soundiiz ↗</a>, choose <strong>Import Playlist → From Plain Text</strong> and paste. Check the tracks, then choose Spotify as the destination.</p>
+<ol id="mixList" aria-label="Shuffled tracks"></ol>
+</section>
+<small id="mixNotice" role="status"></small>
 </div>
 <section class="panel">
 <div class="row"><select id="artist" aria-label="Select an act"></select><a id="listen" target="_blank" rel="noopener noreferrer">Spotify ↗</a><a id="recording" target="_blank" rel="noopener noreferrer" hidden>Bandcamp ↗</a><a id="permalink">Link to this band</a></div>

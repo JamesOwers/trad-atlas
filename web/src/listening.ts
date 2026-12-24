@@ -14,9 +14,9 @@ export function recommendations(act: string) {
   return (Object.keys(slots) as Pick['slot'][]).flatMap((slot) => picks.get(slot) ?? []);
 }
 
-// A collaboration is one recording even when several chosen acts appear on it.
+// A guest credit alone is not a profile pick. Filter once so a shared pick appears only once.
 export function recordingsFor(acts: Set<string>) {
-  return tracks.filter((track) => track.credits.some((c) => c.act && acts.has(c.act)));
+  return tracks.filter((track) => track.picks.some((pick) => acts.has(pick.act)));
 }
 
 export function destinationFor(track: Track) {
