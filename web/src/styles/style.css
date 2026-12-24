@@ -1452,3 +1452,13 @@ button.framed > img {
 #mixStatus {
   font-weight: 600;
 }
+
+#videoLinks a {
+  font-weight: 650;
+  padding: 10px 0;
+}
+#mixList li > a + small + a {
+  display: inline-block;
+  padding: 6px 0;
+  font-size: 0.9rem;
+}

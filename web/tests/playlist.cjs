@@ -67,11 +67,11 @@ const assert = require('node:assert/strict');
       const expected = [...initial.slice(1), outside].sort();
       await loop();
       assert.deepEqual((await choices()).sort(), expected);
-      const beforeZoom = await page.locator('#mixList a').allTextContents();
+      const beforeZoom = await page.locator('#mixList li > a:first-child').allTextContents();
       await click('zoomIn');
       await page.setViewportSize({ width: touch ? 1280 : 355, height: 850 });
       await page.selectOption('#artist', { index: 2 });
-      assert.deepEqual(await page.locator('#mixList a').allTextContents(), beforeZoom);
+      assert.deepEqual(await page.locator('#mixList li > a:first-child').allTextContents(), beforeZoom);
       assert.deepEqual((await choices()).sort(), expected);
       await click('clearPicks');
       assert.deepEqual(await choices(), []);
@@ -93,7 +93,8 @@ const assert = require('node:assert/strict');
       assert(await page.locator('#reviewPicks').isHidden());
       await click('buildPlaylist');
       assert.equal((await choices()).length, 1);
-      const links = () => page.locator('#mixList a').evaluateAll((rows) => rows.map((a) => a.href));
+      const links = () =>
+        page.locator('#mixList li > a:first-child').evaluateAll((rows) => rows.map((a) => a.href));
       const original = await links();
       assert.equal(original.length, 3);
       await click('jumpMix');
@@ -126,6 +127,23 @@ const assert = require('node:assert/strict');
       await page.goto(base + '#mix=unknown-track');
       await page.getByText('Some shared tracks are no longer available.').waitFor();
       assert(await page.locator('#mix').isHidden());
+      await page.goto(
+        base + '#mix=elephant-sessions-bloom,elephant-sessions-for-the-night,elephant-sessions-colours',
+      );
+      const queue = page.locator('#videoLinks a');
+      await queue.waitFor();
+      const keys = await page
+        .locator('#mixList a[target="_blank"]')
+        .evaluateAll((nodes) =>
+          nodes
+            .filter((n) => n.href.includes('youtube.com'))
+            .map((n) => new URL(n.href).searchParams.get('v')),
+        );
+      assert.equal(keys.length, 3);
+      assert.equal(
+        await queue.getAttribute('href'),
+        'https://www.youtube.com/watch_videos?video_ids=' + keys.join(','),
+      );
       assert.deepEqual(errors, []);
       console.log('Playlist selection passed', touch ? 'touch' : 'mouse');
       await page.close();

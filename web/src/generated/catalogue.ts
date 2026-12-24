@@ -284,6 +284,7 @@ export interface Track {
   album: string;
   duration_ms: number;
   spotify: string | null;
+  youtube?: string | null;
   alternative?: string | null;
   /**
    * @minItems 1
