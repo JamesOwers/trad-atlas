@@ -92,6 +92,7 @@ def extract(method: str, html: str, text: str) -> list[list[str]]:
             "Januar Februar März April Mai Juni Juli August September Oktober November Dezember"
         )
         dates = re.split(r"\b(\d{1,2})\. (" + months.replace(" ", "|") + r") (20\d\d)\b", text)
+        numbers: dict[str, int] = {name: n for n, name in enumerate(months.split(), 1)}
         shows = []
         for i in range(1, len(dates), 4):
             day, month, year, block = dates[i : i + 4]
@@ -100,7 +101,7 @@ def extract(method: str, html: str, text: str) -> list[list[str]]:
                 block,
             )
             if match and not re.search(r"abgesagt|verschoben|cancelled", block, re.I):
-                start = date(int(year), months.split().index(month) + 1, int(day))
+                start = date(int(year), numbers[month], int(day))
                 town, venue = match.groups()
                 shows.append([start.isoformat(), f"{venue.strip()}, {town}", "Germany"])
         return shows
