@@ -170,7 +170,7 @@ def scan(
             old = previous.get("sources", {}).get(key, {})
             if old.get("url") != source.source:
                 old = {}
-            review = result.pop("issues", [])
+            review = []
             if "error" in result:
                 result = {**old, **result}
                 review.append(result["error"])
@@ -180,6 +180,7 @@ def scan(
             result["review"] = review
             state["sources"][key] = result
             if source.daily == "monitor":
+                review.extend(result.pop("issues", []))
                 if result.get("digest") != old.get("digest") and (old or result.get("mentions")):
                     review.append("programme changed" if old else "act mentions")
                 continue
