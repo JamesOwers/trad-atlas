@@ -907,8 +907,8 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "20f93d323c551a4b22f9efa20d1463f92808029839d43d955628d817a44722a3",
-      "dates": 28,
+      "digest": "caeb06e2858365e6a03f73ac59fa50047debdf6bba68df33b72092da7ea3af77",
+      "dates": 25,
       "checked": "2026-12-26",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
@@ -1155,6 +1155,53 @@
       "url": "https://www.knockengorroch.org.uk/",
       "review": []
     },
+    "edinburgh-tradfest": {
+      "mentions": [
+        "kim-carnie"
+      ],
+      "digest": "bf211bf2a492c884d6c5d14a4a8a5ab56c65cef0e5258749d4d39d8391537e3a",
+      "dates": 79,
+      "checked": "2026-12-26",
+      "url": "https://edinburghtradfest.com/",
+      "review": [
+        "act mentions"
+      ]
+    },
+    "eden": {
+      "mentions": [
+        "10180239-valtos",
+        "42898-peatbog-faeries",
+        "2322092-skerryvore",
+        "8658699-gnoss",
+        "10207875-an-dannsa-dub",
+        "siobhan-miller",
+        "dougie-maclean",
+        "duncan-chisholm"
+      ],
+      "digest": "1b87830847f010e5ed182172ad6368609937744e08dfb3eecf8d1a695ecb8058",
+      "dates": 168,
+      "checked": "2026-12-26",
+      "url": "https://edenfestival.co.uk/",
+      "review": [
+        "act mentions"
+      ]
+    },
+    "piping-live": {
+      "mentions": [],
+      "digest": "91b5b277ffd9fa13150c7de8527a39e00bb3d483460a30e3755f519c851c6306",
+      "dates": 18,
+      "checked": "2026-12-26",
+      "url": "https://pipinglive.co.uk/",
+      "review": []
+    },
+    "ceol-cholasa": {
+      "mentions": [],
+      "digest": "27783e8ae3685ca16ca8a0448e747598733bd770b85835e0d109285959f5b1d0",
+      "dates": 66,
+      "checked": "2026-12-26",
+      "url": "https://ceolcholasa.co.uk/",
+      "review": []
+    },
     "Brewery Arts Centre, Kendal": {
       "mentions": [],
       "digest": "0959d65c1f8e8180bcf42e0a93bbee08488b4c9de0a375fde71aebcd40e40ce8",
@@ -1177,9 +1224,7 @@
       "dates": 7,
       "checked": "2026-12-26",
       "url": "https://www.junction.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1198,12 +1243,17 @@
       "review": []
     },
     "Queen's Hall, Edinburgh": {
-      "mentions": [],
-      "digest": "9411a5df5c684b7312a6571453a030a352fbfbb771966e5e673d7fca88180ea6",
-      "dates": 13,
+      "mentions": [
+        "skipinnish",
+        "siobhan-miller"
+      ],
+      "digest": "39ab0b2581fff79793471bda01f4d5ad7fe066c1771283191812cfd9bfda4765",
+      "dates": 203,
       "checked": "2026-12-26",
-      "url": "https://www.thequeenshall.net/",
-      "review": []
+      "url": "https://www.thequeenshall.net/whats-on",
+      "review": [
+        "act mentions"
+      ]
     },
     "Brudenell Social Club, Leeds": {
       "mentions": [],
@@ -1257,9 +1307,7 @@
       "dates": 7,
       "checked": "2026-12-26",
       "url": "https://eden-court.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Usher Hall, Edinburgh": {
       "mentions": [],
@@ -1271,8 +1319,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "7d3e4b9705d4171b7f76eb039d939f61c6d99c5f1f1c6adb5e28525d33a9c8a6",
-      "dates": 18,
+      "digest": "88634172008d5f2ef37eb6f9f458fc5dbc6f342fc5fdb75edd34282337513d87",
+      "dates": 21,
       "checked": "2026-12-26",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1301,6 +1349,99 @@
       "dates": 9,
       "checked": "2026-12-26",
       "url": "https://www.anseomar.com/",
+      "review": []
+    },
+    "The Tolbooth, Stirling": {
+      "mentions": [
+        "related-admiral-fallow",
+        "claire-hastings"
+      ],
+      "digest": "539d5883b4e09611b6884b81a1bf81eb0b2fa50aab66e8c1d10dedd260344a56",
+      "dates": 68,
+      "checked": "2026-12-26",
+      "url": "https://stirlingevents.org/whats-on/?spektrix_venue=tolbooth&spektrix_whats_on=1",
+      "review": [
+        "act mentions"
+      ]
+    },
+    "Corran Halls, Oban": {
+      "mentions": [
+        "skipinnish"
+      ],
+      "digest": "482553124a4dd41531c88bd2640e4e138a5e4690ce517d596feaba0598fb1768",
+      "dates": 27,
+      "checked": "2026-12-26",
+      "url": "https://liveargyll.co.uk/events/tag/corran-halls/list/",
+      "review": [
+        "act mentions"
+      ]
+    },
+    "Music Hall, Aberdeen": {
+      "mentions": [],
+      "digest": "bc91481076a27e6056addeebc009c4d4cfa01b70b6a0548d27518b46234e0638",
+      "dates": 8,
+      "checked": "2026-12-26",
+      "url": "https://musicaberdeen.com/venues/music-hall",
+      "review": []
+    },
+    "Perth Concert Hall, Perth": {
+      "mentions": [],
+      "digest": "4aac52e008d1d0daeeaed66ce61eded18c7e3ebd07bf0aeee998f9692fc21486",
+      "dates": 27,
+      "checked": "2026-12-26",
+      "url": "https://www.perththeatreandconcerthall.com/events/genre:music/page:1",
+      "review": []
+    },
+    "Traverse Theatre, Edinburgh": {
+      "mentions": [],
+      "digest": "b7daf66e939b234c8c1ce0ccd4cf9fbbf2217d5667d1c7491b4ca73c9a5c67f1",
+      "dates": 36,
+      "checked": "2026-12-26",
+      "url": "https://www.traverse.co.uk/whats-on",
+      "review": []
+    },
+    "Cottiers Theatre, Glasgow": {
+      "mentions": [],
+      "digest": "5cb6f2829151c8fdc38dafbf195daa642060982635ddd9d34627d10f4df778be",
+      "dates": 98,
+      "checked": "2026-12-26",
+      "url": "https://cottiers.com/whats-on-at-cottiers/",
+      "review": []
+    },
+    "Eastgate Theatre & Arts Centre, Peebles": {
+      "mentions": [],
+      "digest": "4c52853921a2d7c8d80c29c5ea9f76dcf8b4017c01fc86bd59fdf0683d72e2eb",
+      "dates": 2,
+      "checked": "2026-12-26",
+      "url": "https://eastgatearts.com/whats-on",
+      "review": []
+    },
+    "Alhambra Theatre, Dunfermline": {
+      "mentions": [],
+      "digest": "1a4cf1a2ac2e3157c1627d56905c18db64c6db233e4eb8a57e52fa8b70f52d2c",
+      "dates": 19,
+      "checked": "2026-12-26",
+      "url": "https://alhambradunfermline.com/whats-on/",
+      "review": []
+    },
+    "Glasgow Royal Concert Hall, Glasgow": {
+      "mentions": [
+        "583842-breabach"
+      ],
+      "digest": "5008d4c7a010d9af52e6d87a83e8f4195427bed1444c7b1960af8eced5d2cdaf",
+      "dates": 25,
+      "checked": "2026-12-26",
+      "url": "https://www.glasgowlife.org.uk/whats-on?age=&channel=All&cost=&end=&programme=&q=&start=&t=&venue=Glasgow+Royal+Concert+Hall",
+      "review": [
+        "act mentions"
+      ]
+    },
+    "Nevis Centre, Fort William": {
+      "mentions": [],
+      "digest": "3016e372d7a85bec607e5284fb46c7a06a8ea990df6214897a98a606744bb6bd",
+      "dates": 3,
+      "checked": "2026-12-26",
+      "url": "https://www.neviscentre.co.uk/whats-on",
       "review": []
     }
   },
