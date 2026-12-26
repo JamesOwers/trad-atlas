@@ -12,6 +12,7 @@ Merged PR references or the current feature diff and intended release date.
 1. From the repository root run `uv run --locked just setup` with uv, Git and Node 24. Check changes against the PR. Exclude routine feed updates and internal refactors.
 2. Edit web/changelog.html in newest-first order using an ISO section ID, matching datetime and UK display date. Combine updates on the same day.
 3. Use exact act names with ./#id links for additions. Describe something a listener can try. Update web/guide.html examples if controls changed.
+4. Check About for changed methods, sources, availability, privacy and limitations. Check Quick start against the current controls. Use live catalogue figures for current coverage and retain historical release counts in their dated entries. Verify every ID in shared mixes and links into the musician and shared-stage views.
 
 ## Output
 

@@ -12,6 +12,7 @@ Act IDs and dated Songkick or Bandsintown profiles.
 1. From the repository root run `uv run --locked just setup` with uv, Git and Node 24. Confirm the correct profile by repertoire, location and official links. Keep the atlas ID independent.
 2. Edit the corresponding provider in data/acts/<id>.json. Preserve Songkick integer followers and Bandsintown display rounding. Date only verified values and keep unknowns null. Keep historical listing counts and inactive status separate.
 3. Review snapshot wording in web/about.html and map coverage assertions.
+4. Verify that each About entry displays its own provider date and original count. Keep follower snapshots separate from daily calendar checks and avoid a single hard-coded date range in the map footer.
 
 ## Output
 

@@ -1,3 +1,6 @@
+import { data } from './generated/data';
+import { pastCounts, performers } from './activity';
+import { recordingsFor } from './listening';
 import { bands, roots, listings } from './data';
 import { onDayChange, today, upcoming } from './dates';
 import { element } from './dom';
@@ -20,23 +23,48 @@ for (const b of bands.filter((b) => b.music)) {
   item.append(link(b.music!, b.name));
   element('recordings').append(item);
 }
-for (const b of bands.filter((b) => b.f !== null)) {
-  const base = 'https://www.songkick.com/artists/' + b.sk;
-  const item = document.createElement('li');
-  item.append(
-    link(base, b.name),
-    ' · ' + b.f!.toLocaleString('en-GB') + ' followers · ',
-    link(base + '/gigography', 'Gig history'),
-  );
-  element('profiles').append(item);
+const mapped = new Set(bands.map((b) => b.id).filter((id) => !data.live.off_map.includes(id)));
+const picks = recordingsFor(mapped);
+const featured = new Set(picks.flatMap((t) => t.picks.map((p) => p.act)).filter((id) => mapped.has(id)));
+element('listening-coverage').textContent =
+  `The sound map has picks for ${featured.size} of ${mapped.size} acts. ` +
+  `Of ${picks.length} recordings, ${picks.filter((t) => t.spotify).length} have Spotify links ` +
+  `and ${picks.filter((t) => t.youtube).length} have YouTube matches.`;
+
+for (const { name, songkick, bandsintown } of data.acts) {
+  if (songkick) {
+    const base = 'https://www.songkick.com/artists/' + songkick.slug;
+    const item = document.createElement('li');
+    item.append(
+      link(base, name),
+      ` · ${songkick.followers.toLocaleString('en-GB')} followers · checked ${songkick.checked} · `,
+      link(base + '/gigography', 'Gig history'),
+    );
+    element('profiles').append(item);
+  }
+  if (bandsintown) {
+    const item = document.createElement('li');
+    item.append(
+      link('https://www.bandsintown.com/a/' + bandsintown.slug, name),
+      ` · ${bandsintown.followers} followers · checked ${bandsintown.checked}`,
+    );
+    element('bitProfiles').append(item);
+  }
 }
-for (const b of bands.filter((b) => b.bit)) {
-  const item = document.createElement('li');
-  item.append(link(b.bit!, b.name), ' · ' + b.bitLabel + ' followers');
-  element('bitProfiles').append(item);
-}
+
 function renderSources() {
   const first = today();
+  const counts = pastCounts(first);
+  const appearances = [...counts.values()].reduce((sum, n) => sum + n, 0);
+  const past = data.live.bills.filter((b) => b.end < first && performers(b).length > 0);
+  const gigs = past.filter((b) => !b.festival && !b.listing_festival).length;
+  const festivals = past.filter((b) => b.festival).length;
+  element('archive-appearances').textContent =
+    `The archive lists ${appearances.toLocaleString('en-GB')} appearances by ${counts.size} acts.`;
+  element('archive-bills').textContent =
+    `The archive covers ${gigs.toLocaleString('en-GB')} completed gigs ` +
+    `and ${festivals} festival editions with at least one documented act before ${first}.`;
+
   const visible = listings.filter((row) => upcoming(row, first));
   element('sources').replaceChildren();
   const sources = new Map<string, Map<string, string[]>>();

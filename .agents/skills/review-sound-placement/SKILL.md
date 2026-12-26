@@ -9,7 +9,7 @@ Act ID, recordings across the repertoire and comparison acts.
 
 ## Steps
 
-1. From the repository root run `uv run --locked just setup` with uv, Git and Node 24. Listen to representative tracks. Record links and separate evidence from interpretation.
+1. From the repository root run `uv run --locked just setup` with uv, Git and Node 24. Listen to representative tracks. Record links and separate evidence from interpretation. If playback is unavailable, identify the release notes or credits used, flag the estimate for listening review and do not claim to have heard the tracks.
 2. Compare tune-led to song-led on vocals and acoustic through electric to electronic on electronics. Amplification alone does not establish synthesiser use. The axes do not measure genre.
 3. Check neighbours using original-coordinate Euclidean distance. If approved, edit editorial fields in data/acts/<id>.json and explain any movement.
 
