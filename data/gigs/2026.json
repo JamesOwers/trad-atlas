@@ -3278,13 +3278,18 @@
     "venue": "Queen's Hall, Edinburgh, UK",
     "start": "2026-08-25",
     "end": "2026-08-25",
-    "checked": "2026-12-21",
+    "checked": "2026-12-26",
     "sources": [
-      "https://www.songkick.com/concerts/43308893-catriona-price-at-queens-hall"
+      "https://www.songkick.com/concerts/43308893-catriona-price-at-queens-hall",
+      "https://www.thequeenshall.net/whats-on/sound-scotland-folk-tickets-edinburgh",
+      "https://music.apple.com/us/concerts/ce.7bae2e75-6ec2-425f-a66d-10a7f512587e"
     ],
     "sets": {
       "393213-shooglenifty": {
         "act": "393213-shooglenifty"
+      },
+      "fara": {
+        "act": "fara"
       }
     }
   },
@@ -3543,21 +3548,6 @@
     "sets": {
       "583842-breabach": {
         "act": "583842-breabach"
-      }
-    }
-  },
-  {
-    "id": "gig-43021021",
-    "venue": "Ceòl Cholasa, Colonsay, UK",
-    "start": "2026-09-19",
-    "end": "2026-09-19",
-    "checked": "2026-12-21",
-    "sources": [
-      "https://www.songkick.com/concerts/43021021-kinnaris-q-at-ceol-cholasa"
-    ],
-    "sets": {
-      "10377732-kinnaris-q": {
-        "act": "10377732-kinnaris-q"
       }
     }
   },

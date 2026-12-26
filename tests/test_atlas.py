@@ -75,9 +75,9 @@ def test_bad_data(section: str, key: str, value: object) -> None:
 def test_pending_festival() -> None:
     """A festival can precede its line-up, but a gig needs a performer."""
     data = load().model_dump(mode="json")
-    pending = next(e for e in data["events"] if not e["acts"])
-    assert pending["festival"] == "FyneFest"
-    pending["festival"] = ""
+    pending = [e for e in data["events"] if not e["acts"]]
+    assert {"FyneFest", "Edinburgh Tradfest"} <= {e["festival"] for e in pending}
+    pending[0]["festival"] = ""
     with pytest.raises(ValueError, match="only festivals"):
         Catalogue.model_validate_json(json.dumps(data))
 

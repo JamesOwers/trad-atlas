@@ -24,6 +24,36 @@ def _fold(text: str) -> str:
     )
 
 
+_QUEENS_HALL = "https://www.thequeenshall.net/whats-on"
+
+
+def _queens_hall(download: Callable[[str, int], bytes]) -> tuple[str, list[str]]:
+    """Check the Folk and Roots listings for guests omitted from event titles."""
+    listing = _QUEENS_HALL + "?category=616"
+    html = download(listing, 12).decode("utf8", "replace")
+    slugs = re.findall(
+        r"""href=["'](?:https://www\.thequeenshall\.net)?/whats-on/([a-z0-9_-]+)["']""",
+        html,
+        re.I,
+    )
+    paths = [s for s in dict.fromkeys(slugs) if s not in {"archive", "other-venues"}]
+    pages = [visible(html)]
+    issues = [] if paths else ["check Folk and Roots links"]
+    # Limit the daily requests to one page of event cards on the same host.
+    for slug in paths[:12]:
+        try:
+            detail = visible(download(_QUEENS_HALL + "/" + slug, 12).decode("utf8", "replace"))
+        except (OSError, HTTPException, ValueError):
+            detail = ""
+        if len(detail) < 80 or re.search(
+            "access denied|just a moment|captcha challenge", detail, re.I
+        ):
+            issues.append("check listing " + slug)
+        else:
+            pages.append(detail)
+    return " ".join(pages), issues
+
+
 def _reason(row: list[str], saved: list[Event], previous: list[list[str]]) -> str:
     day, title, _ = row
     place = _fold(title)
@@ -94,6 +124,10 @@ def scan(
                     "just a moment|verify you are human|captcha challenge|access denied", text, re.I
                 ):
                     return {"error": "no readable programme"}
+                issues: list[str] = []
+                if source.source == _QUEENS_HALL:
+                    extra, issues = _queens_hall(download)
+                    text += " " + extra
                 folded = _fold(text)
                 acts = (
                     [k for k, p in patterns.items() if p.search(folded)]
@@ -105,7 +139,7 @@ def scan(
                     folded,
                 )
                 digest = sha256(json.dumps([acts, dates]).encode()).hexdigest()
-                return {"mentions": acts, "digest": digest, "dates": len(dates)}
+                return {"mentions": acts, "digest": digest, "dates": len(dates), "issues": issues}
             rows = extract(source.daily, html, text)
             if not rows:
                 return {"error": "empty diary or layout change"}
@@ -146,6 +180,7 @@ def scan(
             result["review"] = review
             state["sources"][key] = result
             if source.daily == "monitor":
+                review.extend(result.pop("issues", []))
                 if result.get("digest") != old.get("digest") and (old or result.get("mentions")):
                     review.append("programme changed" if old else "act mentions")
                 continue

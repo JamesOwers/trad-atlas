@@ -19,7 +19,11 @@
     "blue-mountains": "Blue Mountains Music Festival",
     "port-fairy": "Port Fairy Folk Festival",
     "trail-west-fest": "Trail West Fest",
-    "knockengorroch": "Knockengorroch"
+    "knockengorroch": "Knockengorroch",
+    "edinburgh-tradfest": "Edinburgh Tradfest",
+    "eden": "Eden Festival",
+    "piping-live": "Piping Live!",
+    "ceol-cholasa": "Ceòl Cholasa"
   },
   "related": {
     "tom-campbell-trio": "The Tom Campbell Trio",
@@ -1899,6 +1903,163 @@
       "checked": "2026-12-26",
       "sources": [
         "https://www.knockengorroch.org.uk/"
+      ],
+      "sets": {},
+      "calendar": true
+    },
+    {
+      "id": "edinburgh-tradfest-2026",
+      "festival": "edinburgh-tradfest",
+      "venue": "Various venues, Edinburgh",
+      "start": "2026-05-01",
+      "end": "2026-05-11",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://edinburgh.org/event/edinburgh-tradfest/",
+        "https://edinburghtradfest.com/news/2026/3/17/storytelling-film-workshops-and-sessions-added-to-programme",
+        "https://edinburghtradfest.com/schedule/2026/5/1/rura-astrobloc",
+        "https://edinburghtradfest.com/schedule/2026/5/3/kim-carnie",
+        "https://edinburghtradfest.com/schedule/2026/5/8/rant",
+        "https://edinburghtradfest.com/schedule/2026/5/11/session-a9"
+      ],
+      "sets": {
+        "3921031-rura": {
+          "act": "3921031-rura",
+          "day": "2026-05-01",
+          "stage": "Hangar 5, Potterrow"
+        },
+        "kim-carnie": {
+          "act": "kim-carnie",
+          "day": "2026-05-03",
+          "stage": "Traverse Theatre"
+        },
+        "related-rant": {
+          "act": "related-rant",
+          "day": "2026-05-08",
+          "stage": "Traverse Theatre"
+        },
+        "session-a9": {
+          "act": "session-a9",
+          "day": "2026-05-11",
+          "stage": "Traverse Theatre"
+        }
+      }
+    },
+    {
+      "id": "edinburgh-tradfest-2027",
+      "festival": "edinburgh-tradfest",
+      "venue": "Various venues, Edinburgh",
+      "start": "2027-04-30",
+      "end": "2027-05-10",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://edinburghtradfest.com/"
+      ],
+      "sets": {},
+      "calendar": true
+    },
+    {
+      "id": "eden-2026",
+      "festival": "eden",
+      "venue": "Raehills Meadows, Moffat",
+      "start": "2026-06-11",
+      "end": "2026-06-14",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://www.efestivals.co.uk/festivals/edenfestival/2026",
+        "https://edenfestival.co.uk/"
+      ],
+      "sets": {
+        "dougie-maclean": {
+          "act": "dougie-maclean"
+        },
+        "8658699-gnoss": {
+          "act": "8658699-gnoss"
+        },
+        "10180239-valtos": {
+          "act": "10180239-valtos"
+        },
+        "10207875-an-dannsa-dub": {
+          "act": "10207875-an-dannsa-dub"
+        }
+      }
+    },
+    {
+      "id": "eden-2027",
+      "festival": "eden",
+      "venue": "Raehills Meadows, Moffat",
+      "start": "2027-06-10",
+      "end": "2027-06-13",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://edenfestival.co.uk/"
+      ],
+      "sets": {},
+      "calendar": true
+    },
+    {
+      "id": "piping-live-2026",
+      "festival": "piping-live",
+      "venue": "Various venues, Glasgow",
+      "start": "2026-08-09",
+      "end": "2026-08-14",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://pipinglive.co.uk/news/the-big-band-is-back-for-2026"
+      ],
+      "sets": {},
+      "calendar": true
+    },
+    {
+      "id": "piping-live-2027",
+      "festival": "piping-live",
+      "venue": "Various venues, Glasgow",
+      "start": "2027-08-08",
+      "end": "2027-08-13",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://pipinglive.co.uk/news/get-your-piping-live-2027-festival-tickets-now"
+      ],
+      "sets": {},
+      "calendar": true
+    },
+    {
+      "id": "ceol-cholasa-2026",
+      "festival": "ceol-cholasa",
+      "venue": "Scalasaig, Colonsay",
+      "start": "2026-09-17",
+      "end": "2026-09-20",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://ceolcholasa.co.uk/",
+        "https://ceolcholasa.co.uk/line-up-2019/",
+        "https://www.songkick.com/concerts/43021021-kinnaris-q-at-ceol-cholasa"
+      ],
+      "sets": {
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "day": "2026-09-19"
+        },
+        "beth-malcolm": {
+          "act": "beth-malcolm"
+        },
+        "3921031-rura": {
+          "act": "3921031-rura"
+        },
+        "related-sian": {
+          "act": "related-sian"
+        }
+      }
+    },
+    {
+      "id": "ceol-cholasa-2027",
+      "festival": "ceol-cholasa",
+      "venue": "Scalasaig, Colonsay",
+      "start": "2027-09-16",
+      "end": "2027-09-19",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://ceolcholasa.co.uk/about-ceol/"
       ],
       "sets": {},
       "calendar": true

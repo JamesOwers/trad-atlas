@@ -211,6 +211,20 @@
     "secondary": null
   },
   {
+    "start": "2027-01-09",
+    "end": null,
+    "acts": [
+      "siobhan-miller"
+    ],
+    "town": "Edinburgh",
+    "country": "Scotland",
+    "venue": "The Queen’s Hall",
+    "festival": "",
+    "notes": "19:30 · Southside of the Tracks · Siobhan Miller appears as a guest",
+    "source": "https://www.thequeenshall.net/whats-on/southside-tracks-tickets-edinburgh-2027",
+    "secondary": "https://www.thequeenshall.net/whats-on"
+  },
+  {
     "start": "2027-01-10",
     "end": null,
     "acts": [
@@ -3124,6 +3138,18 @@
     "secondary": null
   },
   {
+    "start": "2027-04-30",
+    "end": "2027-05-10",
+    "acts": [],
+    "town": "Edinburgh",
+    "country": "Scotland",
+    "venue": "Various venues",
+    "festival": "Edinburgh Tradfest",
+    "notes": "Festival dates · Check the programme for individual sets",
+    "source": "https://edinburghtradfest.com/",
+    "secondary": null
+  },
+  {
     "start": "2027-05-01",
     "end": null,
     "acts": [
@@ -3623,6 +3649,18 @@
     "secondary": null
   },
   {
+    "start": "2027-06-10",
+    "end": "2027-06-13",
+    "acts": [],
+    "town": "Moffat",
+    "country": "Scotland",
+    "venue": "Raehills Meadows",
+    "festival": "Eden Festival",
+    "notes": "Festival dates · Check the programme for individual sets",
+    "source": "https://edenfestival.co.uk/",
+    "secondary": null
+  },
+  {
     "start": "2027-06-18",
     "end": null,
     "acts": [
@@ -3821,6 +3859,18 @@
     "secondary": "https://peatbogfaeries.com/"
   },
   {
+    "start": "2027-08-08",
+    "end": "2027-08-13",
+    "acts": [],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "Various venues",
+    "festival": "Piping Live!",
+    "notes": "Festival dates · Check the programme for individual sets",
+    "source": "https://pipinglive.co.uk/news/get-your-piping-live-2027-festival-tickets-now",
+    "secondary": null
+  },
+  {
     "start": "2027-08-28",
     "end": null,
     "acts": [
@@ -3833,6 +3883,18 @@
     "festival": "Heather on the Hill",
     "notes": "Valtos presents High Water Mark",
     "source": "https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill",
+    "secondary": null
+  },
+  {
+    "start": "2027-09-16",
+    "end": "2027-09-19",
+    "acts": [],
+    "town": "Colonsay",
+    "country": "Scotland",
+    "venue": "Scalasaig",
+    "festival": "Ceòl Cholasa",
+    "notes": "Festival dates · Check the programme for individual sets",
+    "source": "https://ceolcholasa.co.uk/about-ceol/",
     "secondary": null
   },
   {
