@@ -29,11 +29,11 @@ it('counts one completed edition per act including repeat sets and solo appearan
   expect(pastCounts(b.end, [b]).size).toBe(0);
   expect(pastCounts(day, [b]).get('8836504-trail-west')).toBe(1);
   expect(c.get('copper-dogs')).toBe(3);
-  expect(c.get('related-de-danann')).toBe(6);
+  expect(c.get('related-de-danann')).toBe(16);
   expect(c.get('mal-harp')).toBe(4);
   expect(c.get('brian-finnegan')).toBe(7);
   expect(c.get('face-the-west')).toBe(6);
-  expect(c.get('related-rant')).toBe(19);
+  expect(c.get('related-rant')).toBe(21);
   expect(activity('related-rant').opacity).toBe(0.65);
   expect(stageGraph({ festivals: true }, day).adj.get('knockengorroch')?.size).toBe(3);
   expect(

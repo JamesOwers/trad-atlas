@@ -9,11 +9,11 @@ These methods refer to dedicated act sources. A monitor flags changes for review
 | Act | Past | Upcoming |
 | --- | --- | --- |
 | Copper Dogs | 1 → 3 | 1 → 1 |
-| De Dannan | 1 → 6 | 1 → 2 |
+| De Dannan | 1 → 16 | 1 → 2 |
 | MAL | 1 → 4 | 2 → 2 |
 | Brian Finnegan | 3 → 7 | 6 → 6 |
 | Face the West | 3 → 6 | 2 → 2 |
-| RANT | 4 → 19 | 4 → 8 |
+| RANT | 4 → 21 | 4 → 8 |
 
 See individual sources in [standalone bills](../data/gigs), [festival editions](../data/live.json) and [calendar listings](../data/events). The histories are partial. Single festival dates without a reviewed edition count towards activity only.
 

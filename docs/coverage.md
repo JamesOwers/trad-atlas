@@ -30,7 +30,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Copper Dogs | 0 | 0 | 0 | 1 | 2 | 1 | 2027-06-25 | 2026-12-26 | [monitor](https://linktr.ee/CopperDogs) |
 | Croft No. Five | 0 | 0 | 2 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/) |
 | Dallahan | 17 | 57 | 15 | 4 | 13 | 28 | 2027-01-14 | 2026-12-21 | [monitor](https://www.dallahanmusic.com/tour-dates) · [History](https://www.songkick.com/artists/8489988-dallahan/gigography) · [Diary](https://www.songkick.com/artists/8489988-dallahan/calendar) |
-| De Dannan | 0 | 0 | 1 | 3 | 2 | 2 | 2027-03-12 | 2026-12-26 | [monitor](https://frankiegavin-dedannan.irish/index.php/gigs/) · [History](https://www.songkick.com/artists/41524-de-dannan/gigography) · [Diary](https://www.songkick.com/artists/41524-de-dannan/calendar) |
+| De Dannan | 0 | 4 | 4 | 5 | 3 | 2 | 2027-03-12 | 2026-12-26 | [monitor](https://frankiegavin-dedannan.irish/index.php/gigs/) · [History](https://www.songkick.com/artists/41524-de-dannan/gigography) · [Diary](https://www.songkick.com/artists/41524-de-dannan/calendar) |
 | DLÙ | 0 | 3 | 6 | 1 | 7 | 10 | 2027-02-26 | 2026-12-21 | [dlu](https://www.dluband.com/tour) · [History](https://www.songkick.com/artists/9861014-dlu/gigography) · [Diary](https://www.songkick.com/artists/9861014-dlu/calendar) |
 | Dougie MacLean | 1 | 2 | 2 | 1 | 5 | 1 | 2027-07-14 | 2026-12-21 | [manual](https://dougiemaclean.com/index.php/tour-dates) · [History](https://www.songkick.com/artists/69118-dougie-maclean/gigography) · [Diary](https://www.songkick.com/artists/69118-dougie-maclean/calendar) |
 | Duncan Chisholm | 0 | 3 | 1 | 2 | 2 | 10 | 2026-12-30 | 2026-12-21 | [structured](https://duncanchisholm.com/events/) · [History](https://www.songkick.com/artists/417958-duncan-chisholm/gigography) · [Diary](https://www.songkick.com/artists/417958-duncan-chisholm/calendar) |
@@ -62,7 +62,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Plantec | 1 | 0 | 2 | 0 | 2 | 0 | — | 2026-12-21 | [monitor](https://www.plantec.fr/) · [History](https://www.songkick.com/artists/4368-plantec/gigography) · [Diary](https://www.songkick.com/artists/4368-plantec/calendar) |
 | Planxty | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://songkick.com/artists/334875-planxty) |
 | Project Smok | 3 | 7 | 9 | 12 | 5 | 2 | 2027-01-14 | 2026-12-21 | [monitor](https://projectsmok.com/live/) · [History](https://www.songkick.com/artists/10199692-project-smok/gigography) · [Diary](https://www.songkick.com/artists/10199692-project-smok/calendar) |
-| RANT | 0 | 3 | 2 | 9 | 5 | 8 | 2027-01-14 | 2026-12-26 | [monitor](https://www.rantfiddles.com/live-dates) |
+| RANT | 0 | 3 | 2 | 10 | 6 | 8 | 2027-01-14 | 2026-12-26 | [monitor](https://www.rantfiddles.com/live-dates) |
 | Ros T | 0 | 1 | 2 | 1 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.djrost.com/) · [History](https://www.songkick.com/artists/8701508-ros-t/gigography) · [Diary](https://www.songkick.com/artists/8701508-ros-t/calendar) |
 | Runrig | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://www.runrig.co.uk/blog/2017/9/25/runrig-the-last-dance) |
 | RURA | 5 | 7 | 3 | 6 | 4 | 2 | 2026-12-27 | 2026-12-21 | [monitor](https://www.rura.co.uk/) · [History](https://www.songkick.com/artists/3921031-rura/gigography) · [Diary](https://www.songkick.com/artists/3921031-rura/calendar) |

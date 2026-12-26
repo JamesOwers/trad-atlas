@@ -1,0 +1,44 @@
+[
+  {
+    "start": "2024-03-16",
+    "end": null,
+    "acts": [
+      "related-de-danann"
+    ],
+    "town": "Belfast",
+    "country": "Northern Ireland",
+    "venue": "",
+    "festival": "Belfast TradFest",
+    "notes": "",
+    "source": "https://frankiegavin-dedannan.irish/index.php/gigs/",
+    "secondary": null
+  },
+  {
+    "start": "2024-08-10",
+    "end": null,
+    "acts": [
+      "related-de-danann"
+    ],
+    "town": "Wexford",
+    "country": "Ireland",
+    "venue": "",
+    "festival": "Fleadh Cheoil na hÉireann",
+    "notes": "",
+    "source": "https://frankiegavin-dedannan.irish/index.php/gigs/",
+    "secondary": null
+  },
+  {
+    "start": "2024-08-25",
+    "end": null,
+    "acts": [
+      "related-de-danann"
+    ],
+    "town": "Dublin",
+    "country": "Ireland",
+    "venue": "",
+    "festival": "Smithfield Fleadh",
+    "notes": "",
+    "source": "https://frankiegavin-dedannan.irish/index.php/gigs/",
+    "secondary": null
+  }
+]

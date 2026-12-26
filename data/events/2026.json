@@ -14,6 +14,20 @@
     "secondary": "https://fynefest.com/musician/grace-dee/"
   },
   {
+    "start": "2026-08-01",
+    "end": null,
+    "acts": [
+      "related-de-danann"
+    ],
+    "town": "Ballyshannon",
+    "country": "Ireland",
+    "venue": "",
+    "festival": "Ballyshannon Folk and Traditional Music Festival",
+    "notes": "",
+    "source": "https://frankiegavin-dedannan.irish/index.php/gigs/",
+    "secondary": null
+  },
+  {
     "start": "2026-08-14",
     "end": null,
     "acts": [
@@ -25,6 +39,20 @@
     "festival": "Piping Live!",
     "notes": "20:00 · CBAD album launch",
     "source": "https://pipinglive.co.uk/events/cbad-mal-the-nexus-project",
+    "secondary": null
+  },
+  {
+    "start": "2026-09-18",
+    "end": null,
+    "acts": [
+      "related-rant"
+    ],
+    "town": "Colonsay",
+    "country": "Scotland",
+    "venue": "",
+    "festival": "Ceòl Cholasa",
+    "notes": "",
+    "source": "https://www.laurenmaccoll.co.uk/live-dates",
     "secondary": null
   },
   {
