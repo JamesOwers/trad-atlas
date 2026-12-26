@@ -18,7 +18,8 @@
     "cobargo": "Cobargo Folk Festival",
     "blue-mountains": "Blue Mountains Music Festival",
     "port-fairy": "Port Fairy Folk Festival",
-    "trail-west-fest": "Trail West Fest"
+    "trail-west-fest": "Trail West Fest",
+    "knockengorroch": "Knockengorroch"
   },
   "related": {
     "tom-campbell-trio": "The Tom Campbell Trio",
@@ -951,11 +952,13 @@
       "venue": "Glasgow",
       "start": "2025-01-16",
       "end": "2025-02-02",
-      "checked": "2026-12-21",
+      "checked": "2026-12-26",
       "sources": [
         "https://www.celticconnections.com/media/jc0nwjmw/media-rel_celtic-connections-2025-programme-launch.pdf#page=5",
         "https://www.songkick.com/concerts/42299757-an-dannsa-dub-at-tramway",
-        "https://www.songkick.com/concerts/42229018-kinnaris-q-at-barrowland-ballroom"
+        "https://www.songkick.com/concerts/42229018-kinnaris-q-at-barrowland-ballroom",
+        "https://www.celticconnections.com/media/zy4h0e5d/online-programme-2025.pdf#page=2",
+        "https://frankiegavin-dedannan.irish/index.php/gigs/"
       ],
       "sets": {
         "8836504-trail-west": {
@@ -983,6 +986,11 @@
           "act": "dlu",
           "day": "2025-01-30",
           "stage": "Tramway"
+        },
+        "related-de-danann": {
+          "act": "related-de-danann",
+          "day": "2025-01-18",
+          "stage": "The Barony Hall"
         }
       },
       "festival": "celtic"
@@ -1288,10 +1296,12 @@
       "venue": "Glasgow",
       "start": "2026-01-15",
       "end": "2026-02-01",
-      "checked": "2026-12-21",
+      "checked": "2026-12-26",
       "sources": [
         "https://www.celticconnections.com/news/celtic-connections-2026-unveils-packed-programme-of-unmissable-world-and-roots-music/",
-        "https://www.celticconnections.com/media/i2rn15yk/news-release-celtic-connections-2026-new-wave-of-shows-201125.pdf#page=1"
+        "https://www.celticconnections.com/media/i2rn15yk/news-release-celtic-connections-2026-new-wave-of-shows-201125.pdf#page=1",
+        "https://www.whatsonglasgow.co.uk/event/163459-inyal-and-mal/",
+        "https://www.concertarchives.org/bands/inyal"
       ],
       "sets": {
         "duncan-chisholm": {
@@ -1317,6 +1327,11 @@
         "2322092-skerryvore": {
           "act": "2322092-skerryvore",
           "stage": "Emirates Arena"
+        },
+        "mal-harp": {
+          "act": "mal-harp",
+          "day": "2026-01-30",
+          "stage": "Warehouse, SWG3"
         }
       },
       "festival": "celtic"
@@ -1849,6 +1864,43 @@
       ],
       "sets": {},
       "festival": "belladrum",
+      "calendar": true
+    },
+    {
+      "id": "knockengorroch-2026",
+      "festival": "knockengorroch",
+      "venue": "Knockengorroch Farm, Carsphairn",
+      "start": "2026-05-21",
+      "end": "2026-05-24",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://www.efestivals.co.uk/festivals/knockengorroch/2026/",
+        "https://www.knockengorroch.org.uk/first-line-up-announcement-for-2026/",
+        "https://www.knockengorroch.org.uk/line-up/past-line-ups/"
+      ],
+      "sets": {
+        "mal-harp": {
+          "act": "mal-harp"
+        },
+        "8489988-dallahan": {
+          "act": "8489988-dallahan"
+        },
+        "10207875-an-dannsa-dub": {
+          "act": "10207875-an-dannsa-dub"
+        }
+      }
+    },
+    {
+      "id": "knockengorroch-2027",
+      "festival": "knockengorroch",
+      "venue": "Knockengorroch Farm, Carsphairn",
+      "start": "2027-05-27",
+      "end": "2027-05-30",
+      "checked": "2026-12-26",
+      "sources": [
+        "https://www.knockengorroch.org.uk/"
+      ],
+      "sets": {},
       "calendar": true
     }
   ]

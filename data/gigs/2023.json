@@ -810,6 +810,21 @@
     }
   },
   {
+    "id": "gig-2023-03-10-related-rant",
+    "venue": "Rosehill Theatre, Cumbria, UK",
+    "start": "2023-03-10",
+    "end": "2023-03-10",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
     "id": "gig-40797882",
     "venue": "The Tunnels, Aberdeen, UK",
     "start": "2023-03-11",
@@ -836,6 +851,21 @@
     "sets": {
       "9217859-tide-lines": {
         "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-2023-03-13-related-rant",
+    "venue": "Traverse Theatre, Edinburgh, UK",
+    "start": "2023-03-13",
+    "end": "2023-03-13",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },

@@ -1318,6 +1318,34 @@
     "secondary": null
   },
   {
+    "start": "2027-02-18",
+    "end": null,
+    "acts": [
+      "related-rant"
+    ],
+    "town": "Cilgwyn",
+    "country": "Wales",
+    "venue": "Bluestone Brewing Co.",
+    "festival": "",
+    "notes": "",
+    "source": "https://www.visitpembrokeshire.com/whats-on-listing/rant-carningli-nights-out-a567",
+    "secondary": null
+  },
+  {
+    "start": "2027-02-19",
+    "end": null,
+    "acts": [
+      "related-rant"
+    ],
+    "town": "Weymouth",
+    "country": "England",
+    "venue": "St Laurence Church",
+    "festival": "",
+    "notes": "19:30",
+    "source": "https://www.ticketsource.com/upwey-music/rant/e-xvyxpop",
+    "secondary": null
+  },
+  {
     "start": "2027-02-20",
     "end": null,
     "acts": [
@@ -2704,6 +2732,20 @@
     "secondary": null
   },
   {
+    "start": "2027-04-17",
+    "end": null,
+    "acts": [
+      "related-de-danann"
+    ],
+    "town": "Dún Laoghaire",
+    "country": "Ireland",
+    "venue": "Pavilion Theatre",
+    "festival": "",
+    "notes": "20:00",
+    "source": "https://www.paviliontheatre.ie/events/view/frankiegavindedannan",
+    "secondary": "https://www.songkick.com/concerts/43415776-de-dannan-at-pavilion-theatre"
+  },
+  {
     "start": "2027-04-18",
     "end": null,
     "acts": [
@@ -3237,6 +3279,20 @@
     "secondary": null
   },
   {
+    "start": "2027-05-06",
+    "end": null,
+    "acts": [
+      "related-rant"
+    ],
+    "town": "Inverness",
+    "country": "Scotland",
+    "venue": "Eden Court, OneTouch Theatre",
+    "festival": "",
+    "notes": "",
+    "source": "https://eden-court.co.uk/event/rant",
+    "secondary": null
+  },
+  {
     "start": "2027-05-07",
     "end": null,
     "acts": [
@@ -3324,6 +3380,20 @@
     "festival": "",
     "notes": "20:00",
     "source": "https://wegottickets.com/f/27767",
+    "secondary": null
+  },
+  {
+    "start": "2027-05-09",
+    "end": null,
+    "acts": [
+      "related-rant"
+    ],
+    "town": "Wooler",
+    "country": "England",
+    "venue": "St Mary’s Church",
+    "festival": "",
+    "notes": "15:00",
+    "source": "https://woolerarts.org.uk/rant/",
     "secondary": null
   },
   {
