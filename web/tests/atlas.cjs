@@ -460,6 +460,19 @@ const assert = require('node:assert/strict');
         /dates=20270603%2F20270604/,
       );
       await p.goto(base + 'about.html');
+      const { tracks } = require('../../data/listening.json');
+      const picked = tracks.filter((t) => t.picks.length);
+      const coverage = await p.locator('#listening-coverage').innerText();
+      assert(coverage.includes(picked.length + ' recordings'));
+      assert(coverage.includes(picked.filter((t) => t.spotify).length + ' have Spotify links'));
+      assert(coverage.includes(picked.filter((t) => t.youtube).length + ' have YouTube matches'));
+      assert.match(await p.locator('#archive-appearances').innerText(), /[\d,]+ appearances by \d+ acts/);
+      assert.match(await p.locator('#archive-bills').innerText(), /completed gigs and \d+ festival editions/);
+      for (const selector of ['#profiles li', '#bitProfiles li']) {
+        for (const row of await p.locator(selector).allTextContents()) {
+          assert.match(row, /checked \d{4}-\d{2}-\d{2}/);
+        }
+      }
       const example = p.locator('#sound-placement');
       assert.match(await example.innerText(), /Closest sounds/);
       const lau = example.locator('a[href="./#related-lau"]');
@@ -533,6 +546,11 @@ const assert = require('node:assert/strict');
       const catalogue = new Map(require('../src/data.ts').bands.map((b) => [b.id, b.name]));
       const dates = await p.locator('section time').evaluateAll((nodes) => nodes.map((t) => t.dateTime));
       assert(dates.length);
+      assert.equal(new Set(dates).size, dates.length);
+      const sections = await p
+        .locator('section time')
+        .evaluateAll((ts) => ts.map((t) => t.closest('section').id));
+      assert.deepEqual(sections, dates);
       assert.deepEqual(dates, [...dates].sort().reverse());
       for (const date of dates) assert.equal(new Date(date).toISOString().slice(0, 10), date);
       const additionsLinks = await p
@@ -543,6 +561,18 @@ const assert = require('node:assert/strict');
         assert.match(href, /^\.\/#[-a-z0-9]+$/);
         assert.equal(catalogue.get(href.slice(3)), name);
       }
+      const mix = p.locator('a[href^="./#mix=the-outside-track-"]');
+      await enter(mix);
+      await p.waitForSelector('#mixList li');
+      assert.deepEqual(
+        await p.locator('#mixList li > a:first-child').evaluateAll((links) => links.map((a) => a.href)),
+        [
+          'https://theoutsidetrack.bandcamp.com/track/the-queen-of-rangoon',
+          'https://brianfinnegan.bandcamp.com/track/fathom',
+        ],
+      );
+      await fits();
+      await p.goBack();
       await enter(p.locator('.new-acts a[href="./#related-rant"]'));
       await p.waitForSelector('#near button');
       assert.equal(await p.locator('#artist').inputValue(), 'related-rant');
