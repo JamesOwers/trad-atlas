@@ -1,0 +1,45 @@
+{
+  "id": "brian-finnegan",
+  "name": "Brian Finnegan",
+  "order": 67,
+  "editorial": {
+    "electronics": 37,
+    "vocals": 12,
+    "note": "Start with Fathom for spoken poetry alongside the whistle. On YAMA, flutes and whistles lead the tunes over strings, electric guitar and programming."
+  },
+  "recording": "https://brianfinnegan.bandcamp.com/album/yama",
+  "origin": {
+    "regions": [
+      1
+    ],
+    "points": [
+      [
+        54.35,
+        -6.65
+      ]
+    ],
+    "label": "Armagh · home town",
+    "source": "https://www.whaletheatre.ie/shows/brian-finnegan/",
+    "conflict": null
+  },
+  "context": {
+    "search": "The Ravishing Genius of Bones",
+    "label": "The Ravishing Genius of Bones",
+    "source": "https://brianfinnegan.bandcamp.com/merch/the-ravishing-genius-of-bones"
+  },
+  "songkick": {
+    "slug": "173690-brian-finnegan",
+    "followers": 3891,
+    "checked": "2026-12-26"
+  },
+  "bandsintown": null,
+  "gigs2026": null,
+  "inactive": null,
+  "portrait": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Brian_Finnegan.jpg/500px-Brian_Finnegan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brian_Finnegan.jpg",
+    "creator": "Дмитрий Рузов",
+    "licence": "CC BY-SA 3.0",
+    "checked": "2026-12-23"
+  }
+}
