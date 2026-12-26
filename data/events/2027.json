@@ -618,6 +618,20 @@
     "secondary": null
   },
   {
+    "start": "2027-01-22",
+    "end": null,
+    "acts": [
+      "brian-finnegan"
+    ],
+    "town": "Greystones",
+    "country": "Ireland",
+    "venue": "Whale Theatre",
+    "festival": "",
+    "notes": "20:00 · Doors 19:00 · The Brian Finnegan Band",
+    "source": "https://www.whaletheatre.ie/shows/brian-finnegan/",
+    "secondary": null
+  },
+  {
     "start": "2027-01-23",
     "end": null,
     "acts": [

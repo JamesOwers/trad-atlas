@@ -259,6 +259,10 @@
     "related-chronicles": {
       "spotify": null,
       "evidence": "https://www.russellgilmour.co.uk/projects/chronicles/"
+    },
+    "brian-finnegan": {
+      "spotify": null,
+      "evidence": "https://www.whaletheatre.ie/shows/brian-finnegan/"
     }
   },
   "tracks": [
@@ -4741,6 +4745,50 @@
           "act": "copper-dogs",
           "slot": "deeper",
           "note": "Give this longer single a turn after the two shorter songs."
+        }
+      ]
+    },
+    {
+      "id": "brian-finnegan-fathom",
+      "title": "Fathom",
+      "album": "Hunger of the Skin",
+      "duration_ms": 236000,
+      "spotify": null,
+      "alternative": "https://brianfinnegan.bandcamp.com/track/fathom",
+      "credits": [
+        {
+          "act": "brian-finnegan"
+        }
+      ],
+      "checked": "2026-12-26",
+      "source": "https://brianfinnegan.bandcamp.com/album/hunger-of-the-skin",
+      "picks": [
+        {
+          "act": "brian-finnegan",
+          "slot": "start",
+          "note": "Listen for Morna Finnegan reading Dare and Paul Dunlea on trombone."
+        }
+      ]
+    },
+    {
+      "id": "brian-finnegan-sumida-silva",
+      "title": "Sumida/Silva",
+      "album": "YAMA",
+      "duration_ms": 344000,
+      "spotify": null,
+      "alternative": "https://brianfinnegan.bandcamp.com/track/sumida-silva",
+      "credits": [
+        {
+          "act": "brian-finnegan"
+        }
+      ],
+      "checked": "2026-12-26",
+      "source": "https://brianfinnegan.bandcamp.com/album/yama",
+      "picks": [
+        {
+          "act": "brian-finnegan",
+          "slot": "deeper",
+          "note": "Follow the whistle alongside Patsy Reid’s fiddle, then trace her recording credits to Sian."
         }
       ]
     }

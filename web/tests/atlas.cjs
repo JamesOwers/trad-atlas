@@ -72,7 +72,7 @@ const assert = require('node:assert/strict');
       await p.waitForFunction(() => document.getElementById('artist').value === '9115129-imar');
       await p.goto(base);
       await fits();
-      assert.equal(await p.locator('#artist option').count(), 65);
+      assert.equal(await p.locator('#artist option').count(), 66);
       assert.equal(await p.locator('.home a svg[aria-hidden=true]').count(), 5);
       assert.match(await p.locator('#birth').innerText(), /Newcastle upon Tyne/);
       await fits();
@@ -82,6 +82,18 @@ const assert = require('node:assert/strict');
       const urls = new Set();
       for (const id of mapped) {
         await actMenu.selectOption(id);
+        if (id === 'brian-finnegan') {
+          assert(await p.locator('#listen').isHidden());
+          assert.deepEqual(
+            await listening.locator('.track-link').evaluateAll((links) => links.map((a) => a.href)),
+            [
+              'https://brianfinnegan.bandcamp.com/track/fathom',
+              'https://brianfinnegan.bandcamp.com/track/sumida-silva',
+            ],
+          );
+          await fits();
+          continue;
+        }
         if (id === 'related-chronicles') {
           assert.equal(await listening.locator('.track-link').count(), 0);
           assert.match(await listening.innerText(), /No verified track picks/);
@@ -228,7 +240,7 @@ const assert = require('node:assert/strict');
       }
       const unknown = p.locator('#field circle[stroke-dasharray="3 3"]');
       assert.equal(await p.locator('#measure').inputValue(), 'bandsintown');
-      assert.equal(await unknown.count(), 11);
+      assert.equal(await unknown.count(), 12);
       const checkSizes = async () => {
         const sizes = await p.evaluate(() =>
           bands
@@ -274,7 +286,7 @@ const assert = require('node:assert/strict');
       assert.equal(await p.locator('#measure').inputValue(), 'songkick');
       assert.equal(await p.locator('#artist').inputValue(), 'skipinnish');
       await p.locator('#measure').selectOption('bandsintown');
-      assert.equal(await unknown.count(), 11);
+      assert.equal(await unknown.count(), 12);
       await p.reload();
       assert.equal(await p.locator('#measure').inputValue(), 'bandsintown');
       await p.locator('#artist').selectOption({ label: 'MAL' });
@@ -453,13 +465,13 @@ const assert = require('node:assert/strict');
         assert.equal(await response.text(), require('node:fs').readFileSync('../LICENSES/' + file, 'utf8'));
       }
       await fits();
-      assert.equal(await p.locator('#rootSources li').count(), 67);
-      assert.equal(await p.locator('#profiles li').count(), 44);
+      assert.equal(await p.locator('#rootSources li').count(), 68);
+      assert.equal(await p.locator('#profiles li').count(), 45);
       assert.equal(await p.locator('#bitProfiles li').count(), 56);
       await p.locator('#credit-summary').focus();
       await p.keyboard.press('Enter');
       const choose = p.locator('#credit-picker');
-      assert.equal(await choose.locator('optgroup').first().locator('option').count(), 67);
+      assert.equal(await choose.locator('optgroup').first().locator('option').count(), 68);
       assert.equal(await choose.locator('optgroup').last().locator('option').count(), 4);
       await choose.selectOption('related-paul-godfray-and-ciaran-ryan');
       const duoCredits = await p.locator('#credit-evidence').innerText();
@@ -751,6 +763,10 @@ const assert = require('node:assert/strict');
       assert.equal(await suggestions.locator('button').count(), 0);
       const dot = (id) => p.locator('#drawing [data-id="' + id + '"] circle.hit').first();
       await p.emulateMedia({ reducedMotion: 'reduce' });
+      await p.goto(base + 'network.html#m-brian-finnegan');
+      await dot('brian-finnegan').waitFor();
+      assert(await dot('39528-flook').count());
+      await p.goto(base + 'network.html#related-barrule');
       await dot('m-adam-rhodes').click();
       assert(await dot('9115129-imar').count());
       assert(await dot('related-barrule').count());
@@ -823,7 +839,7 @@ const assert = require('node:assert/strict');
       await p.locator('#whole').click();
       assert((await p.locator('#rows li').count()) > 240);
       await fits();
-      assert.equal(await p.locator('#cards details').count(), 324); // 66 mapped acts, 4 related acts and 254 people.
+      assert.equal(await p.locator('#cards details').count(), 325); // 67 mapped acts, 4 related acts and 254 people.
       await p.locator('#grow').click();
       await p.locator('#mode').selectOption('shared');
       await dot('9115129-imar').click();

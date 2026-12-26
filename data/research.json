@@ -455,6 +455,13 @@
       "reviewed": "2026-12-21",
       "source": "https://www.adamsutherland.co.uk/biography/",
       "daily": "manual"
+    },
+    "brian-finnegan": {
+      "reviewed": "2026-12-26",
+      "source": "https://www.whaletheatre.ie/shows/brian-finnegan/",
+      "archive": "https://www.songkick.com/artists/173690-brian-finnegan/gigography",
+      "calendar": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
+      "daily": "monitor"
     }
   },
   "festivals": {

@@ -4340,5 +4340,105 @@
         "roles": []
       }
     ]
+  },
+  {
+    "act": "brian-finnegan",
+    "type": "solo",
+    "scope": "Solo flute and whistle releases",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s135",
+      "s136"
+    ],
+    "players": [
+      {
+        "person": "m-brian-finnegan",
+        "instruments": [
+          "flute",
+          "whistle"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "brian-finnegan",
+    "type": "recording",
+    "scope": "Hunger of the Skin · album credits",
+    "start": null,
+    "end": null,
+    "at": "2021-03-12",
+    "sources": [
+      "s136"
+    ],
+    "players": [
+      {
+        "person": "m-patsy-reid",
+        "instruments": [
+          "fiddle",
+          "viola",
+          "cello"
+        ],
+        "roles": [
+          "arrangement"
+        ]
+      },
+      {
+        "person": "m-sarah-allen",
+        "instruments": [
+          "flute"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-john-joe-kelly",
+        "instruments": [
+          "bodhran"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "brian-finnegan",
+    "type": "recording",
+    "scope": "Hunger of the Skin · Dust",
+    "start": null,
+    "end": null,
+    "at": "2021-03-12",
+    "sources": [
+      "s136"
+    ],
+    "players": [
+      {
+        "person": "m-ed-boyd",
+        "instruments": [
+          "guitar"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "brian-finnegan",
+    "type": "recording",
+    "scope": "YAMA · Sumida/Silva",
+    "start": null,
+    "end": null,
+    "at": "2026-10",
+    "sources": [
+      "s135"
+    ],
+    "players": [
+      {
+        "person": "m-patsy-reid",
+        "instruments": [
+          "fiddle"
+        ],
+        "roles": []
+      }
+    ]
   }
 ]
