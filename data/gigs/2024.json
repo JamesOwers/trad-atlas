@@ -349,6 +349,21 @@
     }
   },
   {
+    "id": "gig-2024-02-04-brian-finnegan",
+    "venue": "Aonach Mhacha, Armagh, UK",
+    "start": "2024-02-04",
+    "end": "2024-02-04",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://armaghi.com/news/armagh-news/influential-frontman-brian-returning-to-armagh-for-belated-book-launch-and-show/233356"
+    ],
+    "sets": {
+      "brian-finnegan": {
+        "act": "brian-finnegan"
+      }
+    }
+  },
+  {
     "id": "gig-41604404",
     "venue": "Usher Hall Stage, Edinburgh, UK",
     "start": "2024-02-05",
@@ -1335,6 +1350,21 @@
     "sets": {
       "daimh": {
         "act": "daimh"
+      }
+    }
+  },
+  {
+    "id": "gig-2024-03-15-related-de-danann",
+    "venue": "Carrig-on-Bannow Church, Co Wexford, Ireland",
+    "start": "2024-03-15",
+    "end": "2024-03-15",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://frankiegavin-dedannan.irish/index.php/gigs/"
+    ],
+    "sets": {
+      "related-de-danann": {
+        "act": "related-de-danann"
       }
     }
   },

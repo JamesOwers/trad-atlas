@@ -480,6 +480,21 @@
     }
   },
   {
+    "id": "gig-2025-02-13-related-rant",
+    "venue": "Cecil Sharp House, London, UK",
+    "start": "2025-02-13",
+    "end": "2025-02-13",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
     "id": "gig-42223983",
     "venue": "Cyprus Avenue, Cork, Ireland",
     "start": "2025-02-14",
@@ -506,6 +521,36 @@
     "sets": {
       "kintra": {
         "act": "kintra"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-02-14-face-the-west",
+    "venue": "King Tut’s Wah Wah Hut, Glasgow, UK",
+    "start": "2025-02-14",
+    "end": "2025-02-14",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.setlist.fm/setlists/face-the-west-bdd81da.html"
+    ],
+    "sets": {
+      "face-the-west": {
+        "act": "face-the-west"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-02-14-related-rant",
+    "venue": "Blaxhall Village Hall, Blaxhall, UK",
+    "start": "2025-02-14",
+    "end": "2025-02-14",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },
@@ -1713,6 +1758,21 @@
     }
   },
   {
+    "id": "gig-2025-05-09-related-rant",
+    "venue": "Firth Hall, Sheffield, UK",
+    "start": "2025-05-09",
+    "end": "2025-05-09",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
     "id": "gig-41970846",
     "venue": "Rebecca Cohn Auditorium, Halifax, Canada",
     "start": "2025-05-10",
@@ -1743,6 +1803,21 @@
     }
   },
   {
+    "id": "gig-2025-05-10-related-rant",
+    "venue": "The Maltings, Berwick-upon-Tweed, UK",
+    "start": "2025-05-10",
+    "end": "2025-05-10",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
     "id": "gig-42414176",
     "venue": "The Welfare, Pontardawe, UK",
     "start": "2025-05-11",
@@ -1754,6 +1829,21 @@
     "sets": {
       "10207875-an-dannsa-dub": {
         "act": "10207875-an-dannsa-dub"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-05-11-related-rant",
+    "venue": "Ardgour Parish Church, Ardgour, UK",
+    "start": "2025-05-11",
+    "end": "2025-05-11",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },
@@ -2864,6 +2954,21 @@
     }
   },
   {
+    "id": "gig-2025-06-13-brian-finnegan",
+    "venue": "Westenra Hotel, Monaghan, Ireland",
+    "start": "2025-06-13",
+    "end": "2025-06-13",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.tickettailor.com/events/brianfinnegan/1711158"
+    ],
+    "sets": {
+      "brian-finnegan": {
+        "act": "brian-finnegan"
+      }
+    }
+  },
+  {
     "id": "gig-42635743",
     "venue": "La Quatrième Pomme De Frank Scurti, Paris, France",
     "start": "2025-06-14",
@@ -2905,6 +3010,21 @@
     "sets": {
       "583842-breabach": {
         "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-06-21-related-rant",
+    "venue": "Abriachan Village Hall, Abriachan, UK",
+    "start": "2025-06-21",
+    "end": "2025-06-21",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.tickettailor.com/events/abriachanvillagehall/1696032"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },
@@ -2984,6 +3104,21 @@
     }
   },
   {
+    "id": "gig-2025-06-26-related-de-danann",
+    "venue": "Bloomsbury Theatre, London, UK",
+    "start": "2025-06-26",
+    "end": "2025-06-26",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://frankiegavin-dedannan.irish/index.php/gigs/"
+    ],
+    "sets": {
+      "related-de-danann": {
+        "act": "related-de-danann"
+      }
+    }
+  },
+  {
     "id": "gig-42530677",
     "venue": "Beam, Hertford, UK",
     "start": "2025-07-02",
@@ -2995,6 +3130,21 @@
     "sets": {
       "10377732-kinnaris-q": {
         "act": "10377732-kinnaris-q"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-07-02-related-rant",
+    "venue": "Under Canvas, Inverness, UK",
+    "start": "2025-07-02",
+    "end": "2025-07-02",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.laurenmaccoll.co.uk/live-dates"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },
@@ -3131,6 +3281,21 @@
     "sets": {
       "related-admiral-fallow": {
         "act": "related-admiral-fallow"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-08-02-copper-dogs",
+    "venue": "The View, Oban, UK",
+    "start": "2025-08-02",
+    "end": "2025-08-02",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.songkick.com/es/venues/4073619-view"
+    ],
+    "sets": {
+      "copper-dogs": {
+        "act": "copper-dogs"
       }
     }
   },
@@ -3416,6 +3581,21 @@
     "sets": {
       "10180239-valtos": {
         "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-09-12-related-rant",
+    "venue": "Universal Hall, Findhorn, UK",
+    "start": "2025-09-12",
+    "end": "2025-09-12",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://universalhall.co.uk/event/rant/"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },
@@ -5628,6 +5808,21 @@
     }
   },
   {
+    "id": "gig-2025-11-22-face-the-west",
+    "venue": "An Seòmar, Inverness, UK",
+    "start": "2025-11-22",
+    "end": "2025-11-22",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.setlist.fm/setlists/face-the-west-bdd81da.html"
+    ],
+    "sets": {
+      "face-the-west": {
+        "act": "face-the-west"
+      }
+    }
+  },
+  {
     "id": "gig-42345581",
     "venue": "Meadows Cc, Belper, UK",
     "start": "2025-11-23",
@@ -5909,6 +6104,21 @@
     "sets": {
       "dougie-maclean": {
         "act": "dougie-maclean"
+      }
+    }
+  },
+  {
+    "id": "gig-2025-11-29-face-the-west",
+    "venue": "An Lanntair, Stornoway, UK",
+    "start": "2025-11-29",
+    "end": "2025-11-29",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.welovestornoway.com/index.php/articles/40707-face-the-west-for-st-andrews-day"
+    ],
+    "sets": {
+      "face-the-west": {
+        "act": "face-the-west"
       }
     }
   },

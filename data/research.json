@@ -13,9 +13,11 @@
       "daily": "manual"
     },
     "related-de-danann": {
-      "reviewed": "2026-12-21",
-      "source": "https://www.ticketmaster.ie/de-dannan-tickets/artist/1309",
-      "daily": "manual"
+      "reviewed": "2026-12-26",
+      "source": "https://frankiegavin-dedannan.irish/index.php/gigs/",
+      "daily": "monitor",
+      "calendar": "https://www.songkick.com/artists/41524-de-dannan/calendar",
+      "archive": "https://www.songkick.com/artists/41524-de-dannan/gigography"
     },
     "related-admiral-fallow": {
       "reviewed": "2026-12-21",
@@ -178,12 +180,12 @@
       "daily": "monitor"
     },
     "mal-harp": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-26",
       "source": "https://www.celticconnections.com/event/1/mal-special-guests/",
       "daily": "manual"
     },
     "face-the-west": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-26",
       "source": "https://www.facethewest.co.uk/",
       "daily": "monitor"
     },
@@ -365,7 +367,7 @@
       "daily": "manual"
     },
     "related-rant": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-26",
       "source": "https://www.rantfiddles.com/live-dates",
       "daily": "monitor"
     },
@@ -408,7 +410,7 @@
       "daily": "structured"
     },
     "copper-dogs": {
-      "reviewed": "2026-12-21",
+      "reviewed": "2026-12-26",
       "source": "https://linktr.ee/CopperDogs",
       "daily": "monitor"
     },
@@ -566,6 +568,11 @@
       "reviewed": "2026-12-23",
       "source": "https://tickets.trail-west.com/",
       "daily": "monitor"
+    },
+    "knockengorroch": {
+      "daily": "monitor",
+      "source": "https://www.knockengorroch.org.uk/",
+      "reviewed": "2026-12-26"
     }
   },
   "venues": {

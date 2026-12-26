@@ -810,6 +810,21 @@
     }
   },
   {
+    "id": "gig-2022-03-12-brian-finnegan",
+    "venue": "Irish Cultural Centre, Hammersmith, London, UK",
+    "start": "2022-03-12",
+    "end": "2022-03-12",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://irishculturalcentre.co.uk/event/brian-finnegan-with-the-hunger-of-the-skin-band/"
+    ],
+    "sets": {
+      "brian-finnegan": {
+        "act": "brian-finnegan"
+      }
+    }
+  },
+  {
     "id": "gig-40171367",
     "venue": "Philadelphia Folksong Society, Philadelphia, US",
     "start": "2022-03-13",

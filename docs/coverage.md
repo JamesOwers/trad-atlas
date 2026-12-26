@@ -12,7 +12,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 |---|---:|---:|---:|---:|---:|---:|---|---|---|
 | Admiral Fallow | 3 | 4 | 6 | 10 | 6 | 1 | 2027-01-14 | 2026-12-21 | [admiral](https://www.admiralfallow.com/shows) · [History](https://www.songkick.com/artists/3065666-admiral-fallow/gigography) · [Diary](https://www.songkick.com/artists/3065666-admiral-fallow/calendar) |
 | Afro Celt Sound System | 0 | 0 | 9 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://www.songkick.com/artists/521649-afro-celt-sound-system) · [History](https://www.songkick.com/artists/521649-afro-celt-sound-system/gigography) · [Diary](https://www.songkick.com/artists/521649-afro-celt-sound-system/calendar) |
-| An Dannsa Dub | 1 | 6 | 16 | 29 | 30 | 0 | — | 2026-12-21 | [monitor](https://www.andannsadub.com/) · [History](https://www.songkick.com/artists/10207875-an-dannsa-dub/gigography) · [Diary](https://www.songkick.com/artists/10207875-an-dannsa-dub/calendar) |
+| An Dannsa Dub | 1 | 6 | 16 | 29 | 31 | 0 | — | 2026-12-21 | [monitor](https://www.andannsadub.com/) · [History](https://www.songkick.com/artists/10207875-an-dannsa-dub/gigography) · [Diary](https://www.songkick.com/artists/10207875-an-dannsa-dub/calendar) |
 | Babelfish | 0 | 0 | 0 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://www.adamsutherland.co.uk/biography/) |
 | Baiuca | 5 | 8 | 3 | 10 | 9 | 0 | — | 2026-12-21 | [monitor](https://www.baiucamusic.com/tour) · [History](https://www.songkick.com/artists/9375069-baiuca/gigography) · [Diary](https://www.songkick.com/artists/9375069-baiuca/calendar) |
 | Barrule | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://barruletrio.com/gigs/) |
@@ -21,22 +21,22 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Beth Malcolm | 0 | 0 | 2 | 2 | 1 | 5 | 2027-04-08 | 2026-12-21 | [monitor](https://www.bethmalcolm.com/live-dates/) |
 | Blazin’ Fiddles | 6 | 5 | 4 | 4 | 7 | 3 | 2027-03-11 | 2026-12-21 | [monitor](https://blazinfiddles.com/gigs/) · [History](https://www.songkick.com/artists/143606-blazin-fiddles/gigography) · [Diary](https://www.songkick.com/artists/143606-blazin-fiddles/calendar) |
 | Breabach | 39 | 51 | 47 | 42 | 36 | 18 | 2027-01-14 | 2026-12-21 | [monitor](https://www.breabach.com/live-dates) · [History](https://www.songkick.com/artists/583842-breabach/gigography) · [Diary](https://www.songkick.com/artists/583842-breabach/calendar) |
-| Brian Finnegan | 0 | 0 | 0 | 0 | 3 | 6 | 2027-01-14 | 2026-12-26 | [monitor](https://www.songkick.com/artists/173690-brian-finnegan/calendar) · [History](https://www.songkick.com/artists/173690-brian-finnegan/gigography) · [Diary](https://www.songkick.com/artists/173690-brian-finnegan/calendar) |
+| Brian Finnegan | 1 | 0 | 1 | 2 | 3 | 6 | 2027-01-14 | 2026-12-26 | [monitor](https://www.songkick.com/artists/173690-brian-finnegan/calendar) · [History](https://www.songkick.com/artists/173690-brian-finnegan/gigography) · [Diary](https://www.songkick.com/artists/173690-brian-finnegan/calendar) |
 | Capercaillie | 2 | 1 | 5 | 3 | 1 | 0 | — | 2026-12-21 | [manual](https://capercaillie.co.uk/live/) · [History](https://www.songkick.com/artists/473555-capercaillie/gigography) · [Diary](https://www.songkick.com/artists/473555-capercaillie/calendar) |
 | Causeway Trio | 0 | 0 | 0 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://newmusicscotland.co.uk/profile/padruig-Morrison/) |
 | Chronicles | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://russellgilmour.co.uk/projects/chronicles/index.php?categories=Concert) |
 | Ciarán Ryan Band | 0 | 0 | 1 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://www.shetlandfolkfestival.com/archive/2024/visiting/ciaran-ryan-band) |
 | Claire Hastings | 1 | 4 | 1 | 3 | 2 | 7 | 2027-03-05 | 2026-12-21 | [monitor](https://www.clairehastings.com/tour) · [History](https://www.songkick.com/artists/8364218-claire-hastings/gigography) · [Diary](https://www.songkick.com/artists/8364218-claire-hastings/calendar) |
-| Copper Dogs | 0 | 0 | 0 | 0 | 1 | 1 | 2027-06-25 | 2026-12-21 | [monitor](https://linktr.ee/CopperDogs) |
+| Copper Dogs | 0 | 0 | 0 | 1 | 2 | 1 | 2027-06-25 | 2026-12-26 | [monitor](https://linktr.ee/CopperDogs) |
 | Croft No. Five | 0 | 0 | 2 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/) |
-| Dallahan | 17 | 57 | 15 | 4 | 12 | 28 | 2027-01-14 | 2026-12-21 | [monitor](https://www.dallahanmusic.com/tour-dates) · [History](https://www.songkick.com/artists/8489988-dallahan/gigography) · [Diary](https://www.songkick.com/artists/8489988-dallahan/calendar) |
-| De Dannan | 0 | 0 | 0 | 1 | 0 | 1 | 2027-03-12 | 2026-12-21 | [manual](https://www.ticketmaster.ie/de-dannan-tickets/artist/1309) |
+| Dallahan | 17 | 57 | 15 | 4 | 13 | 28 | 2027-01-14 | 2026-12-21 | [monitor](https://www.dallahanmusic.com/tour-dates) · [History](https://www.songkick.com/artists/8489988-dallahan/gigography) · [Diary](https://www.songkick.com/artists/8489988-dallahan/calendar) |
+| De Dannan | 0 | 0 | 1 | 3 | 2 | 2 | 2027-03-12 | 2026-12-26 | [monitor](https://frankiegavin-dedannan.irish/index.php/gigs/) · [History](https://www.songkick.com/artists/41524-de-dannan/gigography) · [Diary](https://www.songkick.com/artists/41524-de-dannan/calendar) |
 | DLÙ | 0 | 3 | 6 | 1 | 7 | 10 | 2027-02-26 | 2026-12-21 | [dlu](https://www.dluband.com/tour) · [History](https://www.songkick.com/artists/9861014-dlu/gigography) · [Diary](https://www.songkick.com/artists/9861014-dlu/calendar) |
 | Dougie MacLean | 1 | 2 | 2 | 1 | 5 | 1 | 2027-07-14 | 2026-12-21 | [manual](https://dougiemaclean.com/index.php/tour-dates) · [History](https://www.songkick.com/artists/69118-dougie-maclean/gigography) · [Diary](https://www.songkick.com/artists/69118-dougie-maclean/calendar) |
 | Duncan Chisholm | 0 | 3 | 1 | 2 | 2 | 10 | 2026-12-30 | 2026-12-21 | [structured](https://duncanchisholm.com/events/) · [History](https://www.songkick.com/artists/417958-duncan-chisholm/gigography) · [Diary](https://www.songkick.com/artists/417958-duncan-chisholm/calendar) |
 | Dàimh | 2 | 3 | 17 | 1 | 0 | 4 | 2027-02-26 | 2026-12-21 | [monitor](https://www.daimh.net/live) · [History](https://www.songkick.com/artists/192917-daimh/gigography) · [Diary](https://www.songkick.com/artists/192917-daimh/calendar) |
 | Elephant Sessions | 18 | 10 | 18 | 14 | 19 | 3 | 2027-01-14 | 2026-12-21 | [monitor](https://www.elephantsessions.com/tour-dates) · [History](https://www.songkick.com/artists/5502348-elephant-sessions/gigography) · [Diary](https://www.songkick.com/artists/5502348-elephant-sessions/calendar) |
-| Face the West | 0 | 0 | 2 | 1 | 0 | 2 | 2027-01-14 | 2026-12-21 | [monitor](https://www.facethewest.co.uk/) |
+| Face the West | 0 | 0 | 2 | 4 | 0 | 2 | 2027-01-14 | 2026-12-26 | [monitor](https://www.facethewest.co.uk/) |
 | FARA | 1 | 7 | 7 | 7 | 5 | 3 | 2027-01-14 | 2026-12-21 | [monitor](https://faramusic.co.uk/gigs/) · [History](https://www.songkick.com/artists/8532769-fara/gigography) · [Diary](https://www.songkick.com/artists/8532769-fara/calendar) |
 | Fleuves | 1 | 4 | 4 | 4 | 0 | 2 | 2027-04-09 | 2026-12-21 | [monitor](https://arfolk.bzh/artistes/fleuves/) · [History](https://www.songkick.com/artists/10243197-fleuves/gigography) · [Diary](https://www.songkick.com/artists/10243197-fleuves/calendar) |
 | Flook | 31 | 19 | 19 | 49 | 7 | 19 | 2026-12-29 | 2026-12-21 | [flook](https://flook.co.uk/tour/) · [History](https://www.songkick.com/artists/39528-flook/gigography) · [Diary](https://www.songkick.com/artists/39528-flook/calendar) |
@@ -50,7 +50,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | KINTRA | 0 | 0 | 0 | 1 | 0 | 0 | — | 2026-12-21 | [manual](https://de.ra.co/dj/kintra/past-events) |
 | Lau | 7 | 1 | 9 | 2 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.lau-music.co.uk/gigs) · [History](https://www.songkick.com/artists/546365-lau/gigography) · [Diary](https://www.songkick.com/artists/546365-lau/calendar) |
 | LUSA | 0 | 0 | 1 | 6 | 1 | 1 | 2027-05-06 | 2026-12-21 | [manual](https://www.bandsintown.com/a/15596880-lusa) |
-| MAL | 0 | 0 | 0 | 0 | 1 | 2 | 2027-01-14 | 2026-12-21 | [manual](https://www.celticconnections.com/event/1/mal-special-guests/) |
+| MAL | 0 | 0 | 0 | 0 | 4 | 2 | 2027-01-14 | 2026-12-26 | [manual](https://www.celticconnections.com/event/1/mal-special-guests/) |
 | Martyn Bennett | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://realworldrecords.com/artists/martyn-bennett/) |
 | Mec Lir | 8 | 2 | 2 | 4 | 5 | 1 | 2027-01-14 | 2026-12-21 | [structured](https://meclir.com/gigs/) · [History](https://www.songkick.com/artists/10174995-mec-lir/gigography) · [Diary](https://www.songkick.com/artists/10174995-mec-lir/calendar) |
 | Mànran | 5 | 7 | 4 | 14 | 7 | 12 | 2026-12-27 | 2026-12-21 | [manual](https://manran.co.uk/) · [History](https://www.songkick.com/artists/3705826-manran/gigography) · [Diary](https://www.songkick.com/artists/3705826-manran/calendar) |
@@ -62,7 +62,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Plantec | 1 | 0 | 2 | 0 | 2 | 0 | — | 2026-12-21 | [monitor](https://www.plantec.fr/) · [History](https://www.songkick.com/artists/4368-plantec/gigography) · [Diary](https://www.songkick.com/artists/4368-plantec/calendar) |
 | Planxty | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://songkick.com/artists/334875-planxty) |
 | Project Smok | 3 | 7 | 9 | 12 | 5 | 2 | 2027-01-14 | 2026-12-21 | [monitor](https://projectsmok.com/live/) · [History](https://www.songkick.com/artists/10199692-project-smok/gigography) · [Diary](https://www.songkick.com/artists/10199692-project-smok/calendar) |
-| RANT | 0 | 1 | 2 | 1 | 0 | 4 | 2027-01-14 | 2026-12-21 | [monitor](https://www.rantfiddles.com/live-dates) |
+| RANT | 0 | 3 | 2 | 9 | 5 | 8 | 2027-01-14 | 2026-12-26 | [monitor](https://www.rantfiddles.com/live-dates) |
 | Ros T | 0 | 1 | 2 | 1 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.djrost.com/) · [History](https://www.songkick.com/artists/8701508-ros-t/gigography) · [Diary](https://www.songkick.com/artists/8701508-ros-t/calendar) |
 | Runrig | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://www.runrig.co.uk/blog/2017/9/25/runrig-the-last-dance) |
 | RURA | 5 | 7 | 3 | 6 | 4 | 2 | 2026-12-27 | 2026-12-21 | [monitor](https://www.rura.co.uk/) · [History](https://www.songkick.com/artists/3921031-rura/gigography) · [Diary](https://www.songkick.com/artists/3921031-rura/calendar) |
@@ -98,6 +98,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Heartland Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-06-25 | 2026-12-21 | [monitor](https://heartlandfestival.co.uk/) |
 | Heather on the Hill | 0 | 0 | 0 | 0 | 0 | 1 | 2027-08-28 | 2026-12-23 | [monitor](https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill) |
 | HebCelt | 1 | 1 | 1 | 1 | 1 | 1 | 2027-07-14 | 2026-12-23 | [monitor](https://www.hebceltfest.com/) |
+| Knockengorroch | 0 | 0 | 0 | 0 | 1 | 1 | 2027-05-27 | 2026-12-26 | [monitor](https://www.knockengorroch.org.uk/) |
 | Orkney Folk Festival | 1 | 1 | 1 | 1 | 1 | 1 | 2027-05-27 | 2026-12-21 | [manual](https://orkneyfolkfestival.com/) |
 | Port Fairy Folk Festival | 0 | 0 | 0 | 0 | 0 | 1 | 2027-03-05 | 2026-12-23 | [monitor](https://portfairyfolkfestival.com/) |
 | Shetland Folk Festival | 0 | 0 | 1 | 0 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.shetlandfolkfestival.com/) |
@@ -113,7 +114,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Name | 2022 | 2023 | 2024 | 2025 | 2026 | Upcoming | Next start | Reviewed | Sources |
 |---|---:|---:|---:|---:|---:|---:|---|---|---|
 | Albert Halls, Stirling | 0 | 0 | 1 | 2 | 2 | 2 | 2027-02-27 | 2026-12-23 | [monitor](https://stirlingevents.org/) |
-| An Seòmar, Inverness | 0 | 0 | 1 | 7 | 5 | 0 | — | 2026-12-21 | [monitor](https://www.anseomar.com/) |
+| An Seòmar, Inverness | 0 | 0 | 1 | 8 | 5 | 0 | — | 2026-12-21 | [monitor](https://www.anseomar.com/) |
 | Band on the Wall, Manchester | 2 | 2 | 5 | 4 | 3 | 2 | 2027-04-04 | 2026-12-21 | [monitor](https://bandonthewall.org/) |
 | Barrowland Ballroom, Glasgow | 1 | 1 | 3 | 0 | 2 | 1 | 2027-05-29 | 2026-12-21 | [manual](https://www.ticketmaster.co.uk/barrowland-tickets-glasgow/venue/443518) |
 | Birnam Arts Centre, Dunkeld | 1 | 0 | 0 | 0 | 5 | 0 | — | 2026-12-21 | [monitor](https://birnamarts.com/) |
@@ -129,6 +130,6 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | The Greystones, Sheffield | 4 | 5 | 3 | 4 | 6 | 0 | — | 2026-12-21 | [monitor](https://www.mygreystones.co.uk/events/) |
 | The Lemon Tree, Aberdeen | 4 | 3 | 4 | 2 | 1 | 1 | 2027-02-11 | 2026-12-23 | [monitor](https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true) |
 | The Met, Bury | 3 | 2 | 3 | 4 | 1 | 0 | — | 2026-12-21 | [monitor](https://themet.org.uk/) |
-| Universal Hall, Findhorn | 4 | 5 | 3 | 5 | 3 | 3 | 2027-03-17 | 2026-12-21 | [manual](https://universalhall.co.uk/) |
+| Universal Hall, Findhorn | 4 | 5 | 3 | 6 | 3 | 3 | 2027-03-17 | 2026-12-21 | [manual](https://universalhall.co.uk/) |
 | Usher Hall, Edinburgh | 0 | 1 | 2 | 3 | 1 | 1 | 2027-05-02 | 2026-12-21 | [monitor](https://cultureedinburgh.com/our-venues/usher-hall) |
 | Victoria Hall, Settle | 1 | 4 | 2 | 2 | 4 | 0 | — | 2026-12-21 | [monitor](https://www.settlevictoriahall.org.uk/) |

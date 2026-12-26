@@ -255,6 +255,21 @@
     }
   },
   {
+    "id": "gig-2026-02-12-related-rant",
+    "venue": "Tolbooth, Stirling, UK",
+    "start": "2026-02-12",
+    "end": "2026-02-12",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://stirlingevents.org/event/rant-503410/"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
     "id": "gig-42669390",
     "venue": "Teatro Albéniz, Gijón, Spain",
     "start": "2026-02-13",
@@ -1151,6 +1166,22 @@
     "sets": {
       "393213-shooglenifty": {
         "act": "393213-shooglenifty"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-04-11-copper-dogs",
+    "venue": "The View, Oban, UK",
+    "start": "2026-04-11",
+    "end": "2026-04-11",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.songkick.com/es/venues/4073619-view",
+      "https://obaninone.substack.com/p/oban-in-one-easter-edition-wed-april"
+    ],
+    "sets": {
+      "copper-dogs": {
+        "act": "copper-dogs"
       }
     }
   },
@@ -2754,6 +2785,21 @@
     }
   },
   {
+    "id": "gig-2026-06-19-related-rant",
+    "venue": "National Centre for Early Music, York, UK",
+    "start": "2026-06-19",
+    "end": "2026-06-19",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://ncem.co.uk/events/rant/"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
     "id": "gig-43078377",
     "venue": "Royal Highland Show, Edinburgh, UK",
     "start": "2026-06-20",
@@ -2765,6 +2811,21 @@
     "sets": {
       "583842-breabach": {
         "act": "583842-breabach"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-06-20-related-rant",
+    "venue": "The Corn Hall, Diss, UK",
+    "start": "2026-06-20",
+    "end": "2026-06-20",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.thecornhall.co.uk/shows/rant/"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },
@@ -3063,6 +3124,21 @@
     }
   },
   {
+    "id": "gig-2026-08-08-related-de-danann",
+    "venue": "Mandela Hall, Belfast, UK",
+    "start": "2026-08-08",
+    "end": "2026-08-08",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://frankiegavin-dedannan.irish/index.php/gigs/"
+    ],
+    "sets": {
+      "related-de-danann": {
+        "act": "related-de-danann"
+      }
+    }
+  },
+  {
     "id": "gig-43119593",
     "venue": "Fire Station, Sunderland, UK",
     "start": "2026-08-14",
@@ -3303,6 +3379,21 @@
     }
   },
   {
+    "id": "gig-2026-09-03-related-rant",
+    "venue": "An Tobar, Tobermory, UK",
+    "start": "2026-09-03",
+    "end": "2026-09-03",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.antobarandmulltheatre.co.uk/whats-on/rant-at-an-tobar-1"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
+      }
+    }
+  },
+  {
     "id": "gig-43084914",
     "venue": "Fochabers Public Institute, Fochabers, UK",
     "start": "2026-09-04",
@@ -3392,6 +3483,21 @@
     "sets": {
       "9115129-imar": {
         "act": "9115129-imar"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-09-05-related-rant",
+    "venue": "Glenuig Hall, Glenuig, UK",
+    "start": "2026-09-05",
+    "end": "2026-09-05",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.westhighlandpeninsulas.com/whats-on/rant-in-concert"
+    ],
+    "sets": {
+      "related-rant": {
+        "act": "related-rant"
       }
     }
   },

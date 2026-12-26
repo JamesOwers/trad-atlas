@@ -14,6 +14,34 @@
     "secondary": "https://fynefest.com/musician/grace-dee/"
   },
   {
+    "start": "2026-08-14",
+    "end": null,
+    "acts": [
+      "mal-harp"
+    ],
+    "town": "Glasgow",
+    "country": "Scotland",
+    "venue": "The Assembly at Glasgow School of Art",
+    "festival": "Piping Live!",
+    "notes": "20:00 · CBAD album launch",
+    "source": "https://pipinglive.co.uk/events/cbad-mal-the-nexus-project",
+    "secondary": null
+  },
+  {
+    "start": "2026-10-25",
+    "end": null,
+    "acts": [
+      "related-de-danann"
+    ],
+    "town": "Sligo",
+    "country": "Ireland",
+    "venue": "Hawk’s Well Theatre",
+    "festival": "Sligo Live",
+    "notes": "",
+    "source": "https://sligolive.ie/event/frankie-gavin-de-dannan/",
+    "secondary": "https://frankiegavin-dedannan.irish/index.php/gigs/"
+  },
+  {
     "start": "2026-12-20",
     "end": null,
     "acts": [
