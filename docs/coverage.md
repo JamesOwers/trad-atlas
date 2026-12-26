@@ -1,6 +1,6 @@
-# Live coverage on 2026-12-23
+# Live coverage on 2026-12-26
 
-Completed bills by start year and saved bookings in progress or due through 2027-12-23. Each act counts once per bill. Host totals count bills with at least one matched act. A zero means no record here. The live feed is separate.
+Completed bills by start year and saved bookings in progress or due through 2027-12-26. Each act counts once per bill. Host totals count bills with at least one matched act. A zero means no record here. The live feed is separate.
 
 Source links show the daily check. Manual sources need individual research. Monitor checks flag changes for review. Other labels identify tour parsers. The review date records a research pass. Some sites only provide background or individual listings. Venue totals cover standalone bills under known names. Festival totals use reviewed editions. Neither implies a complete programme.
 
@@ -21,6 +21,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Beth Malcolm | 0 | 0 | 2 | 2 | 1 | 5 | 2027-04-08 | 2026-12-21 | [monitor](https://www.bethmalcolm.com/live-dates/) |
 | Blazin’ Fiddles | 6 | 5 | 4 | 4 | 7 | 3 | 2027-03-11 | 2026-12-21 | [monitor](https://blazinfiddles.com/gigs/) · [History](https://www.songkick.com/artists/143606-blazin-fiddles/gigography) · [Diary](https://www.songkick.com/artists/143606-blazin-fiddles/calendar) |
 | Breabach | 39 | 51 | 47 | 42 | 36 | 18 | 2027-01-14 | 2026-12-21 | [monitor](https://www.breabach.com/live-dates) · [History](https://www.songkick.com/artists/583842-breabach/gigography) · [Diary](https://www.songkick.com/artists/583842-breabach/calendar) |
+| Brian Finnegan | 0 | 0 | 0 | 0 | 3 | 6 | 2027-01-14 | 2026-12-26 | [monitor](https://www.songkick.com/artists/173690-brian-finnegan/calendar) · [History](https://www.songkick.com/artists/173690-brian-finnegan/gigography) · [Diary](https://www.songkick.com/artists/173690-brian-finnegan/calendar) |
 | Capercaillie | 2 | 1 | 5 | 3 | 1 | 0 | — | 2026-12-21 | [manual](https://capercaillie.co.uk/live/) · [History](https://www.songkick.com/artists/473555-capercaillie/gigography) · [Diary](https://www.songkick.com/artists/473555-capercaillie/calendar) |
 | Causeway Trio | 0 | 0 | 0 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://newmusicscotland.co.uk/profile/padruig-Morrison/) |
 | Chronicles | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://russellgilmour.co.uk/projects/chronicles/index.php?categories=Concert) |
@@ -76,6 +77,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | The Ceilidh Experience | 0 | 0 | 0 | 0 | 0 | 0 | — | 2026-12-23 | [manual](https://ceilidhexperience.com/musicians/paul-godfray/) |
 | The East Pointers | 2 | 13 | 26 | 23 | 46 | 11 | 2026-12-29 | 2026-12-21 | [monitor](https://www.theeastpointers.com/home#tour-dates) · [History](https://www.songkick.com/artists/8373383-east-pointers/gigography) · [Diary](https://www.songkick.com/artists/8373383-east-pointers/calendar) |
 | the olllam | 3 | 8 | 9 | 20 | 32 | 3 | 2027-03-24 | 2026-12-21 | [monitor](https://www.theolllam.com/) · [History](https://www.songkick.com/artists/6919329-olllam/gigography) · [Diary](https://www.songkick.com/artists/6919329-olllam/calendar) |
+| The Outside Track | 0 | 0 | 0 | 0 | 9 | 7 | 2027-12-10 | 2026-12-26 | [magnetic](https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/) · [History](https://www.songkick.com/artists/813597-outside-track/gigography) · [Diary](https://www.songkick.com/artists/813597-outside-track/calendar) |
 | The Poozies | 0 | 0 | 0 | 1 | 9 | 1 | 2027-05-27 | 2026-12-21 | [manual](https://poozies.co.uk/) · [History](https://www.songkick.com/artists/356113-poozies/gigography) · [Diary](https://www.songkick.com/artists/356113-poozies/calendar) |
 | The Tom Campbell Trio | 0 | 0 | 0 | 0 | 1 | 0 | — | 2026-12-21 | [manual](https://www.tomcampbelltrio.com/live) |
 | Tide Lines | 23 | 34 | 29 | 13 | 27 | 3 | 2027-05-02 | 2026-12-21 | [monitor](https://www.tidelinesband.com/pages/shows) · [History](https://www.songkick.com/artists/9217859-tide-lines/gigography) · [Diary](https://www.songkick.com/artists/9217859-tide-lines/calendar) |

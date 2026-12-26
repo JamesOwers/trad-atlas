@@ -240,6 +240,21 @@
     }
   },
   {
+    "id": "gig-2026-02-07-brian-finnegan",
+    "venue": "Cultúrlann Uí Chanáin, Derry, UK",
+    "start": "2026-02-07",
+    "end": "2026-02-07",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.derrystrabane.com/what-s-on/events-%28sv%29/brian-finnegan-and-the-hunger-of-the-skin-band-tara-breen-agus-marty-barry/1021161"
+    ],
+    "sets": {
+      "brian-finnegan": {
+        "act": "brian-finnegan"
+      }
+    }
+  },
+  {
     "id": "gig-42669390",
     "venue": "Teatro Albéniz, Gijón, Spain",
     "start": "2026-02-13",
@@ -656,6 +671,21 @@
     "sets": {
       "8373383-east-pointers": {
         "act": "8373383-east-pointers"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-03-15-brian-finnegan",
+    "venue": "Empire Music Hall, Belfast, UK",
+    "start": "2026-03-15",
+    "end": "2026-03-15",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.songkick.com/artists/173690-brian-finnegan/gigography"
+    ],
+    "sets": {
+      "brian-finnegan": {
+        "act": "brian-finnegan"
       }
     }
   },
@@ -5273,6 +5303,21 @@
     }
   },
   {
+    "id": "gig-2026-11-13-brian-finnegan",
+    "venue": "First Presbyterian Church, Armagh, UK",
+    "start": "2026-11-13",
+    "end": "2026-11-13",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://armaghpipers.com/event/60-years-of-armagh-pipers-club-concert/"
+    ],
+    "sets": {
+      "brian-finnegan": {
+        "act": "brian-finnegan"
+      }
+    }
+  },
+  {
     "id": "gig-43128536",
     "venue": "An Seòmar, Inverness, UK",
     "start": "2026-11-14",
@@ -5891,6 +5936,21 @@
     }
   },
   {
+    "id": "gig-2026-12-04-the-outside-track",
+    "venue": "Schloss Großlaupheim, Laupheim, Germany",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
+      }
+    }
+  },
+  {
     "id": "gig-43295222",
     "venue": "Livehouse, Dundee, UK",
     "start": "2026-12-05",
@@ -5902,6 +5962,21 @@
     "sets": {
       "2322092-skerryvore": {
         "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-12-05-the-outside-track",
+    "venue": "Stadthalle Pleißental, Werdau, Germany",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
       }
     }
   },
@@ -5921,6 +5996,21 @@
       },
       "10180239-valtos": {
         "act": "10180239-valtos"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-12-09-the-outside-track",
+    "venue": "Bürgersaal Helmbrechts, Helmbrechts, Germany",
+    "start": "2026-12-09",
+    "end": "2026-12-09",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
       }
     }
   },
@@ -5951,6 +6041,21 @@
     "sets": {
       "2322092-skerryvore": {
         "act": "2322092-skerryvore"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-12-10-the-outside-track",
+    "venue": "Kulturzentrum Englische Kirche, Bad Homburg vor der Höhe, Germany",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
       }
     }
   },
@@ -6030,6 +6135,21 @@
     }
   },
   {
+    "id": "gig-2026-12-12-the-outside-track",
+    "venue": "Festung Rüsselsheim, Rüsselsheim am Main, Germany",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
+      }
+    }
+  },
+  {
     "id": "gig-43298708",
     "venue": "Brewery Arts Centre, Kendal, UK",
     "start": "2026-12-13",
@@ -6056,6 +6176,21 @@
     "sets": {
       "9217859-tide-lines": {
         "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-12-13-the-outside-track",
+    "venue": "Heimathaus Twist, Twist, Germany",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
       }
     }
   },
@@ -6105,6 +6240,21 @@
     }
   },
   {
+    "id": "gig-2026-12-15-the-outside-track",
+    "venue": "Roter Saal im Schloss, Braunschweig, Germany",
+    "start": "2026-12-15",
+    "end": "2026-12-15",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
+      }
+    }
+  },
+  {
     "id": "gig-43313444",
     "venue": "229, London, UK",
     "start": "2026-12-16",
@@ -6116,6 +6266,21 @@
     "sets": {
       "8564714-talisk": {
         "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-12-16-the-outside-track",
+    "venue": "Salzlandtheater, Staßfurt, Germany",
+    "start": "2026-12-16",
+    "end": "2026-12-16",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
       }
     }
   },
@@ -6146,6 +6311,21 @@
     "sets": {
       "8564714-talisk": {
         "act": "8564714-talisk"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-12-17-the-outside-track",
+    "venue": "Haus Eifgen, Wermelskirchen, Germany",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "checked": "2026-12-26",
+    "sources": [
+      "https://www.magnetic-music.com/kunstler/the-outside-track/events/live-in-hamburg/"
+    ],
+    "sets": {
+      "the-outside-track": {
+        "act": "the-outside-track"
       }
     }
   },

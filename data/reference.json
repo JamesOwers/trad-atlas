@@ -855,6 +855,38 @@
     "Greystones": [
       53.14,
       -6.06
+    ],
+    "Schwabmünchen": [
+      48.18,
+      10.76
+    ],
+    "Langenau": [
+      48.5,
+      10.12
+    ],
+    "Schöneck": [
+      50.2,
+      8.85
+    ],
+    "Tübingen": [
+      48.51,
+      9.06
+    ],
+    "Herzberg am Harz": [
+      51.65,
+      10.34
+    ],
+    "Oberursel (Taunus)": [
+      50.2,
+      8.58
+    ],
+    "Limerick": [
+      52.66,
+      -8.63
+    ],
+    "Ballincollig": [
+      51.89,
+      -8.59
     ]
   },
   "venues": {

@@ -1,0 +1,42 @@
+{
+  "id": "the-outside-track",
+  "name": "The Outside Track",
+  "order": 68,
+  "editorial": {
+    "electronics": 10,
+    "vocals": 43,
+    "note": "Dark Reels opens Rise Up with fiddle, accordion and harp. Try Lady Diamond for the other side of the band, a seven-minute ballad led by Teresa Horgan."
+  },
+  "recording": "https://theoutsidetrack.bandcamp.com/album/rise-up",
+  "origin": {
+    "regions": [
+      1
+    ],
+    "points": [
+      [
+        52.675,
+        -8.572
+      ]
+    ],
+    "label": "Limerick · formed at the Irish World Academy of Music and Dance",
+    "source": "https://mynorth.com/towns/celtic-band-performs-petoskey-and-traverse-city-events/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Rise Up",
+    "label": "Meet the band",
+    "source": "https://www.theoutsidetrack.com/the-band"
+  },
+  "songkick": {
+    "slug": "813597-outside-track",
+    "followers": 1837,
+    "checked": "2026-12-26"
+  },
+  "bandsintown": {
+    "slug": "305777-the-outside-track",
+    "followers": "5.1K",
+    "checked": "2026-12-26"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

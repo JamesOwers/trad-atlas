@@ -20,6 +20,7 @@ class Source(Record):
         "manual",
         "monitor",
         "structured",
+        "magnetic",
         "skipinnish",
         "flook",
         "trail",
