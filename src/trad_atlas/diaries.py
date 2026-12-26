@@ -88,7 +88,9 @@ def extract(method: str, html: str, text: str) -> list[list[str]]:
         return _structured(html)
     if method == "magnetic":
         # The German agency also lists other artists. Only accept this band's headings.
-        months = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember"
+        months = (
+            "Januar Februar März April Mai Juni Juli August September Oktober November Dezember"
+        )
         dates = re.split(r"\b(\d{1,2})\. (" + months.replace(" ", "|") + r") (20\d\d)\b", text)
         shows = []
         for i in range(1, len(dates), 4):
