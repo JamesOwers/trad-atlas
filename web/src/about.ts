@@ -57,12 +57,13 @@ function renderSources() {
   const counts = pastCounts(first);
   const appearances = [...counts.values()].reduce((sum, n) => sum + n, 0);
   const past = data.live.bills.filter((b) => b.end < first && performers(b).length > 0);
+  const gigs = past.filter((b) => !b.festival && !b.listing_festival).length;
   const festivals = past.filter((b) => b.festival).length;
   element('archive-appearances').textContent =
     `The archive lists ${appearances.toLocaleString('en-GB')} appearances by ${counts.size} acts.`;
   element('archive-bills').textContent =
-    `Before ${first}, we have ${(past.length - festivals).toLocaleString('en-GB')} completed gigs ` +
-    `and ${festivals} festival editions with at least one documented act.`;
+    `The archive covers ${gigs.toLocaleString('en-GB')} completed gigs ` +
+    `and ${festivals} festival editions with at least one documented act before ${first}.`;
 
   const visible = listings.filter((row) => upcoming(row, first));
   element('sources').replaceChildren();

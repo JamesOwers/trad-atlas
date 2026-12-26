@@ -467,7 +467,16 @@ const assert = require('node:assert/strict');
       assert(coverage.includes(picked.filter((t) => t.spotify).length + ' have Spotify links'));
       assert(coverage.includes(picked.filter((t) => t.youtube).length + ' have YouTube matches'));
       assert.match(await p.locator('#archive-appearances').innerText(), /[\d,]+ appearances by \d+ acts/);
-      assert.match(await p.locator('#archive-bills').innerText(), /completed gigs and \d+ festival editions/);
+      const { data } = require('../src/generated/data.ts');
+      const past = data.live.bills.filter(
+        (b) =>
+          b.end < '2026-12-20' &&
+          Object.values(b.sets).some((s) => !['cancelled', 'unconfirmed'].includes(s.status)),
+      );
+      const gigs = past.filter((b) => !b.festival && !b.listing_festival).length;
+      const editions = past.filter((b) => b.festival).length;
+      const totals = await p.locator('#archive-bills').innerText();
+      assert(totals.includes(gigs.toLocaleString('en-GB') + ' completed gigs and ' + editions + ' festival'));
       for (const selector of ['#profiles li', '#bitProfiles li']) {
         for (const row of await p.locator(selector).allTextContents()) {
           assert.match(row, /checked \d{4}-\d{2}-\d{2}/);
