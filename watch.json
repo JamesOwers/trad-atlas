@@ -9,6 +9,14 @@
       "url": "https://www.elephantsessions.com/tour-dates",
       "review": []
     },
+    "related-de-danann": {
+      "mentions": [],
+      "digest": "7692f9b5a8133fc99b9b96100993b168232b640fa03511ae1867ae2cf8a068d0",
+      "dates": 151,
+      "checked": "2026-12-26",
+      "url": "https://frankiegavin-dedannan.irish/index.php/gigs/",
+      "review": []
+    },
     "related-admiral-fallow": {
       "rows": [
         [
@@ -899,8 +907,8 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "d1aa4fb31c1537ad2b3157f1bbbf58ca93b8eefb14d60b9085caa524ffd07023",
-      "dates": 23,
+      "digest": "20f93d323c551a4b22f9efa20d1463f92808029839d43d955628d817a44722a3",
+      "dates": 28,
       "checked": "2026-12-26",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
@@ -1139,6 +1147,14 @@
       "url": "https://tickets.trail-west.com/",
       "review": []
     },
+    "knockengorroch": {
+      "mentions": [],
+      "digest": "4e1ce8253b72787217ebd07e3c258c8b3457fcc3269edff370363f618e91505f",
+      "dates": 36,
+      "checked": "2026-12-26",
+      "url": "https://www.knockengorroch.org.uk/",
+      "review": []
+    },
     "Brewery Arts Centre, Kendal": {
       "mentions": [],
       "digest": "0959d65c1f8e8180bcf42e0a93bbee08488b4c9de0a375fde71aebcd40e40ce8",
@@ -1157,11 +1173,13 @@
     },
     "J2, Cambridge Junction, Cambridge": {
       "mentions": [],
-      "digest": "3a2843bdda41d6867e4e990ad569610761f91bdcb8faff8fbc2320fb3d5e1054",
+      "digest": "a371ccf34c84bb6f81a7e15f5d59c6bc712fb12c44737eb1c16c36edf388f7d9",
       "dates": 7,
       "checked": "2026-12-26",
       "url": "https://www.junction.co.uk/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1235,11 +1253,13 @@
     },
     "Eden Court Theatre, Inverness": {
       "mentions": [],
-      "digest": "6943584a9302243918b67c665e17da0feeca00c72a65a47dffdcfa2a2d9332a6",
+      "digest": "339c01c8c3e346a7406a40d8f89f65cb7dca3e6194581ae85a6c8be1110a8dc0",
       "dates": 7,
       "checked": "2026-12-26",
       "url": "https://eden-court.co.uk/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Usher Hall, Edinburgh": {
       "mentions": [],
@@ -1251,8 +1271,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "3c56741c45f0f59a58625a4af47a07744c377534e2f602c1ea660ad46522b107",
-      "dates": 21,
+      "digest": "7d3e4b9705d4171b7f76eb039d939f61c6d99c5f1f1c6adb5e28525d33a9c8a6",
+      "dates": 18,
       "checked": "2026-12-26",
       "url": "https://birnamarts.com/",
       "review": [
