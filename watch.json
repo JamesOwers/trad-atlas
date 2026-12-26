@@ -899,11 +899,13 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "20f93d323c551a4b22f9efa20d1463f92808029839d43d955628d817a44722a3",
-      "dates": 28,
+      "digest": "d1aa4fb31c1537ad2b3157f1bbbf58ca93b8eefb14d60b9085caa524ffd07023",
+      "dates": 23,
       "checked": "2026-12-26",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "the-outside-track": {
       "rows": [
@@ -1159,9 +1161,7 @@
       "dates": 7,
       "checked": "2026-12-26",
       "url": "https://www.junction.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1251,8 +1251,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "363b48d1467177dd022f05e5c83e6e53a15e6e0330ad02cf167f91f0446b2c3f",
-      "dates": 23,
+      "digest": "3c56741c45f0f59a58625a4af47a07744c377534e2f602c1ea660ad46522b107",
+      "dates": 21,
       "checked": "2026-12-26",
       "url": "https://birnamarts.com/",
       "review": [
