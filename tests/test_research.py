@@ -10,6 +10,7 @@ from trad_atlas.catalogue import DATA, load
 from trad_atlas.diaries import extract, visible
 from trad_atlas.research import register, report
 from trad_atlas.stages import resolve
+from trad_atlas.watch import _queens_hall
 
 
 def test_register(tmp_path: Path) -> None:
@@ -57,3 +58,28 @@ def test_magnetic_diary() -> None:
     assert extract("magnetic", html, visible(html)) == [
         ["2027-12-10", "Stadthalle Schwabmünchen, Schwabmünchen", "Germany"]
     ]
+
+
+def test_queens_hall_guests() -> None:
+    """Find guest names on detail pages without following ticket links or duplicates."""
+    base = "https://www.thequeenshall.net/whats-on"
+    calls: list[str] = []
+
+    def download(url: str, timeout: int) -> bytes:
+        calls.append(url)
+        if "?" in url:
+            return (
+                b'<a href="/whats-on/archive">Archive</a>'
+                b'<a href="/whats-on/southside">Southside of the Tracks</a>'
+                b'<a href="https://www.thequeenshall.net/whats-on/southside">More</a>'
+                b'<a href="https://example.org/whats-on/tickets">Buy</a>'
+                b'<a href="/whats-on/missing">Unavailable</a>'
+            )
+        if url.endswith("/missing"):
+            raise TimeoutError
+        return b"<p>Guest Siobhan Miller</p>" + b"More details " * 8
+
+    text, issues = _queens_hall(download)
+    assert "Siobhan Miller" in text
+    assert issues == ["check listing missing"]
+    assert calls == [base + "?category=616", base + "/southside", base + "/missing"]

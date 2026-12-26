@@ -943,6 +943,10 @@
     "Colonsay": [
       56.07,
       -6.21
+    ],
+    "Moffat": [
+      55.335,
+      -3.442
     ]
   },
   "venues": {
@@ -1033,6 +1037,10 @@
     "Oban|The Corran Halls": [
       56.418,
       -5.476
+    ],
+    "Edinburgh|The Queen’s Hall": [
+      55.94125,
+      -3.18166
     ]
   },
   "relatedActs": {

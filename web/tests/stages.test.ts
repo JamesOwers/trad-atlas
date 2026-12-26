@@ -33,7 +33,8 @@ it('counts one completed edition per act including repeat sets and solo appearan
   expect(c.get('mal-harp')).toBe(4);
   expect(c.get('brian-finnegan')).toBe(7);
   expect(c.get('face-the-west')).toBe(6);
-  expect(c.get('related-rant')).toBe(21);
+  expect(c.get('related-rant')).toBe(22);
+  expect(stageGraph({ festivals: true }, day).adj.get('ceol-cholasa')?.size).toBe(5);
   expect(activity('related-rant').opacity).toBe(0.65);
   expect(stageGraph({ festivals: true }, day).adj.get('knockengorroch')?.size).toBe(3);
   expect(

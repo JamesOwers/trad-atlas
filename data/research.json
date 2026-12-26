@@ -573,6 +573,26 @@
       "daily": "monitor",
       "source": "https://www.knockengorroch.org.uk/",
       "reviewed": "2026-12-26"
+    },
+    "edinburgh-tradfest": {
+      "reviewed": "2026-12-26",
+      "source": "https://edinburghtradfest.com/",
+      "daily": "monitor"
+    },
+    "eden": {
+      "reviewed": "2026-12-26",
+      "source": "https://edenfestival.co.uk/",
+      "daily": "monitor"
+    },
+    "piping-live": {
+      "reviewed": "2026-12-26",
+      "source": "https://pipinglive.co.uk/",
+      "daily": "monitor"
+    },
+    "ceol-cholasa": {
+      "reviewed": "2026-12-26",
+      "source": "https://ceolcholasa.co.uk/",
+      "daily": "monitor"
     }
   },
   "venues": {
@@ -623,8 +643,8 @@
       "daily": "monitor"
     },
     "Queen's Hall, Edinburgh": {
-      "reviewed": "2026-12-21",
-      "source": "https://www.thequeenshall.net/",
+      "reviewed": "2026-12-26",
+      "source": "https://www.thequeenshall.net/whats-on",
       "aliases": [
         "The Queen’s Hall, Edinburgh"
       ],
@@ -713,6 +733,83 @@
       "source": "https://www.anseomar.com/",
       "aliases": [],
       "daily": "monitor"
+    },
+    "The Tolbooth, Stirling": {
+      "reviewed": "2026-12-26",
+      "source": "https://stirlingevents.org/whats-on/?spektrix_venue=tolbooth&spektrix_whats_on=1",
+      "daily": "monitor",
+      "aliases": [
+        "The Tolbooth Stirling, Stirling",
+        "Tolbooth, Stirling"
+      ]
+    },
+    "Corran Halls, Oban": {
+      "reviewed": "2026-12-26",
+      "source": "https://liveargyll.co.uk/events/tag/corran-halls/list/",
+      "daily": "monitor",
+      "aliases": [
+        "The Corran Halls, Oban"
+      ]
+    },
+    "Music Hall, Aberdeen": {
+      "reviewed": "2026-12-26",
+      "source": "https://musicaberdeen.com/venues/music-hall",
+      "daily": "monitor",
+      "aliases": [
+        "Aberdeen Music Hall, Aberdeen"
+      ]
+    },
+    "Perth Concert Hall, Perth": {
+      "reviewed": "2026-12-26",
+      "source": "https://www.perththeatreandconcerthall.com/events/genre:music/page:1",
+      "daily": "monitor",
+      "aliases": []
+    },
+    "Traverse Theatre, Edinburgh": {
+      "reviewed": "2026-12-26",
+      "source": "https://www.traverse.co.uk/whats-on",
+      "daily": "monitor",
+      "aliases": []
+    },
+    "Cottiers Theatre, Glasgow": {
+      "reviewed": "2026-12-26",
+      "source": "https://cottiers.com/whats-on-at-cottiers/",
+      "daily": "monitor",
+      "aliases": [
+        "Cottiers, Glasgow"
+      ]
+    },
+    "Eastgate Theatre & Arts Centre, Peebles": {
+      "reviewed": "2026-12-26",
+      "source": "https://eastgatearts.com/whats-on",
+      "daily": "monitor",
+      "aliases": [
+        "Eastgate Theatre, Peebles"
+      ]
+    },
+    "Alhambra Theatre, Dunfermline": {
+      "reviewed": "2026-12-26",
+      "source": "https://alhambradunfermline.com/whats-on/",
+      "daily": "monitor",
+      "aliases": []
+    },
+    "Glasgow Royal Concert Hall, Glasgow": {
+      "reviewed": "2026-12-26",
+      "source": "https://www.glasgowlife.org.uk/whats-on?age=&channel=All&cost=&end=&programme=&q=&start=&t=&venue=Glasgow+Royal+Concert+Hall",
+      "daily": "monitor",
+      "aliases": [
+        "Royal Concert Hall, Glasgow",
+        "Royal Concert Hall, New Auditorium, Glasgow",
+        "Glasgow Royal Concert Hall, New Auditorium, Glasgow"
+      ]
+    },
+    "Nevis Centre, Fort William": {
+      "reviewed": "2026-12-26",
+      "source": "https://www.neviscentre.co.uk/whats-on",
+      "daily": "monitor",
+      "aliases": [
+        "The Nevis Centre, Fort William"
+      ]
     }
   }
 }
