@@ -76,11 +76,9 @@
           ""
         ]
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://peatbogfaeries.com/",
-      "review": [
-        "URLError"
-      ],
+      "review": [],
       "held": [],
       "added": [],
       "published": [
@@ -89,8 +87,7 @@
           "Ropetackle Arts Centre – Shoreham-by-Sea",
           ""
         ]
-      ],
-      "error": "URLError"
+      ]
     },
     "3921031-rura": {
       "mentions": [],
@@ -482,15 +479,12 @@
           ""
         ]
       ],
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://flook.co.uk/tour/",
-      "review": [
-        "empty diary or layout change"
-      ],
+      "review": [],
       "held": [],
       "added": [],
-      "published": [],
-      "error": "empty diary or layout change"
+      "published": []
     },
     "10207875-an-dannsa-dub": {
       "mentions": [],
@@ -669,12 +663,9 @@
       "mentions": [],
       "digest": "c7a1ed07d8fa3f5e978583f6efd66cdf1e7ef8064618b29810a1b36864bcc161",
       "dates": 6,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://www.bethmalcolm.com/live-dates/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "ros-t": {
       "mentions": [],
@@ -802,12 +793,9 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://treacherousorchestra.co.uk/tour/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "related-rant": {
       "mentions": [],
@@ -911,11 +899,56 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "1d3edcf658bbd24405e1d45dddccbf73756d32aaddca50c0acf3b203e3c9eef3",
-      "dates": 6,
+      "digest": "20f93d323c551a4b22f9efa20d1463f92808029839d43d955628d817a44722a3",
+      "dates": 28,
       "checked": "2026-12-26",
-      "url": "https://www.whaletheatre.ie/shows/brian-finnegan/",
+      "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": []
+    },
+    "the-outside-track": {
+      "rows": [
+        [
+          "2027-12-10",
+          "Stadthalle Schwabmünchen, Schwabmünchen",
+          "Germany"
+        ],
+        [
+          "2027-12-11",
+          "Pfleghof, Langenau",
+          "Germany"
+        ],
+        [
+          "2027-12-12",
+          "Bürgertreff Schöneck-Kilianstädten, Schöneck",
+          "Germany"
+        ],
+        [
+          "2027-12-13",
+          "Sudhaus, Tübingen",
+          "Germany"
+        ],
+        [
+          "2027-12-15",
+          "Aula im Ernst-Moritz-Arndt Gymnasium, Herzberg am Harz",
+          "Germany"
+        ],
+        [
+          "2027-12-17",
+          "Heinrich-Heine-Kulturforum, Köln",
+          "Germany"
+        ],
+        [
+          "2027-12-18",
+          "Grundschule am Eichwäldchen, Oberursel (Taunus)",
+          "Germany"
+        ]
+      ],
+      "checked": "2026-12-26",
+      "url": "https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/",
+      "review": [],
+      "held": [],
+      "added": [],
+      "published": []
     },
     "skye-live": {
       "mentions": [
@@ -958,23 +991,17 @@
       ],
       "digest": "2611a3263351895df6d86fe4d7ee7b79ead1ad09fe613e822913806e8ac6aa01",
       "dates": 1,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://tireemusicfestival.co.uk/lineup/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "gathering": {
       "mentions": [],
       "digest": "66c4f8af5f7a2bd9b6936cb50239b5847f0560329aeed69390d5ab98ded5f359",
       "dates": 3,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://thegatheringscotland.com/",
-      "review": [
-        "URLError"
-      ],
-      "error": "URLError"
+      "review": []
     },
     "celtic": {
       "mentions": [
@@ -994,12 +1021,9 @@
       "mentions": [],
       "digest": "360fb9af8c8ea194bd291c2a54c5ee13f601897981b30307e9004632d2ed2db1",
       "dates": 9,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://fynefest.com/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "stonehaven": {
       "mentions": [
@@ -1099,12 +1123,9 @@
       ],
       "digest": "60cf71b49448bd2f0d000324c2904ea07092c523bb1735b43cd624a8889cb970",
       "dates": 0,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://portfairyfolkfestival.com/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "trail-west-fest": {
       "mentions": [
@@ -1134,14 +1155,13 @@
     },
     "J2, Cambridge Junction, Cambridge": {
       "mentions": [],
-      "digest": "89b2f10fd084aa3765625adf3cea19037a3a321fc7e28bf71ccfecdbd7a5686d",
+      "digest": "3a2843bdda41d6867e4e990ad569610761f91bdcb8faff8fbc2320fb3d5e1054",
       "dates": 7,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://www.junction.co.uk/",
       "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+        "programme changed"
+      ]
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1187,9 +1207,7 @@
       "dates": 4852,
       "checked": "2026-12-26",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Victoria Hall, Settle": {
       "mentions": [],
@@ -1205,9 +1223,7 @@
       "dates": 7,
       "checked": "2026-12-26",
       "url": "https://themet.org.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "St Luke's, Glasgow": {
       "mentions": [],
@@ -1235,8 +1251,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "85ae05eca3658c9ba6c6a7d3842cd7af55c89a71f9941a915990917f82e41dfe",
-      "dates": 20,
+      "digest": "363b48d1467177dd022f05e5c83e6e53a15e6e0330ad02cf167f91f0446b2c3f",
+      "dates": 23,
       "checked": "2026-12-26",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1255,12 +1271,9 @@
       ],
       "digest": "c072ba76001e9e0f1939719683a8fe809f327dfefc58798f90bc83f773d26edc",
       "dates": 33,
-      "checked": "2026-12-25",
+      "checked": "2026-12-26",
       "url": "https://stirlingevents.org/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "An Seòmar, Inverness": {
       "mentions": [],
