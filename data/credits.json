@@ -4440,5 +4440,196 @@
         "roles": []
       }
     ]
+  },
+  {
+    "act": "the-outside-track",
+    "type": "member",
+    "scope": "Band biographies",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s137",
+      "s139"
+    ],
+    "players": [
+      {
+        "person": "m-mairi-rankin",
+        "instruments": [
+          "fiddle",
+          "vocals"
+        ],
+        "roles": [
+          "step-dance"
+        ]
+      },
+      {
+        "person": "m-teresa-horgan",
+        "instruments": [
+          "vocals",
+          "flute"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-ailie-robertson",
+        "instruments": [
+          "harp"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-fiona-black",
+        "instruments": [
+          "accordion"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "the-outside-track",
+    "type": "live",
+    "scope": "Roter Saal, Braunschweig · billed guitarist",
+    "start": null,
+    "end": null,
+    "at": "2026-12-15",
+    "sources": [
+      "s139"
+    ],
+    "players": [
+      {
+        "person": "m-sean-gray",
+        "instruments": [
+          "guitar"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "the-outside-track",
+    "type": "historical",
+    "scope": "Earlier promotional film · flute and guitar line-up",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s140"
+    ],
+    "players": [
+      {
+        "person": "m-norah-rendell",
+        "instruments": [
+          "vocals",
+          "flute"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-cillian-o-dalaigh",
+        "instruments": [
+          "guitar"
+        ],
+        "roles": [
+          "step-dance"
+        ]
+      }
+    ]
+  },
+  {
+    "act": "the-outside-track",
+    "type": "recording",
+    "scope": "Rise Up · guest players across the album",
+    "start": null,
+    "end": null,
+    "at": "2018-12-01",
+    "sources": [
+      "s138"
+    ],
+    "players": [
+      {
+        "person": "m-michael-ferrie",
+        "instruments": [
+          "guitar"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-stephen-henderson",
+        "instruments": [
+          "drums"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-cormac-byrne",
+        "instruments": [
+          "bodhran",
+          "percussion"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "the-outside-track",
+    "type": "recording",
+    "scope": "Rise Up · composer of The Queen of Rangoon",
+    "start": null,
+    "end": null,
+    "at": "2018-12-01",
+    "sources": [
+      "s138"
+    ],
+    "players": [
+      {
+        "person": "m-brian-finnegan",
+        "instruments": [],
+        "roles": [
+          "composition"
+        ]
+      }
+    ]
+  },
+  {
+    "act": "the-outside-track",
+    "type": "recording",
+    "scope": "Rise Up · composer of And Sheep Will Eat Men (Dark Reels)",
+    "start": null,
+    "end": null,
+    "at": "2018-12-01",
+    "sources": [
+      "s138"
+    ],
+    "players": [
+      {
+        "person": "m-lauren-maccoll",
+        "instruments": [],
+        "roles": [
+          "composition"
+        ]
+      }
+    ]
+  },
+  {
+    "act": "the-outside-track",
+    "type": "recording",
+    "scope": "Rise Up · composer of Sarah-Jane’s (Road to Rollo Bay)",
+    "start": null,
+    "end": null,
+    "at": "2018-12-01",
+    "sources": [
+      "s138"
+    ],
+    "players": [
+      {
+        "person": "m-jenna-reid",
+        "instruments": [],
+        "roles": [
+          "composition"
+        ]
+      }
+    ]
   }
 ]

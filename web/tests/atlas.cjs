@@ -72,7 +72,7 @@ const assert = require('node:assert/strict');
       await p.waitForFunction(() => document.getElementById('artist').value === '9115129-imar');
       await p.goto(base);
       await fits();
-      assert.equal(await p.locator('#artist option').count(), 66);
+      assert.equal(await p.locator('#artist option').count(), 67);
       assert.equal(await p.locator('.home a svg[aria-hidden=true]').count(), 5);
       assert.match(await p.locator('#birth').innerText(), /Newcastle upon Tyne/);
       await fits();
@@ -82,6 +82,17 @@ const assert = require('node:assert/strict');
       const urls = new Set();
       for (const id of mapped) {
         await actMenu.selectOption(id);
+        if (id === 'the-outside-track') {
+          assert.deepEqual(
+            await listening.locator('.track-link').evaluateAll((links) => links.map((a) => a.href)),
+            [
+              'https://theoutsidetrack.bandcamp.com/track/the-queen-of-rangoon',
+              'https://theoutsidetrack.bandcamp.com/track/lady-diamond',
+            ],
+          );
+          await fits();
+          continue;
+        }
         if (id === 'brian-finnegan') {
           assert(await p.locator('#listen').isHidden());
           assert.deepEqual(
@@ -378,7 +389,7 @@ const assert = require('node:assert/strict');
       await p.goto(initialMap);
       await p.waitForSelector('.pin');
       await p.getByRole('button', { name: 'Celtic Connections', exact: true }).click();
-      assert.equal(await p.locator('.chosen .performance').count(), 22);
+      assert.equal(await p.locator('.chosen .performance').count(), 23);
       assert((await p.locator('#map .leaflet-overlay-pane path').count()) > 1);
       await p.locator('#lines').click();
       await p.reload();
@@ -465,13 +476,13 @@ const assert = require('node:assert/strict');
         assert.equal(await response.text(), require('node:fs').readFileSync('../LICENSES/' + file, 'utf8'));
       }
       await fits();
-      assert.equal(await p.locator('#rootSources li').count(), 68);
-      assert.equal(await p.locator('#profiles li').count(), 45);
-      assert.equal(await p.locator('#bitProfiles li').count(), 56);
+      assert.equal(await p.locator('#rootSources li').count(), 69);
+      assert.equal(await p.locator('#profiles li').count(), 46);
+      assert.equal(await p.locator('#bitProfiles li').count(), 57);
       await p.locator('#credit-summary').focus();
       await p.keyboard.press('Enter');
       const choose = p.locator('#credit-picker');
-      assert.equal(await choose.locator('optgroup').first().locator('option').count(), 68);
+      assert.equal(await choose.locator('optgroup').first().locator('option').count(), 69);
       assert.equal(await choose.locator('optgroup').last().locator('option').count(), 4);
       await choose.selectOption('related-paul-godfray-and-ciaran-ryan');
       const duoCredits = await p.locator('#credit-evidence').innerText();
@@ -765,6 +776,7 @@ const assert = require('node:assert/strict');
       await p.emulateMedia({ reducedMotion: 'reduce' });
       await p.goto(base + 'network.html#m-brian-finnegan');
       await dot('brian-finnegan').waitFor();
+      await dot('the-outside-track').waitFor();
       assert(await dot('39528-flook').count());
       await p.goto(base + 'network.html#related-barrule');
       await dot('m-adam-rhodes').click();
@@ -839,7 +851,7 @@ const assert = require('node:assert/strict');
       await p.locator('#whole').click();
       assert((await p.locator('#rows li').count()) > 240);
       await fits();
-      assert.equal(await p.locator('#cards details').count(), 325); // 67 mapped acts, 4 related acts and 254 people.
+      assert.equal(await p.locator('#cards details').count(), 336); // 68 mapped acts, 4 related acts and 264 people.
       await p.locator('#grow').click();
       await p.locator('#mode').selectOption('shared');
       await dot('9115129-imar').click();

@@ -458,10 +458,17 @@
     },
     "brian-finnegan": {
       "reviewed": "2026-12-26",
-      "source": "https://www.whaletheatre.ie/shows/brian-finnegan/",
+      "source": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "archive": "https://www.songkick.com/artists/173690-brian-finnegan/gigography",
       "calendar": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "daily": "monitor"
+    },
+    "the-outside-track": {
+      "reviewed": "2026-12-26",
+      "source": "https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/",
+      "archive": "https://www.songkick.com/artists/813597-outside-track/gigography",
+      "calendar": "https://www.songkick.com/artists/813597-outside-track/calendar",
+      "daily": "magnetic"
     }
   },
   "festivals": {

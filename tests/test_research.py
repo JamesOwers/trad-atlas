@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 from trad_atlas.catalogue import DATA, load
+from trad_atlas.diaries import extract, visible
 from trad_atlas.research import register, report
 from trad_atlas.stages import resolve
 
@@ -42,3 +43,17 @@ def test_report() -> None:
     assert "| Heartland Festival | 0 | 0 | 0 | 0 | 1 | 0 |" in after
     assert "2026-12-21 due" in after
     assert "| Vulfpeck |" not in after
+
+
+def test_magnetic_diary() -> None:
+    """Keep the advertised German dates separate from other acts and cancellations."""
+    html = (
+        "<p>10. Dezember 2027 Freitag, 20:00</p>"
+        "<h3>The Outside Track // Schwabmünchen - Stadthalle Schwabmünchen</h3>"
+        "<a>Mehr zur Veranstaltung</a>"
+        "<p>11. Dezember 2027 Other Act // Langenau - Pfleghof</p>"
+        "<p>12. Dezember 2027 The Outside Track // Köln - Forum abgesagt</p>"
+    )
+    assert extract("magnetic", html, visible(html)) == [
+        ["2027-12-10", "Stadthalle Schwabmünchen, Schwabmünchen", "Germany"]
+    ]

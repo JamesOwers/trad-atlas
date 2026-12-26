@@ -86,6 +86,22 @@ def extract(method: str, html: str, text: str) -> list[list[str]]:
         return list(parse(html))
     if method == "structured":
         return _structured(html)
+    if method == "magnetic":
+        # The German agency also lists other artists. Only accept this band's headings.
+        months = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember"
+        dates = re.split(r"\b(\d{1,2})\. (" + months.replace(" ", "|") + r") (20\d\d)\b", text)
+        shows = []
+        for i in range(1, len(dates), 4):
+            day, month, year, block = dates[i : i + 4]
+            match = re.search(
+                r"The Outside Track\s*//\s*(.{1,80}?) - (.{1,120}?)(?= Mehr zur Veranstaltung|$)",
+                block,
+            )
+            if match and not re.search(r"abgesagt|verschoben|cancelled", block, re.I):
+                start = date(int(year), months.split().index(month) + 1, int(day))
+                town, venue = match.groups()
+                shows.append([start.isoformat(), f"{venue.strip()}, {town}", "Germany"])
+        return shows
     if method == "flook":
         return [
             [_date(d), v.strip(), ""]

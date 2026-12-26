@@ -263,6 +263,10 @@
     "brian-finnegan": {
       "spotify": null,
       "evidence": "https://www.whaletheatre.ie/shows/brian-finnegan/"
+    },
+    "the-outside-track": {
+      "spotify": null,
+      "evidence": "https://www.theoutsidetrack.com/the-band"
     }
   },
   "tracks": [
@@ -4789,6 +4793,50 @@
           "act": "brian-finnegan",
           "slot": "deeper",
           "note": "Follow the whistle alongside Patsy Reid’s fiddle, then trace her recording credits to Sian."
+        }
+      ]
+    },
+    {
+      "id": "the-outside-track-the-queen-of-rangoon",
+      "title": "The Queen of Rangoon",
+      "album": "Rise Up",
+      "duration_ms": 260000,
+      "spotify": null,
+      "alternative": "https://theoutsidetrack.bandcamp.com/track/the-queen-of-rangoon",
+      "credits": [
+        {
+          "act": "the-outside-track"
+        }
+      ],
+      "checked": "2026-12-26",
+      "source": "https://theoutsidetrack.bandcamp.com/album/rise-up",
+      "picks": [
+        {
+          "act": "the-outside-track",
+          "slot": "start",
+          "note": "Follow this reel back to its composer, Brian Finnegan."
+        }
+      ]
+    },
+    {
+      "id": "the-outside-track-lady-diamond",
+      "title": "Lady Diamond",
+      "album": "Rise Up",
+      "duration_ms": 439000,
+      "spotify": null,
+      "alternative": "https://theoutsidetrack.bandcamp.com/track/lady-diamond",
+      "credits": [
+        {
+          "act": "the-outside-track"
+        }
+      ],
+      "checked": "2026-12-26",
+      "source": "https://theoutsidetrack.bandcamp.com/album/rise-up",
+      "picks": [
+        {
+          "act": "the-outside-track",
+          "slot": "deeper",
+          "note": "Compare this long traditional ballad with the instrumental reels on the same album."
         }
       ]
     }
