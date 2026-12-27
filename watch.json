@@ -84,11 +84,9 @@
           ""
         ]
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://peatbogfaeries.com/",
-      "review": [
-        "URLError"
-      ],
+      "review": [],
       "held": [],
       "added": [],
       "published": [
@@ -97,8 +95,7 @@
           "Ropetackle Arts Centre – Shoreham-by-Sea",
           ""
         ]
-      ],
-      "error": "URLError"
+      ]
     },
     "3921031-rura": {
       "mentions": [],
@@ -489,12 +486,12 @@
       "checked": "2026-12-26",
       "url": "https://flook.co.uk/tour/",
       "review": [
-        "empty diary or layout change"
+        "TimeoutError"
       ],
       "held": [],
       "added": [],
       "published": [],
-      "error": "empty diary or layout change"
+      "error": "TimeoutError"
     },
     "10207875-an-dannsa-dub": {
       "mentions": [],
@@ -673,12 +670,9 @@
       "mentions": [],
       "digest": "c7a1ed07d8fa3f5e978583f6efd66cdf1e7ef8064618b29810a1b36864bcc161",
       "dates": 6,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://www.bethmalcolm.com/live-dates/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "ros-t": {
       "mentions": [],
@@ -806,12 +800,9 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://treacherousorchestra.co.uk/tour/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "related-rant": {
       "mentions": [],
@@ -915,8 +906,8 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "d1aa4fb31c1537ad2b3157f1bbbf58ca93b8eefb14d60b9085caa524ffd07023",
-      "dates": 23,
+      "digest": "46ad684f670ea5b4c1f4bbbb8c0e2714ae103d470143f642afae765e1d3a59ae",
+      "dates": 29,
       "checked": "2026-12-27",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
@@ -1009,23 +1000,17 @@
       ],
       "digest": "2611a3263351895df6d86fe4d7ee7b79ead1ad09fe613e822913806e8ac6aa01",
       "dates": 1,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://tireemusicfestival.co.uk/lineup/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "gathering": {
       "mentions": [],
       "digest": "66c4f8af5f7a2bd9b6936cb50239b5847f0560329aeed69390d5ab98ded5f359",
       "dates": 3,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://thegatheringscotland.com/",
-      "review": [
-        "URLError"
-      ],
-      "error": "URLError"
+      "review": []
     },
     "celtic": {
       "mentions": [
@@ -1045,12 +1030,9 @@
       "mentions": [],
       "digest": "360fb9af8c8ea194bd291c2a54c5ee13f601897981b30307e9004632d2ed2db1",
       "dates": 9,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://fynefest.com/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "stonehaven": {
       "mentions": [
@@ -1168,12 +1150,9 @@
       "mentions": [],
       "digest": "4e1ce8253b72787217ebd07e3c258c8b3457fcc3269edff370363f618e91505f",
       "dates": 36,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://www.knockengorroch.org.uk/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "edinburgh-tradfest": {
       "mentions": [
@@ -1214,12 +1193,9 @@
       "mentions": [],
       "digest": "27783e8ae3685ca16ca8a0448e747598733bd770b85835e0d109285959f5b1d0",
       "dates": 66,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://ceolcholasa.co.uk/",
-      "review": [
-        "URLError"
-      ],
-      "error": "URLError"
+      "review": []
     },
     "Brewery Arts Centre, Kendal": {
       "mentions": [],
@@ -1241,12 +1217,9 @@
       "mentions": [],
       "digest": "a371ccf34c84bb6f81a7e15f5d59c6bc712fb12c44737eb1c16c36edf388f7d9",
       "dates": 7,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://www.junction.co.uk/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1295,9 +1268,7 @@
       "dates": 4842,
       "checked": "2026-12-27",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Victoria Hall, Settle": {
       "mentions": [],
@@ -1341,7 +1312,7 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "780ad630bf0506ed79b08cb110a97799530640a65607d405a267340d1e796e6b",
+      "digest": "aa6792fa978a1822f2bec12b38f5a83b1aaa7c85855d7647b8de66dc4d3b5412",
       "dates": 21,
       "checked": "2026-12-27",
       "url": "https://birnamarts.com/",
@@ -1361,12 +1332,9 @@
       ],
       "digest": "c072ba76001e9e0f1939719683a8fe809f327dfefc58798f90bc83f773d26edc",
       "dates": 33,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://stirlingevents.org/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "An Seòmar, Inverness": {
       "mentions": [],
@@ -1383,12 +1351,9 @@
       ],
       "digest": "539d5883b4e09611b6884b81a1bf81eb0b2fa50aab66e8c1d10dedd260344a56",
       "dates": 68,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://stirlingevents.org/whats-on/?spektrix_venue=tolbooth&spektrix_whats_on=1",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "Corran Halls, Oban": {
       "mentions": [
@@ -1420,23 +1385,17 @@
       "mentions": [],
       "digest": "b7daf66e939b234c8c1ce0ccd4cf9fbbf2217d5667d1c7491b4ca73c9a5c67f1",
       "dates": 36,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://www.traverse.co.uk/whats-on",
-      "review": [
-        "HTTPError"
-      ],
-      "error": "HTTPError"
+      "review": []
     },
     "Cottiers Theatre, Glasgow": {
       "mentions": [],
       "digest": "5cb6f2829151c8fdc38dafbf195daa642060982635ddd9d34627d10f4df778be",
       "dates": 98,
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://cottiers.com/whats-on-at-cottiers/",
-      "review": [
-        "no readable programme"
-      ],
-      "error": "no readable programme"
+      "review": []
     },
     "Eastgate Theatre & Arts Centre, Peebles": {
       "mentions": [],
@@ -1475,8 +1434,8 @@
   },
   "history": [],
   "musicbrainz": {
-    "checked": "2026-12-26",
+    "checked": "2026-12-27",
     "events": []
   },
-  "musicbrainz_available": false
+  "musicbrainz_available": true
 }
