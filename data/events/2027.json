@@ -1607,6 +1607,20 @@
     "secondary": null
   },
   {
+    "start": "2027-03-04",
+    "end": null,
+    "acts": [
+      "8489988-dallahan"
+    ],
+    "town": "Birnam",
+    "country": "Scotland",
+    "venue": "Birnam Arts Centre",
+    "festival": "",
+    "notes": "20:00–22:00 · Doors 19:30 · Auditorium",
+    "source": "https://birnamarts.com/event-Dallahan-id851",
+    "secondary": "https://birnamarts.com/BirnamArts-event-list?dts=1780700400"
+  },
+  {
     "start": "2027-03-05",
     "end": null,
     "acts": [
@@ -3621,13 +3635,14 @@
     "end": null,
     "acts": [
       "8836504-trail-west",
-      "10180239-valtos"
+      "10180239-valtos",
+      "kim-carnie"
     ],
     "town": "Inverness",
     "country": "Scotland",
     "venue": "Northern Meeting Park",
     "festival": "The Gathering",
-    "notes": "11:30 gates · Trail West headline, Valtos & Friends",
+    "notes": "11:30 gates · Trail West headline, Valtos & Friends featuring Kim Carnie (guest)",
     "source": "https://thegatheringscotland.com/",
     "secondary": "https://igi.gs/2026/10/trail-west-to-headline-the-gathering-2027-as-inverness-favourites-return/"
   },
