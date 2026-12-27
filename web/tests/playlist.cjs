@@ -7,19 +7,20 @@ const assert = require('node:assert/strict');
       const page = await browser.newPage({
         viewport: { width: touch ? 355 : 1280, height: 900 },
         hasTouch: touch,
+        isMobile: touch,
       });
       page.setDefaultTimeout(5000);
       const errors = [];
       page.on('pageerror', (e) => errors.push(e.message));
       await page.route('https://**', (r) => r.abort());
-      await page.goto(base);
       const click = (id) => page.locator('#' + id).click();
       const choices = () =>
         page.locator('#pickList input:checked').evaluateAll((inputs) => inputs.map((i) => i.value));
       const field = page.locator('#field');
       const cdp = await page.context().newCDPSession(page);
       async function loop() {
-        await click('lasso');
+        if (touch) await page.tap('#lasso');
+        else await click('lasso');
         await field.evaluate((el) => el.scrollIntoView({ block: 'center' }));
         const box = await field.boundingBox();
         const points = [
@@ -43,10 +44,17 @@ const assert = require('node:assert/strict');
             if (!i) await page.mouse.down();
           }
         }
-        if (touch) await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
-        else await page.mouse.up();
+        if (touch) {
+          // Pause at the end of the stroke so Chromium does not interpret the rapid synthetic moves as a fling.
+          await new Promise((resolve) => setTimeout(resolve, 180));
+          await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+        } else await page.mouse.up();
         await page.waitForSelector('#lasso[aria-pressed=false]');
       }
+      await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
+      await shareJourney(browser, page, touch, choices, loop);
+      await page.goto('about:blank');
+      await page.goto(base);
       await click('buildPlaylist');
       await field.evaluate((el) => el.scrollIntoView({ block: 'center' }));
       const dot = page.locator('#field [data-act="5502348-elephant-sessions"] circle').last();
@@ -102,7 +110,6 @@ const assert = require('node:assert/strict');
       await click('shuffleMix');
       const shuffled = await links();
       assert.deepEqual([...shuffled].sort(), [...original].sort());
-      await page.context().grantPermissions(['clipboard-read', 'clipboard-write']);
       async function copied(button) {
         await click(button);
         await page.waitForFunction(() => document.getElementById('mixStatus').textContent.includes('copied'));
@@ -145,10 +152,100 @@ const assert = require('node:assert/strict');
         'https://www.youtube.com/watch_videos?video_ids=' + keys.join(','),
       );
       assert.deepEqual(errors, []);
-      console.log('Playlist selection passed', touch ? 'touch' : 'mouse');
+      console.log('Playlist journey passed', touch ? 'touch' : 'keyboard and mouse');
       await page.close();
     }
   } finally {
     await browser.close();
   }
 })();
+
+// Check the same mix from the opening profile through to a different listener.
+// The canonical picks are independent of the page's shuffle and URL parser.
+async function shareJourney(browser, page, touch, choices, loop) {
+  const { tracks } = require('../../data/listening.json');
+  const activate = async (selector) => {
+    const control = page.locator(selector);
+    if (touch) await control.tap();
+    else await control.press('Space');
+  };
+  const anchor = '5502348-elephant-sessions';
+  await page.goto(base + '#' + anchor);
+  await activate('#buildPlaylist');
+  await activate('#similar');
+  const neighbours = await page.locator('#near button').allTextContents();
+  const names = await page
+    .locator('#chosenActs button')
+    .evaluateAll((buttons) => buttons.map((b) => b.getAttribute('aria-label').slice('Remove '.length)));
+  assert.deepEqual(names.sort(), ['Elephant Sessions', ...neighbours].sort());
+  await activate('#reviewPicks summary');
+  await page.locator('#pickSearch').waitFor();
+  const group = await choices();
+  assert.equal(group.length, 4);
+  if (touch) {
+    await loop();
+    const union = await choices();
+    assert(union.length > group.length && group.every((id) => union.includes(id)));
+  }
+  const setAct = async (id, checked) => {
+    const selector = '#pickList input[value="' + id + '"]';
+    if ((await page.locator(selector).isChecked()) !== checked) await activate(selector);
+    await page.locator(selector + (checked ? ':checked' : ':not(:checked)')).waitFor({ state: 'attached' });
+  };
+  const excluded = group.find((id) => id !== anchor);
+  await setAct(excluded, false);
+  await setAct('runrig', true);
+  await setAct('brian-finnegan', true);
+  await setAct('related-chronicles', true);
+  await page.locator('#chosenActs button').filter({ hasText: 'Chronicles (no recordings)' }).waitFor();
+  if (touch) await loop();
+  const edited = await choices();
+  assert(!edited.includes(excluded) && edited.includes('runrig') && edited.includes(anchor));
+  const expected = tracks.filter((t) => t.picks.some((p) => edited.includes(p.act)));
+  const url = (t) => (t.spotify ? 'https://open.spotify.com/track/' + t.spotify : t.alternative);
+  const links = (p) =>
+    p.locator('#mixList li > a:first-child').evaluateAll((rows) => rows.map((a) => a.href));
+  const original = await links(page);
+  assert.deepEqual(original.toSorted(), expected.map(url).sort());
+  assert.equal(new Set(original).size, original.length);
+  const seconds = Math.round(expected.reduce((sum, t) => sum + t.duration_ms, 0) / 1000);
+  const summary =
+    expected.length + ' tracks · ' + Math.floor(seconds / 60) + ' min ' + (seconds % 60) + ' sec';
+  assert.equal(await page.textContent('#mixSummary'), summary);
+  await page.setViewportSize({ width: touch ? 390 : 1024, height: 800 });
+  assert.deepEqual(await choices(), edited);
+  assert.deepEqual(await links(page), original);
+  await activate('#shuffleMix');
+  const order = await links(page);
+  assert.deepEqual(order.toSorted(), original.toSorted());
+  assert.equal(await page.textContent('#mixSummary'), summary);
+  const orderedTracks = order.map((href) => expected.find((t) => url(t) === href));
+  const videos = await page
+    .locator('#videoLinks a')
+    .evaluateAll((links) => links.flatMap((a) => new URL(a.href).searchParams.get('video_ids').split(',')));
+  assert.deepEqual(videos, orderedTracks.map((t) => t.youtube).filter(Boolean));
+  await activate('#copyTracks');
+  await page.locator('#mixStatus').filter({ hasText: 'Tracks without Spotify links were skipped' }).waitFor();
+  const clipboard = () => page.evaluate(() => navigator.clipboard.readText());
+  assert.equal(
+    await clipboard(),
+    orderedTracks
+      .filter((t) => t.spotify)
+      .map(url)
+      .join('\n'),
+  );
+  await activate('#shareMix');
+  await page.locator('#mixStatus').filter({ hasText: 'Mix link copied' }).waitFor();
+  const share = await clipboard();
+  assert.equal(share, base + '#mix=' + orderedTracks.map((t) => t.id).join(','));
+  const listener = await browser.newPage({ viewport: { width: touch ? 1280 : 355, height: 850 } });
+  try {
+    await listener.route('https://**', (r) => r.abort());
+    await listener.goto(share);
+    await listener.waitForSelector('#mixTitle');
+    assert.deepEqual(await links(listener), order);
+    assert.equal(await listener.textContent('#mixSummary'), summary);
+  } finally {
+    await listener.close();
+  }
+}
