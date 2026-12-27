@@ -478,7 +478,7 @@ const assert = require('node:assert/strict');
       );
       await p.goto(base + 'map.html?artist=kim-carnie&acts=kim-carnie&fit=1');
       await p.waitForSelector('.pin');
-      assert.match(await p.locator('#total').innerText(), /3 events for Kim Carnie/);
+      assert.match(await p.locator('#total').innerText(), /4 events for Kim Carnie/);
       assert.equal(await p.locator('.pin.origin').count(), 0);
       assert.equal(await p.locator('#stagesLink').getAttribute('href'), 'stages.html#kim-carnie');
       await p.goto(base + 'map.html?acts=skipinnish&fit=1');
