@@ -68,11 +68,33 @@ const assert = require('node:assert/strict');
       assert.equal(await p.locator('#artist').inputValue(), '9115129-imar');
       assert.equal(await p.locator('#soundScale').innerText(), '150%');
       await p.locator('#field [data-act="9115129-imar"] circle[stroke-width="1.6"]').waitFor();
+      await p.locator('#field [data-act="9115129-imar"] text').waitFor();
+      await p.locator('#fitSound').click();
+      await p.locator('#field [data-act="9115129-imar"] text').waitFor();
       await searchAct.fill('tali');
       await p.locator('#lookupResults button').filter({ hasText: 'Talisk' }).click();
       assert.equal(new URL(p.url()).hash, '#8564714-talisk');
       await p.goBack();
       await p.waitForFunction(() => document.getElementById('artist').value === '9115129-imar');
+      await p.locator('#artist').selectOption('blazin-fiddles');
+      const fiddles = p.locator('#field [data-act="blazin-fiddles"] text');
+      await fiddles.waitFor();
+      assert.match(await fiddles.textContent(), /Blazin.*Fiddles/);
+      await p.locator('#field').evaluate((field) => {
+        const label = field.querySelector('[data-act="blazin-fiddles"] text').getBBox();
+        for (const other of field.querySelectorAll(
+          '[data-act] circle:last-of-type, [data-act]:not([data-act="blazin-fiddles"]) text',
+        )) {
+          const box = other.getBBox();
+          if (
+            box.x < label.x + label.width &&
+            box.x + box.width > label.x &&
+            box.y < label.y + label.height &&
+            box.y + box.height > label.y
+          )
+            throw new Error('Blazin’ Fiddles overlaps ' + other.parentNode.dataset.act);
+        }
+      });
       await p.goto(base);
       await fits();
       assert.equal(await p.locator('#artist option').count(), 67);

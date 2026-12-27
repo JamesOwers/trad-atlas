@@ -1,3 +1,4 @@
+import { labelPosition } from './labels';
 import { closest } from './selection';
 import { playlist } from './playlist';
 import { profiles } from '../../listening';
@@ -257,11 +258,13 @@ function draw() {
         plot,
       );
   // On crowded phone layouts, a neighbouring hit area must never cover a visible dot.
-  const targets = picks ? add('g', {}, plot) : undefined;
+  const leaders = add('g', { 'pointer-events': 'none' }, plot);
+  const targets = add('g', {}, plot);
   const boxes = bands.map((b) => {
     const r = b.r + (b === selected ? 5 : 0);
     return [b.cx - r, b.cy - r, b.cx + r, b.cy + r];
   });
+  const dots = add('g', {}, plot);
   const order = [selected, ...near, ...bands.filter((a) => a !== selected && !near.includes(a))];
   if (picks) order.sort((a, b) => Number(picks.has(b.id)) - Number(picks.has(a.id)));
   for (const b of order) {
@@ -271,7 +274,7 @@ function draw() {
     if (x < left - r || x > right + r || y < top - r || y > bot + r) continue;
     const picked = picks?.has(b.id);
     const opacityLevel = picked ? 1 : !included(b.name) ? 0.1 : picks?.size ? 0.4 : 1;
-    const g = add('g', { 'data-act': b.id, opacity: opacityLevel }, plot);
+    const g = add('g', { 'data-act': b.id, opacity: opacityLevel }, b === selected ? plot : dots);
     g.onclick = () => {
       if (builder.active) return builder.change(b.id);
       openBand(b);
@@ -291,8 +294,8 @@ function draw() {
         ' · ' +
         describe(b),
     );
-    const target = add('circle', { cx: x, cy: y, r: Math.max(16, r), fill: 'transparent' }, targets ?? g);
-    if (targets) target.onclick = () => builder.change(b.id);
+    const target = add('circle', { cx: x, cy: y, r: Math.max(16, r), fill: 'transparent' }, targets);
+    target.onclick = g.onclick;
     if (picked ?? b === selected)
       add(
         'circle',
@@ -325,32 +328,43 @@ function draw() {
     if (!labelWidths.has(cacheKey)) labelWidths.set(cacheKey, label.getComputedTextLength() / 2);
     const l = labelWidths.get(cacheKey)!,
       d = r + (b === selected ? 10 : 6);
-    let placed = false;
-    for (const [candidate, v] of [
-      [x, y + d + 8],
-      [x, y - d - 8],
-      [x + d + l, y],
-      [x - d - l, y],
-      [x + l * 0.7, y + d + 8],
-      [x - l * 0.7, y - d - 8],
-      [x - l * 0.7, y + d + 8],
-      [x + l * 0.7, y - d - 8],
-    ]) {
-      const u = Math.max(left + l + 4, Math.min(right - l - 4, candidate));
-      if (
-        v < top + 10 ||
-        v > bot - 10 ||
-        boxes.some(([a, c, e, f]) => u + l + 4 > a && u - l - 4 < e && v + 11 > c && v - 11 < f)
-      )
-        continue;
-      label.setAttribute('x', String(u));
-      label.setAttribute('y', String(v + 4));
-      boxes.push([u - l, v - 7, u + l, v + 7]);
-      placed = true;
-      break;
+    const reach = b === selected ? bot - top : near.includes(b) ? 44 : 0;
+    const position = labelPosition(x, y, l, d, reach, [left, top, right, bot], boxes);
+    if (!position) {
+      label.remove();
+      continue;
     }
-    if (!placed) label.remove();
-    if (b === selected) plot.append(g);
+    const { u, v, leader } = position;
+    label.setAttribute('x', String(u));
+    label.setAttribute('y', String(v + 4));
+    boxes.push([u - l, v - 7, u + l, v + 7]);
+    if (leader) {
+      const endX = Math.max(u - l, Math.min(u + l, x)),
+        endY = Math.max(v - 7, Math.min(v + 7, y));
+      // Reserve the path for later labels, leaving room on both sides.
+      const length = Math.hypot(endX - x, endY - y);
+      const dx = (endX - x) / length,
+        dy = (endY - y) / length;
+      const start = r + (b === selected ? 5 : 1);
+      for (let offset = start; offset < length; offset += 4) {
+        const px = x + dx * offset,
+          py = y + dy * offset;
+        boxes.push([px - 1, py - 1, px + 1, py + 1]);
+      }
+      add(
+        'line',
+        {
+          x1: x + dx * start,
+          y1: y + dy * start,
+          x2: endX,
+          y2: endY,
+          stroke: ink,
+          'stroke-dasharray': '3 2',
+          opacity: b === selected ? 1 : 0.6 * opacityLevel,
+        },
+        leaders,
+      );
+    }
   }
 }
 const suggest = setupSuggestions(get('lookup', 'input'), () => {
