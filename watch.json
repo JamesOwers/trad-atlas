@@ -903,8 +903,8 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "d1aa4fb31c1537ad2b3157f1bbbf58ca93b8eefb14d60b9085caa524ffd07023",
-      "dates": 23,
+      "digest": "46ad684f670ea5b4c1f4bbbb8c0e2714ae103d470143f642afae765e1d3a59ae",
+      "dates": 29,
       "checked": "2026-12-27",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
@@ -1157,9 +1157,7 @@
       "dates": 35,
       "checked": "2026-12-27",
       "url": "https://www.knockengorroch.org.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "edinburgh-tradfest": {
       "mentions": [
@@ -1226,9 +1224,7 @@
       "dates": 7,
       "checked": "2026-12-27",
       "url": "https://www.junction.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1244,9 +1240,7 @@
       "dates": 33,
       "checked": "2026-12-27",
       "url": "https://thecrescentyork.com/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Queen's Hall, Edinburgh": {
       "mentions": [
@@ -1323,8 +1317,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "605f0a4cdc3e63d91ea2694645a565b322804e015123060ad31e8aac9312740f",
-      "dates": 22,
+      "digest": "c00b278e5d4187a2a380e83b0d7f3226cfff7243117d35d6ded098dccd701011",
+      "dates": 23,
       "checked": "2026-12-27",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1341,11 +1335,13 @@
         "siobhan-miller",
         "beluga-lagoon"
       ],
-      "digest": "c072ba76001e9e0f1939719683a8fe809f327dfefc58798f90bc83f773d26edc",
-      "dates": 33,
+      "digest": "70e60a750d3a63e7567a661f9e07818dfc1011ae1475aa7ca6f48e6e8a97b227",
+      "dates": 29,
       "checked": "2026-12-27",
       "url": "https://stirlingevents.org/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "An Seòmar, Inverness": {
       "mentions": [],
@@ -1448,5 +1444,5 @@
     "checked": "2026-12-27",
     "events": []
   },
-  "musicbrainz_available": false
+  "musicbrainz_available": true
 }
