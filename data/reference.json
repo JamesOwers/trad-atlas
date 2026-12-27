@@ -951,6 +951,10 @@
     "Evanston, WY": [
       41.27,
       -110.96
+    ],
+    "Birnam": [
+      56.5583,
+      -3.5776
     ]
   },
   "venues": {
@@ -1049,6 +1053,10 @@
     "Evanston, WY|Roundhouse & Railyards Complex": [
       41.2723,
       -110.9712
+    ],
+    "Birnam|Birnam Arts Centre": [
+      56.5583,
+      -3.5776
     ]
   },
   "relatedActs": {

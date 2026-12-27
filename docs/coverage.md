@@ -29,7 +29,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Claire Hastings | 1 | 4 | 1 | 3 | 2 | 7 | 2027-03-05 | 2026-12-21 | [monitor](https://www.clairehastings.com/tour) · [History](https://www.songkick.com/artists/8364218-claire-hastings/gigography) · [Diary](https://www.songkick.com/artists/8364218-claire-hastings/calendar) |
 | Copper Dogs | 0 | 0 | 0 | 1 | 2 | 1 | 2027-06-25 | 2026-12-26 | [monitor](https://linktr.ee/CopperDogs) |
 | Croft No. Five | 0 | 0 | 3 | 0 | 0 | 0 | — | 2026-12-21 | [manual](https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/) |
-| Dallahan | 17 | 57 | 15 | 4 | 13 | 28 | 2027-01-14 | 2026-12-21 | [monitor](https://www.dallahanmusic.com/tour-dates) · [History](https://www.songkick.com/artists/8489988-dallahan/gigography) · [Diary](https://www.songkick.com/artists/8489988-dallahan/calendar) |
+| Dallahan | 17 | 57 | 15 | 4 | 13 | 29 | 2027-01-14 | 2026-12-21 | [monitor](https://www.dallahanmusic.com/tour-dates) · [History](https://www.songkick.com/artists/8489988-dallahan/gigography) · [Diary](https://www.songkick.com/artists/8489988-dallahan/calendar) |
 | De Dannan | 0 | 4 | 4 | 5 | 3 | 2 | 2027-03-12 | 2026-12-26 | [monitor](https://frankiegavin-dedannan.irish/index.php/gigs/) · [History](https://www.songkick.com/artists/41524-de-dannan/gigography) · [Diary](https://www.songkick.com/artists/41524-de-dannan/calendar) |
 | DLÙ | 0 | 3 | 7 | 1 | 7 | 10 | 2027-02-26 | 2026-12-21 | [dlu](https://www.dluband.com/tour) · [History](https://www.songkick.com/artists/9861014-dlu/gigography) · [Diary](https://www.songkick.com/artists/9861014-dlu/calendar) |
 | Dougie MacLean | 1 | 2 | 2 | 1 | 7 | 1 | 2027-07-14 | 2026-12-21 | [manual](https://dougiemaclean.com/index.php/tour-dates) · [History](https://www.songkick.com/artists/69118-dougie-maclean/gigography) · [Diary](https://www.songkick.com/artists/69118-dougie-maclean/calendar) |
@@ -45,7 +45,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Hò-rò | 0 | 1 | 0 | 2 | 0 | 0 | — | 2026-12-21 | [monitor](https://www.musichoro.com/) |
 | Jamie Smith’s Mabon | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://www.worldmusic.co.uk/jamie_smiths_mabon) |
 | Julie Fowlis | 1 | 1 | 3 | 2 | 13 | 10 | 2026-12-30 | 2026-12-27 | [monitor](https://www.juliefowlis.com/tour-dates/) · [History](https://www.songkick.com/artists/237025-julie-fowlis/gigography) · [Diary](https://www.songkick.com/artists/237025-julie-fowlis/calendar) |
-| Kim Carnie | 0 | 1 | 8 | 7 | 4 | 3 | 2027-01-14 | 2026-12-21 | [monitor](https://www.kimcarnie.com/tour) · [History](https://www.songkick.com/artists/10311007-kim-carnie/gigography) · [Diary](https://www.songkick.com/artists/10311007-kim-carnie/calendar) |
+| Kim Carnie | 0 | 1 | 8 | 7 | 4 | 4 | 2027-01-14 | 2026-12-21 | [monitor](https://www.kimcarnie.com/tour) · [History](https://www.songkick.com/artists/10311007-kim-carnie/gigography) · [Diary](https://www.songkick.com/artists/10311007-kim-carnie/calendar) |
 | King Chiaullee | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://www.manxmusic.com/performers/manx-bands/king-chiaullee/) |
 | Kinnaris Q | 3 | 12 | 8 | 7 | 7 | 0 | — | 2026-12-21 | [monitor](https://www.kinnarisq.com/shows) · [History](https://www.songkick.com/artists/10377732-kinnaris-q/gigography) · [Diary](https://www.songkick.com/artists/10377732-kinnaris-q/calendar) |
 | KINTRA | 0 | 0 | 0 | 1 | 0 | 0 | — | 2026-12-21 | [manual](https://de.ra.co/dj/kintra/past-events) |
