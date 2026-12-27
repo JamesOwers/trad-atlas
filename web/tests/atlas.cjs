@@ -51,6 +51,9 @@ const assert = require('node:assert/strict');
           'Unexpected horizontal scroll at ' + width + ' on ' + p.url(),
         );
       await p.goto(base);
+      const plotTop = await p.locator('#field').evaluate((el) => el.getBoundingClientRect().top);
+      assert(plotTop < (width < 761 ? 510 : 350), 'Keep the plot visible on first load');
+      await fits();
       const searchAct = p.locator('#lookup');
       await searchAct.fill('no-such-act');
       assert.match(await p.locator('#lookupStatus').innerText(), /No matches/);
