@@ -1,0 +1,42 @@
+{
+  "id": "julie-fowlis",
+  "name": "Julie Fowlis",
+  "order": 69,
+  "editorial": {
+    "electronics": 12,
+    "vocals": 92,
+    "note": "Like Sian, Julie Fowlis puts Gaelic singing at the centre. Try Cuilidh for a single lead voice with bouzouki and fiddle, then listen for her whistle taking over on the tunes set."
+  },
+  "recording": "https://open.spotify.com/album/23gctlvyMoFmNfZxi5BX7B",
+  "origin": {
+    "regions": [
+      0
+    ],
+    "points": [
+      [
+        57.605,
+        -7.34
+      ]
+    ],
+    "label": "North Uist, Outer Hebrides · grew up here",
+    "source": "https://allianceartistmanagement.com/julie-fowlis/",
+    "conflict": null
+  },
+  "context": {
+    "search": "Cuilidh",
+    "label": "Artist biography",
+    "source": "https://www.juliefowlis.com/julie/"
+  },
+  "songkick": {
+    "slug": "237025-julie-fowlis",
+    "followers": 37787,
+    "checked": "2026-12-27"
+  },
+  "bandsintown": {
+    "slug": "38908-julie-fowlis",
+    "followers": "61.3K",
+    "checked": "2026-12-27"
+  },
+  "gigs2026": null,
+  "inactive": null
+}

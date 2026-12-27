@@ -1,0 +1,137 @@
+[
+  {
+    "id": "gig-37833144",
+    "venue": "Rosemary Street Presbyterian Church, Belfast, UK",
+    "start": "2019-06-14",
+    "end": "2019-06-14",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/37833144-julie-fowlis-at-rosemary-street-presbyterian-church"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39161574",
+    "venue": "Merkin Concert Hall, New York (NYC), NY, US",
+    "start": "2019-10-10",
+    "end": "2019-10-10",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39161574-julie-fowlis-at-merkin-concert-hall"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39148002",
+    "venue": "Sharon L. Morse Performing Arts Center, The Villages, FL, US",
+    "start": "2019-10-14",
+    "end": "2019-10-14",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39148002-julie-fowlis-at-sharon-l-morse-performing-arts-center"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39161600",
+    "venue": "Embry-riddle Aeronautical University, Daytona Beach, FL, US",
+    "start": "2019-10-15",
+    "end": "2019-10-15",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39161600-julie-fowlis-at-embryriddle-aeronautical-university"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39161604",
+    "venue": "Goodwood Museum & Gardens, Tallahassee, FL, US",
+    "start": "2019-10-16",
+    "end": "2019-10-16",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39161604-julie-fowlis-at-goodwood-museum-and-gardens"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39161605",
+    "venue": "Port Hawkesbury Civic Centre, Port Hawkesbury, NS, Canada",
+    "start": "2019-10-19",
+    "end": "2019-10-19",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39161605-julie-fowlis-at-port-hawkesbury-civic-centre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39161607",
+    "venue": "Stockbridge Theatre, Pinkerton Academy, Derry, NH, US",
+    "start": "2019-10-22",
+    "end": "2019-10-22",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39161607-julie-fowlis-at-stockbridge-theatre-pinkerton-academy"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39161616",
+    "venue": "Beaches Presbyterian Church, Toronto, ON, Canada",
+    "start": "2019-10-23",
+    "end": "2019-10-23",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39161616-julie-fowlis-at-beaches-presbyterian-church"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-39161620",
+    "venue": "America First Performing Arts Center, St. George, UT, US",
+    "start": "2019-10-25",
+    "end": "2019-10-25",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/39161620-julie-fowlis-at-america-first-performing-arts-center"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

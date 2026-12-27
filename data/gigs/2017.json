@@ -1,0 +1,47 @@
+[
+  {
+    "id": "gig-29546574",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2017-08-26",
+    "end": "2017-08-26",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/29546574-julie-fowlis-at-queens-hall"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-30702764",
+    "venue": "Turner Studio Theatre, Clark State Performing Arts Center, Springfield, OH, US",
+    "start": "2017-10-06",
+    "end": "2017-10-06",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/30702764-julie-fowlis-at-turner-studio-theatre-clark-state-performing-arts-center"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-29909194",
+    "venue": "Perth Concert Hall, Perth, UK",
+    "start": "2017-11-24",
+    "end": "2017-11-24",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/29909194-julie-fowlis-at-perth-concert-hall"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

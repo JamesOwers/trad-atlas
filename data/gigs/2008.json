@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gig-206932",
+    "venue": "O2 ABC Glasgow, Glasgow, UK",
+    "start": "2008-01-20",
+    "end": "2008-01-20",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/206932-julie-fowlis-at-o2-abc-glasgow"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-281557",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2008-04-07",
+    "end": "2008-04-07",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/281557-julie-fowlis-at-queens-hall"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-322021",
+    "venue": "Aros, Portree, UK",
+    "start": "2008-09-08",
+    "end": "2008-09-08",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/322021-julie-fowlis-at-aros"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-380759",
+    "venue": "Joe's Pub, Public Theater, Manhattan, NY, US",
+    "start": "2008-09-21",
+    "end": "2008-09-21",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/380759-julie-fowlis-at-joes-pub-public-theater"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-342806",
+    "venue": "Club Café, Pittsburgh, PA, US",
+    "start": "2008-09-30",
+    "end": "2008-09-30",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/342806-julie-fowlis-at-club-cafe"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-345220",
+    "venue": "The Ark, Ann Arbor, MI, US",
+    "start": "2008-10-01",
+    "end": "2008-10-01",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/345220-julie-fowlis-at-ark"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-323423",
+    "venue": "Union Chapel, London, UK",
+    "start": "2008-10-24",
+    "end": "2008-10-24",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/323423-julie-fowlis-at-union-chapel"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-337798",
+    "venue": "Brighton Komedia, Brighton, UK",
+    "start": "2008-10-27",
+    "end": "2008-10-27",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/337798-julie-fowlis-at-brighton-komedia"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]
