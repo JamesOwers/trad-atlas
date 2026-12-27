@@ -483,15 +483,12 @@
           ""
         ]
       ],
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "url": "https://flook.co.uk/tour/",
-      "review": [
-        "TimeoutError"
-      ],
+      "review": [],
       "held": [],
       "added": [],
-      "published": [],
-      "error": "TimeoutError"
+      "published": []
     },
     "10207875-an-dannsa-dub": {
       "mentions": [],
@@ -906,8 +903,8 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "46ad684f670ea5b4c1f4bbbb8c0e2714ae103d470143f642afae765e1d3a59ae",
-      "dates": 29,
+      "digest": "d1aa4fb31c1537ad2b3157f1bbbf58ca93b8eefb14d60b9085caa524ffd07023",
+      "dates": 23,
       "checked": "2026-12-27",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
@@ -958,6 +955,14 @@
       "held": [],
       "added": [],
       "published": []
+    },
+    "julie-fowlis": {
+      "mentions": [],
+      "digest": "54041e429bf8a5177bdeb61e5ba3ff0b6f662d3048599b8be607a15db154e043",
+      "dates": 27,
+      "checked": "2026-12-27",
+      "url": "https://www.juliefowlis.com/tour-dates/",
+      "review": []
     },
     "skye-live": {
       "mentions": [
@@ -1148,11 +1153,13 @@
     },
     "knockengorroch": {
       "mentions": [],
-      "digest": "4e1ce8253b72787217ebd07e3c258c8b3457fcc3269edff370363f618e91505f",
-      "dates": 36,
+      "digest": "e8a214051715bbd6a17531a23ded238b25363e4cb83fdc269c4f6bc88d5f789c",
+      "dates": 35,
       "checked": "2026-12-27",
       "url": "https://www.knockengorroch.org.uk/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "edinburgh-tradfest": {
       "mentions": [
@@ -1215,11 +1222,13 @@
     },
     "J2, Cambridge Junction, Cambridge": {
       "mentions": [],
-      "digest": "a371ccf34c84bb6f81a7e15f5d59c6bc712fb12c44737eb1c16c36edf388f7d9",
+      "digest": "89b2f10fd084aa3765625adf3cea19037a3a321fc7e28bf71ccfecdbd7a5686d",
       "dates": 7,
       "checked": "2026-12-27",
       "url": "https://www.junction.co.uk/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1231,11 +1240,13 @@
     },
     "The Crescent, York": {
       "mentions": [],
-      "digest": "feec3574ec8f3fffb8f8564a6bd5b4c1c3097fa8e2c758abdcc8167c1038a748",
-      "dates": 32,
+      "digest": "dbef92a54a76ed54d0606bf986fa9b304581470565c2c241919bca22728aa1aa",
+      "dates": 33,
       "checked": "2026-12-27",
       "url": "https://thecrescentyork.com/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Queen's Hall, Edinburgh": {
       "mentions": [
@@ -1312,8 +1323,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "aa6792fa978a1822f2bec12b38f5a83b1aaa7c85855d7647b8de66dc4d3b5412",
-      "dates": 21,
+      "digest": "605f0a4cdc3e63d91ea2694645a565b322804e015123060ad31e8aac9312740f",
+      "dates": 22,
       "checked": "2026-12-27",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1437,5 +1448,5 @@
     "checked": "2026-12-27",
     "events": []
   },
-  "musicbrainz_available": true
+  "musicbrainz_available": false
 }
