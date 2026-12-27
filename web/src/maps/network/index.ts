@@ -1,3 +1,4 @@
+import { carry, comparison, favourites } from '../../navigation';
 import { setupSuggestions } from '../../suggestions';
 import { activity } from '../../activity';
 import { bands, roots, musicianArchive, inactiveActs, regions, Entry } from '../../data';
@@ -39,7 +40,7 @@ const live = document.body.hasAttribute('data-stages');
   }
   function link(label: string, url: string) {
     const a = tag('a', label);
-    a.href = url;
+    a.href = carry(url);
     return a;
   }
   function button(label: string, fn: () => void) {
@@ -89,6 +90,8 @@ const live = document.body.hasAttribute('data-stages');
       (!family || (r.instruments.length ? r.instruments : ['']).some((i) => familyOf(i) === family))
     );
   }
+  const picks = favourites(new URLSearchParams(location.search));
+  let explicit = false;
   let focus = start,
     to = '',
     view = 'grow',
@@ -121,6 +124,7 @@ const live = document.body.hasAttribute('data-stages');
   if (!live) get('browse', 'button').onclick = () => browse(element('directory').hidden);
   function save(keepLayout = false) {
     const q = new URLSearchParams();
+    if (picks.size) q.set('favourites', [...picks].join(','));
     for (const k of filters) if (get(k, 'select').selectedIndex > 0) q.set(k, get(k, 'select').value);
     if (view === 'route') {
       if (to) q.set('to', to);
@@ -129,7 +133,7 @@ const live = document.body.hasAttribute('data-stages');
     if (view === 'whole') q.set('all', '1');
     if (opened.size !== 1 || !opened.has(focus)) q.set('open', [...opened].join(','));
     if (selected !== focus) q.set('pick', selected);
-    const clean = location.pathname + (q.size ? '?' + q : '') + '#' + focus;
+    const clean = location.pathname + (q.size ? '?' + q : '') + (explicit ? '#' + focus : '');
     if (clean !== location.pathname + location.search + location.hash) history.pushState(null, '', clean);
     element('missing').hidden = true;
     if (keepLayout) {
@@ -150,7 +154,8 @@ const live = document.body.hasAttribute('data-stages');
     }
     const id = location.hash.slice(1);
     element('missing').hidden = !id || names.has(id);
-    focus = names.has(id) ? id : start;
+    explicit = names.has(id);
+    focus = explicit ? id : start;
     selected = names.has(q.get('pick')!) ? q.get('pick')! : focus;
     to = names.has(q.get('to')!) ? q.get('to')! : '';
     view = to || q.has('path') ? 'route' : q.get('all') === '1' ? 'whole' : 'grow';
@@ -168,6 +173,7 @@ const live = document.body.hasAttribute('data-stages');
     browse(q.has('browse'));
   }
   function explore(id: string) {
+    explicit = true;
     focus = selected = id;
     opened = new Set([id]);
     undo = [];
@@ -210,6 +216,7 @@ const live = document.body.hasAttribute('data-stages');
         animate = true;
       }
     }
+    if (id === focus) explicit = true;
     selected = id;
     save(!animate);
   }
@@ -391,6 +398,19 @@ const live = document.body.hasAttribute('data-stages');
     return count ? 'Expand +' + count : '';
   }
   function cards() {
+    // Cards also update when a leaf is inspected without redrawing the graph.
+    const id = explicit || selected !== focus ? selected : '';
+    const act = mapped.has(id) ? id : '';
+    const festival = live && Object.hasOwn(festivals, id) ? id : '';
+    if (live) get('networkLink', 'a').href = carry('network.html' + (act ? '#' + act : ''), picks);
+    else get('stagesLink', 'a').href = carry(stageNames.has(id) ? profileUrl(id) : 'stages.html', picks);
+    get('sound', 'a').href = carry(act && !excluded.includes(act) ? './#' + act : './', picks);
+    get('geo', 'a').href = carry(
+      festival ? 'map.html?festival=' + festival : act ? 'map.html?acts=' + act + '&fit=1' : 'map.html',
+      picks,
+    );
+    get('festivalLink', 'a').href = comparison(picks, festival ? '' : id, festival);
+
     const list = element('cards');
     list.replaceChildren();
     get('selected', 'a').textContent = ids.includes(selected) ? labels.get(selected)! : '';
@@ -487,22 +507,6 @@ const live = document.body.hasAttribute('data-stages');
       );
     } else from.value = labels.get(focus)!;
     get('to', 'input').value = labels.get(to)! || '';
-    if (live) get('networkLink', 'a').href = mapped.has(focus) ? 'network.html#' + focus : 'network.html';
-    else get('stagesLink', 'a').href = stageNames.has(focus) ? profileUrl(focus) : 'stages.html';
-    get('sound', 'a').href = mapped.has(focus) && !excluded.includes(focus) ? './#' + focus : './';
-    const festivalFocus = live && Object.hasOwn(festivals, focus);
-    get('geo', 'a').href = festivalFocus
-      ? 'map.html?festival=' + focus
-      : mapped.has(focus)
-        ? 'map.html?acts=' + focus + '&fit=1'
-        : 'map.html';
-    get('festivalLink', 'a').href =
-      'festivals.html' +
-      (festivalFocus
-        ? '?festival=' + focus
-        : mapped.has(focus) && !excluded.includes(focus)
-          ? '?favourites=' + focus
-          : '');
     element('heading').textContent = whole
       ? 'Whole network'
       : labels.get(focus)! + (to ? ' → ' + labels.get(to)! : '');

@@ -6,7 +6,8 @@ import { element, get, node } from './dom';
 import { onDayChange } from './dates';
 import { picker } from './festival-picker';
 import type { Bill } from './generated/catalogue';
-import { destination, favourites, isFestival, label, recommend, type Match } from './recommend';
+import { carry, destination, favourites, isFestival } from './navigation';
+import { label, recommend, type Match } from './recommend';
 import { shortDate } from './shows';
 import { profileUrl } from './stages';
 
@@ -26,7 +27,7 @@ function evidence(acts: Map<string, Bill[]>) {
       const performed = performers(b).some((p) => p.act === id && p.status === 'performed');
       const li = node('li');
       li.append(
-        link(label(id), profileUrl(id)),
+        link(label(id), carry(profileUrl(id), picks)),
         ' · ' + b.start.slice(0, 4) + (performed ? ' · performed' : ' · billed'),
       );
       for (const url of b.sources) li.append(' · ', link(new URL(url).hostname.replace(/^www\./, ''), url));
@@ -66,7 +67,7 @@ function card(entry: Match, rank?: number) {
   const links = node('div');
   links.className = 'row';
   links.append(link(upcoming.length ? 'Show on map →' : 'Map previous location →', mapUrl(id)));
-  if (n) links.append(link('Festival history', profileUrl(id)));
+  if (n) links.append(link('Festival history', carry(profileUrl(id), picks)));
   el.append(links);
   return el;
 }
@@ -146,14 +147,13 @@ function render() {
   const page = destination('festivals.html', picks, selected?.id);
   history.replaceState(null, '', page + location.hash);
   for (const id of ['spotlight', 'ranked', 'announced', 'comparison']) element(id).replaceChildren();
-  const first = acts.find((id) => bands.some((b) => b.id === id) && picks.has(id));
-  get('sound', 'a').href = './' + (first ? '#' + first : '');
-  get('networkLink', 'a').href = 'network.html' + (first ? '#' + first : '');
-  get('stagesLink', 'a').href = selected
-    ? profileUrl(selected.id)
-    : first
-      ? profileUrl(first)
-      : 'stages.html';
+  // A list is not a choice of its first act.
+  const single = picks.size === 1 ? [...picks][0] : '';
+  const act = bands.some((b) => b.id === single) ? '#' + single : '';
+  get('sound', 'a').href = carry('./' + act, picks);
+  get('networkLink', 'a').href = carry('network.html' + act, picks);
+  const stage = selected?.id || single;
+  get('stagesLink', 'a').href = carry(stage ? profileUrl(stage) : 'stages.html', picks);
   get('geo', 'a').href = mapUrl(selected?.id);
   get('mapped', 'a').href = mapUrl();
   element('examples').hidden = !!picks.size;

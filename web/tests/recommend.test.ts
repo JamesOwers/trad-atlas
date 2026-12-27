@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest';
-import { recommend, favourites } from '../src/recommend';
+import { favourites } from '../src/navigation';
+import { recommend } from '../src/recommend';
 import type { Bill } from '../src/generated/catalogue';
 const day = '2026-12-23',
   talisk = '8564714-talisk',

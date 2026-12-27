@@ -1,3 +1,4 @@
+import { carry } from './navigation';
 import { listings, inactiveActs, position, Band, Row } from './data';
 import { node, get, element } from './dom';
 import { today, upcoming, addMonths, onDayChange } from './dates';
@@ -184,7 +185,7 @@ function renderDates() {
     if (position(r).point) {
       const mapLink = node('a', 'Map →');
       mapLink.className = 'sources-map';
-      mapLink.href = 'map.html?' + new URLSearchParams({ event: r[0] + '|' + r[2] + '|' + r[5] });
+      mapLink.href = carry('map.html?' + new URLSearchParams({ event: r[0] + '|' + r[2] + '|' + r[5] }));
       links.append(mapLink);
     }
     links.className = 'sources';

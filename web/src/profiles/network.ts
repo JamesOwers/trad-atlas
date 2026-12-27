@@ -1,3 +1,4 @@
+import { carry } from '../navigation';
 import { addMemberPhoto, addPortrait } from './portrait';
 import { excluded, profileUrl } from '../stages';
 import { bands, roots, portraits, musicianArchive, Entry } from '../data';
@@ -13,7 +14,7 @@ export function networkProfiles(select: (id: string) => void) {
 
   const link = (text: string, url: string) => {
     const a = node('a', text);
-    a.href = url;
+    a.href = carry(url);
     return a;
   };
   const fold = (s: string) =>

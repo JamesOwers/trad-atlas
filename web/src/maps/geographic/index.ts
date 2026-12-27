@@ -1,7 +1,8 @@
 import { addActPhoto } from '../../profiles/portrait';
 import { picker } from '../../festival-picker';
-import { destination, favourites, isFestival, label, recommend } from '../../recommend';
-import { festivalId, profileUrl, related } from '../../stages';
+import { carry, comparison, destination, favourites, isFestival } from '../../navigation';
+import { label, recommend } from '../../recommend';
+import { festivalId, profileUrl, related, excluded } from '../../stages';
 import { bands, roots, listings, inactiveActs, towns, position, Row, Point } from '../../data';
 import { node, get, element } from '../../dom';
 import {
@@ -48,7 +49,11 @@ const onlyMatches = get('onlyMatches', 'input');
 let matchNames = new Set<string>();
 let previousSite = '';
 const layerIds = ['gigs', 'festivals', 'homes'];
-const soundLink = (name: string) => './' + address(new URLSearchParams()) + '#' + bandByName.get(name)!.id;
+function soundLink(id: string) {
+  const act = bands.find((b) => b.id === id && !excluded.includes(id));
+  const regions = act && !included(act.name) ? '' : address(new URLSearchParams());
+  return carry('./' + regions + (act ? '#' + act.id : ''), picks);
+}
 const keyFor = (r: Row) => [r[0], r[2], r[5]].join('|');
 const list = element('results');
 const cleanPoint = (p: unknown): p is Point =>
@@ -243,8 +248,6 @@ function build() {
   const count = acts.size;
   get('picker', 'details').querySelector('summary')!.textContent = count ? count + ' selected' : 'All acts';
   element('range').hidden = get('period', 'select').value !== 'custom';
-  get('sound', 'a').href =
-    './' + address(new URLSearchParams()) + (acts.size === 1 ? '#' + [...acts][0] : '');
 }
 function sync() {
   const q = new URLSearchParams();
@@ -294,7 +297,9 @@ function artistCard(name: string) {
   const wrap = node('div'),
     sound = node('a', roots[name] ? 'Sound map →' : 'Shared stages →');
   sound.className = 'sound-link';
-  sound.href = roots[name] ? soundLink(name) : profileUrl(bandByName.get(name)!.id);
+  sound.href = roots[name]
+    ? soundLink(bandByName.get(name)!.id)
+    : carry(profileUrl(bandByName.get(name)!.id), picks);
   wrap.className = 'card' + (artist === name ? ' chosen' : '');
   if ((chosen && !chosen.names.includes(name)) || (artist && artist !== name)) wrap.classList.add('muted');
   const id = bandByName.get(name)!.id;
@@ -302,7 +307,7 @@ function artistCard(name: string) {
   wrap.append(artistLinks([name]), node('p', roots[name]?.[2] ?? 'Related act'), sound);
   if (roots[name]) {
     const stages = node('a', 'Shared stages →');
-    stages.href = profileUrl(bandByName.get(name)!.id);
+    stages.href = carry(profileUrl(id), picks);
     wrap.append(' · ', stages);
   }
   return wrap;
@@ -341,7 +346,7 @@ function card(g: Pin) {
     const id = g.type === 'festival' && festivalId(g.title);
     if (id) {
       const a = node('a', 'Festival history and previous performers →');
-      a.href = profileUrl(id);
+      a.href = carry(profileUrl(id), picks);
       const more = node('a', 'Find festivals →');
       more.href = destination('festivals.html', picks, id);
       wrap.append(a, node('br'), more);
@@ -589,21 +594,14 @@ function render() {
   get('close', 'button').hidden = !(chosen || artist || venue || previousSite);
   const focus = artist ? bandByName.get(artist)!.id : acts.size === 1 ? [...acts][0] : '';
   const festival = previousSite || (chosen?.type === 'festival' ? festivalId(chosen.title) : undefined);
-  get('festivalLink', 'a').href = destination(
-    'festivals.html',
-    picks.size ? picks : new Set(focus ? [focus] : []),
-    festival,
+  const mapped = bands.some((b) => b.id === focus) ? focus : '';
+  get('festivalLink', 'a').href = comparison(picks, focus, festival);
+  get('stagesLink', 'a').href = carry(
+    festival || focus ? profileUrl(festival || focus) : 'stages.html',
+    picks,
   );
-  get('stagesLink', 'a').href = focus ? profileUrl(focus) : festival ? profileUrl(festival) : 'stages.html';
-  if (related[focus]) {
-    get('sound', 'a').href = './' + address(new URLSearchParams());
-    get('networkLink', 'a').href = 'network.html';
-  } else {
-    get('networkLink', 'a').href = 'network.html' + (focus ? '#' + focus : '');
-    get('sound', 'a').href = artist
-      ? soundLink(artist)
-      : './' + address(new URLSearchParams()) + (acts.size === 1 ? '#' + [...acts][0] : '');
-  }
+  get('networkLink', 'a').href = carry('network.html' + (mapped ? '#' + mapped : ''), picks);
+  get('sound', 'a').href = soundLink(mapped);
   sync();
 }
 function reset() {
@@ -866,7 +864,7 @@ function setup() {
       revealFestival(requested);
     } else if (venue && !params.has('view')) {
       fit();
-    } else if (picks.size && !params.has('view')) {
+    } else if (picks.size && !params.has('view') && !params.has('fit')) {
       showMatches();
     } else if (params.has('fit')) {
       get('homes', 'input').checked = true;
