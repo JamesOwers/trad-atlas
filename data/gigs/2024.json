@@ -3361,6 +3361,21 @@
     }
   },
   {
+    "id": "gig-41695643",
+    "venue": "Kings Place, London, UK",
+    "start": "2024-05-31",
+    "end": "2024-05-31",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/41695643-julie-fowlis-at-kings-place"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-41705941",
     "venue": "Kelvingrove Bandstand and Amphitheatre, Glasgow, UK",
     "start": "2024-06-02",

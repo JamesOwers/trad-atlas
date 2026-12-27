@@ -3627,6 +3627,21 @@
     }
   },
   {
+    "id": "gig-40655560",
+    "venue": "Patchogue Theatre, Patchogue, NY, US",
+    "start": "2022-10-08",
+    "end": "2022-10-08",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/40655560-julie-fowlis-at-patchogue-theatre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-40513392",
     "venue": "The Fleece Inn, Bretforton, UK",
     "start": "2022-10-09",

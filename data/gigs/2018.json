@@ -1,0 +1,182 @@
+[
+  {
+    "id": "gig-31588914",
+    "venue": "Kings Place, London, UK",
+    "start": "2018-01-17",
+    "end": "2018-01-17",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/31588914-julie-fowlis-at-kings-place"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635409",
+    "venue": "Abbey Bar, Appalachian Brewing Company, Harrisburg, PA, US",
+    "start": "2018-09-30",
+    "end": "2018-09-30",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635409-julie-fowlis-at-abbey-bar-appalachian-brewing-company"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635449",
+    "venue": "Penn State - University Park, University Park, PA, US",
+    "start": "2018-10-02",
+    "end": "2018-10-02",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635449-julie-fowlis-at-penn-state-university-park"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635459",
+    "venue": "Queen's University, Kingston, ON, Canada",
+    "start": "2018-10-04",
+    "end": "2018-10-04",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635459-julie-fowlis-at-queens-university"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635469",
+    "venue": "National Gallery of Art, Washington, DC, US",
+    "start": "2018-10-07",
+    "end": "2018-10-07",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635469-julie-fowlis-at-national-gallery-of-art"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635474",
+    "venue": "Newberry Opera House, Newberry, SC, US",
+    "start": "2018-10-09",
+    "end": "2018-10-09",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635474-julie-fowlis-at-newberry-opera-house"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635504",
+    "venue": "Hodgson Concert Hall, University of Georgia Performing Arts Center, Athens, GA, US",
+    "start": "2018-10-10",
+    "end": "2018-10-10",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635504-julie-fowlis-at-hodgson-concert-hall-university-of-georgia-performing-arts-center"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635514",
+    "venue": "Townsend Center for the Performing Arts, Carrollton, GA, US",
+    "start": "2018-10-11",
+    "end": "2018-10-11",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635514-julie-fowlis-at-townsend-center-for-the-performing-arts"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635519",
+    "venue": "Mondavi Center, UC Davis (UCD), Davis, CA, US",
+    "start": "2018-10-13",
+    "end": "2018-10-13",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635519-julie-fowlis-at-mondavi-center-uc-davis"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635529",
+    "venue": "Green Music Center, Sonoma State University, Rohnert Park, CA, US",
+    "start": "2018-10-14",
+    "end": "2018-10-14",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635529-julie-fowlis-at-green-music-center-sonoma-state-university"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635534",
+    "venue": "Libby Gardner Hall, University of Utah, Salt Lake City, UT, US",
+    "start": "2018-10-16",
+    "end": "2018-10-16",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635534-julie-fowlis-at-libby-gardner-hall-university-of-utah"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-34635549",
+    "venue": "Festival Place, Sherwood Park, AB, Canada",
+    "start": "2018-10-18",
+    "end": "2018-10-18",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/34635549-julie-fowlis-at-festival-place"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

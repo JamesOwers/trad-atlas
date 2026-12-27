@@ -225,6 +225,22 @@
     }
   },
   {
+    "id": "gig-42927200",
+    "venue": "Montalvo Arts Center, Saratoga, CA, US",
+    "start": "2026-02-06",
+    "end": "2026-02-06",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/us-tour-dates-announced-for-february-2026/",
+      "https://www.songkick.com/concerts/42927200-julie-fowlis-at-montalvo-arts-center"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-42973819",
     "venue": "Full Moon & Attic Bar, Bristol, UK",
     "start": "2026-02-07",
@@ -255,6 +271,37 @@
     }
   },
   {
+    "id": "gig-2026-02-07-julie-fowlis",
+    "venue": "Barkley Theatre, Fallon, NV, US",
+    "start": "2026-02-07",
+    "end": "2026-02-07",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/us-tour-dates-announced-for-february-2026/"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-43008250",
+    "venue": "Grass Valley Center for the Arts, Grass Valley, CA, US",
+    "start": "2026-02-10",
+    "end": "2026-02-10",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/us-tour-dates-announced-for-february-2026/",
+      "https://www.songkick.com/concerts/43008250-julie-fowlis-at-grass-valley-center-for-the-arts"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-2026-02-12-related-rant",
     "venue": "Tolbooth, Stirling, UK",
     "start": "2026-02-12",
@@ -270,6 +317,21 @@
     }
   },
   {
+    "id": "gig-2026-02-12-julie-fowlis",
+    "venue": "PRAx, Oregon State University, Corvallis, OR, US",
+    "start": "2026-02-12",
+    "end": "2026-02-12",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/us-tour-dates-announced-for-february-2026/"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-42669390",
     "venue": "Teatro Albéniz, Gijón, Spain",
     "start": "2026-02-13",
@@ -281,6 +343,37 @@
     "sets": {
       "baiuca": {
         "act": "baiuca"
+      }
+    }
+  },
+  {
+    "id": "gig-42927376",
+    "venue": "Patricia Reser Center for the Arts, Beaverton, OR, US",
+    "start": "2026-02-13",
+    "end": "2026-02-13",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/us-tour-dates-announced-for-february-2026/",
+      "https://www.songkick.com/concerts/42927376-julie-fowlis-at-patricia-reser-center-for-the-arts"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-02-15-julie-fowlis",
+    "venue": "Warren Miller Performing Arts Center, Big Sky, MT, US",
+    "start": "2026-02-15",
+    "end": "2026-02-15",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/us-tour-dates-announced-for-february-2026/"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
       }
     }
   },
@@ -2617,6 +2710,26 @@
     }
   },
   {
+    "id": "gig-42898659",
+    "venue": "Eden Court Theatre, Inverness, UK",
+    "start": "2026-06-05",
+    "end": "2026-06-05",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/scottish-tour-2026/",
+      "https://www.songkick.com/concerts/42898659-julie-fowlis-at-eden-court-theatre",
+      "https://www.juliefowlis.com/uncategorized/special-guests-announced-for-2026-scottish-tour/"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      },
+      "related-sian": {
+        "act": "related-sian"
+      }
+    }
+  },
+  {
     "id": "gig-43213649",
     "venue": "Péniche Baruda, Paris, France",
     "start": "2026-06-06",
@@ -2647,6 +2760,22 @@
     }
   },
   {
+    "id": "gig-42898658",
+    "venue": "Albert Halls, Stirling, UK",
+    "start": "2026-06-06",
+    "end": "2026-06-06",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/scottish-tour-2026/",
+      "https://www.songkick.com/concerts/42898658-julie-fowlis-at-albert-halls"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-42980711",
     "venue": "The Greystones, Sheffield, UK",
     "start": "2026-06-07",
@@ -2658,6 +2787,22 @@
     "sets": {
       "8658699-gnoss": {
         "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42898661",
+    "venue": "Tivoli Theatre, Aberdeen, UK",
+    "start": "2026-06-09",
+    "end": "2026-06-09",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/scottish-tour-2026/",
+      "https://www.songkick.com/concerts/42898661-julie-fowlis-at-tivoli-theatre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
       }
     }
   },
@@ -2680,6 +2825,22 @@
     }
   },
   {
+    "id": "gig-42898657",
+    "venue": "Dundee Whitehall Theatre, Dundee, UK",
+    "start": "2026-06-11",
+    "end": "2026-06-11",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/scottish-tour-2026/",
+      "https://www.songkick.com/concerts/42898657-julie-fowlis-at-dundee-whitehall-theatre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-43120449",
     "venue": "Dalry Town Hall, Dalry, UK",
     "start": "2026-06-12",
@@ -2695,6 +2856,22 @@
     }
   },
   {
+    "id": "gig-42898861",
+    "venue": "Perth Theatre, Perth, UK",
+    "start": "2026-06-12",
+    "end": "2026-06-12",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/scottish-tour-2026/",
+      "https://www.songkick.com/concerts/42898861-julie-fowlis-at-perth-theatre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-43087450",
     "venue": "Stapleford Granary, Cambridge, UK",
     "start": "2026-06-13",
@@ -2706,6 +2883,22 @@
     "sets": {
       "8658699-gnoss": {
         "act": "8658699-gnoss"
+      }
+    }
+  },
+  {
+    "id": "gig-42898660",
+    "venue": "Queen's Hall, Edinburgh, UK",
+    "start": "2026-06-13",
+    "end": "2026-06-13",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/uncategorized/scottish-tour-2026/",
+      "https://www.songkick.com/concerts/42898660-julie-fowlis-at-queens-hall"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
       }
     }
   },
@@ -6242,6 +6435,30 @@
     "sets": {
       "the-outside-track": {
         "act": "the-outside-track"
+      }
+    }
+  },
+  {
+    "id": "gig-2026-12-12-hoolie",
+    "venue": "OVO Hydro, Glasgow, UK",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.juliefowlis.com/event/hoolie-in-the-hydro-local-hero/"
+    ],
+    "sets": {
+      "3705826-manran": {
+        "act": "3705826-manran"
+      },
+      "blazin-fiddles": {
+        "act": "blazin-fiddles"
+      },
+      "dougie-maclean": {
+        "act": "dougie-maclean"
+      },
+      "julie-fowlis": {
+        "act": "julie-fowlis"
       }
     }
   },

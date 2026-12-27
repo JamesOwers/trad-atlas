@@ -267,6 +267,10 @@
     "the-outside-track": {
       "spotify": null,
       "evidence": "https://www.theoutsidetrack.com/the-band"
+    },
+    "julie-fowlis": {
+      "spotify": "3IqWMVFksTbtL2EaFi5o8k",
+      "evidence": "https://www.juliefowlis.com/julie/"
     }
   },
   "tracks": [
@@ -4837,6 +4841,73 @@
           "act": "the-outside-track",
           "slot": "deeper",
           "note": "Compare this long traditional ballad with the instrumental reels on the same album."
+        }
+      ]
+    },
+    {
+      "id": "julie-fowlis-puirt-a-beul",
+      "title": "Puirt-a-beul Set: 'S Toigh Leam Fhìn Buntàta 's Ìm / Tha Fionnlagh Ag Innearadh / Hùg Oiridh Hiridh Hairidh",
+      "album": "Cuilidh",
+      "duration_ms": 218600,
+      "spotify": "317iCZ6Ukt6zkvmGb6e4zC",
+      "credits": [
+        {
+          "act": "julie-fowlis",
+          "spotify": "3IqWMVFksTbtL2EaFi5o8k"
+        }
+      ],
+      "checked": "2026-12-27",
+      "source": "https://mainlynorfolk.info/folk/records/juliefowlis.html#cuilidh",
+      "picks": [
+        {
+          "act": "julie-fowlis",
+          "slot": "start",
+          "note": "Start with mouth music. Listen for the way the syllables carry the dance rhythm across three tunes."
+        }
+      ]
+    },
+    {
+      "id": "julie-fowlis-hug-air-a-bhonaid-mhoir",
+      "title": "Hùg Air A' Bhonaid Mhòir",
+      "album": "Cuilidh",
+      "duration_ms": 177586,
+      "spotify": "6kFyrzyqjPCWrtgYat1evE",
+      "credits": [
+        {
+          "act": "julie-fowlis",
+          "spotify": "3IqWMVFksTbtL2EaFi5o8k"
+        }
+      ],
+      "checked": "2026-12-27",
+      "source": "https://mainlynorfolk.info/folk/records/juliefowlis.html#cuilidh",
+      "picks": [
+        {
+          "act": "julie-fowlis",
+          "slot": "favourite",
+          "note": "The opening song of Cuilidh brings Chris Thile’s mandolin and John McCusker’s fiddle together around the vocal.",
+          "evidence": "https://open.spotify.com/embed/artist/3IqWMVFksTbtL2EaFi5o8k"
+        }
+      ]
+    },
+    {
+      "id": "julie-fowlis-tunes-set",
+      "title": "Tunes Set: The Thatcher / Peter Byrne's / The Tripper's",
+      "album": "Cuilidh",
+      "duration_ms": 221453,
+      "spotify": "6C0R5bmxcfl64Ji7ghImLN",
+      "credits": [
+        {
+          "act": "julie-fowlis",
+          "spotify": "3IqWMVFksTbtL2EaFi5o8k"
+        }
+      ],
+      "checked": "2026-12-27",
+      "source": "https://mainlynorfolk.info/folk/records/juliefowlis.html#cuilidh",
+      "picks": [
+        {
+          "act": "julie-fowlis",
+          "slot": "deeper",
+          "note": "Follow Fowlis on whistle alongside Michael McGoldrick’s uilleann pipes in this three-tune set."
         }
       ]
     }

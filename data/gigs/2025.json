@@ -4545,6 +4545,21 @@
     }
   },
   {
+    "id": "gig-42557261",
+    "venue": "Fire Station, Sunderland, UK",
+    "start": "2025-10-28",
+    "end": "2025-10-28",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/42557261-julie-fowlis-at-fire-station"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-42499615",
     "venue": "Fire Station, Sunderland, UK",
     "start": "2025-10-29",
@@ -4586,6 +4601,21 @@
     "sets": {
       "9217859-tide-lines": {
         "act": "9217859-tide-lines"
+      }
+    }
+  },
+  {
+    "id": "gig-42459918",
+    "venue": "Cadogan Hall, London, UK",
+    "start": "2025-10-30",
+    "end": "2025-10-30",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/42459918-julie-fowlis-at-cadogan-hall"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
       }
     }
   },

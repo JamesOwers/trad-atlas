@@ -4631,5 +4631,194 @@
         ]
       }
     ]
+  },
+  {
+    "act": "julie-fowlis",
+    "type": "solo",
+    "scope": "Gaelic singer and solo artist",
+    "start": null,
+    "end": null,
+    "at": null,
+    "sources": [
+      "s141"
+    ],
+    "players": [
+      {
+        "person": "m-julie-fowlis",
+        "instruments": [
+          "vocals"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "julie-fowlis",
+    "type": "recording",
+    "scope": "Cuilidh · vocals on tracks 1–5 and 7–12, whistle on track 6",
+    "start": null,
+    "end": null,
+    "at": "2007",
+    "sources": [
+      "s142"
+    ],
+    "players": [
+      {
+        "person": "m-julie-fowlis",
+        "instruments": [
+          "vocals",
+          "whistle"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-eamon-doorley",
+        "instruments": [
+          "bouzouki",
+          "fiddle"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-ewen-vernal",
+        "instruments": [
+          "bass"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-james-mackintosh",
+        "instruments": [
+          "percussion"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-norrie-maciver",
+        "instruments": [
+          "backing-vocals"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-michael-mcgoldrick",
+        "instruments": [
+          "whistle",
+          "uilleann-pipes",
+          "flute"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-donald-shaw",
+        "instruments": [
+          "piano",
+          "accordion"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-ross-martin",
+        "instruments": [
+          "guitar"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "julie-fowlis",
+    "type": "recording",
+    "scope": "Uam · selected recording credits",
+    "start": null,
+    "end": null,
+    "at": "2009",
+    "sources": [
+      "s142"
+    ],
+    "players": [
+      {
+        "person": "m-duncan-chisholm",
+        "instruments": [
+          "fiddle"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-tony-byrne",
+        "instruments": [
+          "guitar"
+        ],
+        "roles": []
+      },
+      {
+        "person": "m-eamon-doorley",
+        "instruments": [
+          "bouzouki"
+        ],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "julie-fowlis",
+    "type": "live",
+    "scope": "Julie Fowlis & Friends · announced backing band at Celtic Connections",
+    "start": null,
+    "end": null,
+    "at": "2027-01-28",
+    "sources": [
+      "s143"
+    ],
+    "players": [
+      {
+        "person": "m-eamon-doorley",
+        "instruments": [],
+        "roles": []
+      },
+      {
+        "person": "m-duncan-chisholm",
+        "instruments": [],
+        "roles": []
+      },
+      {
+        "person": "m-tony-byrne",
+        "instruments": [],
+        "roles": []
+      }
+    ]
+  },
+  {
+    "act": "julie-fowlis",
+    "type": "guest",
+    "scope": "Julie Fowlis & Friends · announced guests at Celtic Connections",
+    "start": null,
+    "end": null,
+    "at": "2027-01-28",
+    "sources": [
+      "s143"
+    ],
+    "players": [
+      {
+        "person": "m-innes-white",
+        "instruments": [],
+        "roles": []
+      },
+      {
+        "person": "m-michael-mcgoldrick",
+        "instruments": [],
+        "roles": []
+      },
+      {
+        "person": "m-kris-drever",
+        "instruments": [],
+        "roles": []
+      },
+      {
+        "person": "m-donald-shaw",
+        "instruments": [],
+        "roles": []
+      }
+    ]
   }
 ]

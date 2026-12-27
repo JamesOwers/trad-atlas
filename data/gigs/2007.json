@@ -1,0 +1,17 @@
+[
+  {
+    "id": "gig-30451",
+    "venue": "Queen Elizabeth Hall, Southbank Centre, London, UK",
+    "start": "2007-11-09",
+    "end": "2007-11-09",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/30451-julie-fowlis-at-queen-elizabeth-hall-southbank-centre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

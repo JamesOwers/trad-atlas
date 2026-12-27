@@ -1,0 +1,17 @@
+[
+  {
+    "id": "gig-14594984",
+    "venue": "Nathan Manilow Theatre, Freedom Hall, Park Forest, IL, US",
+    "start": "2013-04-20",
+    "end": "2013-04-20",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/14594984-julie-fowlis-at-nathan-manilow-theatre-freedom-hall"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

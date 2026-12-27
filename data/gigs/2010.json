@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gig-4719216",
+    "venue": "The Alban Arena, St. Albans, UK",
+    "start": "2010-06-12",
+    "end": "2010-06-12",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/4719216-julie-fowlis-at-alban-arena"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-4995591",
+    "venue": "Union Chapel, London, UK",
+    "start": "2010-06-17",
+    "end": "2010-06-17",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/4995591-julie-fowlis-at-union-chapel"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

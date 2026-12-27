@@ -189,15 +189,16 @@
     "start": "2026-12-30",
     "end": null,
     "acts": [
+      "julie-fowlis",
       "duncan-chisholm"
     ],
     "town": "Edinburgh",
     "country": "Scotland",
     "venue": "McEwan Hall",
     "festival": "Edinburgh’s Hogmanay",
-    "notes": "18:00 · With Julie Fowlis",
+    "notes": "18:00 · Special guest Pippa Blundell",
     "source": "https://www.duncanchisholm.com/event/edinburghs-winter-festival-mcewan-hall-edinburgh-with-julie-fowlis/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/uncategorized/julie-fowlis-at-edinburghs-hogmanay/"
   },
   {
     "start": "2026-12-31",

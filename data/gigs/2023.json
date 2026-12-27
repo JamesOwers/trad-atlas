@@ -4855,6 +4855,21 @@
     }
   },
   {
+    "id": "gig-41350742",
+    "venue": "The Freight, Berkeley, CA, US",
+    "start": "2023-10-26",
+    "end": "2023-10-26",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/41350742-julie-fowlis-at-freight"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
     "id": "gig-40842144",
     "venue": "Kultur- & Kongresszentrum Luzern (KKL), Luzern, Switzerland",
     "start": "2023-10-27",
