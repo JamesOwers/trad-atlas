@@ -81,6 +81,60 @@ footer {
 .soundTools small {
   color: var(--quiet);
 }
+/* Keep discovery controls above the plot and the detailed key beside its lower axis. */
+.soundMap {
+  padding-top: clamp(12px, 1.5vw, 20px);
+}
+.soundMap h1 {
+  margin: 6px 0 10px;
+  font-size: clamp(26px, 4vw, 44px);
+  text-wrap: balance;
+}
+.soundMap .switch {
+  margin: 0 0 8px;
+}
+.soundFilters {
+  display: grid;
+  align-items: start;
+  gap: 4px 20px;
+}
+.soundFilters #lookupArea,
+.soundFilters .originFilter {
+  margin: 0;
+  min-width: 0;
+}
+.soundFilters + .soundTools {
+  margin: 6px 0 2px;
+}
+.soundAxes,
+#soundHelp {
+  font-size: 14px;
+  color: var(--quiet);
+}
+@media (min-width: 761px) {
+  .soundFilters {
+    grid-template-columns: 1fr 1fr;
+  }
+  .soundAxes {
+    margin-left: auto;
+  }
+}
+@media (max-width: 760px) {
+  .soundMap .switch {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .soundMap .switch > * {
+    overflow-wrap: anywhere;
+    grid-column: span 2;
+  }
+  .soundMap .switch > :nth-child(n + 4) {
+    grid-column: span 3;
+  }
+  .soundAxes {
+    width: 100%;
+    text-align: center;
+  }
+}
 #field {
   width: 100%;
   display: block;
