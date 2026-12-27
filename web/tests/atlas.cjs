@@ -51,6 +51,9 @@ const assert = require('node:assert/strict');
           'Unexpected horizontal scroll at ' + width + ' on ' + p.url(),
         );
       await p.goto(base);
+      const tabs = () =>
+        p.locator('.switch a').evaluateAll((links) => links.map((a) => a.getAttribute('href')));
+      assert.deepEqual(await tabs(), ['map.html', 'network.html', 'stages.html', 'festivals.html']);
       const plotTop = await p.locator('#field').evaluate((el) => el.getBoundingClientRect().top);
       assert(plotTop < (width < 761 ? 510 : 350), 'Keep the plot visible on first load');
       await fits();
@@ -360,6 +363,12 @@ const assert = require('node:assert/strict');
       assert.match(await p.locator('#birth').innerText(), /Glasgow/);
       assert.match(await p.locator('.cal a').first().getAttribute('href'), /calendar.google.com/);
       await p.locator('#toMap').click();
+      await p.waitForSelector('.pin');
+      assert.equal(new URL(p.url()).searchParams.get('acts'), '8564714-talisk');
+      await p.goBack();
+      await p.waitForSelector('#field [data-act]');
+      assert.equal(await p.locator('#artist').inputValue(), '8564714-talisk');
+      await p.goto(base + 'map.html');
       await p.waitForSelector('.pin');
       await checkControls();
       await p.locator('.originFilter summary').click();
@@ -1055,9 +1064,54 @@ const assert = require('node:assert/strict');
       await fits();
       await enter(p.getByRole('button', { name: 'Clear all' }));
       assert.equal(await p.locator('#ranked .festival').count(), 0);
+      // Inspecting a third act must leave the original comparison intact.
+      const pair = '8564714-talisk,9115129-imar';
+      await p.goto(base + 'festivals.html?favourites=' + pair);
+      await enter(p.locator('#sound'));
+      await p.waitForSelector('#field [data-act]');
+      assert.equal(new URL(p.url()).hash, '');
+      await p.locator('#artist').selectOption('blazin-fiddles');
+      const favouritesOf = async (selector) =>
+        new URL(await p.locator(selector).getAttribute('href'), base).searchParams.get('favourites');
+      assert.equal(await favouritesOf('#festivalLink'), pair);
+      assert.equal(await favouritesOf('#festivalAct'), pair + ',blazin-fiddles');
+      await enter(p.locator('#networkLink'));
+      await p.waitForSelector('#cards details');
+      assert.equal(new URL(p.url()).hash, '#blazin-fiddles');
+      assert.equal(await favouritesOf('#festivalLink'), pair);
+      await enter(p.locator('#stagesLink'));
+      await p.waitForURL('**/stages.html?**#blazin-fiddles');
+      await p.waitForSelector('#cards details');
+      assert.equal(new URL(p.url()).hash, '#blazin-fiddles');
+      await enter(p.locator('#geo'));
+      await p.waitForSelector('.pin');
+      assert.equal(new URL(p.url()).searchParams.get('acts'), 'blazin-fiddles');
+      assert.equal(await p.locator('#onlyMatches').isChecked(), false);
+      await enter(p.locator('#festivalLink'));
+      await p.waitForSelector('#picks .festival-picks button[aria-label]');
+      assert.equal(new URL(p.url()).searchParams.get('favourites'), pair);
+      await p.reload();
+      assert.equal(await p.locator('.festival-picks button[aria-label]').count(), 2);
+      for (const page of ['network.html', 'stages.html', 'network.html#m-adam-rhodes']) {
+        await p.goto(base + page);
+        await p.waitForSelector('#cards details');
+        assert(
+          (await tabs()).every((url) => !/[?#]/.test(url)),
+          page,
+        );
+      }
+      await p.goto(base + '?regions=&private=SECRET#8564714-talisk');
+      assert.equal(await p.locator('#toMap').getAttribute('href'), 'map.html?acts=8564714-talisk&fit=1');
+      await p.goto(base + 'map.html?regions=01&period=12m&centre=55,-3&radius=25&query=SECRET');
+      await p.waitForSelector('#picker summary');
+      assert.equal(await p.locator('#sound').getAttribute('href'), './?regions=01');
+      assert((await tabs()).every((url) => !/period|centre|radius|SECRET|view=/.test(url)));
       await p.goto(base + '#planxty');
       const shortcut = p.locator('#festivalAct');
-      assert.equal(await p.locator('#festivalLink').getAttribute('href'), 'festivals.html');
+      assert.equal(
+        await p.locator('#festivalLink').getAttribute('href'),
+        'festivals.html?favourites=planxty',
+      );
       await shortcut.click();
       await p.waitForSelector('.festival-picks button[aria-label]');
       assert.match(await p.locator('#count').innerText(), /No historical matches/);

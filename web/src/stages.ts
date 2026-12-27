@@ -1,3 +1,4 @@
+import { carry } from './navigation';
 import { addActPhoto } from './profiles/portrait';
 import { activity, performers } from './activity';
 import { data, pairs } from './generated/data';
@@ -67,7 +68,7 @@ export function stageGraph(opts: Options = {}, day = today()) {
 
 function link(label: string, url: string) {
   const a = node('a', label);
-  a.href = url;
+  a.href = carry(url);
   return a;
 }
 const actLink = (id: string) => link(stageNames.get(id)!, profileUrl(id));

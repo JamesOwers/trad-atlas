@@ -1,3 +1,4 @@
+import { carry } from '../navigation';
 import { addMemberPhoto } from './portrait';
 import { bands, musicianArchive, inactiveActs, Band } from '../data';
 import { Credit } from '../generated/catalogue';
@@ -53,7 +54,7 @@ export function createMemberPanel(restore: () => void) {
       const row = node('li'),
         name = node('a', people[player.person]);
       name.className = 'person-link';
-      name.href = 'network.html#' + player.person;
+      name.href = carry('network.html#' + player.person);
       const parts = [...player.instruments, ...player.roles].map(creditLabel);
       const identity = node('span');
       addMemberPhoto(identity, player.person, people[player.person]);

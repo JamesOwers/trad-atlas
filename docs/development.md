@@ -26,6 +26,23 @@ Keep defaults and configuration in one place. Pass inputs explicitly. Prefer a m
 
 Use small, deterministic doctests for examples that need no network, credentials or writes. In pytest explain the regression each test guards against. Test ordinary functions directly, then exercise the installed entry point for help, parsing, output formats and exit status. Test private and network operations with fixtures. Keep documentation examples safe to copy and describe side effects before commands that write data.
 
+## Switching views
+
+The tabs follow a chosen act, including one opened by a shared link. An example on a fresh page leaves the tabs neutral. A dash marks the current view.
+
+| From | Sound map | Geographic map | Musician network | Shared stages | Find festivals |
+| --- | --- | --- | --- | --- | --- |
+| Sound map | — | Fit act | Act | Act | Comparison |
+| Geographic map | Act | — | Act | Selected festival or act | Comparison and selected festival |
+| Musician network | Selected act | Fit selected act | — | Selected act | Comparison |
+| Shared stages | Selected act | Festival or act | Selected act | — | Comparison and selected festival |
+| Find festivals | Single act | Festival or matches | Single act | Festival or single favourite | — |
+
+- Act links use catalogue IDs. Unsupported destinations open without a selection. A musician alone, multiple favourites or multiple map filters do not imply one act. The networks use the selected card even when the graph stays anchored elsewhere.
+- Carry the full validated favourites list in links across views. Find festivals uses that list first and starts with the chosen eligible act only if the list is empty. An explicit profile action can add the act. Festival cards open the named edition or previous location with the list intact.
+- Profile links target their named act, musician, festival or event even on an example page. Standalone guide examples and mix links remain independent.
+- Only the two maps share the multi-region origin filter. Omit it if it hides the chosen act. Dates, viewport, location, search text and network controls stay local. Back uses the source page’s own URL. Build fresh destination URLs instead of copying query strings.
+
 ## Automation and review
 
 Keep Python tools in the locked development group. Run the local system hooks and the [full checks](operations.md#direct-commands) before review. Ruff checks annotations and Google docstrings. The type checker, generated contract checks and browser regressions cover different failure modes.

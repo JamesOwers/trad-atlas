@@ -1,4 +1,5 @@
-import { catalogue, isFestival, label } from './recommend';
+import { label } from './recommend';
+import { catalogue, isFestival } from './navigation';
 import { node } from './dom';
 import { setupSuggestions } from './suggestions';
 

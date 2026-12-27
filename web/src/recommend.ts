@@ -1,24 +1,9 @@
 import { performers } from './activity';
-import { bands } from './data';
-import { bills, decay, excluded, festivals, related, stageNames } from './stages';
+import { catalogue, isFestival } from './navigation';
+import { bills, decay, festivals, stageNames } from './stages';
 import type { Bill } from './generated/catalogue';
 import { today } from './dates';
 
-export const catalogue = new Map(
-  [...bands.map((b) => [b.id, b.name] as const), ...Object.entries(related), ...Object.entries(festivals)]
-    .filter(([id]) => !excluded.includes(id))
-    .sort((a, b) => a[1].localeCompare(b[1], 'en')),
-);
-export const isFestival = (id: string) => Object.hasOwn(festivals, id);
-export function favourites(query: URLSearchParams) {
-  return new Set((query.get('favourites') || '').split(',').filter((id) => catalogue.has(id)));
-}
-export function destination(page: string, picks: Set<string>, festival = '') {
-  const q = new URLSearchParams();
-  if (picks.size) q.set('favourites', [...picks].join(','));
-  if (isFestival(festival)) q.set('festival', festival);
-  return page + (q.size ? '?' + q : '');
-}
 export type Match = {
   id: string;
   past: Bill[];

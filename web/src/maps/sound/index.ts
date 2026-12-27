@@ -3,7 +3,7 @@ import { closest } from './selection';
 import { playlist } from './playlist';
 import { profiles } from '../../listening';
 import { showListening } from '../../profiles/listening';
-import { destination } from '../../recommend';
+import { carry, comparison, favourites } from '../../navigation';
 import { setupSuggestions } from '../../suggestions';
 import { addActPhoto } from '../../profiles/portrait';
 import { activity } from '../../activity';
@@ -60,6 +60,7 @@ function profileCounts(b: Band) {
 }
 function audienceChanged() {
   const q = new URLSearchParams();
+  if (picksForFestivals.size) q.set('favourites', [...picksForFestivals].join(','));
   if (!useBit()) q.set('size', measure.value);
   history.replaceState(history.state, '', location.pathname + address(q) + location.hash);
   profileCounts(selected);
@@ -80,20 +81,38 @@ for (const [target, source] of [
 const festivalLabel = node('span');
 const festivalAct = get('festivalAct', 'a');
 festivalAct.append(festivalLabel);
+const picksForFestivals = favourites(params);
+function links(b: Band, explicit: boolean) {
+  const q = new URLSearchParams({ acts: b.id, fit: '1' });
+  const geo = carry('map.html' + (included(b.name) ? address(q) : '?' + q), picksForFestivals);
+  get('artistMap', 'a').href = geo;
+  get('toMap', 'a').href = explicit
+    ? geo
+    : carry('map.html' + address(new URLSearchParams()), picksForFestivals);
+  const network = carry('network.html#' + b.id, picksForFestivals);
+  get('networkAct', 'a').href = network;
+  get('networkLink', 'a').href = explicit ? network : carry('network.html', picksForFestivals);
+  const stages = carry(profileUrl(b.id), picksForFestivals);
+  get('stagesAct', 'a').href = stages;
+  get('stagesLink', 'a').href = explicit ? stages : carry('stages.html', picksForFestivals);
+  get('festivalLink', 'a').href = comparison(picksForFestivals, explicit ? b.id : '');
+  festivalAct.href = comparison(new Set([...picksForFestivals, b.id]));
+  festivalLabel.textContent =
+    picksForFestivals.size && !picksForFestivals.has(b.id)
+      ? 'Add ' + b.name + ' to festival favourites →'
+      : picksForFestivals.size
+        ? 'View festival favourites →'
+        : 'Find festivals for ' + b.name + ' →';
+}
 function selectBand(b: Band) {
-  festivalAct.href = destination('festivals.html', new Set([b.id]));
-  festivalLabel.textContent = 'Find festivals for ' + b.name + ' →';
   selected = b;
   showListening(b.id);
   menu.value = b.id;
   get('profile-sources', 'details').open = false;
-  get('networkLink', 'a').href = get('networkAct', 'a').href = 'network.html#' + b.id;
   memberPanel.show(b);
   element('birthLabel').textContent = roots[b.name][2] + ' ↗';
   get('birth', 'a').href = roots[b.name][3];
   get('birth', 'a').target = '_blank';
-  get('artistMap', 'a').href = 'map.html?acts=' + b.id + '&fit=1';
-  get('toMap', 'a').href = 'map.html' + address(new URLSearchParams());
   near = closest(b, bands);
   const slot = element('sound-photo');
   slot.replaceChildren();
@@ -122,7 +141,6 @@ function selectBand(b: Band) {
   profileCounts(b);
   showArtist(b);
   element('stageSummary').replaceChildren(soundStages(b.id));
-  get('stagesLink', 'a').href = get('stagesAct', 'a').href = profileUrl(b.id);
   get('permalink', 'a').href = '#' + b.id;
   const row = element('near');
   row.textContent = 'Closest sounds';
@@ -137,17 +155,19 @@ function selectBand(b: Band) {
 function openBand(b: Band, source = 'sound') {
   if (b !== selected) window.atlasMetrics?.act(b.id, source);
   selectBand(b);
+  links(b, true);
   if (location.hash !== '#' + b.id) location.hash = b.id;
 }
 function restore() {
   if (location.hash.startsWith('#mix=')) {
     if (!selected) selectBand(bands[0]);
+    links(selected, false);
     builder.openShared();
     return;
   }
   const id = location.hash.slice(1);
   if (excluded.includes(id)) {
-    location.replace(profileUrl(id));
+    location.replace(carry(profileUrl(id), picksForFestivals));
     return;
   }
   const b = bands.find((a) => a.id === location.hash.slice(1)) || bands[0];
@@ -155,6 +175,7 @@ function restore() {
     selectBand(b);
     memberPanel.resume();
   }
+  links(b, id === b.id);
 }
 menu.onchange = () => openBand(bands.find((a) => a.id === menu.value)!);
 window.addEventListener('hashchange', restore);
@@ -391,8 +412,7 @@ function refreshSearch() {
 refreshSearch();
 originControls(() => {
   refreshSearch();
-  const q = address(new URLSearchParams());
-  get('toMap', 'a').href = 'map.html' + q;
+  links(selected, location.hash === '#' + selected.id);
   audienceChanged();
 }, bands);
 restore();
