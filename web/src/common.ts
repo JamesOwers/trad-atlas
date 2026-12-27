@@ -85,9 +85,10 @@ function zoneFor(city: string, country: string) {
       NSW: 'Australia/Sydney',
       ACT: 'Australia/Sydney',
     }[state];
+  if (country === 'USA' && ['MT', 'WY'].includes(state)) return 'America/Denver';
   if (country === 'USA')
     return (
-      { AK: 'America/Anchorage', HI: 'Pacific/Honolulu', MT: 'America/Denver' }[state] ||
+      { AK: 'America/Anchorage', HI: 'Pacific/Honolulu' }[state] ||
       (['OR', 'CA', 'WA'].includes(state)
         ? 'America/Los_Angeles'
         : ['IL', 'KS', 'IA', 'MN', 'MO', 'WI'].includes(state)

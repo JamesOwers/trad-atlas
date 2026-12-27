@@ -947,6 +947,10 @@
     "Moffat": [
       55.335,
       -3.442
+    ],
+    "Evanston, WY": [
+      41.27,
+      -110.96
     ]
   },
   "venues": {
@@ -1041,6 +1045,10 @@
     "Edinburgh|The Queen’s Hall": [
       55.94125,
       -3.18166
+    ],
+    "Evanston, WY|Roundhouse & Railyards Complex": [
+      41.2723,
+      -110.9712
     ]
   },
   "relatedActs": {
