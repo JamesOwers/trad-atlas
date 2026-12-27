@@ -1,0 +1,15 @@
+{
+  "id": "m-julie-fowlis",
+  "name": "Julie Fowlis",
+  "order": 270,
+  "facts": [
+    {
+      "order": 38,
+      "field": "origin",
+      "value": "North Uist, Outer Hebrides",
+      "sources": [
+        "s141"
+      ]
+    }
+  ]
+}

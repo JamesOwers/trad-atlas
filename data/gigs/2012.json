@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gig-14358129",
+    "venue": "Kulturzentrum Dieselstrasse, Esslingen, Germany",
+    "start": "2012-11-23",
+    "end": "2012-11-23",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/14358129-julie-fowlis-at-kulturzentrum-dieselstrasse"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-13057618",
+    "venue": "Kulturhaus Lüdenscheid, Lüdenscheid, Germany",
+    "start": "2012-11-24",
+    "end": "2012-11-24",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/13057618-julie-fowlis-at-kulturhaus-ludenscheid"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

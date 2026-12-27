@@ -802,12 +802,14 @@
     },
     {
       "id": "gathering-2024",
-      "venue": "Northern Meeting Park, Inverness",
+      "venue": "Bught Park, Inverness",
       "start": "2024-06-01",
       "end": "2024-06-01",
-      "checked": "2026-12-21",
+      "checked": "2026-12-27",
       "sources": [
-        "https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/?amp=1"
+        "https://igi.gs/2023/10/the-gathering-festival-2024-initial-announcement/?amp=1",
+        "https://www.songkick.com/concerts/41627740-skerryvore-at-bught-park",
+        "https://www.pressandjournal.co.uk/fp/news/inverness/6487287/gallery-gathering-inverness-bught-park-skerryvore/"
       ],
       "sets": {
         "related-sian": {
@@ -816,6 +818,14 @@
         },
         "8836504-trail-west": {
           "act": "8836504-trail-west",
+          "day": "2024-06-01"
+        },
+        "julie-fowlis": {
+          "act": "julie-fowlis",
+          "day": "2024-06-01"
+        },
+        "2322092-skerryvore": {
+          "act": "2322092-skerryvore",
           "day": "2024-06-01"
         }
       },
@@ -2063,6 +2073,83 @@
       ],
       "sets": {},
       "calendar": true
+    },
+    {
+      "id": "reeling-2024",
+      "venue": "Rouken Glen Park",
+      "start": "2024-06-08",
+      "end": "2024-06-09",
+      "checked": "2026-12-27",
+      "sources": [
+        "https://www.songkick.com/festivals/3519360-reeling/id/41531146-the-reeling-2024",
+        "https://clashfinder.com/s/tr24/"
+      ],
+      "sets": {
+        "dlu": {
+          "act": "dlu",
+          "day": "2024-06-08",
+          "stage": "Main Stage"
+        },
+        "10199692-project-smok": {
+          "act": "10199692-project-smok",
+          "day": "2024-06-08",
+          "stage": "Main Stage"
+        },
+        "siobhan-miller": {
+          "act": "siobhan-miller",
+          "day": "2024-06-08",
+          "stage": "Main Stage"
+        },
+        "10174995-mec-lir": {
+          "act": "10174995-mec-lir",
+          "day": "2024-06-08",
+          "stage": "Main Stage"
+        },
+        "10377732-kinnaris-q": {
+          "act": "10377732-kinnaris-q",
+          "day": "2024-06-08",
+          "stage": "Main Stage"
+        },
+        "5502348-elephant-sessions": {
+          "act": "5502348-elephant-sessions",
+          "day": "2024-06-08",
+          "stage": "Main Stage"
+        },
+        "3489411-niteworks": {
+          "act": "3489411-niteworks",
+          "day": "2024-06-08",
+          "stage": "Main Stage"
+        },
+        "fara": {
+          "act": "fara",
+          "day": "2024-06-09",
+          "stage": "Main Stage"
+        },
+        "related-croft-no-five": {
+          "act": "related-croft-no-five",
+          "day": "2024-06-09",
+          "stage": "Main Stage"
+        },
+        "9115129-imar": {
+          "act": "9115129-imar",
+          "day": "2024-06-09",
+          "stage": "Main Stage"
+        },
+        "julie-fowlis": {
+          "act": "julie-fowlis",
+          "day": "2024-06-09",
+          "stage": "Main Stage"
+        },
+        "3705826-manran": {
+          "act": "3705826-manran",
+          "day": "2024-06-09",
+          "stage": "Main Stage"
+        }
+      },
+      "festival": "reeling",
+      "stages": [
+        "Main Stage"
+      ]
     }
   ]
 }

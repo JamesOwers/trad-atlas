@@ -1,0 +1,17 @@
+[
+  {
+    "id": "gig-24270549",
+    "venue": "Abbey Bar, Appalachian Brewing Company, Harrisburg, PA, US",
+    "start": "2015-10-11",
+    "end": "2015-10-11",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/24270549-julie-fowlis-at-abbey-bar-appalachian-brewing-company"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

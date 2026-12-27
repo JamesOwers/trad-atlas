@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gig-27139369",
+    "venue": "Carolina Theatre, Durham, NC, US",
+    "start": "2016-10-06",
+    "end": "2016-10-06",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/27139369-julie-fowlis-at-carolina-theatre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  },
+  {
+    "id": "gig-27554119",
+    "venue": "American Theatre, Hampton, VA, US",
+    "start": "2016-10-08",
+    "end": "2016-10-08",
+    "checked": "2026-12-27",
+    "sources": [
+      "https://www.songkick.com/concerts/27554119-julie-fowlis-at-american-theatre"
+    ],
+    "sets": {
+      "julie-fowlis": {
+        "act": "julie-fowlis"
+      }
+    }
+  }
+]

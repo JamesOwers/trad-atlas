@@ -471,6 +471,13 @@
       "archive": "https://www.songkick.com/artists/813597-outside-track/gigography",
       "calendar": "https://www.songkick.com/artists/813597-outside-track/calendar",
       "daily": "magnetic"
+    },
+    "julie-fowlis": {
+      "reviewed": "2026-12-27",
+      "source": "https://www.juliefowlis.com/tour-dates/",
+      "archive": "https://www.songkick.com/artists/237025-julie-fowlis/gigography",
+      "calendar": "https://www.songkick.com/artists/237025-julie-fowlis/calendar",
+      "daily": "monitor"
     }
   },
   "festivals": {

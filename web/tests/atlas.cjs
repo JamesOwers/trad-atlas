@@ -97,7 +97,7 @@ const assert = require('node:assert/strict');
       });
       await p.goto(base);
       await fits();
-      assert.equal(await p.locator('#artist option').count(), 67);
+      assert.equal(await p.locator('#artist option').count(), 68);
       assert.equal(await p.locator('.home a svg[aria-hidden=true]').count(), 5);
       assert.match(await p.locator('#birth').innerText(), /Newcastle upon Tyne/);
       await fits();
@@ -156,7 +156,7 @@ const assert = require('node:assert/strict');
         assert.equal(await listening.getByText('Popularity source', { exact: false }).count(), 1);
         await fits();
       }
-      assert.equal(urls.size, 192);
+      assert.equal(urls.size, 195);
       await actMenu.selectOption('mal-harp');
       assert.match(await listening.innerText(), /Connadh/);
       await p.goto(base);
@@ -528,13 +528,13 @@ const assert = require('node:assert/strict');
         assert.equal(await response.text(), require('node:fs').readFileSync('../LICENSES/' + file, 'utf8'));
       }
       await fits();
-      assert.equal(await p.locator('#rootSources li').count(), 69);
-      assert.equal(await p.locator('#profiles li').count(), 46);
-      assert.equal(await p.locator('#bitProfiles li').count(), 57);
+      assert.equal(await p.locator('#rootSources li').count(), 70);
+      assert.equal(await p.locator('#profiles li').count(), 47);
+      assert.equal(await p.locator('#bitProfiles li').count(), 58);
       await p.locator('#credit-summary').focus();
       await p.keyboard.press('Enter');
       const choose = p.locator('#credit-picker');
-      assert.equal(await choose.locator('optgroup').first().locator('option').count(), 69);
+      assert.equal(await choose.locator('optgroup').first().locator('option').count(), 70);
       assert.equal(await choose.locator('optgroup').last().locator('option').count(), 4);
       await choose.selectOption('related-paul-godfray-and-ciaran-ryan');
       const duoCredits = await p.locator('#credit-evidence').innerText();
@@ -920,7 +920,7 @@ const assert = require('node:assert/strict');
       await p.locator('#whole').click();
       assert((await p.locator('#rows li').count()) > 240);
       await fits();
-      assert.equal(await p.locator('#cards details').count(), 336); // 68 mapped acts, 4 related acts and 264 people.
+      assert.equal(await p.locator('#cards details').count(), 340); // 69 mapped acts, 4 related acts and 267 people.
       await p.locator('#grow').click();
       await p.locator('#mode').selectOption('shared');
       await dot('9115129-imar').click();

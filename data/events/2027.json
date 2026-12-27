@@ -901,15 +901,17 @@
     "start": "2027-01-28",
     "end": null,
     "acts": [
-      "duncan-chisholm"
+      "julie-fowlis",
+      "duncan-chisholm",
+      "related-sian"
     ],
     "town": "Glasgow",
     "country": "Scotland",
     "venue": "City Halls",
     "festival": "Celtic Connections",
-    "notes": "19:30 · With Julie Fowlis",
+    "notes": "19:30 · Julie Fowlis & Friends",
     "source": "https://www.duncanchisholm.com/welcome/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/uncategorized/julie-fowlis-friends-at-celtic-connections-2027/"
   },
   {
     "start": "2027-01-28",
@@ -1069,15 +1071,16 @@
     "start": "2027-02-02",
     "end": null,
     "acts": [
+      "julie-fowlis",
       "duncan-chisholm"
     ],
     "town": "Kirkland, WA",
     "country": "USA",
     "venue": "Kirkland Performance Center",
     "festival": "",
-    "notes": "With Julie Fowlis",
+    "notes": "19:00",
     "source": "https://www.duncanchisholm.com/welcome/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/event/kirkland-wa/"
   },
   {
     "start": "2027-02-03",
@@ -1097,15 +1100,16 @@
     "start": "2027-02-03",
     "end": null,
     "acts": [
+      "julie-fowlis",
       "duncan-chisholm"
     ],
     "town": "Vashon, WA",
     "country": "USA",
     "venue": "Vashon Center for the Arts",
     "festival": "",
-    "notes": "With Julie Fowlis",
+    "notes": "19:30",
     "source": "https://www.duncanchisholm.com/welcome/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/event/vashon-island-wa-us-tour-2027/"
   },
   {
     "start": "2027-02-04",
@@ -1167,15 +1171,16 @@
     "start": "2027-02-05",
     "end": null,
     "acts": [
+      "julie-fowlis",
       "duncan-chisholm"
     ],
     "town": "Loveland, CO",
     "country": "USA",
     "venue": "Rialto Theatre",
     "festival": "",
-    "notes": "With Julie Fowlis",
+    "notes": "19:30",
     "source": "https://www.duncanchisholm.com/welcome/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/event/loveland-co-us-tour-2027/"
   },
   {
     "start": "2027-02-06",
@@ -1209,43 +1214,61 @@
     "start": "2027-02-06",
     "end": null,
     "acts": [
+      "julie-fowlis",
       "duncan-chisholm"
     ],
     "town": "Tabernash, CO",
     "country": "USA",
     "venue": "Grand Concert Series",
     "festival": "",
-    "notes": "With Julie Fowlis",
+    "notes": "19:00",
     "source": "https://www.duncanchisholm.com/welcome/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/event/tabernash-co-us-tour-2027/"
   },
   {
     "start": "2027-02-07",
     "end": null,
     "acts": [
+      "julie-fowlis",
       "duncan-chisholm"
     ],
     "town": "Colorado Springs, CO",
     "country": "USA",
     "venue": "University of Colorado",
     "festival": "",
-    "notes": "With Julie Fowlis",
+    "notes": "19:00",
     "source": "https://www.duncanchisholm.com/welcome/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/event/colorado-springs-co-us-tour-2027/"
   },
   {
     "start": "2027-02-09",
     "end": null,
     "acts": [
+      "julie-fowlis",
       "duncan-chisholm"
     ],
     "town": "St Paul, MN",
     "country": "USA",
     "venue": "Celtic Junction Arts Centre",
     "festival": "",
-    "notes": "With Julie Fowlis",
+    "notes": "19:30",
     "source": "https://www.duncanchisholm.com/welcome/",
-    "secondary": null
+    "secondary": "https://www.juliefowlis.com/event/st-paul-mn-us-tour-2027/"
+  },
+  {
+    "start": "2027-02-10",
+    "end": null,
+    "acts": [
+      "julie-fowlis",
+      "duncan-chisholm"
+    ],
+    "town": "Evanston, IL",
+    "country": "USA",
+    "venue": "Nichols Concert Hall",
+    "festival": "",
+    "notes": "19:00",
+    "source": "https://www.juliefowlis.com/event/evanson-il-us-tour-2027/",
+    "secondary": "https://www.duncanchisholm.com/event/nichols-concert-hall-evanston-il-usa-tour-2027-with-julie-fowlis/"
   },
   {
     "start": "2027-02-11",
@@ -1287,6 +1310,20 @@
     "festival": "",
     "notes": "",
     "source": "https://www.siobhanmiller.com/tour-dates",
+    "secondary": null
+  },
+  {
+    "start": "2027-02-11",
+    "end": null,
+    "acts": [
+      "julie-fowlis"
+    ],
+    "town": "St Louis, MO",
+    "country": "USA",
+    "venue": "Sheldon Concert Hall",
+    "festival": "",
+    "notes": "20:00",
+    "source": "https://www.juliefowlis.com/event/st-louis-mo-us-tour-2027/",
     "secondary": null
   },
   {
