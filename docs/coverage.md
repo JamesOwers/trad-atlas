@@ -52,7 +52,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | LUSA | 0 | 0 | 1 | 6 | 1 | 1 | 2027-05-06 | 2026-12-21 | [manual](https://www.bandsintown.com/a/15596880-lusa) |
 | MAL | 0 | 0 | 0 | 0 | 4 | 2 | 2027-01-14 | 2026-12-26 | [manual](https://www.celticconnections.com/event/1/mal-special-guests/) |
 | Martyn Bennett | 0 | 0 | 0 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://realworldrecords.com/artists/martyn-bennett/) |
-| Mec Lir | 8 | 2 | 2 | 4 | 5 | 1 | 2027-01-14 | 2026-12-21 | [structured](https://meclir.com/gigs/) · [History](https://www.songkick.com/artists/10174995-mec-lir/gigography) · [Diary](https://www.songkick.com/artists/10174995-mec-lir/calendar) |
+| Mec Lir | 8 | 2 | 2 | 4 | 5 | 2 | 2027-01-14 | 2026-12-21 | [structured](https://meclir.com/gigs/) · [History](https://www.songkick.com/artists/10174995-mec-lir/gigography) · [Diary](https://www.songkick.com/artists/10174995-mec-lir/calendar) |
 | Mànran | 5 | 7 | 4 | 14 | 7 | 12 | 2026-12-27 | 2026-12-21 | [manual](https://manran.co.uk/) · [History](https://www.songkick.com/artists/3705826-manran/gigography) · [Diary](https://www.songkick.com/artists/3705826-manran/calendar) |
 | Niteworks | 15 | 6 | 7 | 0 | 0 | History only | — | 2026-12-21 | [manual](https://www.niteworksband.com/) · [History](https://www.songkick.com/artists/3489411-niteworks/gigography) |
 | North Sea Gas | 4 | 1 | 7 | 3 | 5 | 1 | 2027-03-20 | 2026-12-21 | [monitor](https://www.northseagas.co.uk/?page_id=54) · [History](https://www.songkick.com/artists/341392-north-sea-gas/gigography) · [Diary](https://www.songkick.com/artists/341392-north-sea-gas/calendar) |
@@ -84,7 +84,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Trail West | 7 | 1 | 10 | 5 | 4 | 6 | 2027-01-14 | 2026-12-21 | [trail](https://tickets.trail-west.com/) · [History](https://www.songkick.com/artists/8836504-trail-west/gigography) · [Diary](https://www.songkick.com/artists/8836504-trail-west/calendar) |
 | Treacherous Orchestra | 0 | 1 | 0 | 0 | 0 | 0 | — | 2026-12-21 | [monitor](https://treacherousorchestra.co.uk/tour/) · [History](https://www.songkick.com/artists/2357832-treacherous-orchestra/gigography) · [Diary](https://www.songkick.com/artists/2357832-treacherous-orchestra/calendar) |
 | Valtos | 4 | 10 | 12 | 14 | 15 | 6 | 2026-12-27 | 2026-12-21 | [monitor](https://www.valtosband.co.uk/) · [History](https://www.songkick.com/artists/10180239-valtos/gigography) · [Diary](https://www.songkick.com/artists/10180239-valtos/calendar) |
-| Ímar | 5 | 23 | 24 | 5 | 8 | 15 | 2027-01-14 | 2026-12-23 | [structured](https://imarband.com/gigs/) · [History](https://www.songkick.com/artists/9115129-imar/gigography) · [Diary](https://www.songkick.com/artists/9115129-imar/calendar) |
+| Ímar | 5 | 23 | 24 | 5 | 8 | 16 | 2027-01-14 | 2026-12-23 | [structured](https://imarband.com/gigs/) · [History](https://www.songkick.com/artists/9115129-imar/gigography) · [Diary](https://www.songkick.com/artists/9115129-imar/calendar) |
 ## Festivals
 
 | Name | 2022 | 2023 | 2024 | 2025 | 2026 | Upcoming | Next start | Reviewed | Sources |

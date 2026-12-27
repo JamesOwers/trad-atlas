@@ -2172,6 +2172,20 @@
     "secondary": null
   },
   {
+    "start": "2027-03-19",
+    "end": "2027-03-20",
+    "acts": [
+      "9115129-imar"
+    ],
+    "town": "Evanston, WY",
+    "country": "USA",
+    "venue": "Roundhouse & Railyards Complex",
+    "festival": "Evanston Celtic Festival",
+    "notes": "Festival weekend · Ímar set time to be confirmed",
+    "source": "https://imarband.com/gigs/",
+    "secondary": "https://www.evanstoncelticfestival.com/artist-lineup"
+  },
+  {
     "start": "2027-03-20",
     "end": null,
     "acts": [
@@ -3757,6 +3771,20 @@
     "notes": "",
     "source": "https://heartlandfestival.co.uk/lineup/talisk/",
     "secondary": null
+  },
+  {
+    "start": "2027-06-26",
+    "end": null,
+    "acts": [
+      "10174995-mec-lir"
+    ],
+    "town": "Dungarvan",
+    "country": "Ireland",
+    "venue": "Minnies & Club Creation",
+    "festival": "TuneFest Dungarvan",
+    "notes": "22:00–01:00 · Club night with Mec Lir",
+    "source": "https://www.eventbrite.ie/e/mec-lir-the-bath-street-boys-damien-mullane-eugene-quinn-colm-keane-tickets-2004718837007",
+    "secondary": "https://meclir.com/gigs/"
   },
   {
     "start": "2027-07-04",
