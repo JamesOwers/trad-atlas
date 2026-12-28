@@ -955,6 +955,10 @@
     "Birnam": [
       56.5583,
       -3.5776
+    ],
+    "Mount Vernon, WA": [
+      48.42,
+      -122.33
     ]
   },
   "venues": {
@@ -1057,6 +1061,10 @@
     "Birnam|Birnam Arts Centre": [
       56.5583,
       -3.5776
+    ],
+    "Mount Vernon, WA|McIntyre Hall": [
+      48.43601,
+      -122.30881
     ]
   },
   "relatedActs": {

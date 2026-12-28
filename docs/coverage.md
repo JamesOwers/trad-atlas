@@ -85,7 +85,7 @@ Vulfpeck and The Fearless Flyers are outside this search. Inactive acts are mark
 | Trail West | 7 | 1 | 10 | 5 | 4 | 6 | 2027-01-14 | 2026-12-21 | [trail](https://tickets.trail-west.com/) · [History](https://www.songkick.com/artists/8836504-trail-west/gigography) · [Diary](https://www.songkick.com/artists/8836504-trail-west/calendar) |
 | Treacherous Orchestra | 0 | 1 | 0 | 0 | 0 | 0 | — | 2026-12-21 | [monitor](https://treacherousorchestra.co.uk/tour/) · [History](https://www.songkick.com/artists/2357832-treacherous-orchestra/gigography) · [Diary](https://www.songkick.com/artists/2357832-treacherous-orchestra/calendar) |
 | Valtos | 4 | 10 | 12 | 14 | 15 | 6 | 2026-12-27 | 2026-12-21 | [monitor](https://www.valtosband.co.uk/) · [History](https://www.songkick.com/artists/10180239-valtos/gigography) · [Diary](https://www.songkick.com/artists/10180239-valtos/calendar) |
-| Ímar | 5 | 23 | 25 | 5 | 8 | 16 | 2027-01-14 | 2026-12-23 | [structured](https://imarband.com/gigs/) · [History](https://www.songkick.com/artists/9115129-imar/gigography) · [Diary](https://www.songkick.com/artists/9115129-imar/calendar) |
+| Ímar | 5 | 23 | 25 | 5 | 8 | 17 | 2027-01-14 | 2026-12-23 | [structured](https://imarband.com/gigs/) · [History](https://www.songkick.com/artists/9115129-imar/gigography) · [Diary](https://www.songkick.com/artists/9115129-imar/calendar) |
 ## Festivals
 
 | Name | 2022 | 2023 | 2024 | 2025 | 2026 | Upcoming | Next start | Reviewed | Sources |
