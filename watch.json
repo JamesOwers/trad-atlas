@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sources": {
     "5502348-elephant-sessions": {
       "mentions": [],
       "digest": "9db077d8e222bd8ef5dfb78279e52c1659ac4349e73d59ef2a75ac552356f8d8",
       "dates": 2,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.elephantsessions.com/tour-dates",
       "review": []
     },
@@ -13,7 +13,7 @@
       "mentions": [],
       "digest": "7692f9b5a8133fc99b9b96100993b168232b640fa03511ae1867ae2cf8a068d0",
       "dates": 151,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://frankiegavin-dedannan.irish/index.php/gigs/",
       "review": []
     },
@@ -25,7 +25,7 @@
           ""
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.admiralfallow.com/shows",
       "review": [],
       "held": [],
@@ -36,7 +36,7 @@
       "mentions": [],
       "digest": "234caf0b1d57516b8820fa6870d9c976d701b656ee1231187ec94794ab6256f1",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.lau-music.co.uk/gigs",
       "review": []
     },
@@ -44,7 +44,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.talisk.co.uk/homeofficial-1",
       "review": []
     },
@@ -52,7 +52,7 @@
       "mentions": [],
       "digest": "e583bb65d3eb19d85b1555e258f0059ec2640b204c6ccb3dd641507ab6df8c2d",
       "dates": 9,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.valtosband.co.uk/",
       "review": []
     },
@@ -84,7 +84,7 @@
           ""
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://peatbogfaeries.com/",
       "review": [],
       "held": [],
@@ -101,7 +101,7 @@
       "mentions": [],
       "digest": "399701aa696dadba620b4fa48b376fcafbdb4114464cbfaa1d942a258223ff68",
       "dates": 3,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.rura.co.uk/",
       "review": []
     },
@@ -228,13 +228,11 @@
           "Austria"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://imarband.com/gigs/",
       "review": [],
       "held": [],
-      "added": [
-        "2027-03-12"
-      ],
+      "added": [],
       "published": [
         [
           "2027-03-04",
@@ -244,11 +242,6 @@
         [
           "2027-03-05",
           "Old Songs Voorheesville, NY",
-          "USA"
-        ],
-        [
-          "2027-03-12",
-          "McIntyre Hall Mount Vernon, WA",
           "USA"
         ],
         [
@@ -282,7 +275,7 @@
       "mentions": [],
       "digest": "359931d09864708fe120f88cdc4fad631feb7418e4d9235aa376d55c1e7ca260",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://projectsmok.com/live/",
       "review": []
     },
@@ -290,7 +283,7 @@
       "mentions": [],
       "digest": "4f2c91bb29363a2a9231b04311853e8f18e75650792f1d83e2a236686474bac6",
       "dates": 12,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.shooglenifty.com/home#live",
       "review": []
     },
@@ -298,7 +291,7 @@
       "mentions": [],
       "digest": "ff97f2ff010af8805185bf0025ba2c7933b39b9d06140bdbd9961dbe92ae3649",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.breabach.com/live-dates",
       "review": []
     },
@@ -306,7 +299,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://skerryvore.com/tour/",
       "review": []
     },
@@ -314,7 +307,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.theeastpointers.com/home#tour-dates",
       "review": []
     },
@@ -322,7 +315,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.theolllam.com/",
       "review": []
     },
@@ -330,7 +323,7 @@
       "mentions": [],
       "digest": "ff97f2ff010af8805185bf0025ba2c7933b39b9d06140bdbd9961dbe92ae3649",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.dallahanmusic.com/tour-dates",
       "review": []
     },
@@ -352,7 +345,7 @@
           "Scotland"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://tickets.trail-west.com/",
       "review": [],
       "held": [],
@@ -363,7 +356,7 @@
       "mentions": [],
       "digest": "ff97f2ff010af8805185bf0025ba2c7933b39b9d06140bdbd9961dbe92ae3649",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.tidelinesband.com/pages/shows",
       "review": []
     },
@@ -380,7 +373,7 @@
           "Ireland"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://meclir.com/gigs/",
       "review": [],
       "held": [],
@@ -495,7 +488,7 @@
           ""
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://flook.co.uk/tour/",
       "review": [],
       "held": [],
@@ -506,7 +499,7 @@
       "mentions": [],
       "digest": "a3f779f90a138e366584fd6d447d4ca7aa958effe367bb4c6fc3c8f649740caa",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.andannsadub.com/",
       "review": []
     },
@@ -514,7 +507,7 @@
       "mentions": [],
       "digest": "ec58000a8aac1bfc12e25a6e86800df844a3f06d75aa16a7a10d0e5b95dec533",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.kinnarisq.com/shows",
       "review": []
     },
@@ -522,7 +515,7 @@
       "mentions": [],
       "digest": "281f7c36b57fdace5377cbe4bbaa66764c66585dd81bea71ee66e57f1594d178",
       "dates": 2,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.facethewest.co.uk/",
       "review": []
     },
@@ -530,7 +523,7 @@
       "mentions": [],
       "digest": "f8f2c075505b9f06e60f3ea8204a2aaca2412c1cf4dca2850db4eaf6314b35b9",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://arfolk.bzh/artistes/fleuves/",
       "review": []
     },
@@ -538,7 +531,7 @@
       "mentions": [],
       "digest": "4c52853921a2d7c8d80c29c5ea9f76dcf8b4017c01fc86bd59fdf0683d72e2eb",
       "dates": 2,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.plantec.fr/",
       "review": []
     },
@@ -546,7 +539,7 @@
       "mentions": [],
       "digest": "77faedd06bf1a404f7249d1a48477632b36b25da897281abf149b14758254fae",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.baiucamusic.com/tour",
       "review": []
     },
@@ -628,7 +621,7 @@
           "Germany"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://skipinnish.com/live",
       "review": [],
       "held": [],
@@ -639,7 +632,7 @@
       "mentions": [],
       "digest": "d6d55472da8f5412446021f48e0d9bd93ac271770258cfbdc5e2a55040a7dbc5",
       "dates": 4,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.northseagas.co.uk/?page_id=54",
       "review": []
     },
@@ -647,7 +640,7 @@
       "mentions": [],
       "digest": "234caf0b1d57516b8820fa6870d9c976d701b656ee1231187ec94794ab6256f1",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.musichoro.com/",
       "review": []
     },
@@ -655,7 +648,7 @@
       "mentions": [],
       "digest": "359931d09864708fe120f88cdc4fad631feb7418e4d9235aa376d55c1e7ca260",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://blazinfiddles.com/gigs/",
       "review": []
     },
@@ -663,7 +656,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.daimh.net/live",
       "review": []
     },
@@ -671,7 +664,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.shunyamusic.com/live-1",
       "review": []
     },
@@ -679,7 +672,7 @@
       "mentions": [],
       "digest": "c7a1ed07d8fa3f5e978583f6efd66cdf1e7ef8064618b29810a1b36864bcc161",
       "dates": 6,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.bethmalcolm.com/live-dates/",
       "review": []
     },
@@ -687,7 +680,7 @@
       "mentions": [],
       "digest": "19ac3ddc6e5c64f444b2e268ff9f46f8c3c930cb18649a5569cb11e2f8adb476",
       "dates": 34,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.djrost.com/",
       "review": []
     },
@@ -724,7 +717,7 @@
           "Australia"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.dluband.com/tour",
       "review": [],
       "held": [],
@@ -735,7 +728,7 @@
       "mentions": [],
       "digest": "e0ea95cfd627ba0f366667f60975d1b192bafb441a62397a3149be87a05882d5",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.clairehastings.com/tour",
       "review": []
     },
@@ -767,7 +760,7 @@
           "United Kingdom"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.siobhanmiller.com/tour-dates",
       "review": [],
       "held": [],
@@ -778,7 +771,7 @@
       "mentions": [],
       "digest": "ff97f2ff010af8805185bf0025ba2c7933b39b9d06140bdbd9961dbe92ae3649",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://faramusic.co.uk/gigs/",
       "review": []
     },
@@ -790,7 +783,7 @@
           "UK"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://sessiona9.scot/gigs",
       "review": [],
       "held": [],
@@ -801,7 +794,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://sianmusic.com/tour",
       "review": []
     },
@@ -809,7 +802,7 @@
       "mentions": [],
       "digest": "a683096011db3975a1e401e33b0047d1f2677a11efe85ef12806f016ae039795",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://treacherousorchestra.co.uk/tour/",
       "review": []
     },
@@ -817,7 +810,7 @@
       "mentions": [],
       "digest": "ff97f2ff010af8805185bf0025ba2c7933b39b9d06140bdbd9961dbe92ae3649",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.rantfiddles.com/live-dates",
       "review": []
     },
@@ -874,7 +867,7 @@
           ""
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://duncanchisholm.com/events/",
       "review": [],
       "held": [],
@@ -885,7 +878,7 @@
       "mentions": [],
       "digest": "89af7e83bc40f1e9c3b952417f2b53889b25a1fe831bd9ced00a5bad471179af",
       "dates": 6,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://linktr.ee/CopperDogs",
       "review": []
     },
@@ -893,7 +886,7 @@
       "mentions": [],
       "digest": "67517d3f8a7ef4261a1b17ead38d1dd8966b39db4e4ec3cbbb25ca3c6c003b70",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.heisk.co.uk/",
       "review": []
     },
@@ -901,7 +894,7 @@
       "mentions": [],
       "digest": "5c8aa08f8687106a0c69efa2270aa98ad91319f77a080fc947286ebd05030b3f",
       "dates": 22,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.belugalagoon.com/",
       "review": []
     },
@@ -909,15 +902,15 @@
       "mentions": [],
       "digest": "359931d09864708fe120f88cdc4fad631feb7418e4d9235aa376d55c1e7ca260",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.kimcarnie.com/tour",
       "review": []
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "d1aa4fb31c1537ad2b3157f1bbbf58ca93b8eefb14d60b9085caa524ffd07023",
-      "dates": 23,
-      "checked": "2026-12-27",
+      "digest": "20f93d323c551a4b22f9efa20d1463f92808029839d43d955628d817a44722a3",
+      "dates": 28,
+      "checked": "2026-12-28",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
         "programme changed"
@@ -961,7 +954,7 @@
           "Germany"
         ]
       ],
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/",
       "review": [],
       "held": [],
@@ -972,7 +965,7 @@
       "mentions": [],
       "digest": "54041e429bf8a5177bdeb61e5ba3ff0b6f662d3048599b8be607a15db154e043",
       "dates": 27,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.juliefowlis.com/tour-dates/",
       "review": []
     },
@@ -991,7 +984,7 @@
       ],
       "digest": "056433c5874d1d2d7af4d5a43901f934f7b9da85ab56ff966a5167670c464786",
       "dates": 5,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.skyelive.co.uk/lineup",
       "review": []
     },
@@ -1001,7 +994,7 @@
       ],
       "digest": "09afc6a357998c88eb72385adace3d9b26aa7ab8c5d80406012e329f4aba4e3d",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.hebceltfest.com/",
       "review": []
     },
@@ -1017,7 +1010,7 @@
       ],
       "digest": "2611a3263351895df6d86fe4d7ee7b79ead1ad09fe613e822913806e8ac6aa01",
       "dates": 1,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://tireemusicfestival.co.uk/lineup/",
       "review": []
     },
@@ -1025,7 +1018,7 @@
       "mentions": [],
       "digest": "66c4f8af5f7a2bd9b6936cb50239b5847f0560329aeed69390d5ab98ded5f359",
       "dates": 3,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://thegatheringscotland.com/",
       "review": []
     },
@@ -1039,7 +1032,7 @@
       ],
       "digest": "06a5c2975612cf369e4efc2dcce9d8dc99344954ddbf7a9c87976541716291ca",
       "dates": 42,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.celticconnections.com/",
       "review": []
     },
@@ -1047,7 +1040,7 @@
       "mentions": [],
       "digest": "360fb9af8c8ea194bd291c2a54c5ee13f601897981b30307e9004632d2ed2db1",
       "dates": 9,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://fynefest.com/",
       "review": []
     },
@@ -1059,7 +1052,7 @@
       ],
       "digest": "ea8fafed8ccce334036d78a3b75dd93ebfaec204265111e252c6280191e9d0db",
       "dates": 44,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://stonehavenfolkfestival.co.uk/",
       "review": []
     },
@@ -1069,7 +1062,7 @@
       ],
       "digest": "c61f0e1cd1499d1b68e209bd43c051bb6e94a190189c48deb2e364a6c7c4b616",
       "dates": 31,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://tartanheartfestival.com/",
       "review": []
     },
@@ -1082,17 +1075,19 @@
         "siobhan-miller",
         "beluga-lagoon"
       ],
-      "digest": "09b6f7a710201454e6d88b458bd720b2cab5194d56829bfcca5326089ad2a8ec",
-      "dates": 44,
-      "checked": "2026-12-27",
+      "digest": "c2cd28d25c4070fa6948111aa91617a7eec5de59f886d79aebd00f66ae21f33a",
+      "dates": 42,
+      "checked": "2026-12-28",
       "url": "https://www.yourstirling.com/whats-on/all-events/11843/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "shetland": {
       "mentions": [],
       "digest": "777ffee3198d73d94f8a9ce71c961300a34e083d782f3aef50deac8b16da5cb6",
       "dates": 26,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.shetlandfolkfestival.com/",
       "review": []
     },
@@ -1100,7 +1095,7 @@
       "mentions": [],
       "digest": "728c6f07a660681162d986fd3808034eee4b808135b528e6745b874db946fa9b",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://heartlandfestival.co.uk/",
       "review": []
     },
@@ -1111,7 +1106,7 @@
       ],
       "digest": "bfa075316c37fb46c60c65607414b23670749e4500705546018933b76d2b1ca7",
       "dates": 4,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.smmrsessions.com/locations/edinburgh/heather-on-the-hill",
       "review": []
     },
@@ -1119,7 +1114,7 @@
       "mentions": [],
       "digest": "f5ce688bbd7c20c7d4e58767788b8438c9d9d05e684a7573ce6e04f275618296",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.folkbytheoak.com/artists/",
       "review": []
     },
@@ -1127,7 +1122,7 @@
       "mentions": [],
       "digest": "4db71f899b2f9e66ac350a59a1529822a5e88bb211960efa4279bec129df4ff7",
       "dates": 13,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://cobargofolkfestival.com/",
       "review": []
     },
@@ -1138,7 +1133,7 @@
       ],
       "digest": "5bd8b19331c55ce71956dde9c766a2ee21c1cb0cbbac80401ea04288d2445180",
       "dates": 23,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.bmff.org.au/",
       "review": []
     },
@@ -1149,7 +1144,7 @@
       ],
       "digest": "60cf71b49448bd2f0d000324c2904ea07092c523bb1735b43cd624a8889cb970",
       "dates": 0,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://portfairyfolkfestival.com/",
       "review": []
     },
@@ -1159,7 +1154,7 @@
       ],
       "digest": "2b66f6ba54091808b1ecc347bb1ffbfcad7a241058ddd7d04b3bbc1f9e08a10a",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://tickets.trail-west.com/",
       "review": []
     },
@@ -1167,7 +1162,7 @@
       "mentions": [],
       "digest": "e8a214051715bbd6a17531a23ded238b25363e4cb83fdc269c4f6bc88d5f789c",
       "dates": 35,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.knockengorroch.org.uk/",
       "review": []
     },
@@ -1177,7 +1172,7 @@
       ],
       "digest": "bf211bf2a492c884d6c5d14a4a8a5ab56c65cef0e5258749d4d39d8391537e3a",
       "dates": 79,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://edinburghtradfest.com/",
       "review": []
     },
@@ -1194,7 +1189,7 @@
       ],
       "digest": "1b87830847f010e5ed182172ad6368609937744e08dfb3eecf8d1a695ecb8058",
       "dates": 168,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://edenfestival.co.uk/",
       "review": []
     },
@@ -1202,7 +1197,7 @@
       "mentions": [],
       "digest": "91b5b277ffd9fa13150c7de8527a39e00bb3d483460a30e3755f519c851c6306",
       "dates": 18,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://pipinglive.co.uk/",
       "review": []
     },
@@ -1210,7 +1205,7 @@
       "mentions": [],
       "digest": "27783e8ae3685ca16ca8a0448e747598733bd770b85835e0d109285959f5b1d0",
       "dates": 66,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://ceolcholasa.co.uk/",
       "review": []
     },
@@ -1218,7 +1213,7 @@
       "mentions": [],
       "digest": "0959d65c1f8e8180bcf42e0a93bbee08488b4c9de0a375fde71aebcd40e40ce8",
       "dates": 8,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.breweryarts.co.uk/",
       "review": []
     },
@@ -1226,15 +1221,15 @@
       "mentions": [],
       "digest": "9542ff027fad2420e60a58af917788235d3df3ded2e082c53528647ec6253732",
       "dates": 3,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.mygreystones.co.uk/events/",
       "review": []
     },
     "J2, Cambridge Junction, Cambridge": {
       "mentions": [],
-      "digest": "a371ccf34c84bb6f81a7e15f5d59c6bc712fb12c44737eb1c16c36edf388f7d9",
+      "digest": "2d27747cab56d883db66d9be18a4a491e4b016a2b2b56121e5b54391b206df20",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.junction.co.uk/",
       "review": [
         "programme changed"
@@ -1244,7 +1239,7 @@
       "mentions": [],
       "digest": "654f010189d38dd69b37c858d63c7e802f1bdf078747c4a14fcec21e62ff8e9f",
       "dates": 16,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://bandonthewall.org/",
       "review": []
     },
@@ -1252,7 +1247,7 @@
       "mentions": [],
       "digest": "dbef92a54a76ed54d0606bf986fa9b304581470565c2c241919bca22728aa1aa",
       "dates": 33,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://thecrescentyork.com/",
       "review": []
     },
@@ -1263,7 +1258,7 @@
       ],
       "digest": "39ab0b2581fff79793471bda01f4d5ad7fe066c1771283191812cfd9bfda4765",
       "dates": 203,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.thequeenshall.net/whats-on",
       "review": []
     },
@@ -1271,7 +1266,7 @@
       "mentions": [],
       "digest": "259c90997777455cd49bc2661c40e8f13952d741f5a88d96382d641316d03ed8",
       "dates": 2,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.brudenellsocialclub.co.uk/",
       "review": []
     },
@@ -1283,17 +1278,19 @@
         "siobhan-miller",
         "session-a9"
       ],
-      "digest": "4f794a789526b70ee91a7cd276a484855bd2e727cebe5f78b0d653b487c63715",
-      "dates": 4842,
-      "checked": "2026-12-27",
+      "digest": "76bfcee64a7d2fd13ea8352ba91cbd6aaa29ae52471e351c96fd9b25793b2e12",
+      "dates": 4830,
+      "checked": "2026-12-28",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Victoria Hall, Settle": {
       "mentions": [],
       "digest": "f51364f050e224a20308d649bee356aab60fba34f45160c8d22393c7b0412ad1",
       "dates": 11,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.settlevictoriahall.org.uk/",
       "review": []
     },
@@ -1301,7 +1298,7 @@
       "mentions": [],
       "digest": "d9a1b318a5607b4a92fb076531d975771b99220b6a719f31358b1acd2529ddaf",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://themet.org.uk/",
       "review": []
     },
@@ -1309,7 +1306,7 @@
       "mentions": [],
       "digest": "6db07a82762aa209037d6d3503be396fc3326aadbca5ad2d39a4b1b357da8d02",
       "dates": 4,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.stlukesglasgow.com/",
       "review": []
     },
@@ -1317,25 +1314,23 @@
       "mentions": [],
       "digest": "ce7a850e13bb84281e219524063baa02260f8c1c94f815bde36c95b79de72bcc",
       "dates": 7,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://eden-court.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Usher Hall, Edinburgh": {
       "mentions": [],
       "digest": "2ad0bda39dc6216267856e7dca6c900bd033617a190b71864899fdcae9c116c0",
       "dates": 17,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://cultureedinburgh.com/our-venues/usher-hall",
       "review": []
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "791c9f9cebba922dfd58d90c3088785af25ddef6be3b9627e91788a7b58b3502",
+      "digest": "43b969a5a139597699ad797906933a27ed61c916d6c645620aa8100317664ad8",
       "dates": 22,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://birnamarts.com/",
       "review": [
         "programme changed"
@@ -1353,17 +1348,19 @@
       ],
       "digest": "70e60a750d3a63e7567a661f9e07818dfc1011ae1475aa7ca6f48e6e8a97b227",
       "dates": 29,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://stirlingevents.org/",
       "review": []
     },
     "An Seòmar, Inverness": {
       "mentions": [],
-      "digest": "16c3d10d11ae5aa5e3dcf014fc79da451e8ac00a8cb05c088229eb7064812c2e",
+      "digest": "2a692eee8f136d1b2d19ac4b084afbf7ed1d6ccd41bd7a08f146120fad7ed641",
       "dates": 9,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.anseomar.com/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "The Tolbooth, Stirling": {
       "mentions": [
@@ -1372,7 +1369,7 @@
       ],
       "digest": "539d5883b4e09611b6884b81a1bf81eb0b2fa50aab66e8c1d10dedd260344a56",
       "dates": 68,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://stirlingevents.org/whats-on/?spektrix_venue=tolbooth&spektrix_whats_on=1",
       "review": []
     },
@@ -1382,7 +1379,7 @@
       ],
       "digest": "482553124a4dd41531c88bd2640e4e138a5e4690ce517d596feaba0598fb1768",
       "dates": 27,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://liveargyll.co.uk/events/tag/corran-halls/list/",
       "review": []
     },
@@ -1390,7 +1387,7 @@
       "mentions": [],
       "digest": "bc91481076a27e6056addeebc009c4d4cfa01b70b6a0548d27518b46234e0638",
       "dates": 8,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://musicaberdeen.com/venues/music-hall",
       "review": []
     },
@@ -1398,7 +1395,7 @@
       "mentions": [],
       "digest": "4aac52e008d1d0daeeaed66ce61eded18c7e3ebd07bf0aeee998f9692fc21486",
       "dates": 27,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.perththeatreandconcerthall.com/events/genre:music/page:1",
       "review": []
     },
@@ -1406,7 +1403,7 @@
       "mentions": [],
       "digest": "b7daf66e939b234c8c1ce0ccd4cf9fbbf2217d5667d1c7491b4ca73c9a5c67f1",
       "dates": 36,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.traverse.co.uk/whats-on",
       "review": []
     },
@@ -1414,7 +1411,7 @@
       "mentions": [],
       "digest": "5cb6f2829151c8fdc38dafbf195daa642060982635ddd9d34627d10f4df778be",
       "dates": 98,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://cottiers.com/whats-on-at-cottiers/",
       "review": []
     },
@@ -1422,7 +1419,7 @@
       "mentions": [],
       "digest": "4c52853921a2d7c8d80c29c5ea9f76dcf8b4017c01fc86bd59fdf0683d72e2eb",
       "dates": 2,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://eastgatearts.com/whats-on",
       "review": []
     },
@@ -1430,7 +1427,7 @@
       "mentions": [],
       "digest": "1a4cf1a2ac2e3157c1627d56905c18db64c6db233e4eb8a57e52fa8b70f52d2c",
       "dates": 19,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://alhambradunfermline.com/whats-on/",
       "review": []
     },
@@ -1440,7 +1437,7 @@
       ],
       "digest": "5008d4c7a010d9af52e6d87a83e8f4195427bed1444c7b1960af8eced5d2cdaf",
       "dates": 25,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.glasgowlife.org.uk/whats-on?age=&channel=All&cost=&end=&programme=&q=&start=&t=&venue=Glasgow+Royal+Concert+Hall",
       "review": []
     },
@@ -1448,14 +1445,14 @@
       "mentions": [],
       "digest": "3016e372d7a85bec607e5284fb46c7a06a8ea990df6214897a98a606744bb6bd",
       "dates": 3,
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "url": "https://www.neviscentre.co.uk/whats-on",
       "review": []
     }
   },
   "history": [],
   "musicbrainz": {
-    "checked": "2026-12-27",
+    "checked": "2026-12-28",
     "events": []
   },
   "musicbrainz_available": true
