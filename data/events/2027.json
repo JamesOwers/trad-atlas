@@ -1943,6 +1943,20 @@
     "secondary": null
   },
   {
+    "start": "2027-03-12",
+    "end": null,
+    "acts": [
+      "9115129-imar"
+    ],
+    "town": "Mount Vernon, WA",
+    "country": "USA",
+    "venue": "McIntyre Hall",
+    "festival": "",
+    "notes": "19:30",
+    "source": "https://imarband.com/gigs/",
+    "secondary": "https://purchase.mcintyrehall.org/EventAvailability?EventId=28802"
+  },
+  {
     "start": "2027-03-13",
     "end": null,
     "acts": [
