@@ -908,8 +908,8 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "20f93d323c551a4b22f9efa20d1463f92808029839d43d955628d817a44722a3",
-      "dates": 28,
+      "digest": "d1aa4fb31c1537ad2b3157f1bbbf58ca93b8eefb14d60b9085caa524ffd07023",
+      "dates": 23,
       "checked": "2026-12-28",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
@@ -956,10 +956,13 @@
       ],
       "checked": "2026-12-28",
       "url": "https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/",
-      "review": [],
+      "review": [
+        "URLError"
+      ],
       "held": [],
       "added": [],
-      "published": []
+      "published": [],
+      "error": "URLError"
     },
     "julie-fowlis": {
       "mentions": [],
@@ -1079,9 +1082,7 @@
       "dates": 42,
       "checked": "2026-12-28",
       "url": "https://www.yourstirling.com/whats-on/all-events/11843/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "shetland": {
       "mentions": [],
@@ -1227,7 +1228,7 @@
     },
     "J2, Cambridge Junction, Cambridge": {
       "mentions": [],
-      "digest": "2d27747cab56d883db66d9be18a4a491e4b016a2b2b56121e5b54391b206df20",
+      "digest": "2153f605ae28fd6e3d62ce7d52b641fd264cad231e7a0756a2d6016de5467b6e",
       "dates": 7,
       "checked": "2026-12-28",
       "url": "https://www.junction.co.uk/",
@@ -1245,11 +1246,13 @@
     },
     "The Crescent, York": {
       "mentions": [],
-      "digest": "dbef92a54a76ed54d0606bf986fa9b304581470565c2c241919bca22728aa1aa",
-      "dates": 33,
+      "digest": "82133bece8bbf934981822456fd6ca325bc22da061366ab2d07dc3945069d273",
+      "dates": 34,
       "checked": "2026-12-28",
       "url": "https://thecrescentyork.com/",
-      "review": []
+      "review": [
+        "programme changed"
+      ]
     },
     "Queen's Hall, Edinburgh": {
       "mentions": [
@@ -1278,8 +1281,8 @@
         "siobhan-miller",
         "session-a9"
       ],
-      "digest": "76bfcee64a7d2fd13ea8352ba91cbd6aaa29ae52471e351c96fd9b25793b2e12",
-      "dates": 4830,
+      "digest": "c351645f1988f5bdc96de67f1d1204dca5f4a386b46fc14c8322c1f2609498dc",
+      "dates": 4834,
       "checked": "2026-12-28",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
       "review": [
@@ -1328,8 +1331,8 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "43b969a5a139597699ad797906933a27ed61c916d6c645620aa8100317664ad8",
-      "dates": 22,
+      "digest": "98b2015ec80ca5700d79a9d0c8567522c4102b48703e418893775e4d55b5d2f1",
+      "dates": 20,
       "checked": "2026-12-28",
       "url": "https://birnamarts.com/",
       "review": [
@@ -1354,7 +1357,7 @@
     },
     "An Seòmar, Inverness": {
       "mentions": [],
-      "digest": "2a692eee8f136d1b2d19ac4b084afbf7ed1d6ccd41bd7a08f146120fad7ed641",
+      "digest": "16c3d10d11ae5aa5e3dcf014fc79da451e8ac00a8cb05c088229eb7064812c2e",
       "dates": 9,
       "checked": "2026-12-28",
       "url": "https://www.anseomar.com/",
