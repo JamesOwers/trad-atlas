@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "events": [],
   "tours": {
     "Peatbog Faeries": [
@@ -45,11 +45,21 @@
         "Kelterscheune Rödermark",
         "Germany"
       ]
+    ],
+    "The Outside Track": [
+      [
+        "2027-12-16",
+        "Salzlandtheater, Staßfurt",
+        "Germany"
+      ]
     ]
   },
   "sources": {
     "Peatbog Faeries": "https://peatbogfaeries.com/",
-    "Ímar": "https://imarband.com/gigs/"
+    "Ímar": "https://imarband.com/gigs/",
+    "The Outside Track": "https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/"
   },
-  "stale": []
+  "stale": [
+    "MusicBrainz"
+  ]
 }
