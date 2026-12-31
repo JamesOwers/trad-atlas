@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "events": [],
   "tours": {
     "Peatbog Faeries": [
@@ -59,7 +59,5 @@
     "Ímar": "https://imarband.com/gigs/",
     "The Outside Track": "https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/"
   },
-  "stale": [
-    "MusicBrainz"
-  ]
+  "stale": []
 }
