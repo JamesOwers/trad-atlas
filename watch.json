@@ -86,7 +86,9 @@
       ],
       "checked": "2027-01-01",
       "url": "https://peatbogfaeries.com/",
-      "review": [],
+      "review": [
+        "URLError"
+      ],
       "held": [],
       "added": [],
       "published": [
@@ -95,7 +97,8 @@
           "Ropetackle Arts Centre – Shoreham-by-Sea",
           ""
         ]
-      ]
+      ],
+      "error": "URLError"
     },
     "3921031-rura": {
       "mentions": [],
@@ -275,12 +278,9 @@
       "mentions": [],
       "digest": "359931d09864708fe120f88cdc4fad631feb7418e4d9235aa376d55c1e7ca260",
       "dates": 1,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://projectsmok.com/live/",
-      "review": [
-        "TimeoutError"
-      ],
-      "error": "TimeoutError"
+      "review": []
     },
     "393213-shooglenifty": {
       "mentions": [],
@@ -361,9 +361,7 @@
       "dates": 1,
       "checked": "2027-01-01",
       "url": "https://www.tidelinesband.com/pages/shows",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "10174995-mec-lir": {
       "rows": [
@@ -480,10 +478,13 @@
       ],
       "checked": "2027-01-01",
       "url": "https://flook.co.uk/tour/",
-      "review": [],
+      "review": [
+        "empty diary or layout change"
+      ],
       "held": [],
       "added": [],
-      "published": []
+      "published": [],
+      "error": "empty diary or layout change"
     },
     "10207875-an-dannsa-dub": {
       "mentions": [],
@@ -664,7 +665,10 @@
       "dates": 6,
       "checked": "2027-01-01",
       "url": "https://www.bethmalcolm.com/live-dates/",
-      "review": []
+      "review": [
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "ros-t": {
       "mentions": [],
@@ -789,7 +793,10 @@
       "dates": 0,
       "checked": "2027-01-01",
       "url": "https://treacherousorchestra.co.uk/tour/",
-      "review": []
+      "review": [
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "related-rant": {
       "mentions": [],
@@ -893,8 +900,8 @@
     },
     "brian-finnegan": {
       "mentions": [],
-      "digest": "cfff7dd51858ea069a099d80d2d31af0c2bf13fb998d754df8aeb7634fad1da9",
-      "dates": 29,
+      "digest": "a68e19c013785fb65518dfa9f5f44a62d441bea18c80a4ceba6173dbe6073427",
+      "dates": 24,
       "checked": "2027-01-01",
       "url": "https://www.songkick.com/artists/173690-brian-finnegan/calendar",
       "review": [
@@ -963,9 +970,7 @@
       "dates": 9,
       "checked": "2027-01-01",
       "url": "https://www.juliefowlis.com/tour-dates/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "skye-live": {
       "mentions": [
@@ -994,9 +999,7 @@
       "dates": 7,
       "checked": "2027-01-01",
       "url": "https://www.hebceltfest.com/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "tiree": {
       "mentions": [
@@ -1012,7 +1015,10 @@
       "dates": 1,
       "checked": "2027-01-01",
       "url": "https://tireemusicfestival.co.uk/lineup/",
-      "review": []
+      "review": [
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "gathering": {
       "mentions": [],
@@ -1042,7 +1048,10 @@
       "dates": 9,
       "checked": "2027-01-01",
       "url": "https://fynefest.com/",
-      "review": []
+      "review": [
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "stonehaven": {
       "mentions": [
@@ -1054,9 +1063,7 @@
       "dates": 44,
       "checked": "2027-01-01",
       "url": "https://stonehavenfolkfestival.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "belladrum": {
       "mentions": [
@@ -1080,9 +1087,7 @@
       "dates": 35,
       "checked": "2027-01-01",
       "url": "https://www.yourstirling.com/whats-on/all-events/11843/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "shetland": {
       "mentions": [],
@@ -1117,9 +1122,7 @@
       "dates": 7,
       "checked": "2027-01-01",
       "url": "https://www.folkbytheoak.com/artists/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "cobargo": {
       "mentions": [],
@@ -1167,7 +1170,10 @@
       "dates": 34,
       "checked": "2027-01-01",
       "url": "https://www.knockengorroch.org.uk/",
-      "review": []
+      "review": [
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "edinburgh-tradfest": {
       "mentions": [
@@ -1218,20 +1224,15 @@
       "dates": 6,
       "checked": "2027-01-01",
       "url": "https://www.breweryarts.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "The Greystones, Sheffield": {
       "mentions": [],
       "digest": "f3dd954ddd9aa82497e3a7f2f750cc10bf3af091734c4984e913bf4ce08f1c9d",
       "dates": 3,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "url": "https://www.mygreystones.co.uk/events/",
-      "review": [
-        "TimeoutError"
-      ],
-      "error": "TimeoutError"
+      "review": []
     },
     "J2, Cambridge Junction, Cambridge": {
       "mentions": [],
@@ -1240,8 +1241,9 @@
       "checked": "2027-01-01",
       "url": "https://www.junction.co.uk/",
       "review": [
-        "programme changed"
-      ]
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "Band on the Wall, Manchester": {
       "mentions": [],
@@ -1268,9 +1270,7 @@
       "dates": 203,
       "checked": "2027-01-01",
       "url": "https://www.thequeenshall.net/whats-on",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Brudenell Social Club, Leeds": {
       "mentions": [],
@@ -1278,9 +1278,7 @@
       "dates": 5,
       "checked": "2027-01-01",
       "url": "https://www.brudenellsocialclub.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "The Lemon Tree, Aberdeen": {
       "mentions": [
@@ -1294,9 +1292,7 @@
       "dates": 4784,
       "checked": "2027-01-01",
       "url": "https://tickets.aberdeenperformingarts.com/aberdeenperformingarts/website/EventList.aspx?All=true",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Victoria Hall, Settle": {
       "mentions": [],
@@ -1312,9 +1308,7 @@
       "dates": 5,
       "checked": "2027-01-01",
       "url": "https://themet.org.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "St Luke's, Glasgow": {
       "mentions": [],
@@ -1322,9 +1316,7 @@
       "dates": 4,
       "checked": "2027-01-01",
       "url": "https://www.stlukesglasgow.com/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Eden Court Theatre, Inverness": {
       "mentions": [],
@@ -1332,14 +1324,12 @@
       "dates": 3,
       "checked": "2027-01-01",
       "url": "https://eden-court.co.uk/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Usher Hall, Edinburgh": {
       "mentions": [],
-      "digest": "a6713fdd98e672c036ef8bc40a39c462b7ff9e6730e664932a26249ebfabd483",
-      "dates": 16,
+      "digest": "e6c510c05021b034e953aa692b92f556d94bfde00a1bf87564524a7f27e2a5be",
+      "dates": 15,
       "checked": "2027-01-01",
       "url": "https://cultureedinburgh.com/our-venues/usher-hall",
       "review": [
@@ -1348,7 +1338,7 @@
     },
     "Birnam Arts Centre, Dunkeld": {
       "mentions": [],
-      "digest": "a5d1b5962bf2a7e2a60d770fc871320bb2a542927e396ad758dc4c451c4fe3d2",
+      "digest": "4297410e14ff08569156e81e59bb28b469c8cc8049492a2ca4c409e5a5f26a44",
       "dates": 20,
       "checked": "2027-01-01",
       "url": "https://birnamarts.com/",
@@ -1362,7 +1352,10 @@
       "dates": 23,
       "checked": "2027-01-01",
       "url": "https://stirlingevents.org/",
-      "review": []
+      "review": [
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "An Seòmar, Inverness": {
       "mentions": [
@@ -1372,9 +1365,7 @@
       "dates": 8,
       "checked": "2027-01-01",
       "url": "https://www.anseomar.com/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "The Tolbooth, Stirling": {
       "mentions": [
@@ -1386,21 +1377,21 @@
       "checked": "2027-01-01",
       "url": "https://stirlingevents.org/whats-on/?spektrix_venue=tolbooth&spektrix_whats_on=1",
       "review": [
-        "programme changed"
-      ]
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "Corran Halls, Oban": {
       "mentions": [
         "skipinnish"
       ],
-      "digest": "482553124a4dd41531c88bd2640e4e138a5e4690ce517d596feaba0598fb1768",
-      "dates": 27,
-      "checked": "2026-12-31",
+      "digest": "cdf7db8e66fd8d5da65c80d29c9a27e39469b91cf66ad22933c08169cb913a58",
+      "dates": 16,
+      "checked": "2027-01-01",
       "url": "https://liveargyll.co.uk/events/tag/corran-halls/list/",
       "review": [
-        "TimeoutError"
-      ],
-      "error": "TimeoutError"
+        "programme changed"
+      ]
     },
     "Music Hall, Aberdeen": {
       "mentions": [],
@@ -1408,9 +1399,7 @@
       "dates": 1,
       "checked": "2027-01-01",
       "url": "https://musicaberdeen.com/venues/music-hall",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Perth Concert Hall, Perth": {
       "mentions": [],
@@ -1426,9 +1415,7 @@
       "dates": 24,
       "checked": "2027-01-01",
       "url": "https://www.traverse.co.uk/whats-on",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Cottiers Theatre, Glasgow": {
       "mentions": [],
@@ -1437,13 +1424,14 @@
       "checked": "2027-01-01",
       "url": "https://cottiers.com/whats-on-at-cottiers/",
       "review": [
-        "programme changed"
-      ]
+        "no readable programme"
+      ],
+      "error": "no readable programme"
     },
     "Eastgate Theatre & Arts Centre, Peebles": {
       "mentions": [],
-      "digest": "3c36480c1e5c4761cdeef5e39eb9e6b69e210ee76a005cea6db8cfd2214bfcb7",
-      "dates": 2,
+      "digest": "a4bf76eed77b087b230fe41dfbca1a95b3682e77a3a36d236346c02b258d143a",
+      "dates": 3,
       "checked": "2027-01-01",
       "url": "https://eastgatearts.com/whats-on",
       "review": [
@@ -1456,9 +1444,7 @@
       "dates": 19,
       "checked": "2027-01-01",
       "url": "https://alhambradunfermline.com/whats-on/",
-      "review": [
-        "programme changed"
-      ]
+      "review": []
     },
     "Glasgow Royal Concert Hall, Glasgow": {
       "mentions": [
@@ -1484,5 +1470,5 @@
     "checked": "2027-01-01",
     "events": []
   },
-  "musicbrainz_available": true
+  "musicbrainz_available": false
 }
