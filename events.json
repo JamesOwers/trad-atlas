@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "events": [],
   "tours": {
     "Peatbog Faeries": [
@@ -60,7 +60,6 @@
     "The Outside Track": "https://www.magnetic-music.com/unsere-kuenstler/the-outside-track/"
   },
   "stale": [
-    "Peatbog Faeries",
     "MusicBrainz"
   ]
 }
